@@ -99,7 +99,7 @@ def test_first_attempt_score_and_no_events(open_l2):
     t = p.inner_text('#app')
     assert '第 2 課完成！' in t and '這次答對 3／4 題' in t
     p.wait_for_timeout(300)
-    assert p.evaluate('window.__ins') == [['events', 'pos_l2_done']], '完成 4 題確認、進入完成畫面時記一次 pos_l2_done'
+    assert p.evaluate('window.__ins') == [['events', 'pos_l2_start'], ['events', 'pos_l2_done']], '打開第 2 課記 pos_l2_start；完成 4 題確認、進入完成畫面時記一次 pos_l2_done'
     p.reload()                              # 重整後同一分頁再做一次、再進完成畫面：不重記
     p.wait_for_function('window.__pos')
     to_check(p)
@@ -123,7 +123,7 @@ def test_l2_done_not_before_finishing_checks(open_l2):
     if p.query_selector('#toDemo'):          # 答錯 → 回看示範 → 回到原題：都不算完成
         p.click('#toDemo')
     p.wait_for_timeout(300)
-    assert p.evaluate('window.__ins') == []
+    assert p.evaluate('window.__ins') == [['events', 'pos_l2_start']], '沒做完不記 pos_l2_done'
 
 
 def test_l2_debug_sends_nothing(open_l2):

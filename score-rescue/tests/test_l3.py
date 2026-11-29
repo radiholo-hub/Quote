@@ -109,7 +109,7 @@ def test_l3_done_screen(open_page):
     assert '第 3 課完成！' in t and '這次答對 4／4 題' in t
     assert p.get_attribute('#d17', 'href') == '../#day1-7'
     p.wait_for_timeout(300)
-    assert p.evaluate('window.__ins') == [], '第 3 課目前不送事件'
+    assert p.evaluate('window.__ins') == [['events', 'pos_l3_start'], ['events', 'pos_l3_done']], '打開第 3 課記 pos_l3_start；完成畫面記 pos_l3_done'
 
 
 def test_l2_done_links_to_l3(open_page):
@@ -136,16 +136,18 @@ def _pretest(p, wrong_codes):
         p.wait_for_function('__pos.st.pre.i!==window.__pi||!!document.getElementById("trial")')
 
 
-@pytest.mark.parametrize('codes,href,btn', [
-    (['MAIN_V'], 'l3.html', '免費試學第 3 課：先看句子缺不缺主要動詞'),
-    (['NOUN'], 'l2.html', '免費試學第 2 課：先找中心名詞'),
+@pytest.mark.parametrize('codes,href,btn,name', [
+    (['MAIN_V'], 'l3.html', '開始免費補強第 3 課', '推薦：第 3 課・先看句子缺不缺主要動詞'),
+    (['NOUN'], 'l2.html', '開始免費補強第 2 課', '推薦：第 2 課・先找中心名詞'),
 ])
-def test_pretest_recommends_lesson(open_page, codes, href, btn):
+def test_pretest_recommends_lesson(open_page, codes, href, btn, name):
     p = open_page(POS, '?debug=1')
     _pretest(p, codes)
     rec = p.query_selector('#recLesson')
     assert rec.inner_text() == btn and rec.get_attribute('href') == href
+    assert p.inner_text('#recName') == name, '課程名稱放在按鈕附近'
     assert p.inner_text('#trial') == '或從第 1 課開始', '仍可從第 1 課開始'
+    assert 'textlink' in p.get_attribute('#trial', 'class'), '次要文字連結，不搶主按鈕'
     assert '第 1～3 課免費試學' in p.inner_text('#app')
 
 
@@ -153,4 +155,5 @@ def test_pretest_adj_adv_still_recommends_lesson1(open_page):
     p = open_page(POS, '?debug=1')
     _pretest(p, ['ADV_V'])
     assert not p.query_selector('#recLesson')
-    assert p.inner_text('#trial') == '免費試學第 1 課：形容詞與副詞怎麼選'
+    assert p.inner_text('#trial') == '開始免費補強第 1 課'
+    assert p.inner_text('#recName') == '推薦：第 1 課・形容詞與副詞怎麼選'
