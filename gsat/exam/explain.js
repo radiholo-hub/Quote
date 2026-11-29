@@ -4,6 +4,3505 @@
 // 已簽核的題目(目前有 114-1 ～ 114-46 與 115-1 ～ 115-46)必須有 docs/gsat/signoffs/<題號>.json,且內容指紋一致(python3 tools/gsat_signoff.py check);已簽核的內容被改動後檢查會失敗,需重新審核。
 // 審核方式:python3 tools/gsat_review_sheet.py --out <版本庫以外的資料夾> 產生含題目與檢核欄位的審核表(內含試題,請勿公開)。
 window.EXPLAIN = {
+ "112-1": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：it is ______ and very hard to remove 中，空格接在 is 之後、與 very hard 以 and 並列，因此需要形容詞；四個選項都是形容詞，不能只靠詞性判斷。",
+   "代名詞 it 指的是 chewing gum（口香糖）。空格與 very hard to remove 以 and 並列，兩者都是司機抱怨口香糖的理由，所以空格要填描述口香糖性質的形容詞。順帶一提，hard to remove 屬於 be hard/easy/difficult + to V 的用法，主詞 it（口香糖）是 remove 的受詞。",
+   "sticky 表示「黏的、黏性的」，口香糖黏在座椅下很難刮除，是這個性質與「難清除」在常識上的關聯，因此選 (A)。",
+   "比較其他選項：greasy 是油膩、clumsy 是笨拙、mighty 是強大，都是正確的英文形容詞，但在本句語境中，它們都不是口香糖常令人抱怨的特性，也難以解釋它為何難清除。"
+  ],
+  "options": {
+   "A": {
+    "why": "sticky 為形容詞，表示「黏的、黏性的」。口香糖黏在座椅下面是它的典型特性，這個性質與 and 後的 very hard to remove 相呼應，因此是最佳答案。"
+   },
+   "B": {
+    "why": "greasy 是形容詞，表示「油膩的、沾滿油脂的」，例如 greasy food。這個字本身用法正確，但口香糖給人的印象是黏，而不是沾滿油脂，不符合本題語境。"
+   },
+   "C": {
+    "why": "clumsy 是形容詞，表示「笨拙的、不靈巧的」，通常形容人或動作，例如 a clumsy waiter。這個字本身用法正確，但用來形容口香糖（物品）並不合理，也難以解釋為何難清除。"
+   },
+   "D": {
+    "why": "mighty 是形容詞，表示「強大的、強而有力的」，例如 a mighty river。這個字本身用法正確，但「強大」並不是乘客座位下的口香糖會讓司機抱怨的性質，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "sticky",
+    "pos": "adj.",
+    "zh": "黏的；棘手的",
+    "note": "由動詞 stick（黏住；stick–stuck–stuck）衍生的形容詞。本題為「黏性的」；也可引申為「棘手的」，如 a sticky situation。名詞 stickiness 表示黏性。",
+    "coll": [
+     "sticky note",
+     "sticky fingers",
+     "a sticky situation"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "greasy",
+    "pos": "adj.",
+    "zh": "油膩的",
+    "note": "由名詞 grease（油脂）衍生。常形容食物、頭髮或雙手，如 greasy fries。與 sticky 相比，重點是沾滿油而非黏住。",
+    "coll": [
+     "greasy food",
+     "greasy hair"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "clumsy",
+    "pos": "adj.",
+    "zh": "笨拙的",
+    "note": "形容人動作不靈巧，或做法欠周詳，如 a clumsy attempt。副詞 clumsily。",
+    "coll": [
+     "a clumsy attempt",
+     "clumsy movements"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "mighty",
+    "pos": "adj.",
+    "zh": "強大的",
+    "note": "可用於人、力量、河流等，如 a mighty army；非正式用法中也可作副詞表示「非常」。名詞為 might（力量）。",
+    "coll": [
+     "a mighty river",
+     "a mighty effort"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "be hard to V",
+    "zh": "很難……（主詞為動作的受詞）",
+    "note": "be hard/easy/difficult + to V 這類用法中，主詞同時是不定詞動作的受詞，如 The gum is hard to remove.（gum 是 remove 的受詞，所以不再寫 remove it）。這並非所有 be + 形容詞 + to V 的共通結構；對照 He is eager to learn.，主詞 He 是 learn 的施事者。",
+    "coll": [
+     "hard to remove",
+     "easy to use"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "公車司機常抱怨在乘客座位下發現的口香糖，因為它黏黏的，而且很難清除。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-2": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：He can easily adopt an elegant ______ for a camera shoot 中，動詞 adopt 的受詞是整個名詞片語 an elegant ______，空格是這個片語的中心名詞；四個選項都能當名詞，所以要靠語意與搭配判斷。",
+   "前一句說 Jesse 是 a talented model（有才華的模特兒），並提到 camera shoot（拍攝）；模特兒面對鏡頭會「擺出」優雅的什麼，答案應是身體的姿勢。",
+   "pose 作名詞表示「姿勢、姿態」,adopt a pose 是「擺出姿勢」，與 elegant、camera shoot 的情境吻合，是本題空格前 adopt 的自然受詞；strike a pose 也是同義的常見說法。因此選 (C)。",
+   "比較其他選項：clap（拍手聲）、toss（投擲）、snap（啪的一聲；快照）都是正確的字，也都能當名詞，但 adopt a clap / toss / snap 都不符合句中需要的語意（擺出姿勢）。"
+  ],
+  "options": {
+   "A": {
+    "why": "clap 作名詞表示「拍手聲、（雷的）霹靂聲」，也可作動詞「拍手」。這個字本身用法正確，但 adopt an elegant clap 不符合句中需要的語意（擺出姿勢），不符合本題語境。"
+   },
+   "B": {
+    "why": "toss 作名詞表示「投擲、（頭的）一甩」，例如 a toss of the head；作動詞表示「輕輕丟」。這個字本身用法正確，但它描述的是一個動作，不是可以被「擺出」的優雅姿態，不符合本題語境。"
+   },
+   "C": {
+    "why": "pose 作名詞表示「（身體的）姿勢、姿態」,adopt/strike a pose 就是擺出姿勢。拍攝時模特兒要擺出優雅的姿勢，與 model、camera shoot 的情境吻合。"
+   },
+   "D": {
+    "why": "snap 作名詞可表示「啪的一聲」或「快照」（snapshot 的簡稱），也可作動詞「折斷、猛然說」。這個字本身用法正確，但 adopt an elegant snap 不符合句中需要的語意（擺出姿勢），不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "pose",
+    "pos": "n./v.",
+    "zh": "姿勢；擺姿勢；構成；提出",
+    "note": "本題為名詞「姿勢」。作動詞可表示「擺姿勢」(pose for a photo)、「構成（威脅等）」(pose a threat)、「提出（問題）」(pose a question)。",
+    "coll": [
+     "strike a pose",
+     "pose for a photo",
+     "pose a threat",
+     "pose a question"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "adopt a pose",
+    "zh": "擺出姿勢",
+    "note": "adopt 原意為「採用、採取」,adopt a pose 表示「擺出某種姿勢」，是合理的英文搭配（本題空格前就是 adopt an elegant ___）；同義說法還有 strike a pose、assume a pose。",
+    "coll": [
+     "adopt a pose",
+     "strike a pose",
+     "assume a pose"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "snap",
+    "pos": "v./n.",
+    "zh": "折斷；快照",
+    "note": "作動詞可表示「啪地折斷、突然發火」，也可指「迅速拍照」；作名詞可指「啪的一聲」或 snapshot（快照）。",
+    "coll": [
+     "snap a photo",
+     "snap one's fingers"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "toss",
+    "pos": "v./n.",
+    "zh": "投擲",
+    "note": "作動詞表示「輕輕丟、拋」，如 toss a coin；作名詞為一次拋擲的動作。",
+    "coll": [
+     "toss a coin",
+     "toss and turn"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "clap",
+    "pos": "v./n.",
+    "zh": "拍手",
+    "note": "作動詞表示「鼓掌」，作名詞可表示拍手聲或雷聲(a clap of thunder)。",
+    "coll": [
+     "clap one's hands",
+     "a clap of thunder"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "Jesse 是個很有才華的模特兒，拍照時能輕鬆擺出優雅的姿勢。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-3": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：trace her ______ back to their arrival 中，trace 的受詞是整個名詞片語 her ______，空格是這個名詞片語的中心名詞。her 本身不能用來判斷名詞的單複數，但四個選項都是複數名詞，後面的 their arrival 也提供複數指涉的線索，因此本題主要依語意判斷。",
+   "線索一：draw her family tree（畫家族樹）。線索二：trace her ... back to their arrival in North America，是向較早的世代追溯，所以空格應是「祖先」。",
+   "ancestors 表示「祖先」,trace one's ancestors back to... 是常見的家族溯源說法，最符合家譜與追溯的語意，因此選 (C)。",
+   "比較其他選項：siblings（兄弟姊妹）與 Mary 同輩，是同輩的兄弟姊妹，與「追溯到更早世代」的語意不合；commuters 是每天往返的通勤者、instructors 是教導技能的人，都與追溯家族來源的情境不搭。"
+  ],
+  "options": {
+   "A": {
+    "why": "siblings 是名詞，表示「兄弟姊妹」。這個字本身用法正確，但畫家族樹並向前追溯到「抵達北美」時，通常追的是更早世代的人，兄弟姊妹與 Mary 同輩，不符合本題語境。"
+   },
+   "B": {
+    "why": "commuters 是名詞，表示「通勤者」，例如 daily commuters。這個字本身用法正確，但通勤者指每天往返上班或上學的人，與家族樹和追溯祖先的情境不搭，不符合本題語境。"
+   },
+   "C": {
+    "why": "ancestors 是名詞，表示「祖先、先人」。畫 family tree 時追溯家族來源，向前追溯到抵達北美的那一代，正是追溯祖先，因此最適合。"
+   },
+   "D": {
+    "why": "instructors 是名詞，表示「講師、教練」，例如 a driving instructor。這個字本身用法正確，但講師、教練是教授技能的人，與追溯家族來源及抵達北美的歷史不搭，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "ancestor",
+    "pos": "n.",
+    "zh": "祖先、先人",
+    "note": "指較早世代的祖先、先人，範圍可包含祖父母。反義字為 descendant（後代）。相關字 ancestry 為不可數名詞，表示「祖先、血統」。",
+    "coll": [
+     "trace one's ancestors",
+     "distant ancestors"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "trace A back to B",
+    "zh": "把 A 追溯到 B",
+    "note": "trace 作動詞表示「追溯、追查來源」,trace A back to B 即把 A 追溯到 B。更典型的溯源句型還有被動 A can be traced back to B，以及 A dates back to B（如 The custom dates back to the 1800s）。",
+    "coll": [
+     "trace sth back to",
+     "can be traced back to",
+     "date back to"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "family tree",
+    "zh": "家族樹、家譜",
+    "note": "以樹狀圖呈現家族成員的關係，常與 draw 或 research 搭配。",
+    "coll": [
+     "draw a family tree"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sibling",
+    "pos": "n.",
+    "zh": "兄弟姊妹",
+    "note": "不分性別，指同父母（或有共同父母）的兄弟或姊妹，中文要看語境翻成「手足」。",
+    "coll": [
+     "sibling rivalry",
+     "an older/younger sibling"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "commuter",
+    "pos": "n.",
+    "zh": "通勤者",
+    "note": "由動詞 commute（通勤）衍生。名詞 commute 也可指通勤的路程。",
+    "coll": [
+     "a commuter train",
+     "daily commuters"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "instructor",
+    "pos": "n.",
+    "zh": "指導者；講師；教練",
+    "note": "由動詞 instruct（指導、教導；下指示）衍生的名詞，指在某個領域教導他人的人，如駕駛教練、游泳教練、大學講師。本題干擾選項：instructors 與家族來源無關。動詞 instruct 也可表示「指示」(instruct sb to V)。",
+    "coll": [
+     "a driving instructor",
+     "a yoga instructor",
+     "a swimming instructor"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "trace + 受詞 + back to + 時間／來源\n意思：把……追溯到……\n例如：Mary traced her family back to the 1850s.（Mary 把她的家族追溯到 1850 年代。）\n相關：The family can be traced back to the 1850s. / The family dates back to the 1850s.\n注意：back to 後接起點，本題接的是 their arrival in North America。"
+  ],
+  "grammar": "",
+  "zh": "為了畫出家族樹，Mary 試著追溯她的祖先，一路回到他們抵達北美的時候。",
+  "aiFlags": [
+   "(A) siblings 的排除是依語意推論（畫家族樹向更早世代追溯），並非文法問題。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-4": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：find the shelves almost ______ and the stock nearly gone 中，find + 受詞 + 補語，空格是描述 the shelves 狀態的形容詞，並與 the stock nearly gone 並列。",
+   "線索：颱風警報下 Nancy 趕去超市(only to find...)，結果貨架幾乎怎樣、存貨幾乎沒了。空格需要表示「貨架上幾乎沒有東西」的形容詞。",
+   "bare 作形容詞可表示「空無一物的、光禿禿的」,bare shelves 就是被搶購一空、看得見架子的貨架，與 stock nearly gone 互相呼應，因此選 (B)。",
+   "比較其他選項：blank 多指沒寫字、沒圖案、沒表情，不如 bare 貼切（bare 表示上面沒有東西、露出底部）;hollow（中空的）指內部是空的；queer 傳統義是「奇怪的」，與貨架被買空無關。三者都是英文字，但都不如 bare 合本句。"
+  ],
+  "options": {
+   "A": {
+    "why": "blank 是形容詞，表示「空白的、未填寫的」，例如 a blank page、a blank wall，也可指表情茫然。這個字本身用法正確，但本句要說貨架上的貨品被買空，blank 通常描述沒有字或圖案的表面，不如 bare 貼切，因此不選。"
+   },
+   "B": {
+    "why": "bare 是形容詞，表示「光禿禿的、空無一物的；赤裸的」。bare shelves 指貨架上幾乎沒有商品，與 nearly gone 的存貨一致，也符合颱風前搶購的情境。"
+   },
+   "C": {
+    "why": "hollow 是形容詞，表示「中空的、空洞的」，例如 a hollow tree，也可指虛假的(hollow promises)。這個字本身用法正確，但它描述物體內部是空的，而不是架上沒有東西，不符合本題語境。"
+   },
+   "D": {
+    "why": "queer 是形容詞，傳統義為「奇怪的、古怪的」，現代英文中仍有這個義項，只是日常較少使用；學習者想表達「奇怪」時，優先用 strange、odd 以避免誤解。這個字本身用法正確，但語意與貨架上商品被買空無關，不符合本題語境。此外，今日 queer 也常作為與性別、性傾向相關的身分用語（曾是貶稱，後被部分人重新使用），本題只需辨識。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "bare",
+    "pos": "adj.",
+    "zh": "光禿禿的；赤裸的；最基本的",
+    "note": "本題為「空無一物的」。其他常見義項：bare feet（赤腳）、the bare minimum（最低限度）。也可作動詞，表示「露出」(bare one's teeth)。副詞 barely 表示「幾乎不」，不同於 bare。",
+    "coll": [
+     "bare shelves",
+     "bare hands",
+     "the bare minimum"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "blank",
+    "pos": "adj./n.",
+    "zh": "空白的；空白處",
+    "note": "常指沒有寫字、印刷內容或表情的狀態，如 a blank sheet、a blank look。作名詞可指空格(fill in the blank)。",
+    "coll": [
+     "a blank page",
+     "fill in the blank"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "hollow",
+    "pos": "adj.",
+    "zh": "中空的；空洞的",
+    "note": "指內部是空的，如 a hollow log；也可比喻不真誠或沒有內涵，如 hollow words。",
+    "coll": [
+     "a hollow tree",
+     "hollow promises"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "queer",
+    "pos": "adj.",
+    "zh": "奇怪的、古怪的（傳統義）",
+    "note": "傳統義為「奇怪的、古怪的」，現代英文中仍有此義，只是日常較少使用，想表達「奇怪」時優先用 strange、odd 以避免誤解。此字今日也常作為與性別、性傾向相關的身分用語（曾是貶稱，後被部分人重新使用）。本題只需辨識傳統義。"
+   },
+   {
+    "type": "phrase",
+    "t": "only to + V",
+    "zh": "結果卻……",
+    "note": "不定詞表示出乎意料的結果，如 He ran to the station, only to miss the train。",
+    "coll": [
+     "only to find",
+     "only to discover"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "主詞 + V1（過去式）,only to + V\n意思：……，結果卻……（出乎意料或令人失望的結果）\n例如：She hurried home, only to find the door locked.（她趕回家，結果發現門被鎖上了。）\n注意：only to 表示結果，不是目的，不要翻成「為了」。"
+  ],
+  "grammar": "Upon the super typhoon warning 中，upon(= on)接名詞，表示在警報發布、接獲的時候就採取行動；upon + V-ing 也有相近用法。",
+  "zh": "接獲超級颱風警報時，Nancy 趕到超市，結果卻發現貨架幾乎空空如也，存貨也快沒了。",
+  "aiFlags": [
+   "(D) queer 的傳統義「奇怪的」在現代仍存在但日常較少用；此字同時是與性別、性傾向相關的身分用語（曾是貶稱，後被部分人重新使用），講解時宜簡短中性處理，並建議學習者優先用 strange、odd。",
+   "(A) blank 也可形容空著的表面，本題是依 bare shelves 的語意（上面沒有東西）與搭配傾向選 bare，並非 blank 不可能。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-5": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：did not feel any ______ in his apology 中，any 可修飾不可數名詞與可數複數名詞，也有修飾單數可數名詞的用法(any reason、any book)，因此這裡需要名詞；四個選項都是名詞，主要依「道歉是否真誠」的語境判斷。",
+   "線索：Even though Jack said “Sorry!” to me in person（雖然當面說了對不起）,I did not feel any ... —讓步子句帶出轉折：話是說了，但感受不到某種內涵。",
+   "sincerity 表示「真誠、誠意」。道歉的重點是話裡有沒有真心，因此 not feel any sincerity in his apology 表示感受不到他道歉的誠意，選 (D)。",
+   "比較其他選項：liability（責任、負債）、generosity（慷慨）、integrity（正直）都是正確的名詞，但道歉能否令人感受到的是「真心」，而不是責任、慷慨或操守。"
+  ],
+  "options": {
+   "A": {
+    "why": "liability 是名詞，表示「（法律上的）責任」、「負債」或「不利因素」。這個字本身用法正確，但責任或負債與道歉時是否出自真心不在同一範疇，不符合本題語境。"
+   },
+   "B": {
+    "why": "generosity 是名詞，表示「慷慨、大方」。這個字本身用法正確，但道歉的好壞不在於是否慷慨，不符合本題語境。"
+   },
+   "C": {
+    "why": "integrity 是名詞，表示「正直、誠信」，指一個人遵守道德原則的品格，也可表示「完整性」。這個字本身用法正確，且有點接近，但它描述的是長期的品格，而本句談的是這次道歉有沒有出自真心，所以 sincerity 更貼切。"
+   },
+   "D": {
+    "why": "sincerity 是名詞，表示「真誠、誠意」，形容詞為 sincere。雖然 Jack 當面說了對不起，但說話者感受不到真心，因此 not feel any sincerity in his apology 最符合轉折語氣。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "sincerity",
+    "pos": "n.",
+    "zh": "真誠、誠意",
+    "note": "形容詞 sincere（真誠的），副詞 sincerely（真誠地；信末 Sincerely yours），反義字 insincere / insincerity。",
+    "coll": [
+     "doubt one's sincerity",
+     "in all sincerity"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "integrity",
+    "pos": "n.",
+    "zh": "正直；完整",
+    "note": "指堅守道德原則的品格，如 a person of integrity；也可指事物的完整性，如 the integrity of the data。容易與 sincerity 混淆：前者是品格，後者是表達是否出於真心。",
+    "coll": [
+     "a person of integrity"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "liability",
+    "pos": "n.",
+    "zh": "責任；負債；累贅",
+    "note": "常見於法律或財務語境，如 accept liability for...；也可指帶來麻煩的人或事。形容詞 liable 表示「有責任的」。",
+    "coll": [
+     "accept liability",
+     "legal liability"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "generosity",
+    "pos": "n.",
+    "zh": "慷慨",
+    "note": "形容詞 generous（慷慨的），如 thank sb for his generosity。",
+    "coll": [
+     "show generosity",
+     "thank sb for one's generosity"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "in person",
+    "zh": "親自、當面",
+    "note": "指本人到場，而非透過他人或網路，如 apply in person。",
+    "coll": [
+     "apply in person",
+     "say sorry in person"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "Even though + 子句 A， 子句 B\n意思：雖然 A，但是 B（讓步）\n例如：Even though he apologized, I was still upset.（雖然他道歉了，我還是很生氣。）\n注意：中文常說「雖然……但是……」，英文 even though 引導的子句後，主要子句不可再加 but。"
+  ],
+  "grammar": "",
+  "zh": "雖然 Jack 當面對我說了「對不起!」，我卻在他的道歉中感受不到任何誠意。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-6": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：astonishing powers of ______ 中，of 後需要名詞（powers of + 名詞，如 powers of observation）；四個選項都是名詞。",
+   "線索：He can still vividly describe his first day at school as a child。still 表示事隔多年仍能鮮明描述童年的事，所以空格是「回想的能力」。",
+   "recall 作名詞表示「回想、記憶力」,powers of recall 就是「記憶力、回憶能力」，而且 astonishing 指令人驚訝，與「仍能生動描述童年細節」互相呼應，因此選 (D)。",
+   "比較其他選項：resolve（決心）、fraction（一小部分）、privilege（特權）都是正確的名詞，但沒有一個能表示「回想過去的能力」。"
+  ],
+  "options": {
+   "A": {
+    "why": "resolve 作名詞表示「決心、意志」（也可作動詞「解決、決定」）。powers of resolve 在字面上讀得通（意志力），但後句談的是仍能生動描述童年第一天，屬於記憶方面的能力，與意志力無關，不符合本題語境。"
+   },
+   "B": {
+    "why": "fraction 是名詞，表示「分數；一小部分」，例如 a fraction of the cost。這個字本身用法正確，但 powers of fraction 在語意上難以表示某種能力，也與後句無關，不符合本題語境。"
+   },
+   "C": {
+    "why": "privilege 是名詞，表示「特權、榮幸」，例如 It is a privilege to meet you。這個字本身用法正確，但「特權的力量」與祖父能清楚描述童年的情境無關，不符合本題語境。"
+   },
+   "D": {
+    "why": "recall 在這裡是名詞，表示「回想、記憶力」。powers of recall 指回憶過去事物的能力，與後句 vividly describe his first day at school 的情境相呼應，因此最適合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "recall",
+    "pos": "n./v.",
+    "zh": "回想；記憶力；召回",
+    "note": "本題為名詞「回想的能力」（powers of recall；total recall 指完全記得）。作動詞表示「回想起」（後接名詞或 V-ing/that 子句）或「召回（瑕疵產品）」。recall 較書面，常見於 powers of recall 這類固定搭配。",
+    "coll": [
+     "powers of recall",
+     "total recall",
+     "beyond recall",
+     "product recall"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "vividly",
+    "pos": "adv.",
+    "zh": "生動地、鮮明地",
+    "note": "形容詞 vivid（生動的、鮮明的），如 vivid memories（清晰鮮明的記憶）。",
+    "coll": [
+     "vividly remember",
+     "vivid memory"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "astonishing",
+    "pos": "adj.",
+    "zh": "令人驚訝的",
+    "note": "動詞 astonish，形容詞 astonished 形容人覺得驚訝、astonishing 形容事物令人驚訝。"
+   },
+   {
+    "type": "word",
+    "t": "resolve",
+    "pos": "v./n.",
+    "zh": "解決；決心",
+    "note": "作動詞表示「解決（問題）」或「決定」；作名詞表示「決心」，如 show great resolve。",
+    "coll": [
+     "show resolve",
+     "resolve a problem"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "fraction",
+    "pos": "n.",
+    "zh": "一小部分；分數",
+    "note": "可數名詞，指整體中的一小部分(a fraction of the cost)，也是數學的「分數」（如 1/2 is a fraction）。形容詞 fractional。本題干擾選項：powers of fraction 難以表示某種能力。",
+    "coll": [
+     "a fraction of",
+     "in a fraction of a second"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "privilege",
+    "pos": "n.",
+    "zh": "特權；榮幸",
+    "note": "常指少數人享有的優待，如 the privilege of studying abroad；形容詞 privileged（享有特權的）。",
+    "coll": [
+     "a rare privilege",
+     "have the privilege of"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "我的祖父擁有驚人的記憶力，他至今仍能生動地描述自己兒時上學的第一天。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-7": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：evidence to ______ the drug company's claims 中，to 後接原形動詞，空格是及物動詞，受詞是 the claims；四個選項都是原形動詞。",
+   "線索：空格後的受詞是 the drug company's claims（藥廠的宣稱），前面是 evidence。miracle 加引號常暗示作者對「神奇」存疑，但這只是推論線索；主要依據是 evidence to ___ the claims 的語意：拿證據來對付、反駁這些說法。請先排除 provoke（激起情緒）與 convert（轉換），再比較 counter 與 expose:evidence to counter 是直接搭配；expose 雖可成立（揭穿），但通常接被隱瞞的內容。",
+   "counter 作動詞表示「反駁、抵銷」,counter the claims 就是用證據反駁這些說法，語意直接，因此選 (B)。",
+   "比較其他選項：provoke（激起）、expose（揭露、揭穿）、convert（轉換）都是正確的動詞；provoke 與 convert 與 claims 沒有「證據對宣稱起作用」的語意關係，expose 語意較接近，但不如 counter 直接。"
+  ],
+  "options": {
+   "A": {
+    "why": "provoke 是及物動詞，表示「激起、挑釁、引發（反應）」，例如 provoke anger。這個字本身用法正確，但研究證據不是用來「激起」宣稱，不符合本題語境。"
+   },
+   "B": {
+    "why": "counter 作動詞表示「反駁、反擊、抵銷」。evidence to counter the claims 表示用證據反駁宣稱，研究發現與藥廠的「神奇療效」說法相左，因此最適合。"
+   },
+   "C": {
+    "why": "expose 是及物動詞，表示「揭露、使暴露」，例如 expose a secret，也可說 expose sth as false。這個字本身用法正確，語意上也說得通（揭穿謊言），但 expose 通常接被隱瞞的內容(a secret、fraud)，或寫成 expose the claims as false;counter the claims 是「用證據反駁說法」的直接表達，因此較適合。"
+   },
+   "D": {
+    "why": "convert 是及物動詞，表示「轉換、使改變」，例如 convert dollars into euros。這個字本身用法正確，但證據難以「轉換」藥廠的宣稱，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "counter",
+    "pos": "v.",
+    "zh": "反駁；抵銷",
+    "note": "本題為及物動詞：counter a claim/argument（反駁說法）,counter the effects of...（抵銷……的影響）。名詞 counter 常指「櫃檯」，也可表示「對策」；作副詞時有 counter to（與……相反）的用法。",
+    "coll": [
+     "counter a claim",
+     "counter the effects of",
+     "counter to expectations"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "claim",
+    "pos": "n./v.",
+    "zh": "宣稱；主張",
+    "note": "本題為名詞，指某人說是事實但尚待證實的說法；作動詞表示「聲稱」或「（因權利）領取」。",
+    "coll": [
+     "make a claim",
+     "claim to be"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "expose",
+    "pos": "v.",
+    "zh": "揭露；使暴露",
+    "note": "可指揭發內情(expose a scandal)或使暴露於(expose sb to sth)。名詞 exposure。",
+    "coll": [
+     "expose a secret",
+     "be exposed to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "provoke",
+    "pos": "v.",
+    "zh": "激起；挑釁",
+    "note": "常接情緒或反應作受詞，如 provoke anger/a reaction；形容詞 provocative。",
+    "coll": [
+     "provoke anger",
+     "provoke a reaction"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "convert",
+    "pos": "v.",
+    "zh": "轉換；改變信仰",
+    "note": "convert A into B 表示把 A 轉成 B；名詞 conversion。",
+    "coll": [
+     "convert A into B",
+     "convert to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "evidence",
+    "pos": "n.",
+    "zh": "證據",
+    "note": "不可數名詞，不加 s；計量時用 a piece of evidence。常與 find / provide / lack 搭配。",
+    "coll": [
+     "evidence of",
+     "evidence that"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "最近的研究發現了許多可用來反駁這家藥廠對其治療癌症的「神奇」藥片所做宣稱的證據。",
+  "aiFlags": [
+   "(C) expose the claims 語意上也說得通（揭穿宣稱），本題依 evidence to counter the claims 的直接語意判斷 counter 較適合。",
+   "miracle 加引號僅是推論線索，不是選答案的主要依據；counter 與 expose 語意都說得通，答案依 evidence to counter 的直接搭配與「反駁」語意判斷。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-8": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：have ______ the country's economy and burdened its people 中，have 後接過去分詞，且與 burdened 以 and 並列(have crippled ... and burdened ...)。四個選項都有過去分詞形式，要看語意與是否能直接接受詞 the economy。",
+   "線索：Corrupt officials and misguided policies（腐敗官員與錯誤政策）是負面原因，後面又說讓人民背負 enormous foreign debts（龐大外債），所以空格需要「嚴重傷害經濟」的動詞。",
+   "cripple 在此是比喻用法，表示「重創、使嚴重受損」,crippled the economy 即重創經濟，與 burdened its people 同為負面結果，因此選 (A)。",
+   "比較其他選項：accelerated 能接 the economy 當受詞(accelerate the economy)，文法上成立，但表示「加快」，與並列的負面動詞 burdened 及外債語境不合；render 作「提供」時受詞多為 service、help 等，與 the economy 不搭，作「使成為」時需有補語，本句沒有；ventured（冒險）不適合以 the economy 為受詞。"
+  ],
+  "options": {
+   "A": {
+    "why": "crippled 是 cripple 的過去分詞，在此是比喻用法，表示「重創、使嚴重受損」，可用於經濟、產業等。官員腐敗與政策失誤重創經濟，又讓人民揹負外債，與 and 並列的 burdened 同為負面，因此最適合。"
+   },
+   "B": {
+    "why": "accelerated 是 accelerate 的過去分詞，表示「加速」，例如 accelerate growth。這個字本身用法正確，文法上也可接 the economy 作受詞（如 accelerate the economy），但語意是加快，與並列的負面動詞 burdened 及腐敗、外債的語境不合，不符合本題語境。"
+   },
+   "C": {
+    "why": "rendered 是 render 的過去分詞，常見用法有 render + 受詞 + 形容詞（使成為……，如 render the economy useless）、或「提供、呈現」(render a service)。作「提供」時受詞多為 service、help 等，與 the economy 不搭；作「使成為」時需有補語，本句沒有補語，因此不選。"
+   },
+   "D": {
+    "why": "ventured 是 venture 的過去分詞，作動詞多表示「冒險前往」(venture into...)或「大膽提出」(venture an opinion)。這個字本身用法正確，但以 the economy 作受詞並表示傷害經濟，並不是 venture 的語意，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "cripple",
+    "pos": "v.",
+    "zh": "重創；使嚴重受損",
+    "note": "本題為比喻用法，指使經濟、產業等嚴重受損，常見被動 be crippled by...;crippling 作形容詞表示「造成嚴重損害的」，如 crippling debt（沉重的債務）。此字用於指稱身心障礙者時被視為冒犯，應避免。",
+    "coll": [
+     "cripple the economy",
+     "crippling debt",
+     "be crippled by"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "burden",
+    "pos": "v./n.",
+    "zh": "使負擔；負擔",
+    "note": "burden sb with sth 表示使某人負擔某事；名詞 burden 指重擔。形容詞 burdensome 表示「沉重的」。",
+    "coll": [
+     "burden sb with sth",
+     "a heavy burden"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "corrupt",
+    "pos": "adj.",
+    "zh": "腐敗的",
+    "note": "動詞 corrupt 為「使腐敗」；名詞 corruption（貪腐）。"
+   },
+   {
+    "type": "word",
+    "t": "accelerate",
+    "pos": "v.",
+    "zh": "加速",
+    "note": "名詞 acceleration；相關字 accelerator（油門）。反義字 slow down。",
+    "coll": [
+     "accelerate growth",
+     "accelerate the process"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "render",
+    "pos": "v.",
+    "zh": "使成為；提供",
+    "note": "render + 受詞 + 形容詞表示「使……成為……」，如 render sb speechless；也可表示「給予、提供」。",
+    "coll": [
+     "render assistance",
+     "render sb speechless"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "venture",
+    "pos": "v./n.",
+    "zh": "冒險；冒險事業",
+    "note": "作動詞如 venture into the unknown；作名詞如 a business venture（商業投資）。",
+    "coll": [
+     "venture into",
+     "a business venture"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "burden + 人 + with + 事物\n意思：使某人承受（重擔、債務等）\n例如：The new rules burdened small shops with extra costs.（新規定使小商店承擔額外成本。）\n注意：也常見被動 be burdened with debt。"
+  ],
+  "grammar": "have crippled ... and (have) burdened ... 是兩個現在完成式動詞並列，省略第二個 have；主詞是 Corrupt officials and misguided policies。",
+  "zh": "腐敗的官員與錯誤的政策重創了這個國家的經濟，並使人民背負龐大的外債。",
+  "aiFlags": [
+   "crippled 本題為「重創經濟」的比喻義；cripple 用於指稱身心障礙者時被視為冒犯，講解時宜提醒學生避免。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-9": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：the highways ... were ______ with traffic 中，were 後接過去分詞（被動或形容詞用法）;with traffic 本身並不決定語意，要結合空格的動詞判斷。四個選項都是過去分詞，要靠語意判斷。",
+   "線索：a record number of fans showed up（創紀錄的球迷到場）,the highways around the stadium ... all day 表示整天車多，空格要描述高速公路的狀態，也就是被車流塞滿（壅塞）。",
+   "choke 作動詞可表示「使阻塞、使堵塞」,be choked with traffic 結合起來表示道路被車流塞滿，與球迷湧入的情境吻合，因此選 (A)。",
+   "比較其他選項：disturbed（受干擾）、enclosed（被圍住）、injected（被注射）都是正確的過去分詞，但各有慣用的搭配，沒有一個能表示「被車流塞滿」。"
+  ],
+  "options": {
+   "A": {
+    "why": "choked 是 choke 的過去分詞。choke 作動詞除了「噎住、使窒息」，還可表示「（使）堵塞」;be choked with traffic 表示道路被車輛塞滿，與大量球迷到場後的交通情境吻合，因此最適合。"
+   },
+   "B": {
+    "why": "disturbed 是 disturb（打擾、擾亂）的過去分詞，常接 by 表示被誰打擾，如 be disturbed by noise。這個字本身用法正確，但 disturbed 表示受干擾，不表示道路被車流塞滿，不符合本題語境。"
+   },
+   "C": {
+    "why": "enclosed 是 enclose（圍住；隨函附上）的過去分詞，常見如 be enclosed with a fence（被圍籬圍住）。這個字本身用法與 with 的搭配是成立的，但語意是被圍住，而非被車流塞滿，不符合本題語境。"
+   },
+   "D": {
+    "why": "injected 是 inject（注射、注入）的過去分詞，be injected with a drug 表示被注射某物。這個字本身用法正確，但高速公路不是被「注射」車流，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "choke",
+    "pos": "v./n.",
+    "zh": "噎住；阻塞",
+    "note": "本題為動詞「使堵塞」，被動 be choked with traffic/weeds 表示被車流/雜草塞滿。常見其他義項：被食物噎到(choke on food)、使窒息、緊張時表現失常(choke under pressure)。",
+    "coll": [
+     "be choked with traffic",
+     "choke on",
+     "choke back tears"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "be choked with",
+    "zh": "被……塞滿",
+    "note": "指通道、管道等被大量事物堵塞；也可用 be clogged with / be jammed with 表達類似語意。",
+    "coll": [
+     "be choked with traffic",
+     "be clogged with"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "record",
+    "pos": "n./adj.",
+    "zh": "紀錄；創紀錄的",
+    "note": "本題 record 作形容詞用，修飾 number,a record number of 表示「破紀錄的數量」；注意重音：名詞/形容詞 REcord，動詞 reCORD。",
+    "coll": [
+     "a record number of",
+     "record high"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "disturb",
+    "pos": "v.",
+    "zh": "打擾；擾亂",
+    "note": "如 Do not disturb 請勿打擾；形容詞 disturbed 可指人心煩意亂，disturbing 指令人不安的。",
+    "coll": [
+     "disturb the peace",
+     "Do not disturb"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "enclose",
+    "pos": "v.",
+    "zh": "圍住；隨函附上",
+    "note": "如 enclose a résumé（隨函附上履歷）；形容詞 enclosed 指被圍住的。",
+    "coll": [
+     "enclose a résumé",
+     "be enclosed by a wall"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "inject",
+    "pos": "v.",
+    "zh": "注射；注入",
+    "note": "名詞 injection;inject A into B 表示把 A 注入 B，亦可比喻投入資金或活力。",
+    "coll": [
+     "inject a vaccine",
+     "inject money into"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "be filled / choked / clogged / packed with + 事物\n意思：被……充滿、塞滿或堵塞\n例如：The room was filled with smoke.（房間裡瀰漫著煙。）\n注意：with 之後的名詞本身不決定語意，要看前面的動詞；be injected with、be provided with 等並非相同的「充滿／堵塞」語意。"
+  ],
+  "grammar": "",
+  "zh": "由於有破紀錄的球迷到場觀看棒球決賽，球場周圍的高速公路整天都塞滿了車輛。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-10": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先看空格位置：the ______ unbiased media 中，空格夾在冠詞 the 與形容詞 unbiased 之間，修飾形容詞的是副詞；四個選項都是副詞，要靠語意判斷。",
+   "線索：後半句 are in fact often deeply influenced by political ideology 帶出 in fact 的對比，表示事實與外界對媒體的印象相反，所以空格要表示「一般認為」「據稱」的語氣。",
+   "supposedly 表示「據稱、據說（但實際上未必）」,the supposedly unbiased media 就是「號稱中立的媒體」，與 in fact 的對比自然連貫，因此選 (D)。",
+   "比較其他選項：undoubtedly、roughly、understandably 都是正確的副詞，但 undoubtedly 表示說話者肯定媒體中立，與 in fact 帶出的反轉不協調；其餘兩者也沒有「號稱」的語意。"
+  ],
+  "options": {
+   "A": {
+    "why": "undoubtedly 是副詞，表示「無疑地、確實地」。這個字本身用法正確，但 the undoubtedly unbiased media 是說話者肯定媒體中立，與後面 in fact ... influenced by political ideology 的反轉方向不協調，不符合本題語境。"
+   },
+   "B": {
+    "why": "roughly 是副詞，表示「大約；粗略地、粗暴地」，例如 roughly 50 people。這個字本身用法正確，但 roughly unbiased 勉強可讀成「大致中立」，卻沒有表達「號稱、據稱」的對比，不如 supposedly 貼合 in fact 的轉折。"
+   },
+   "C": {
+    "why": "understandably 是副詞，表示「可以理解地」，多用來評論某個反應合理，如 understandably upset。這個字本身用法正確，但 understandably unbiased 在語意上並不自然，也難以與 in fact 形成對比，不符合本題語境。"
+   },
+   "D": {
+    "why": "supposedly 是副詞，表示「據稱、據說」，常暗示實際可能不是如此。the supposedly unbiased media 指「號稱中立的媒體」，與 in fact often deeply influenced 形成對比，因此最適合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "supposedly",
+    "pos": "adv.",
+    "zh": "據稱；據說；所謂的",
+    "note": "來自動詞 suppose（假定、認為）。常暗示說法可能不屬實，如 the supposedly safe area。可放在句中修飾形容詞，也可放在句首或句尾。與 allegedly（據稱，多用於尚未證實的指控）語氣略有不同。",
+    "coll": [
+     "supposedly unbiased",
+     "supposedly safe"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "be supposed to V",
+    "zh": "應該；據說",
+    "note": "與 supposedly 同源，可表示「按規定應該」(You are supposed to wait)或「據說」(He is supposed to be rich)。",
+    "coll": [
+     "be supposed to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "unbiased",
+    "pos": "adj.",
+    "zh": "無偏見的、中立的",
+    "note": "由 biased（有偏見的）加否定字首 un- 構成；名詞 bias 表示偏見，也可作動詞。同義字 impartial、neutral；反義字 biased。",
+    "coll": [
+     "unbiased opinion",
+     "an unbiased report"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "ideology",
+    "pos": "n.",
+    "zh": "意識形態",
+    "note": "指一套政治或社會信念，如 political ideology；形容詞 ideological。"
+   },
+   {
+    "type": "word",
+    "t": "undoubtedly",
+    "pos": "adv.",
+    "zh": "毫無疑問地",
+    "note": "副詞，表示「毫無疑問地、確實地」，修飾整句、動詞或形容詞。常見位置：句首(Undoubtedly, she was tired.)、一般動詞之前(She undoubtedly deserves the prize.)、be 動詞之後(He is undoubtedly the best player.)，以及助動詞與主要動詞之間(He will undoubtedly win.)。同義表達 without doubt、certainly。本題干擾選項：undoubtedly unbiased 表示說話者肯定媒體中立，與 in fact 帶出的反轉不協調。",
+    "coll": [
+     "undoubtedly the best",
+     "undoubtedly true"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "roughly",
+    "pos": "adv.",
+    "zh": "大約；粗略地；粗暴地",
+    "note": "副詞，可表示「大約」(roughly 100 people)、「粗略地」(roughly speaking)，或「粗魯地」(treat sb roughly)。形容詞 rough。本題干擾選項：roughly unbiased 可勉強讀成「大致中立」，沒有「號稱」的語氣。",
+    "coll": [
+     "roughly speaking",
+     "roughly 100 people"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "understandably",
+    "pos": "adv.",
+    "zh": "可以理解地",
+    "note": "副詞，常修飾整句或形容詞，表示「這樣的反應是可以理解的」，如 Understandably, she was upset。形容詞 understandable。本題干擾選項：understandably unbiased 沒有「號稱中立」的意思。",
+    "coll": [
+     "understandably upset",
+     "understandably nervous"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "研究顯示，號稱中立的媒體事實上常深受政治意識形態的影響。",
+  "aiFlags": [
+   "(A) undoubtedly 與 (B) roughly 文法上皆可修飾 unbiased；本題是依 in fact 所帶出的對比選 supposedly。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-11": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：so it almost, ____, touches the neighboring tree。空格前後都有逗號，空格內的片語是插在 almost 與動詞 touches 之間的插入語，用來修飾「幾乎碰到」這件事。",
+   "看上下文：整段在描述樹冠之間的縫隙（a network of cracks／gaps），樹枝長得「剛剛好」；第 2 段也說樹木保持 shyness gaps 以免碰到鄰樹。所以語意是樹枝逼近鄰樹，但沒有真的碰到。",
+   "(C) but not quite 插在 almost 與 touches 之間，讀成「幾乎碰到，但還沒碰到」，正好把「差一點點」說清楚，也呼應 crown shyness 的「羞避」。",
+   "比較其他選項：in no time（立刻）是時間表達，by all means（當然可以）是回應或強調語；and pretty much 是合法的英文表達，但放在 almost 與 touches 之間不自然，且與 almost 語意重複，無法像 but not quite 一樣明確表示「尚未碰到」。"
+  ],
+  "options": {
+   "A": {
+    "why": "in no time＝很快、馬上，本身是常用片語，但它修飾的是動作多快完成，與樹枝「是否碰到鄰樹」無關，插在 almost 與 touches 之間語意不通。"
+   },
+   "B": {
+    "why": "by all means＝當然可以、務必，多用於同意對方請求或強調「一定要」；放在 almost 和 touches 之間語意不通，也與樹冠之間有縫隙的描述不合。"
+   },
+   "C": {
+    "why": "but not quite 插在 almost 與 touches 之間，almost, but not quite, touches 表示「幾乎碰到，但還沒碰到」，樹枝逼近鄰樹卻留有縫隙，與 crown shyness 的現象與第 2 段的 shyness gaps 一致。"
+   },
+   "D": {
+    "why": "and pretty much 本身是合法的英文表達，但放在 almost 與 touches 之間並不自然，而且與 almost 語意重複，無法像 but not quite 一樣明確表示「尚未碰到」，不符合 crown shyness 的縫隙現象。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "but not quite",
+    "zh": "但還沒到；但並不完全",
+    "note": "but not quite 插入 almost 與動詞之間，構成 almost, but not quite, touches，表示差一點點、實際上尚未達到。",
+    "coll": [
+     "almost, but not quite, there"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "crown shyness",
+    "zh": "樹冠羞避",
+    "note": "文中指相鄰樹木的樹冠之間保持縫隙、互不接觸的現象；crown 在此指樹冠。"
+   },
+   {
+    "type": "word",
+    "t": "precisely",
+    "pos": "adv.",
+    "zh": "精確地",
+    "note": "形容詞為 precise；常與 engineered、measured 等字連用。",
+    "coll": [
+     "precisely engineered",
+     "precisely because…"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "neighboring",
+    "pos": "adj.",
+    "zh": "鄰近的，相鄰的",
+    "note": "置於名詞前，如 the neighboring tree；英式拼法 neighbouring。",
+    "coll": [
+     "neighboring countries"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "它看起來像一幅精密設計的拼圖，每根樹枝都長得恰到好處，幾乎碰到、卻又沒有真的碰到鄰近的那棵樹。",
+  "aiFlags": [
+   "(D) and pretty much 本身是合法英文表達，與 (C) 的差異在位置不自然與語意重複，不是文法錯誤。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-12": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：proposing 是現在分詞，multiple explanations 是 proposing 的受詞；空格要填的是修飾複數名詞 explanations 的形容詞。",
+   "看上下文：本段接著說 Some researchers point out…，第 3 段開頭又說 Other scientists suggest…，可見科學家提出了不只一種解釋；第 3 段末句還說 there is no consensus（沒有共識）。",
+   "(D) multiple（多種的）修飾複數名詞，並正好對應「有些研究者…／其他科學家…」的分條說明與最後的沒有共識。",
+   "universal 與 conventional 文法與語意都可成立，但空格前後的線索是 Some researchers…／Other scientists… 分別提出不同說法，要說的是「解釋不只一種」，所以數量形容詞 multiple 最貼切；universal 談適用範圍、conventional 談是否傳統，文中都沒有討論；productive 談成效，也與數量無關。"
+  ],
+  "options": {
+   "A": {
+    "why": "universal＝普遍的、全體適用的，文法上可修飾 explanations，語意也說得通；但本段與下一段是 Some researchers…／Other scientists… 分別提出不同說法，要點是解釋有幾種，而 universal 談的是適用範圍，文中沒有討論，所以不如 multiple 貼切。"
+   },
+   "B": {
+    "why": "productive＝多產的、有成效的。它多形容人、討論、土地等有成果的事物，用來形容 explanations 較不常見；且文中談的是解釋有幾種，不是有沒有成效。"
+   },
+   "C": {
+    "why": "conventional＝傳統的、慣例的，文法上可以修飾 explanations，也是自然英文；但文中沒有把這些解釋分成傳統與非傳統，重點是有好幾種不同說法，所以不合本題語境。"
+   },
+   "D": {
+    "why": "multiple＝多重的、多種的。科學家自 1920 年代起提出不只一種解釋（第 2 段接著列舉，第 3 段又說 Other scientists…），結尾也說沒有共識，所以最符合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "multiple",
+    "pos": "adj.",
+    "zh": "多種的；多重的",
+    "note": "修飾可數複數名詞，表示不只一個；如 multiple choice（選擇題）、multiple causes。",
+    "coll": [
+     "multiple explanations",
+     "multiple-choice"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "phenomenon",
+    "pos": "n.",
+    "zh": "現象",
+    "note": "複數為 phenomena（不規則）；可指自然或社會中被觀察到的現象。",
+    "coll": [
+     "a natural phenomenon"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sway",
+    "pos": "v.",
+    "zh": "搖擺，搖動",
+    "note": "文中 swayed by the wind 為過去分詞片語，表示被風吹得搖動。",
+    "coll": [
+     "sway in the wind"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "collide",
+    "pos": "v.",
+    "zh": "碰撞",
+    "note": "常接 with；名詞為 collision。",
+    "coll": [
+     "collide with sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "科學家自 1920 年代起就一直在討論樹冠羞避，並針對這個現象提出多種解釋。",
+  "aiFlags": [
+   "(A) universal 與 (C) conventional 文法與搭配皆可；選 multiple 是依 Some researchers／Other scientists 的分條說明，推論「解釋不只一種」。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-13": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：plants, like animals, ____ resources 中，like animals 是插入語，空格是主詞 plants 的現在式複數動詞（片語），後面接 resources；四個選項文法上都可後接名詞，要靠語意判斷。",
+   "看上下文：空格後列出 nutrients, water, space, and light，下一句說 there is intense struggle for these resources（對這些資源有激烈的爭奪）。可知植物之間是在互相爭取資源。",
+   "(B) compete for（爭奪）後接所爭取的對象，與 intense struggle for 前後呼應；compete 的主詞 plants 彼此競爭，語意完整。",
+   "排除：get over 是克服或從…恢復；give way to 是讓位給或被取代；make up for 是彌補。它們放進空格都不符合「為了資源而競爭」的語意。"
+  ],
+  "options": {
+   "A": {
+    "why": "get over＝克服（困難）、從疾病或打擊中恢復。後面若接 resources 不通順，而且下一句 intense struggle for these resources 說的是爭奪，不是克服。"
+   },
+   "B": {
+    "why": "compete for＝為了…而競爭。plants 與 animals 都會爭取 nutrients, water, space, and light，與下一句的 intense struggle for these resources 直接呼應。"
+   },
+   "C": {
+    "why": "give way to＝讓位給、被…取代，是用法正確的片語；但 plants give way to resources 會變成「植物被資源取代」，與下一句「對這些資源有激烈爭奪」的語境不合。"
+   },
+   "D": {
+    "why": "make up for＝彌補、補償。這是常用片語，但空格後的 resources 是被爭取的對象，不是被彌補的缺失，與 intense struggle 的語境不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "compete for",
+    "zh": "爭奪，競爭（某物）",
+    "note": "compete for sth 指為了某物而競爭，compete with sb 指與某人競爭；名詞為 competition，形容詞為 competitive。",
+    "coll": [
+     "compete for resources",
+     "compete with sb for sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "resource",
+    "pos": "n.",
+    "zh": "資源",
+    "note": "常用複數 resources；natural resources 指天然資源。",
+    "coll": [
+     "natural resources"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "nutrient",
+    "pos": "n.",
+    "zh": "養分，營養素",
+    "note": "常指植物或生物所需的營養物質。",
+    "coll": [
+     "essential nutrients"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "give way to",
+    "zh": "讓位給；被…取代",
+    "note": "也可指車輛讓道；與 give up 不同。",
+    "coll": [
+     "give way to sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "其他科學家則認為，植物和動物一樣，也會爭奪資源，包括養分、水、空間與光線。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-14": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：increase their ____ light 中，their 後需要名詞，而且 light 前要有介系詞，所以選項是「名詞＋介系詞」的結構，意思是對光線的某種關係。",
+   "看上下文：Gaps…may allow trees to increase their ___ light and enhance photosynthesis 中，increase 與 enhance 是並列動詞，共用前面的 to；增加與光的接觸並提升光合作用，是合理的因果，縫隙增加的是樹冠接觸到光的程度。",
+   "(B) exposure to（暴露於；受到…照射）：increase their exposure to light＝增加受到光照的程度，語意與光合作用的因果最順。",
+   "其他選項各有文法可行處，但語意不合：reliance on 是依賴，sensitivity to 是對光的敏感度，reflection on 是對…的反思，都不是縫隙帶來的直接結果。"
+  ],
+  "options": {
+   "A": {
+    "why": "reliance on＝依賴。increase their reliance on light 文法成立，但縫隙的作用是讓光線更容易照進來，不是讓樹更依賴光，也不是文章在談的重點。"
+   },
+   "B": {
+    "why": "exposure to＝暴露於、接觸。縫隙讓樹冠接觸更多光線（increase their exposure to light），才能 enhance photosynthesis，所以最合邏輯。"
+   },
+   "C": {
+    "why": "sensitivity to＝對…的敏感度，文法成立，也是自然搭配。但樹梢縫隙改變的是有多少光能照到樹，不是樹對光有多敏感，所以不合本題語境。"
+   },
+   "D": {
+    "why": "reflection on＝對…的反思或思考，多接抽象事物；表示光的反射通常用 reflection of light。此處樹木不會思考，語意也和光合作用無關。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "exposure to",
+    "zh": "暴露於；接觸",
+    "note": "exposure 是 expose 的名詞，常接 to；可指受光照、受風雨或接觸到資訊等。",
+    "coll": [
+     "exposure to sunlight",
+     "increase exposure to sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "photosynthesis",
+    "pos": "n.",
+    "zh": "光合作用",
+    "note": "植物利用光能製造養分的過程，是常見自然科學字。"
+   },
+   {
+    "type": "word",
+    "t": "enhance",
+    "pos": "v.",
+    "zh": "增進，提高",
+    "note": "常接 quality、performance、ability 等名詞，是及物動詞。",
+    "coll": [
+     "enhance the quality of sth"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "result from",
+    "zh": "起因於",
+    "note": "文中 resulting from crown shyness 是分詞片語修飾 Gaps，表示由樹冠羞避造成。",
+    "coll": [
+     "result in（導致）"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "樹冠羞避造成的樹梢縫隙，或許能讓樹木增加接受光照的程度，並增進光合作用。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-15": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：____ decades of investigation, there is no consensus… 空格是句首介系詞，後接名詞片語 decades of investigation，再接逗號與完整主要子句。",
+   "看上下文：前面已列出多種可能原因，但最後一句說至今 no consensus。「經過了數十年研究」與「仍沒有共識」之間是讓步對比。",
+   "(C) Despite 表示「儘管」，介系詞後接名詞片語，語意正是儘管做了多年研究，仍沒有共識。",
+   "比較其他選項：For 後接名詞片語雖可表示期間或目的，但本句要的是「研究那麼久，卻仍無共識」的讓步，Despite 最能清楚表達；Besides 是「除…之外」；Concerning 是「關於」，都沒有表達轉折的意思。"
+  ],
+  "options": {
+   "A": {
+    "why": "For＝為了、在…期間。For decades 本身可表示期間，但 for decades of investigation, there is no consensus 並沒有表達「儘管已研究多年卻仍無共識」的轉折，語意不如 Despite 清楚。"
+   },
+   "B": {
+    "why": "Besides＝除了…以外（還有）。Besides decades of investigation 會變成補充另一件事，與「研究很多年、卻沒有共識」的讓步對比不合。"
+   },
+   "C": {
+    "why": "Despite＝儘管。後接 decades of investigation，說明研究時間很長，但結果仍是沒有共識，轉折自然，所以正確。"
+   },
+   "D": {
+    "why": "Concerning＝關於（介系詞或分詞用法）。Concerning decades of investigation 只是在說「關於數十年的研究」，沒有表示沒有共識與研究之間的對比。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "despite",
+    "pos": "prep.",
+    "zh": "儘管",
+    "note": "後接名詞、名詞片語或動名詞，不直接接完整子句；意思與 in spite of 相近。",
+    "coll": [
+     "despite the rain",
+     "despite doing sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "consensus",
+    "pos": "n.",
+    "zh": "共識",
+    "note": "通常不加複數；常搭配 reach／come to a consensus，a consensus on sth。",
+    "coll": [
+     "reach a consensus",
+     "no consensus on sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "investigation",
+    "pos": "n.",
+    "zh": "調查，研究",
+    "note": "動詞為 investigate；可指科學研究或警方調查。",
+    "coll": [
+     "a thorough investigation"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "transmission",
+    "pos": "n.",
+    "zh": "傳播，傳送",
+    "note": "動詞 transmit；文中指疾病在樹與樹之間傳播。",
+    "coll": [
+     "the transmission of diseases"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "Despite + 名詞／動名詞, 主詞 + 動詞\n意思：儘管…，仍然…\n例如：Despite years of effort, they failed to find the cause.（儘管努力多年，他們還是沒找到原因。）\n注意：Despite 後接名詞片語，不直接接完整子句；意思相近的 in spite of 也是同樣用法。"
+  ],
+  "grammar": "",
+  "zh": "儘管已經過數十年的研究，對於究竟是什麼造成樹冠羞避這種美麗又神祕的現象，仍沒有共識。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-16": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：a rocket could shoot ____ Earth's pull，shoot 是動詞，空格後接 Earth's pull（名詞片語），所以空格要讓火箭與 Earth's pull 的關係成立。",
+   "看上下文：前半說 scientists tried to overcome the force of gravity（試圖克服重力），目的是 land humans on the moon。因此火箭要擺脫地球引力。",
+   "(B) free of＝擺脫、不受…束縛。shoot free of Earth's pull 中，free 是形容詞（不是副詞 freely），描述火箭脫離引力束縛後的狀態，與 overcome the force of gravity 呼應。",
+   "排除：back to 表示回到，與離開地球引力的目的相反；long before 可作介系詞或連接詞，表示「早在…之前」，不表示脫離引力；straight on 表示一直向前，與 Earth's pull 搭配不自然，也沒有「脫離」的意思。"
+  ],
+  "options": {
+   "A": {
+    "why": "back to＝回到。shoot back to Earth's pull 的意思會變成射回地球引力範圍，與前面「克服重力、登上月球」的目的相反。"
+   },
+   "B": {
+    "why": "free of＝不受…影響、擺脫。free 是形容詞，shoot free of Earth's pull＝掙脫地球引力，與 overcome the force of gravity 相呼應，所以正確。"
+   },
+   "C": {
+    "why": "long before＝早在…之前，可作介系詞或連接詞，表示時間先後。放在 shoot 與 Earth's pull 之間，無法說明火箭與地球引力的關係，語意不通。"
+   },
+   "D": {
+    "why": "straight on＝筆直向前。shoot straight on 本身是自然英文，但後面接 Earth's pull 語意不成立，也沒有表達「擺脫引力」的意思。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "free of",
+    "zh": "擺脫；不含…的",
+    "note": "be free of／free of sth 表示沒有某事物或不受某事物影響，free 是形容詞；shoot free of 描述火箭衝出而脫離引力的狀態。",
+    "coll": [
+     "free of charge",
+     "free of worry"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "overcome",
+    "pos": "v.",
+    "zh": "克服",
+    "note": "過去式 overcame，過去分詞 overcome；後接困難、障礙等。",
+    "coll": [
+     "overcome difficulties"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "pull",
+    "pos": "n.",
+    "zh": "拉力，引力",
+    "note": "文中 Earth's pull 指地球的引力；pull 也可作動詞「拉」。",
+    "coll": [
+     "the pull of gravity"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "so that",
+    "zh": "以便，使得",
+    "note": "so that + 子句（常含 can／could）表目的；文中 so that a rocket could shoot…。",
+    "coll": [
+     "so that sb can do sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "在太空旅行的早期，科學家試圖克服重力，使火箭能擺脫地球的引力，以便把人類送上月球。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-17": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：the astronauts' ____ condition 中，空格是修飾 condition 的形容詞，condition 指狀況、狀態。",
+   "看上下文：下一段說 Our bodies have evolved…，體液流到上半身，astronauts 臉部腫脹，最後說 health risk。談的都是身體上的變化。",
+   "(A) physical condition＝身體狀況，與 body fluids、swollen faces、motion sickness、nausea 等身體症狀一致，也是常見搭配。",
+   "其他選項：mental condition 是心理狀況，文中沒有談；perceptual 是知覺的，文中沒有談；external condition 是外在條件，不是描述太空人本身的狀況。"
+  ],
+  "options": {
+   "A": {
+    "why": "physical＝身體的。physical condition 是常見搭配，後文談體液重新分布、臉腫、噁心、頭痛等，都是身體狀況。"
+   },
+   "B": {
+    "why": "perceptual＝知覺的、感知上的，文法上能修飾 condition，是自然英文；但後文談的是身體症狀，沒有談視覺或感官知覺，所以不合本題語境。"
+   },
+   "C": {
+    "why": "mental＝心理的、精神的。mental condition 用法正確，但文章後面討論的是體液與臉腫、頭痛，不是心理狀態，所以不選。"
+   },
+   "D": {
+    "why": "external＝外部的。external condition 多指環境等外在條件，而本句說的是 reduced gravity 如何影響太空人自己的狀況，不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "physical",
+    "pos": "adj.",
+    "zh": "身體的；物理的",
+    "note": "physical condition 指身體狀況；physical 也可指物理的、實體的，須依上下文判斷。",
+    "coll": [
+     "physical health",
+     "physical condition"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "reduced gravity",
+    "zh": "減弱的重力",
+    "note": "reduced 為過去分詞作形容詞，表示被降低的；文中指少於地球重力的環境。",
+    "coll": [
+     "reduced gravity environment",
+     "microgravity"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "affect",
+    "pos": "v.",
+    "zh": "影響",
+    "note": "及物動詞，直接接受詞；不要與名詞 effect 混淆。",
+    "coll": [
+     "affect sb／sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "astronaut",
+    "pos": "n.",
+    "zh": "太空人",
+    "note": "由 astro-（星）與 naut（航行者）組成；文中複數 astronauts。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "現今，他們更感興趣的是減弱的重力如何影響太空人的身體狀況。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-18": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：our body fluids ____, shifting toward the upper body… 空格前有主詞 our body fluids，後有逗號加分詞片語 shifting…，所以空格需要的是本句的限定動詞（主要動詞）。",
+   "看上下文：前文用現在式描述一般事實（we have more fluids、they are pulled down），而 However 引出的是太空中的對比情形，時態應與前文一致，主詞 fluids 為複數。",
+   "(A) redistribute 是現在式複數動詞，作 fluids 的動詞，表示體液重新分布，後面的 shifting 補充說明分布的方向。",
+   "排除：redistributed 若當過去式會與前後的現在式不一致，若當過去分詞則缺少 be 動詞；redistributing 與 being redistributed 是分詞或動名詞，單獨出現時本句缺少主要動詞。"
+  ],
+  "options": {
+   "A": {
+    "why": "redistribute 是現在式複數動詞，與 our body fluids 搭配成主要動詞，也與前文現在式一致；這裡指體液自行重新分布，後面 shifting 說明分布的方向。"
+   },
+   "B": {
+    "why": "redistributed 若視為過去式，會與前文現在式的一般敘述不一致；若視為過去分詞，前面又缺 be 動詞，所以不構成與 our body fluids 搭配的合適主要動詞。"
+   },
+   "C": {
+    "why": "redistributing 是現在分詞，不能單獨作限定動詞。若沒有 are，句子只有主詞和分詞，缺少主要動詞，與後面的 shifting 也重複。"
+   },
+   "D": {
+    "why": "being redistributed 是被動的動名詞或分詞形式，同樣不能單獨作限定動詞；若要表示被動，也需要 are being redistributed，而不是只有 being。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "redistribute",
+    "pos": "v.",
+    "zh": "重新分配，重新分布",
+    "note": "re- 表示重新，distribute 是分配、分布；此處的 fluids 是主詞，作不需受詞的用法，意思是體液自行重新分布。",
+    "coll": [
+     "redistribute wealth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "shift",
+    "pos": "v.",
+    "zh": "轉移，移動",
+    "note": "shift toward／to 表示往某方向轉移；也可作名詞，如 shift work（輪班工作）。",
+    "coll": [
+     "shift toward sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "fluid",
+    "pos": "n.",
+    "zh": "液體；體液",
+    "note": "文中 body fluids 指體內液體；fluid 也可作形容詞「流動的」。",
+    "coll": [
+     "body fluids"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "absence of",
+    "zh": "缺乏；沒有",
+    "note": "the absence of sth 表示沒有某物，與 the presence of sth 相對。",
+    "coll": [
+     "in the absence of sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "主詞 + 動詞, + V-ing\n意思：主詞做某事，同時／進而造成某種變化\n例如：The water rose quickly, flooding the road.（水位迅速上升，淹沒了道路。）\n注意：逗號後的現在分詞片語補充說明主要動詞的情況，本身不是限定動詞。"
+  ],
+  "grammar": "",
+  "zh": "然而，在外太空沒有重力的情況下，我們的體液會重新分布，往上半身與頭部移動。",
+  "aiFlags": [
+   "redistribute 通常作及物動詞；本句 fluids 後直接接 redistribute 的「體液自行重新分布」讀法可成立（也可寫成被動 are redistributed），但選項沒有被動形式，所以選 (A)。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-19": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "看空格位置：This effect will be more ____ when… 空格是 be 動詞後、比較級 more 後的形容詞，描述 Charlie Brown effect 的程度。",
+   "看上下文：文章把 more ____ 的效應與較長的火星任務連結，說明火星任務約三年，比登月任務長得多；因此表示程度加重的 severe 最符合上下文。",
+   "(C) severe＝嚴重的，more severe 表示效應的程度加重，與 much longer 的任務時間相配。",
+   "其他選項：contagious 是會傳染的，用來形容體液位移的效應不合；unusual 是不尋常的，但句子連結的是任務時間更長，重點是程度加重而非罕見；aggressive 是好鬥的，不常用來形容效應的程度。"
+  ],
+  "options": {
+   "A": {
+    "why": "contagious＝具傳染性的。這個字多形容疾病或情緒，這裡的效應是體液位移造成的臉腫，不是會傳給別人的疾病，所以不合。"
+   },
+   "B": {
+    "why": "unusual＝不尋常的。文法上能接在 more 之後，但本句把效應與時間更長的火星任務連結，重點是程度更嚴重，而不是更罕見，所以不合語境。"
+   },
+   "C": {
+    "why": "severe＝嚴重的。句子把效應與比登月任務長得多的火星任務連結，表示程度加重，所以 more severe 最符合上下文。"
+   },
+   "D": {
+    "why": "aggressive＝好鬥的、有攻擊性的。它多形容人、行為、策略或疾病擴散的方式，不常用來描述某種效應的程度，且文中沒有「具攻擊性」的線索。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "severe",
+    "pos": "adj.",
+    "zh": "嚴重的；嚴厲的",
+    "note": "可形容疾病、天氣、處罰等；副詞 severely，名詞 severity。",
+    "coll": [
+     "severe pain",
+     "a severe storm"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "resemble",
+    "pos": "v.",
+    "zh": "像，類似",
+    "note": "及物動詞，直接接受詞，不加 to；resemble sb／sth。",
+    "coll": [
+     "bear a resemblance to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "swollen",
+    "pos": "adj.",
+    "zh": "腫脹的",
+    "note": "swell 的過去分詞，可作形容詞；swollen face 指臉腫。"
+   },
+   {
+    "type": "word",
+    "t": "mission",
+    "pos": "n.",
+    "zh": "任務",
+    "note": "space mission 指太空任務；文中 which will take about three years 為非限定關係子句補充說明。",
+    "coll": [
+     "a Mars mission"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "當太空人執行火星任務時，這種「查理布朗效應」會更嚴重；這類任務大約需要三年才能完成，比登月任務長得多。",
+  "aiFlags": [
+   "(B) unusual 文法也成立，差在語意：句子把效應與時間更長的火星任務連結，選 severe 是依此上下文判斷，文章並未明說兩者的因果。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-20": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先看文法：the effect is often ____ space motion sickness…，空格後直接接名詞片語。bring about 的 about 是片語動詞的一部分，被動後要有 by 才能接施事或原因，所以 (B) brought about 在此不成立。",
+   "看上下文：後面列出 space motion sickness, headaches, and nausea，最後一句用 Such a syndrome 把這些症狀合稱為「症候群」，顯示它們是與臉腫一起出現的伴隨症狀。",
+   "(D) accompanied by＝伴隨著，the effect is often accompanied by… 表示臉腫常與動暈症、頭痛、噁心同時出現。",
+   "排除：(B) 已因缺少 by 在文法上排除；(A) varied with 是被動形式，搭配不自然，語意也不是「效應隨症狀而變」；(C) transferred from 是從…轉移，文中沒有轉移的意思；只有 (D) accompanied by 與「同時出現」相合。"
+  ],
+  "options": {
+   "A": {
+    "why": "varied with＝隨…而變。vary with 是主動用法（隨…而變）；這裡是 is often varied with，變成被動，搭配不自然，且語意也不是「效應隨症狀而變」，而是「症狀同時出現」。"
+   },
+   "B": {
+    "why": "brought about＝引起，導致。bring about 是「引起」。空格後沒有 by，is brought about 後直接接名詞片語不成句；即使補成 brought about by，意思也變成效應是由這些症狀引起，與文中把它們當作伴隨症狀的說法不合。"
+   },
+   "C": {
+    "why": "transferred from＝從…轉移。這個片語用法正確，但文中沒有說效應是從太空暈眩症轉移而來，語意不通。"
+   },
+   "D": {
+    "why": "accompanied by＝伴隨著。the effect is often accompanied by space motion sickness, headaches, and nausea＝效應常伴隨這些症狀，最後 Such a syndrome 也把它們合稱為症候群。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "accompany",
+    "pos": "v.",
+    "zh": "伴隨；陪同",
+    "note": "be accompanied by 表示伴隨著；也可指陪伴某人。及物動詞，主動用法如 accompany sb to…。",
+    "coll": [
+     "be accompanied by sth",
+     "accompany sb to…"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "nausea",
+    "pos": "n.",
+    "zh": "噁心，想吐",
+    "note": "常見於 motion sickness、頭痛等症狀的描述；形容詞為 nauseous（噁心的）。"
+   },
+   {
+    "type": "word",
+    "t": "syndrome",
+    "pos": "n.",
+    "zh": "症候群",
+    "note": "指同時出現的一組症狀；文中 Such a syndrome 概括前面列出的症狀。"
+   },
+   {
+    "type": "phrase",
+    "t": "bring about",
+    "zh": "引起，造成",
+    "note": "bring about sth 為及物片語；被動時接 by 表示起因。",
+    "coll": [
+     "bring about changes"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "此外，這種效應經常伴隨著太空動暈症、頭痛和噁心。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-21": {
+  "schema": 2,
+  "answer": "J",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 “the healthiest drink (that) we can ___” 中，can 後面要接原形動詞（片語）。這是省略了關係代名詞 that 的關係子句，先行詞是 drink；關係代名詞在子句中作動詞片語的受詞（或介系詞的受詞），所以空格要填的動詞片語要能讓「飲料」被選用或取得。",
+   "上下文線索：第 1 段先說 plain water is considered our best choice（白開水被視為最佳選擇），接著問 is water always the healthiest drink we can ___？，意思是「在各種飲品中我們能夠選來喝的」。",
+   "選定字庫字：(J) reach for，原意是伸手去拿，引申為「選用、拿來喝」，可分析為動詞 reach＋介系詞 for。the healthiest drink (that) we can reach for 即「我們可以拿來喝的最健康飲料」，省略的關係代名詞是 for 的受詞，語法與語意都成立。",
+   "排除：(B) active、(F) effective 是形容詞，接在 can 後文法不合；(A) absorption、(H) status 是名詞，詞性不合；(E) option 也有動詞用法（給予選擇權），但意思與「選飲料來喝」不合；(C) alert 雖可作動詞（警示），the drink we can alert 語意不通；(G) even 作動詞是「使平坦」，the drink we can even 也不成立；(D) combat 與 (I) pass through 文法可行，但「對抗／穿過一種飲料」不合句意。"
+  ],
+  "options": {
+   "J": {
+    "why": "官方答案。reach for 是 can 之後的原形動詞片語（reach＋for），省略的關係代名詞是 for 的受詞，指先行詞 drink，語意為「（從各種飲料中）拿來喝、選用」，與前句 water is our best choice 呼應。"
+   },
+   "I": {
+    "why": "pass through 也是可以接受詞的原形動詞片語，文法上放得進 can 之後。但它的意思是「穿過、通過」，「我們能穿過的最健康飲料」語意不通，句子要問的是可以選來喝的飲料。"
+   },
+   "D": {
+    "why": "combat 是及物動詞，原形可接在 can 之後，文法成立；但「對抗的最健康飲料」不合上下文，本句是在問該選什麼飲料，並不是要對付某件事。"
+   },
+   "E": {
+    "why": "option 最常作名詞（選擇），但也有動詞用法（給予…選擇權；取得…的選擇權），用在這裡不合「選飲料來喝」的語境，所以不選。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "reach for",
+    "zh": "伸手去拿；選用",
+    "note": "原指伸手去拿某物（reach for the glass），引申為從眾多選擇中挑來用。本題 the healthiest drink we can reach for＝我們能夠拿來喝的最健康飲料。",
+    "coll": [
+     "reach for the stars",
+     "reach for a glass of water"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "hydrate",
+    "pos": "v.",
+    "zh": "補充水分",
+    "note": "文章第 3 段出現形容詞 hydrated（水分充足的）；名詞為 hydration。keep hydrated＝保持水分充足。",
+    "coll": [
+     "stay hydrated"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sustain",
+    "pos": "v.",
+    "zh": "維持、支撐",
+    "note": "第 1 段 To sustain this amount of fluid 的 sustain 指「維持住」身體的水量。名詞 sustenance，形容詞 sustainable。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "the healthiest drink (that) we can reach for 是省略關係代名詞的關係子句：drink 是先行詞，省略的 that 在子句中作介系詞 for 的受詞（we can reach for that）。",
+  "zh": "然而，水是否永遠都是我們能夠選來喝的最健康的飲料呢？",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-22": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在副詞 physically 與名詞 person 之間，要填形容詞（physically ＋ 形容詞，修飾 person），所以名詞與動詞用法的字庫字不合。",
+   "上下文線索：整句是 a physically ___ person with an outdoor job under the sun will need to drink more fluid than a desk-bound person…，與 desk-bound（整天坐在辦公桌前）相對比，缺的是「身體活動量大」的形容詞。",
+   "選定字庫字：(B) active。physically active 指經常運動、身體活動量大，與 desk-bound（整天坐在辦公桌前）形成語意對比；戶外烈日下工作的人需要喝更多水分。",
+   "排除：(C) alert 同為形容詞，physically alert 文法結構可以成立，但不宜直接視為自然常見的搭配，且「警覺」與 desk-bound 的對比（活動量）沒有關係；(F) effective 是形容詞，physically effective 語意不通；(G) even 作形容詞是「平坦的、均等的」，也不合。"
+  ],
+  "options": {
+   "B": {
+    "why": "官方答案。physically active 指身體活動量大，與 desk-bound（久坐不動）形成對比，也解釋了為何此人需要喝更多水（活動多、流汗多）。"
+   },
+   "C": {
+    "why": "alert 是形容詞，physically alert（身體上警覺）文法結構可以成立，但不宜直接稱為自然或常見的搭配。本句主要依據是 an outdoor job under the sun 與 desk-bound 的對比，比的是身體活動量大小，與「警覺」無關，所以語境上不如 active。"
+   },
+   "F": {
+    "why": "effective 是形容詞（有效的），放在 physically 之後語意不通，也沒有表達活動量，無法與 desk-bound 形成對比。"
+   },
+   "G": {
+    "why": "even 當形容詞有「平坦的、均勻的」意思，放在 physically ___ person 中不適合描述一個人的活動量，也不能與 desk-bound 形成對比，語意不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "active",
+    "pos": "adj.",
+    "zh": "活躍的、好動的",
+    "note": "physically active＝身體活動量大；反義字 inactive、sedentary（久坐的）。名詞 activity。",
+    "coll": [
+     "physically active",
+     "an active lifestyle"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "desk-bound",
+    "pos": "adj.",
+    "zh": "整天坐在辦公桌前的",
+    "note": "由 desk 加 bound（受限於…）組成，指工作上被綁在辦公桌前、活動量少。"
+   },
+   {
+    "type": "word",
+    "t": "sweat",
+    "pos": "v.",
+    "zh": "流汗",
+    "note": "第 2 段 When a person sweats, he loses water and salt。也可作名詞（汗水）。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "顯然，一個在烈日下做戶外工作、身體活動量大的人，需要比在有空調的環境中生活與工作、整天坐在辦公桌前的人喝更多的水分。",
+  "aiFlags": [
+   "(C) physically alert 文法結構可成立，排除主要依據是 physically active 與 desk-bound 的語意對比，屬語意判斷。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-23": {
+  "schema": 2,
+  "answer": "G",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格接在不定詞 To 之後、後面是 things out，所以要填原形動詞；out 與動詞組成片語動詞，受詞 things 夾在中間。",
+   "上下文線索：前一句說只喝白開水會造成 too much water and not enough salt（水太多、鹽不夠），本句說身體會排出水分（get rid of water），目的是讓比例恢復平衡。",
+   "選定字庫字：(G) even，作動詞時有「使平坦、使均等」之意，even out 是「使均衡、拉平」；even things out＝讓事物恢復平衡，正好描述身體用排尿調節水與鹽的比例。",
+   "排除：(B) active、(F) effective 是形容詞，不能接在 To 後；(C) alert 雖可作動詞，但 alert things out 沒有意義；(D) combat 是及物動詞，但 combat things out 不成慣用說法，也沒有「恢復平衡」的意思；(I) pass through 與 (J) reach for 後接 things out 語意不通。"
+  ],
+  "options": {
+   "G": {
+    "why": "官方答案。to even things out 是 To＋原形動詞，even 作動詞，與 out 構成 even out（使平衡），符合「水多鹽少→排水以恢復平衡」的因果邏輯。"
+   },
+   "D": {
+    "why": "combat 作動詞是「與…對抗」，文法上可接在 To 之後，但 combat things out 不是通順的說法，也沒有「讓比例恢復平衡」的意思，與前句水多鹽少的情況不合。"
+   },
+   "C": {
+    "why": "alert 除了形容詞，也有動詞用法（向…發出警告），但 alert things out 沒有意義，也不能表達「恢復平衡」。"
+   },
+   "I": {
+    "why": "pass through 是片語動詞，文法上可接在 To 之後，但與 things out 連用語意不通，且不能表達使比例平衡。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "even out",
+    "zh": "使均衡、拉平",
+    "note": "even 作動詞表示使平坦、使均等；even out / even things out 可指讓不平衡的情況變得平均。even 也有副詞（甚至）、形容詞（平坦的）用法，要靠句法分辨。",
+    "coll": [
+     "even things out",
+     "even out the differences"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "get rid of",
+    "zh": "擺脫、除去",
+    "note": "get rid of＋名詞，指把不要的東西除去。文中指身體排出多餘的水。",
+    "coll": [
+     "get rid of waste"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "urine",
+    "pos": "n.",
+    "zh": "尿液",
+    "note": "通常為不可數名詞；produce urine＝製造尿液。形容詞為 urinary。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "To ___ things out 為表目的的不定詞片語，修飾後面的主要子句 the body will get rid of water。",
+  "zh": "為了使狀況恢復平衡，身體會藉由製造尿液來排出水分。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-24": {
+  "schema": 2,
+  "answer": "F",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在 milk can actually be more ___ than drinking water 中，more＋形容詞原級構成比較級，所以空格要填形容詞 effective 這類的原級，而不是比較級形式。",
+   "上下文線索：前面說明流汗會失去水和鹽，單喝白開水會讓身體水太多、鹽不足而多排尿，因此 For this reason, milk can actually be more ___ than drinking water，要與水比較「補充水分的成效」，且 actually 帶出與一般想法相反的意外結論。",
+   "選定字庫字：(F) effective（有效的）。milk contains salt and lactose，能幫助水分被吸收，所以在補水上比單喝水更有效。",
+   "排除：(B) active 與 (C) alert 雖然也是形容詞，但用來形容牛奶（飲料）沒有意義，active 指活躍、alert 指警覺，都不適合用來比較兩種飲料補水的成效；(G) even 作形容詞是「平坦的」，與牛奶無關。"
+  ],
+  "options": {
+   "F": {
+    "why": "官方答案。more effective than drinking water＝補水效果比喝水更好，之後 Milk naturally contains salt and lactose 說明牛奶更有效的原因。"
+   },
+   "B": {
+    "why": "active 是形容詞，文法上可接在 be more 之後，但它的意思是「活躍、好動」，與兩種飲料比較補水成效無關，所以語意不合。"
+   },
+   "C": {
+    "why": "alert 是形容詞（警覺的），可放在 more ___ 的位置，但用來形容牛奶沒有意義，且本題比較的是補水效果。"
+   },
+   "G": {
+    "why": "even 作形容詞是「平坦的、均勻的」，more even than drinking water 不適合表達牛奶補水成效較好，語意不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "effective",
+    "pos": "adj.",
+    "zh": "有效的",
+    "note": "effective at / in / for＋V-ing 表示在某方面有效。名詞 effectiveness；副詞 effectively；注意與 efficient（有效率的）區分。",
+    "coll": [
+     "effective at restoring",
+     "an effective way to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "lactose",
+    "pos": "n.",
+    "zh": "乳糖",
+    "note": "牛奶中的一種糖；lactose intolerance 是乳糖不耐症。"
+   },
+   {
+    "type": "word",
+    "t": "actually",
+    "pos": "adv.",
+    "zh": "其實、實際上",
+    "note": "常用來帶出與預期不同的真相。這裡 milk can actually be more effective 的 actually 對比一般人以為水最好的想法。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "因此，喝牛奶其實可能比喝水更能有效補充水分。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-25": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格前是動詞 stimulate 和名詞 water，空格後是句號；stimulate 的受詞是名詞片語 water ___，所以要填名詞，與 water 組成複合名詞。",
+   "上下文線索：lactose, a sugar which the human body needs in small amounts to help stimulate water ___，說明乳糖的作用是幫助水分被身體處理；這句是在解釋為什麼牛奶補水效果比水好，下一句才轉向椰子水。",
+   "選定字庫字：(A) absorption（吸收）。water absorption＝水分的吸收，乳糖有助於促進水分吸收，與牛奶補水效果好的論點銜接。",
+   "排除：(H) status（狀態）、(E) option（選項）雖然也是名詞，但本句乳糖促進的是水分「吸收」，不是體內水分狀態本身或選項，water status、water option 語意不合；(I) pass through 是動詞片語，詞性不合，不能放在名詞位置。"
+  ],
+  "options": {
+   "A": {
+    "why": "官方答案。absorption 是名詞，water absorption 指水分被身體吸收，stimulate water absorption＝促進水分吸收，說明乳糖為什麼使牛奶補水更有效。"
+   },
+   "H": {
+    "why": "status 是名詞，文法上能放在 water 後面。stimulate 可接過程、活動或反應（stimulate appetite、stimulate the economy），但本句乳糖促進的是水分被吸收，而不是體內水分狀態本身，stimulate water status 語意不合。"
+   },
+   "E": {
+    "why": "option 是名詞，water option 與 stimulate 組合後語意不通，也與乳糖的生理作用無關。"
+   },
+   "I": {
+    "why": "pass through 是動詞片語，詞性不合，不適合放在 water 之後當名詞。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "absorption",
+    "pos": "n.",
+    "zh": "吸收",
+    "note": "動詞 absorb（吸收，直接接受詞，如 absorb water）；absorption of nutrients＝養分的吸收；形容詞 absorbent（吸收力強的）。",
+    "coll": [
+     "water absorption",
+     "nutrient absorption"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "stimulate",
+    "pos": "v.",
+    "zh": "刺激、促進",
+    "note": "stimulate growth / appetite / the economy 都是常見搭配；名詞 stimulation，形容詞 stimulating。"
+   },
+   {
+    "type": "word",
+    "t": "carbohydrate",
+    "pos": "n.",
+    "zh": "碳水化合物",
+    "note": "可簡稱 carbs；與 protein、fat 並列為三大營養素。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "牛奶天然含有鹽和乳糖，乳糖是人體少量需要的一種糖，有助於促進水分的吸收。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-26": {
+  "schema": 2,
+  "answer": "H",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在 restoring and maintaining a normal fluid ___ after exercise，a normal fluid 之後要接名詞，作為 restoring 與 maintaining 的共同受詞。",
+   "上下文線索：前文講的是流汗後失去水和鹽，要「恢復並維持」的是身體的水分平衡狀態，after exercise 指運動後。",
+   "選定字庫字：(H) status（狀態）。fluid status 指體內水分的狀況；restore and maintain a normal fluid status＝恢復並維持正常的水分狀態，符合 restoring / maintaining 描述「狀態」的語意。",
+   "排除：(A) absorption 同為名詞，a normal fluid absorption 文法可讀通，但在此類生理語境中 absorption 通常作不可數名詞，前面接 a 不自然，且「恢復並維持正常的水分狀況」用 fluid status 較貼切(restore／maintain 也能接某些過程或功能,所以主要是依文意、冠詞與搭配綜合判斷)；(E) option 作名詞，fluid option 不適合表示體內水分情況；(G) even 作形容詞或副詞，不能接在 a normal fluid 之後當名詞。"
+  ],
+  "options": {
+   "H": {
+    "why": "官方答案。status 指狀態、狀況；a normal fluid status＝正常的體內水分狀態，restore / maintain 也能用於某些過程或功能,但這裡接的是「水分狀況」,與 status 的語意相符。"
+   },
+   "A": {
+    "why": "absorption 是名詞，a normal fluid absorption 文法結構可讀通；但在此類生理語境中 absorption 通常為不可數名詞，加 a 不如 a normal fluid status 自然；就文意而言，本句恢復並維持的是運動後的水分狀況，status 比 absorption 貼切。"
+   },
+   "E": {
+    "why": "option 是名詞（選項），a normal fluid option 不適合表示體內水分狀況，語意不通。"
+   },
+   "G": {
+    "why": "even 在此位置若為形容詞或副詞，都不能接在 a normal fluid 之後當名詞，詞性不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "status",
+    "pos": "n.",
+    "zh": "狀態、狀況；地位",
+    "note": "本題義為（身體）狀況，fluid status＝水分狀態；另有「社會地位」「身分」之意，如 marital status。",
+    "coll": [
+     "health status",
+     "social status"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "restore",
+    "pos": "v.",
+    "zh": "恢復、使復原",
+    "note": "restore A（恢復 A）；名詞 restoration。文中 restoring and maintaining a normal fluid status 指恢復並維持正常的水分狀態。"
+   },
+   {
+    "type": "word",
+    "t": "functional",
+    "pos": "adj.",
+    "zh": "有功能的、實用的",
+    "note": "本句 more functional than water at restoring and maintaining… 指在恢復並維持水分狀態上，比水更有功能、更實用。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "椰子水含有鹽和碳水化合物，在運動後恢復並維持正常的體內水分狀態方面，也比水更有功能性。",
+  "aiFlags": [
+   "(A) a normal fluid absorption 文法結構可讀通，區分依據是冠詞（absorption 在此類語境通常不可數）、文意與 fluid status 這個較專業的搭配。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-27": {
+  "schema": 2,
+  "answer": "E",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在 a very good ___ for keeping hydrated 中，冠詞 a 與形容詞 very good 之後要接單數可數名詞，且後面用 for＋V-ing 說明用途。",
+   "上下文線索：前面先談牛奶、椰子水在某些情況比水更好，轉折詞 however 之後的 For the average person, however, water remains a very good ___，是在說一般人而言水仍是好的選擇。",
+   "選定字庫字：(E) option（選擇）。a good option for＋V-ing＝做某事的好選擇，與第 1 段 water is considered our best choice 的語意前後呼應。",
+   "排除：(H) status、(A) absorption 為名詞，但 a very good status／absorption for keeping hydrated 都不適合表示「可選用的辦法」；(D) combat、(C) alert 雖有名詞用法，a very good combat／alert for keeping hydrated 語意不通；(F) effective 是形容詞，(G) even 是形容詞或副詞，不能接在 a very good 之後當名詞；(I)(J) 是動詞片語。"
+  ],
+  "options": {
+   "E": {
+    "why": "官方答案。option 是可數名詞，a very good option＝很好的選擇；for keeping hydrated 說明用途，整句承接 however，表示水對一般人仍是好選擇。"
+   },
+   "H": {
+    "why": "status 是名詞，但 a very good status 不是自然的說法，後面 for keeping hydrated 要接「可選用的辦法」，status（地位、狀態）不能表達這個意思。"
+   },
+   "A": {
+    "why": "absorption 是名詞，但多作不可數名詞，a very good absorption 並不自然；而且 for keeping hydrated 要接「可選用的辦法」，不是「吸收」。"
+   },
+   "F": {
+    "why": "effective 是形容詞，不能放在 a very good 之後當名詞，詞性不合；若原句為 a very effective way，語意才接近。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "option",
+    "pos": "n.",
+    "zh": "選擇、選項",
+    "note": "可數名詞；常見 a good option for…、have no other option。形容詞 optional；與 choice 意思相近，option 較強調可供選取的方案。",
+    "coll": [
+     "a good option for",
+     "have no option but to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "remain",
+    "pos": "v.",
+    "zh": "仍然是、保持",
+    "note": "remain＋形容詞／名詞 表示維持某種狀態；本句 water remains a very good option＝水依舊是個很好的選擇。"
+   },
+   {
+    "type": "word",
+    "t": "hydrated",
+    "pos": "adj.",
+    "zh": "水分充足的",
+    "note": "keep / stay hydrated 為常見用法；反義 dehydrated（脫水的）。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "然而，對一般人來說，水仍然是保持水分充足的非常好的選擇——只要你知道怎麼喝。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-28": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在 for it to eventually ___ your consciousness 中，to 是不定詞標記，不定詞的動詞使用原形，中間可以插入副詞 eventually。空格後面有 your consciousness 這個名詞片語，所以要選能與它構成合理結構的動詞或動詞片語，再依語意判斷。",
+   "上下文線索：Never wait until the body is telling you you’re thirsty，since there must already have been significant changes in your body for it to eventually ___ your consciousness。it 最可能回指 your body（呼應主句的 the body），不是複數的 changes；空格要表達身體「終於讓你的意識察覺到」。",
+   "選定字庫字：(C) alert，作動詞有「使警覺、提醒」之意；for it to eventually alert your consciousness＝身體（的變化）終於提醒到你的意識，也就是讓你意識到口渴。",
+   "排除：(I) pass through 文法上可接 your consciousness，意思是「穿過」，沒有「身體向你示警、使你意識到」的使動語意，而這裡 it 是發出警訊的主動者；(J) reach for 是「伸手去拿」，沒有「使人意識到」的意思；(D) combat 是對抗，(G) even 是使平坦，even your consciousness 語意不通。"
+  ],
+  "options": {
+   "C": {
+    "why": "官方答案。alert 當動詞，意為「使…警覺、提醒」；it eventually alerts your consciousness＝身體終於讓你的意識察覺到（口渴），與前面 telling you you’re thirsty 呼應。"
+   },
+   "I": {
+    "why": "pass through 可分析為動詞 pass 加介系詞 through，your consciousness 是 through 的受詞，與 Q21、Q29 的文法分析一致，所以結構上放得進本空格；pass through one’s consciousness 也可指進入腦中。但它只描述「穿過」，沒有由身體向你示警、使你意識到的使動意思，而句中 it 是發出警訊的主動者，所以不如 alert。"
+   },
+   "J": {
+    "why": "reach for 是「伸手去拿」，意思是朝某物伸手，沒有「使人意識到」的意思，放在 for it to ___ your consciousness 語意不合；若要表達「到達」，是及物動詞 reach，不是 reach for。"
+   },
+   "D": {
+    "why": "combat 是及物動詞（對抗），文法上可接受詞，但「對抗你的意識」與本句要說的「使你意識到口渴」不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "alert",
+    "pos": "v.",
+    "zh": "警示、使警覺",
+    "note": "動詞 alert sb to sth＝使某人注意到某事（常見用法，值得記憶），意思接近 make sb aware of sth；也可作形容詞（警覺的）、名詞（警報）。本句 alert your consciousness 是較特殊的原文表達，指讓你的意識察覺到。",
+    "coll": [
+     "alert sb to sth",
+     "make sb aware of sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "consciousness",
+    "pos": "n.",
+    "zh": "意識、知覺",
+    "note": "形容詞 conscious（有意識的）；lose consciousness＝失去意識。"
+   },
+   {
+    "type": "word",
+    "t": "significant",
+    "pos": "adj.",
+    "zh": "顯著的、重大的",
+    "note": "significant changes＝明顯的變化；副詞 significantly。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "千萬不要等到身體告訴你口渴了才喝水，因為你的身體一定早已出現了相當大的變化，才終於讓你意識到。",
+  "aiFlags": [
+   "alert your consciousness 是較特殊的原文表達（常見的是 alert sb to sth、make sb aware of sth），(I) pass through 文法與語意也讀得通，只能靠「使你意識到」的使動語意區分；it 最可能回指 your body。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-29": {
+  "schema": 2,
+  "answer": "I",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位於 cause more water to ___ the body quickly 中，cause … to 後面接原形動詞（片語），與後面並列的 come out 同為 to 之後的動詞；the body 是介系詞 through 的受詞（pass through the body）。",
+   "上下文線索：drinking a lot of liquid in one go（一口氣喝很多）會使水 ___ the body quickly and come out as urine，and 連接的 come out 也是動詞，描述水的移動路徑，需要「穿過、通過身體」。",
+   "選定字庫字：(I) pass through，意思是穿過、通過，與 come out as urine 連用，描述水快速通過身體後被排出。",
+   "排除：(J) reach for 是「伸手去拿」，以水為主體伸手去拿身體語意不合；(D) combat（對抗）、(C) alert（警告）、(G) even（使平坦）作動詞都可以接受詞，文法上放得進去，但「水對抗／警告／弄平身體」都不合句意，與 come out as urine 的並列也不自然。"
+  ],
+  "options": {
+   "I": {
+    "why": "官方答案。pass through 是「動詞＋介系詞」，the body 是 through 的受詞；pass through the body＝通過身體，後接 and come out as urine，構成「通過身體後排出」的完整過程。"
+   },
+   "J": {
+    "why": "reach for 是「伸手去拿」，文法上可放在 to 之後，但意思是朝某物伸手，用 water 當主體去 reach for the body 語意不合，沒有「通過」的意思。"
+   },
+   "D": {
+    "why": "combat 是及物動詞，原形可接 the body，文法成立；但「水對抗身體」不符句意，本句在描述水快速通過身體。"
+   },
+   "C": {
+    "why": "alert 有動詞用法（警告），可接 the body，文法成立；但水不會警告身體，與 come out as urine 的並列也不自然。"
+   },
+   "G": {
+    "why": "even 作動詞可接受詞（even the score＝使比分持平），文法上放得進去；但 even the body 是「使身體平坦、均等」，語意不合，也與 come out as urine 的過程無關。這與 Q30 的 even 說明一致：排除依據是語意。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "pass through",
+    "zh": "通過、穿過",
+    "note": "pass through＋地點／物體表示穿過；也可指經歷（某階段）。本句 water pass through the body quickly 指水快速通過身體。",
+    "coll": [
+     "pass through customs",
+     "pass through a difficult time"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "in one go",
+    "zh": "一次、一口氣",
+    "note": "口語用法，指不間斷地一次完成。drinking a lot of liquid in one go＝一次喝下大量液體。"
+   },
+   {
+    "type": "phrase",
+    "t": "come out",
+    "zh": "出來、排出",
+    "note": "此處指水以尿液形式排出身體；come out as＋名詞，表示以…的形式出來。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "cause＋受詞＋to V 為「使…做某事」；本句 cause more water to pass through the body quickly and come out as urine 中，to 之後有兩個並列原形動詞片語 pass through … 和 come out …。",
+  "zh": "此外，一次喝下大量液體，可能使更多水分快速通過身體並以尿液形式排出。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-30": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格位在 To ___ this, you need to drink water throughout the day 中，To 之後接原形動詞，this 是受詞，要填及物動詞。",
+   "上下文線索：前一句說 drinking a lot of liquid in one go 會使水快速通過身體並排出，this 指這個一次喝太多、快速排出的問題；後半句提出解決方式：整天持續喝水以維持水分。",
+   "選定字庫字：(D) combat，作動詞是「對抗、防治」；To combat this＝為了防止這種情況，與後面「提出對策」的語氣吻合。",
+   "排除：(G) even 作動詞可直接接受詞（even the score＝使比分持平），但 To even this 的意思是「把這件事弄平均」，不是「對付這種情況」；(C) alert 作動詞多接人或單位（警示某人），this 指一種情況，不是被警示的對象；(J) reach for 與 (I) pass through 雖是動詞片語，但「伸手去拿這個」「穿過這個」都不是要對付一個問題的意思。"
+  ],
+  "options": {
+   "D": {
+    "why": "官方答案。combat 是及物動詞，combat this 指對抗或防止上述「一口氣喝太多、水快速排出」的情況，後面的 you need to drink water throughout the day 就是對策。"
+   },
+   "G": {
+    "why": "even 作及物動詞是「使平坦、使均等」（even the score、even sth out），To even this 會變成「把這件事弄平均」，不是「對付或防止這種情況」，語意不合；這與 Q23 的 even things out 不同。"
+   },
+   "C": {
+    "why": "alert 作動詞是「向…發出警告」，多接人或單位當受詞；this 指一種情況，不是被警示的對象，語意不合。"
+   },
+   "J": {
+    "why": "reach for 是原形動詞片語，可接 this 當受詞，文法上沒問題，但意思是「伸手去拿這個」，與「對付一個問題」的語意不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "combat",
+    "pos": "v.",
+    "zh": "對抗、防治",
+    "note": "可作動詞與名詞（戰鬥）；combat 當動詞時，受詞常是問題、疾病、犯罪等，如 combat crime / combat a disease。",
+    "coll": [
+     "combat poverty",
+     "combat climate change"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "throughout the day",
+    "zh": "整天",
+    "note": "throughout＋期間，表示在整段期間內持續。文中 drink water throughout the day＝整天都要喝水。"
+   },
+   {
+    "type": "word",
+    "t": "maintain",
+    "pos": "v.",
+    "zh": "維持",
+    "note": "maintain hydration levels＝維持水分程度；名詞 maintenance。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "To combat this 為表目的的不定詞片語，this 指前一句所說的問題（一次喝太多水會使水很快排出）。",
+  "zh": "為了對付這種情況，你需要整天持續喝水，以維持體內的水分程度。",
+  "aiFlags": [
+   "(G) even 作及物動詞可直接接受詞，排除只靠語意：even this 表示「把這件事弄平均」，不是「對付這種情況」。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-31": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "Before：第 2 段最後一句說字詞能在人的舌頭上引發真實的味覺，到此仍是在介紹共感症的現象，尚未談到科學上的證據或過去的看法。",
+   "Candidate：(C) “People with synesthesia used to be accused of making their experiences up.” 的功能是補一段「過去的看法」：以前有人認為這些人是在捏造經驗，為後面科學家的發現鋪陳對照。",
+   "After：後句 “In the early 1990s, however, scientists noticed that synesthetic colors do not change over time.” 以 however 轉折，帶出 1990 年代初的新發現，與 (C) 的「過去被指責」形成前後對比。",
+   "Link：used to（過去如此）與 In the early 1990s（某個時間點之後）呈現時序；however 表示態度由「被指責造假」轉為「科學上有了證據」，而且後面 persistently give the same answer 的描述,可推知是在說明為何不能再視為捏造(屬推論)。"
+  ],
+  "options": {
+   "C": {
+    "why": "官方答案。放在【31】可補上過去被質疑的背景，使後句的 however 有明確的對比對象（被指責 → 被科學發現支持），也讓第 3 段從 used to 的過去推進到 early 1990s。"
+   },
+   "A": {
+    "why": "“This consistency serves as a proof that synesthesia is real.” 放在【31】不成立：This consistency 沒有可回指的內容，【31】前只是介紹現象，還沒有提到任何「一致」。它要放在【32】，回指前句重複測試仍答案相同。"
+   },
+   "B": {
+    "why": "“Meanwhile, environmental influences seem to shape a person’s synesthesia.” 的 Meanwhile 可表示同時發生的另一件事，未必要求前文已有另一個因素；但 B 談的是環境因素，與【31】處介紹現象、準備談科學證據的主題不符，也較難自然引出後句 In the early 1990s, however 的轉折。"
+   },
+   "D": {
+    "why": "“Some studies even show that people may all be synesthetic to some degree.” 的 even 通常接在較保守的說法之後（如 one to four percent），【31】前沒有這樣的句子，也較難自然引出後句 In the early 1990s, however 的轉折。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "make up",
+    "zh": "捏造、編造",
+    "note": "make sth up＝虛構，如 make up a story；本句 making their experiences up 為受詞置於 make 與 up 之間的分離用法。另有「組成」「化妝」「和好」等意思。",
+    "coll": [
+     "make up an excuse"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "be accused of",
+    "zh": "被指控、被指責",
+    "note": "accuse sb of＋名詞／V-ing；被動為 be accused of。本句 used to be accused of making…＝過去曾被指責在捏造。"
+   },
+   {
+    "type": "word",
+    "t": "evoke",
+    "pos": "v.",
+    "zh": "喚起、引起",
+    "note": "evoke a memory / emotion；文中 the color evoked by a letter 指由字母引發的顏色。名詞 evocation。"
+   },
+   {
+    "type": "word",
+    "t": "persistently",
+    "pos": "adv.",
+    "zh": "持續不斷地",
+    "note": "形容詞 persistent；persistently give the same answer＝一再給出相同答案。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "前一句：在另一些情況下，字詞能在人的舌頭上引發真實的味覺。／插入句：患有共感症的人過去曾被指責是在捏造自己的經驗。／後一句：然而在 1990 年代初期，科學家注意到共感者所感知的顏色不會隨時間改變。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-32": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "Before：前一句說明實驗結果：被問到某個字母或數字會喚起什麼顏色時，共感者即使相隔數月甚至數年再測，仍然持續給出同樣的答案。",
+   "Candidate：(A) “This consistency serves as a proof that synesthesia is real.” 的功能是「歸納」：把前面看到的現象稱為 consistency，並說明它是共感症真實存在的證據。",
+   "After：後句 “The most compelling support, however, comes from brain scans…” 提到「最有力的支持」，是接在證明語氣的句子之後，以 however 把一致性（一種證據）與腦部掃描（更有力的證據）做比較。",
+   "Link：This consistency 回指前句的 give the same answer even if tested months or years apart；proof 與後句的 support 同屬「證據」概念，形成「一項證據→更有力的證據」的遞進。"
+  ],
+  "options": {
+   "A": {
+    "why": "官方答案。This consistency 直接回指前句重複測試仍答案一致，proof 與後句 The most compelling support 相銜接，構成證據由弱到強的遞進。"
+   },
+   "C": {
+    "why": "“People with synesthesia used to be accused of making their experiences up.” 放在【32】會從實驗證據突然回到過去的批評，且後句 The most compelling support, however 需要前面先有一項「支持」，所以銜接不如 (A)。"
+   },
+   "B": {
+    "why": "“Meanwhile, environmental influences seem to shape a person’s synesthesia.” 是討論環境因素，與第 3 段一直在討論共感症是否真實存在的主題不同，放在【32】會離題。"
+   },
+   "D": {
+    "why": "“Some studies even show that people may all be synesthetic to some degree.” 的內容是共感症的普遍程度，與前句的顏色一致性測試及後句的 brain scans 連接不自然，所以放在【32】不如 (A)。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "consistency",
+    "pos": "n.",
+    "zh": "一致性、前後一致",
+    "note": "形容詞 consistent；be consistent with 與…一致。本句 This consistency 指共感者每次測試都給出相同顏色。",
+    "coll": [
+     "be consistent with"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "compelling",
+    "pos": "adj.",
+    "zh": "有說服力的、令人信服的",
+    "note": "a compelling argument / reason；The most compelling support＝最有力的佐證。"
+   },
+   {
+    "type": "phrase",
+    "t": "light up",
+    "zh": "亮起、發亮",
+    "note": "本句指腦部掃描中某些區域活化而亮起；也可指（臉）露出喜悅、點亮。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "前一句：即使相隔數月或數年再測試，共感者仍會持續給出相同的答案。／插入句：這種一致性可作為共感症確實存在的證明。／後一句：然而，最有力的佐證來自腦部掃描，結果顯示這些人聽到某些字詞時，大腦處理顏色的區域會亮起來。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-33": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "Before：第 4 段首句問共感症是 genetically inherited 還是 acquired after birth；前面說 Scientists agree 有 genetic basis（理由是 it frequently runs in families），並說基因尚未確認，所以「後天」這一側還沒回答。",
+   "Candidate：(B) “Meanwhile, environmental influences seem to shape a person’s synesthesia.” 的功能是「補上另一個因素」：在遺傳之外，同時還有環境影響，成為後面例子的主題句。",
+   "After：後句以 For example 開頭，舉出共感者經驗到的味道多是童年的味道，以及顏色音樂共感者多半受過早期音樂訓練，這些都是環境（成長經驗）的例證。",
+   "Link：Meanwhile 表示與前面的遺傳因素並行的另一面；environmental influences 是概括性主張，後句 childhood flavors、early musical training 是具體例證，構成「概述→例證」的關係。"
+  ],
+  "options": {
+   "B": {
+    "why": "官方答案。Meanwhile 把視角由遺傳轉到環境，environmental influences 是總括句，後面的童年味道與早期音樂訓練就是它的例子。"
+   },
+   "A": {
+    "why": "“This consistency serves as a proof that synesthesia is real.” 的 This consistency 在第 4 段找不到可回指的內容，主題也回到前一段「共感症是否真實」，與第 4 段討論遺傳與環境的主題不同。"
+   },
+   "C": {
+    "why": "“People with synesthesia used to be accused of making their experiences up.” 是過去被質疑的背景，與第 4 段遺傳或環境的問題無關，也較難引出後面的 For example。"
+   },
+   "D": {
+    "why": "“Some studies even show that people may all be synesthetic to some degree.” 談的是共感症的普遍程度，後句若接 For example，childhood flavors 並不是用來說明「人人皆有」的例子，連貫性不如 (B)。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "genetic",
+    "pos": "adj.",
+    "zh": "遺傳的、基因的",
+    "note": "名詞 gene（基因）、genetics（遺傳學）；genetic basis＝遺傳基礎；副詞 genetically。"
+   },
+   {
+    "type": "phrase",
+    "t": "run in the family",
+    "zh": "某種特質在家族中常見",
+    "note": "run in the family / in families 表示某種特質或狀況常出現在同一家族中；這個片語本身不等於證明基因遺傳，本文另外有 Scientists agree that synesthesia has a genetic basis 的主張，並以 it frequently runs in families 作為理由。",
+    "coll": [
+     "Talent runs in the family."
+    ]
+   },
+   {
+    "type": "word",
+    "t": "shape",
+    "pos": "v.",
+    "zh": "塑造、影響",
+    "note": "environmental influences shape a person’s synesthesia＝環境影響塑造個人的共感症；shape 也可作名詞（形狀）。"
+   },
+   {
+    "type": "phrase",
+    "t": "more often than not",
+    "zh": "往往、多半",
+    "note": "相當於 usually；文中 more often than not have had early musical training＝多半受過早期音樂訓練。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "前一句：但目前尚未確認出真正的共感症基因。／插入句：同時，環境因素似乎也會塑造一個人的共感症。／後一句：例如，患有字詞－味覺共感的人所體驗到的味道通常是童年的味道，像是巧克力或草莓。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-34": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "Before：前一句說共感症曾被認為極為罕見，現在發現約有百分之一到四的人有此現象，語氣重點是「比想像中常見」。",
+   "Candidate：(D) “Some studies even show that people may all be synesthetic to some degree.” 的功能是「再推進一步」：不只 1–4% 的人，有研究甚至認為每個人多少都有共感傾向。",
+   "After：後句 “As is often observed, most of us tend to associate lower notes with darker colors…” 舉的是一般人也會把低音和暗色、高音和亮色連在一起，正好是「人人多少都有共感」的例證。",
+   "Link：even 表示比前句的 one to four percent 更進一步；all 與 most of us 相呼應；to some degree 對應後句「多數人都有傾向」的輕微程度，構成「主張→例證」的關係。"
+  ],
+  "options": {
+   "D": {
+    "why": "官方答案。even 接在 one to four percent 之後，說明共感症更普遍的可能；後句 most of us 與低音配暗色的例子，就是在支持 all … to some degree。"
+   },
+   "B": {
+    "why": "“Meanwhile, environmental influences seem to shape a person’s synesthesia.” 屬於上一段遺傳與環境的討論，放在【34】與前句的比例、後句低音暗色的例子連接不自然。"
+   },
+   "C": {
+    "why": "“People with synesthesia used to be accused of making their experiences up.” 放在【34】：前句談「曾被認為罕見、現在發現約 1–4%」，主題是普遍程度，C 談過去被指責造假，主題不同；後句 As is often observed 接的是一般人的聯想，也較難承接 C，所以不如 (D)。"
+   },
+   "A": {
+    "why": "“This consistency serves as a proof that synesthesia is real.” 中 This consistency 在【34】附近找不到對應內容，也較難引出後句一般人的低音暗色聯想。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "synesthetic",
+    "pos": "adj.",
+    "zh": "具共感（聯覺）的",
+    "note": "synesthesia 的形容詞形式；synesthetic to some degree＝在某種程度上具有共感。"
+   },
+   {
+    "type": "phrase",
+    "t": "to some degree",
+    "zh": "在某種程度上",
+    "note": "也可說 to some extent；表示並非完全。"
+   },
+   {
+    "type": "phrase",
+    "t": "as is often observed",
+    "zh": "如同常被觀察到的",
+    "note": "as 引導非限定性關係子句，指整個後面的主張；類似 as is well known。"
+   },
+   {
+    "type": "word",
+    "t": "associate",
+    "pos": "v.",
+    "zh": "聯想、使有關聯",
+    "note": "associate A with B＝把 A 與 B 聯想在一起；本句 associate lower notes with darker colors。",
+    "coll": [
+     "be associated with"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "infancy",
+    "pos": "n.",
+    "zh": "嬰兒期",
+    "note": "形容詞 infant（嬰兒的）；during infancy＝在嬰兒期。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "前一句：曾被認為極為罕見的共感症，現在發現影響約百分之一到四的人口。／插入句：有些研究甚至顯示，人人或許在某種程度上都有共感。／後一句：正如常被觀察到的，我們大多數人傾向把低音與較暗的顏色聯想在一起，把高音與較亮的顏色聯想在一起。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-35": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "題目問「這篇文章回答了什麼問題」。做法是把四個問句逐一拿回文章找答案：找得到完整回答的才是答案，找不到就排除。",
+   "文章第 1 段第 1 句雖是 “When did people first experience the joy of the hula hoop?”，但這個問句不在選項中。選項中能被文章回答的是 (A)：第 2 段說 “hula” 是 1700 年代英國水手在夏威夷看到草裙舞後進入英語，動作與玩圈相似，於是 “hula” 與 “hoop” 結合成 “hula hooping”；第 1 段第 2 句也說這個 term 直到 18 世紀才出現。",
+   "(B) Wham-O 為何開始製造呼拉圈：第 4 段只說 Wham-O 成功行銷塑膠版，沒有談動機。(C) 草裙舞從哪裡來：第 2 段只說水手在夏威夷「看到」草裙舞，沒有談其起源。(D) 古埃及孩童最愛的玩具：第 1 段只說他們玩葡萄藤圈，沒有說是「最愛」。",
+   "所以選 (A)：第 2 段末句 “Thus ‘hula’ and ‘hoop’ came together, resulting in the term ‘hula hooping.’” 清楚交代了這個詞怎麼來的（文章明說）。"
+  ],
+  "options": {
+   "A": {
+    "why": "正確。第 2 段說 “hula” 在 1700 年代由英國水手看到夏威夷草裙舞而進入英語，因動作與玩圈相似，“hula” 與 “hoop” 結合成 “hula hooping”。這就是 derived（衍生、得來）的完整說明。"
+   },
+   "B": {
+    "why": "Why Wham-O started making hula hoops 本身是合理的問題，但文章第 4 段只說 Wham-O 於 1950 年代末成功推出塑膠版、不到四個月就賣出兩千五百萬個，沒有提到公司「為什麼」開始製造，因此文章回答不了。"
+   },
+   "C": {
+    "why": "Where Hawaiian hula dancing came from 也是自然的問題，但第 2 段只提到英國水手在夏威夷群島「看到」草裙舞，並未說明草裙舞的起源，所以文章無法回答。"
+   },
+   "D": {
+    "why": "古埃及孩童的確玩呼拉圈類玩具（第 1 段 hoop toys of dried grapevine），但文章只說他們怎麼玩，沒有說哪一種是「最愛」（favorite），所以文章裡沒有這項資訊。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "derive",
+    "pos": "v.",
+    "zh": "源自；得到",
+    "note": "常用 be derived from 表示「源自」；題目 How was the word derived? 即問這個詞是怎麼來的。名詞為 derivation。",
+    "coll": [
+     "be derived from sth",
+     "derive A from B"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "term",
+    "pos": "n.",
+    "zh": "用語、術語",
+    "note": "指某個概念的名稱或說法；第 1 段 the term did not emerge until the 18th century。另有「學期」「條款」等義項，此處指詞語。",
+    "coll": [
+     "technical term",
+     "in terms of"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "witness",
+    "pos": "v.",
+    "zh": "目睹、親眼看見",
+    "note": "第 2 段 British sailors first witnessed hula dancing。也可作名詞「目擊者」「證人」。",
+    "coll": [
+     "witness an event"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "craze",
+    "pos": "n.",
+    "zh": "（一時的）狂熱、風潮",
+    "note": "第 2 段 the craze for hoops；與第 4 段 fad（一時流行）語意相近。",
+    "coll": [
+     "a craze for sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段第 2 句：雖然呼拉圈這個詞直到 18 世紀才出現，但繞著腰、四肢或脖子旋轉的玩具圈，可追溯到古代。\n第 2 段：“hula” 一詞直到 1700 年代才進入英語，當時英國水手首次在夏威夷群島目睹草裙舞。雖然舞蹈中沒有用到圈子，但儀式舞蹈的動作與玩呼拉圈十分相似。因此 “hula” 與 “hoop” 結合，產生了 “hula hooping” 這個詞。\n題目與正確選項：這篇文章回答了什麼問題？(A) “hula-hooping” 這個詞是怎麼來的？",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-36": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "這是 true 題，要逐項回文章查證，而且四個選項各把「某個族群＋用途」配對，陷阱常是把 A 族群的用途安到 B 族群身上。",
+   "第 1 段末句：Hoop rolling was also popular in ancient Greece. ... not merely toys for Greek children but served as exercise devices as well. 古希臘的圈子除了是玩具，也是運動器材（exercise devices），對應 (C) a tool for workout。",
+   "(A) 第 2 段說英國人把圈子當作休閒（recreation），醫療紀錄裡的背部脫位與心臟病發是狂熱造成的傷害，不是醫療用途。(B) 第 3 段說美洲原住民用蘆葦小圈象徵老鷹、蛇等動物，是「象徵」而非「訓練」動物。(D) 第 3 段說「圈子被視為生命循環」是美洲原住民的象徵；第 2 段說夏威夷舞蹈 “no hoops were used”。",
+   "答案依據在第 1 段末句，跨第 2、3 段可逐一排除其他三項。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 2 段提到「醫療紀錄」，但內容是呼拉圈熱潮導致背部脫位與心臟病發，亦即傷害的紀錄；英國人把圈子當休閒娛樂（a form of recreation），不是拿來做醫療用途。"
+   },
+   "B": {
+    "why": "第 3 段說美洲原住民舞者用小蘆葦圈作為老鷹、蛇等動物的象徵形體（symbolic representations of animals），是儀式舞蹈中的象徵道具，文章沒有說用來訓練動物。"
+   },
+   "C": {
+    "why": "正確。第 1 段末句說古希臘的圈子（常為金屬製）不只是孩子的玩具，也是 exercise devices。exercise device 對應選項的 tool for workout，屬文章明說。"
+   },
+   "D": {
+    "why": "圈子象徵 the circle of life 是第 3 段對美洲原住民（Native Americans）的描述；第 2 段說夏威夷群島的草裙舞 “no hoops were used”，所以把象徵意義安在夏威夷舞者身上與文章不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "recreation",
+    "pos": "n.",
+    "zh": "休閒、消遣",
+    "note": "第 2 段 a form of recreation；形容詞 recreational。注意與 re-creation（重新創造）拼寫不同。",
+    "coll": [
+     "recreation center",
+     "recreational activity"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "device",
+    "pos": "n.",
+    "zh": "裝置、器具",
+    "note": "第 1 段 exercise devices 指運動器材；也常指電子裝置。動詞 devise 為「設計、想出」，拼寫不同。",
+    "coll": [
+     "electronic device",
+     "exercise device"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "symbolic",
+    "pos": "adj.",
+    "zh": "象徵性的",
+    "note": "第 3 段 symbolic representations；名詞 symbol，動詞 symbolize。",
+    "coll": [
+     "be symbolic of sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "represent",
+    "pos": "v.",
+    "zh": "代表、象徵",
+    "note": "第 3 段 Often considered as representing the circle of life, hoops ... 為分詞構句（≈ Hoops, which are often considered as representing ...）；consider A as B 的 B 在此是動名詞片語 representing ...。",
+    "coll": [
+     "represent sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段末兩句：古希臘也流行滾圈。他們的圈子常以金屬製成，對希臘孩童而言不只是玩具，也是運動器材。\n第 2 段：14 世紀的英國人把圈子當作一種休閒；醫療紀錄指出，對圈子的狂熱甚至造成背部脫位與心臟病發。\n第 3 段：美洲原住民舞者用小蘆葦圈作為老鷹或蛇等動物的象徵形體；圈子常被視為生命循環的代表。\n題目與正確選項：下列關於圈子在歷史上的用途，何者為真？(C) 古希臘人把它當作健身工具。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-37": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "題目是 NOT mentioned 題：先把文章中「玩圈子的方式」全部找出來，再看哪一個選項不在其中。",
+   "第 1 段第 2 句：toy hoops twirled around the waist, limbs, or neck 說明圈子可繞著腰、四肢或脖子旋轉；後面還有 threw、jumped、slung 與 struck them with sticks。可見旋轉（twirling）與敲打（striking）都有明確的動作描述。",
+   "(C) Spinning：選項的 spinning 是對第 1 段 twirled around the waist, limbs, or neck 的概括改寫，旋轉圈子就是 spin／twirl 這類動作，所以屬於有提到。學生不必在文中逐字找到 spinning；第 3 段 Hoops spun their way through the cultures 是形容圈子在各文化間流傳的比喻，不是玩法，不作為依據。",
+   "(D) Kicking：全文沒有「踢」圈子的描述，所以選 (D)。"
+  ],
+  "options": {
+   "A": {
+    "why": "Striking 有提到。第 1 段說古埃及孩童 struck them with sticks to roll them down the road，即用棍子敲打讓圈子滾動，屬文章明說的玩法。"
+   },
+   "B": {
+    "why": "Twirling 有提到。第 1 段第 2 句 toy hoops twirled around the waist, limbs, or neck，就是用腰、四肢或脖子轉動圈子，這也是呼拉圈最典型的玩法。"
+   },
+   "C": {
+    "why": "Spinning 是對第 1 段 toy hoops twirled around the waist, limbs, or neck 的概括改寫：把圈子繞著身體旋轉，就是 spin 的一種玩法，所以有提到。第 3 段的 spun 是形容圈子在各文化間流傳的比喻，不是這個選項的依據。"
+   },
+   "D": {
+    "why": "正確。文章列出的動作有 threw、jumped、slung、struck、rolled、twirled，沒有提到「踢」（kicking），所以它是 NOT mentioned 的選項。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "twirl",
+    "pos": "v.",
+    "zh": "旋轉、轉動",
+    "note": "及物與不及物皆可；第 1 段 hoops twirled around the waist 的 twirled 為過去分詞，修飾 toy hoops。選項的 spinning 是對 twirled 的概括改寫，語意相近。",
+    "coll": [
+     "twirl around"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sling",
+    "pos": "v.",
+    "zh": "（用力）甩、投擲",
+    "note": "三態 sling–slung–slung；第 1 段 slung them around their bodies。也可作名詞「吊帶」。"
+   },
+   {
+    "type": "word",
+    "t": "strike",
+    "pos": "v.",
+    "zh": "敲打、擊打",
+    "note": "三態 strike–struck–struck；第 1 段 struck them with sticks。也有「（想法）突然出現」「罷工」等義項。",
+    "coll": [
+     "strike A with B"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "limb",
+    "pos": "n.",
+    "zh": "四肢之一（手臂或腿）",
+    "note": "第 1 段 waist, limbs, or neck 中的 limbs 指手腳。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段第 2 句起：繞著腰、四肢或脖子旋轉的玩具圈，可追溯到古代。早在西元前 1000 年，埃及孩童就玩乾葡萄藤做成的圈子。他們像今天的我們一樣，把圈子丟擲、跳過，並甩繞在身上；也用棍子敲打圈子，讓它沿路滾動。\n第 3 段：圈子也在前殖民時期的美洲各文化中輾轉流傳；舞者以非常快速的動作，用圈子在身體周圍構成象徵性的形體。\n題目與正確選項：下列何者「沒有」被提到是享受呼拉圈樂趣的方式？(D) 踢。",
+  "aiFlags": [
+   "選項 (C) spinning 是對第 1 段 twirled around the waist, limbs, or neck 的概括改寫，並非原文用字；第 3 段 Hoops spun their way through the cultures 是比喻，不作為依據。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-38": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "題目問「製造圈子用過的材料」，所以要掃全文，找出每一個「be made of／of／版本」的材料詞，再與選項比對。",
+   "第 1 段：Egyptian children played with hoop toys of dried grapevine（乾葡萄藤）；Their hoops, often made of metal（金屬）。第 3 段：Dancers used small reed hoops（蘆葦）。第 4 段：a plastic version（塑膠）。共四種：grapevine、metal、reed、plastic。",
+   "拿四種材料對選項：(B) reed, grapevine, plastic, metal 全中。(A) 與 (C) 的 bamboo（竹）文章沒提；(C)(D) 的 animal skin 也沒提。",
+   "注意第 3 段 animals 指舞者用圈子「象徵」的動物，不是圈子的材料，別因為看到 animals 就選含 animal skin 的選項。"
+  ],
+  "options": {
+   "A": {
+    "why": "reed、grapevine、plastic 都有提到，但 bamboo（竹子）全文沒有出現，也漏掉第 1 段明說的 metal，所以不是文章所列的材料組合。"
+   },
+   "B": {
+    "why": "正確。四種材料各有依據：reed（第 3 段 small reed hoops）、grapevine（第 1 段 dried grapevine）、plastic（第 4 段 a plastic version）、metal（第 1 段古希臘圈子 often made of metal）。"
+   },
+   "C": {
+    "why": "這個組合含 bamboo 與 animal skin，文章都沒提到。第 3 段的 animals 是舞者以圈子象徵的對象，不是製作材料，是常見的誤讀。"
+   },
+   "D": {
+    "why": "grapevine、plastic、metal 都有依據，但 animal skin 在文中沒有出現，又漏了 reed（第 3 段），所以不是正確組合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "grapevine",
+    "pos": "n.",
+    "zh": "葡萄藤",
+    "note": "grape（葡萄）加 vine（藤蔓）；第 1 段 hoop toys of dried grapevine。另有 on the grapevine 表示「從小道消息得知」的慣用語，與本題義項不同。"
+   },
+   {
+    "type": "word",
+    "t": "reed",
+    "pos": "n.",
+    "zh": "蘆葦",
+    "note": "一種生長在水邊的高大草本植物；第 3 段 small reed hoops。"
+   },
+   {
+    "type": "phrase",
+    "t": "be made of",
+    "zh": "由……製成",
+    "note": "表示成品仍看得出原材料；第 1 段 hoops, often made of metal。若原料已改變性質則多用 be made from。",
+    "coll": [
+     "be made of wood",
+     "be made from grapes"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "version",
+    "pos": "n.",
+    "zh": "版本；說法",
+    "note": "第 4 段 a plastic version 指呼拉圈的塑膠版本；也可指對事件的不同說法。",
+    "coll": [
+     "a new version of sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：早在西元前 1000 年，埃及孩童就玩乾葡萄藤做成的圈子……古希臘的圈子常以金屬製成。\n第 3 段：舞者使用小型蘆葦圈作為老鷹或蛇等動物的象徵。\n第 4 段：1950 年代末，加州 Wham-O 玩具公司成功行銷了塑膠版的呼拉圈。\n題目與正確選項：根據本文，製作圈子用過哪些材料？(B) 蘆葦、葡萄藤、塑膠、金屬。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-39": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "題目問 Why 農民要挖溝，所以找文章中解釋「挖溝目的」的句子。",
+   "第 2 段第 2 句：Much of the forest land where tea is grown in Assam is flat and thus farmers must dig drainage trenches to prevent water from accumulating and hurting the shrubs. 其中 to prevent ... 就是目的。文章寫 the shrubs，沒直接寫 tea；但同一句說這片林地是 where tea is grown，茶樹屬於灌木，所以 shrubs 應指茶樹，選項以 tea trees 改寫。這一步是由上下文推出，不是文章明說。",
+   "溝對大象是 death traps（死亡陷阱），但那是溝帶來的後果（第 3 句 however 之後），不是挖溝的目的，所以 (B) 錯在把「結果」當成「目的」。",
+   "(C) 擴大茶園、(D) 劃分茶園邊界，文章沒有說。答案選 (A)，依據在第 2 段第 2 句。"
+  ],
+  "options": {
+   "A": {
+    "why": "正確。第 2 段第 2 句說挖排水溝是為了避免積水傷害 shrubs。由前面 where tea is grown 可推知 shrubs 指茶樹，選項 tea trees 即其改寫。"
+   },
+   "B": {
+    "why": "第 2 段說溝對大象是 death traps，但這是用 however 引出的不良後果；農民挖溝的目的是排水，文章並未說他們想捕捉大象，故不選。"
+   },
+   "C": {
+    "why": "第 2 段首句說茶園越來越多，破壞大象棲地，但這是在說茶園擴張的情形，並沒有說挖溝是為了擴大茶園，兩者在文中沒有這種因果關係。"
+   },
+   "D": {
+    "why": "文章沒有提到溝渠用來標示茶園的界線，挖溝的目的明確寫在第 2 段第 2 句（排水保護茶樹），所以不選。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "drainage",
+    "pos": "n.",
+    "zh": "排水",
+    "note": "由動詞 drain（排出）而來；第 2 段 drainage trenches 指排水溝。",
+    "coll": [
+     "a drainage system"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "trench",
+    "pos": "n.",
+    "zh": "溝渠、壕溝",
+    "note": "指長而窄的挖掘溝；第 2 段指茶園裡的排水溝。"
+   },
+   {
+    "type": "word",
+    "t": "accumulate",
+    "pos": "v.",
+    "zh": "累積、聚積",
+    "note": "第 2 段 water from accumulating 指水積在地面；名詞 accumulation。",
+    "coll": [
+     "accumulate wealth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "shrub",
+    "pos": "n.",
+    "zh": "灌木",
+    "note": "矮小、多枝的木本植物；第 2 段 hurting the shrubs 的 shrubs，依上下文（where tea is grown）可推知指茶樹。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：在印度阿薩姆邦，越來越多的茶園正在破壞亞洲象的棲地並危及牠們的族群。阿薩姆種茶的林地大多平坦，因此農民必須挖排水溝，以防止水積聚而傷害灌木。然而這些溝對大象可能是死亡陷阱。\n題目與正確選項：阿薩姆的農民為何要在茶園挖溝？(A) 為了保護茶樹。",
+  "aiFlags": [
+   "shrubs 指茶樹是依 where tea is grown 的上下文推出，原文未直接寫 tea shrubs 或 tea trees。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-40": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "題目問「小象為什麼在阿薩姆茶園容易受傷」，要找文章中直接講小象受傷原因的句子。",
+   "第 2 段中段：baby elephants, not used to negotiating rough ground, may easily fall into the trenches and get hurt. 其中 not used to negotiating rough ground 就是原因：小象不習慣在崎嶇的地面行進，所以容易跌進溝裡受傷。",
+   "題目問的是「為什麼容易受傷」，要選原因（not used to negotiating rough ground），而不是結果（跌入溝中）；(D) 對應的正是原因，所以不必提到溝。(D) 的 uneven fields 是對 rough ground 的概括改寫，moving around 概括 negotiating，原文沒有逐字寫 uneven fields。關於 flat：第 2 段的 flat 描述林地整體地勢（所以要挖排水溝）；rough ground 是文章用來說明小象行進困難的地面狀況，具體指哪裡文章沒有明說。整體地勢與局部地面狀況是不同層面，兩者不必然矛盾，但文章沒有說明兩者的因果，作答只依原因子句。",
+   "(A) 把「母象把茶園當安全庇護所」與「爬出溝」混在一起；(B) landmarks 是大象用來導航的標記，不是受傷原因；(C) 文章沒有提到銳利的樹枝。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 2 段說懷孕母象把茶園當作 safe shelters 生產，是因為那裡人少；並沒有說小象在爬出溝時找不到庇護所。這個選項把兩個不同的資訊拼在一起，文章沒有這樣說。"
+   },
+   "B": {
+    "why": "第 2 段說大象把茶園當作 landmarks 來導航，所以 almost inevitably 會穿過茶園；這解釋大象為何進入茶園，不是小象受傷的原因，選項把兩件事混淆。"
+   },
+   "C": {
+    "why": "文章全文沒有提到茶樹的尖銳枝條。小象受傷的原因是不習慣崎嶇地面而跌入溝中（第 2 段）；選項說被尖銳枝條困住，是原文沒有的資訊。"
+   },
+   "D": {
+    "why": "正確。第 2 段說小象 not used to negotiating rough ground，容易跌進溝裡受傷。選項以 uneven fields 改寫 rough ground，以 difficulties moving around 改寫 negotiating。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "negotiate",
+    "pos": "v.",
+    "zh": "通過、越過（障礙）；談判",
+    "note": "此處不是「談判」，而是指小心地通過、越過困難地形或障礙；第 2 段 negotiating rough ground。談判義的名詞為 negotiation。",
+    "coll": [
+     "negotiate a deal",
+     "negotiate a curve"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "be used to + N/V-ing",
+    "zh": "習慣於",
+    "note": "to 是介系詞，後接名詞或動名詞；第 2 段 not used to negotiating rough ground。注意與 used to + 原形（過去習慣）不同。",
+    "coll": [
+     "be used to doing sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "rough",
+    "pos": "adj.",
+    "zh": "崎嶇的；粗糙的",
+    "note": "此處指地面崎嶇難行，選項以 uneven（不平整）概括改寫；另有「粗魯的」「大略的」等義項。",
+    "coll": [
+     "rough ground",
+     "rough sea"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "inevitably",
+    "pos": "adv.",
+    "zh": "不可避免地",
+    "note": "第 2 段 almost inevitably；形容詞 inevitable，意為無法避免。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：由於大象在穿越森林時需要把茶園當作地標，牠們幾乎無可避免地得經過這些農場。此外，因為這裡人較少，懷孕的母象常把茶區當作安全的庇護處來生產。但小象不習慣在崎嶇的地面行走，可能輕易跌入溝中受傷；一旦受傷，牠們可能就爬不出來。\n題目與正確選項：根據本文，阿薩姆茶園裡的小象為什麼容易受傷？(D) 牠們在不平整的田地上行動有困難。",
+  "aiFlags": [
+   "第 2 段 flat 指林地整體地勢，rough ground 指小象行走時的難行地面，文章未明說後者的具體所在；選項 (D) 的 uneven fields 是對 rough ground 的概括改寫，原文沒有逐字寫 uneven fields。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-41": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "true 題：逐項把選項拿回文章查證，注意每項的「主詞＋動作」是否與文章一致。",
+   "第 2 段末句：elephants are known to resist leaving their sick or dying behind, and a herd may linger at a trench with a trapped baby for hours. 大象不願丟下生病或垂死的同伴；選項以 injured members 概括 sick or dying 與受困小象，屬同義改寫。",
+   "(A) 溝是死亡陷阱，不是大象用來走動的路徑；(B) 文章談棲地被破壞，沒有提到食物來源；(D) 與第 2 段 pregnant females often use tea-growing areas as safe shelters to give birth 相反。",
+   "答案依據在第 2 段末句，所以選 (C)；其他三項與文章內容不符。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 2 段說溝渠是 death traps，小象會跌進去受傷、被泥困住；大象穿越茶園是為了以茶園為地標導航，並不是利用溝渠來走動。選項把溝渠的角色說反了。"
+   },
+   "B": {
+    "why": "第 2 段首句說茶園正在破壞大象的 habitats（棲地），但文章沒有提到茶園快速成長（fast growth）或大象的食物來源被破壞，這是文章沒有的資訊。"
+   },
+   "C": {
+    "why": "正確。第 2 段末句說大象拒絕丟下生病或垂死的同伴，甚至群體會在困住小象的溝邊逗留數小時。unwilling to leave ... behind 是 resist leaving ... behind 的改寫，injured members 則是對 sick or dying 與受困小象的概括。"
+   },
+   "D": {
+    "why": "第 2 段說因為人較少，懷孕母象經常把茶區當作安全庇護所生產，所以並非「為了避免被打擾而避開茶園生產」，選項與文章相反。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "leave sb/sth behind",
+    "zh": "丟下、留下",
+    "note": "behind 為副詞；第 2 段 leaving their sick or dying behind 中，their sick or dying 可理解為 their sick or dying members，也就是省略了依上下文可以補出的名詞；這是依上下文的理解，不是說所有格加形容詞都能這樣當名詞用。",
+    "coll": [
+     "be left behind"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "linger",
+    "pos": "v.",
+    "zh": "逗留、徘徊不去",
+    "note": "第 2 段 a herd may linger at a trench；指久久不肯離開。"
+   },
+   {
+    "type": "word",
+    "t": "resist",
+    "pos": "v.",
+    "zh": "抗拒、不願（做某事）",
+    "note": "第 2 段 resist leaving 為 resist＋V-ing；resist 另有「抵抗、抗拒（誘惑）」之意。",
+    "coll": [
+     "resist doing sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "herd",
+    "pos": "n.",
+    "zh": "（牛、象等的）獸群",
+    "note": "第 2 段 a herd may linger；用於象、牛、羊等成群的大型動物。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段末句：眾所周知，大象不願丟下生病或垂死的同伴，一群大象可能會在困住小象的溝邊逗留好幾個小時，不願離開，直到所有希望都破滅。\n題目與正確選項：根據本文，下列關於大象與茶園的敘述何者為真？(C) 大象不願把受傷的同伴留在茶園裡。",
+  "aiFlags": [
+   "(C) 的 injured members 是對原文 sick or dying 與受困小象的概括改寫，不是原字。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-42": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "指涉題：先回到 “it” 所在的句子：Elephant Friendly Tea is an organization that takes the initiative to make it possible.（第 3 段第 2 句）。",
+   "再看前一句：Is it possible for elephants to coexist with the prosperous tea business? 那個 “possible” 的內容，就是「大象與興盛的茶業共存」。make it possible 就是「讓這件事成為可能」，所以 it 指的是大象與茶業共存這件事。",
+   "對照選項，(D) To create a win-win situation for elephants and tea farms 把「大象與茶園雙方都能好」改寫成 win-win，語意即「讓大象與茶業共存」。",
+   "(A)(B)(C) 是該組織後面採取的「做法」（認證、獎勵、鼓勵消費者），是達成共存的手段，不是 it 所指的目標，所以不選。"
+  ],
+  "options": {
+   "A": {
+    "why": "To certify ... 屬於該組織的做法（第 3 段末幾句說設立認證計畫），而且「認證友善大象的溝渠」文章也沒有說。it 指的是被視為「可能」的目標，不是手段。"
+   },
+   "B": {
+    "why": "To reward tea growers 是第 3 段提到的做法之一（認證計畫用來獎勵做對的茶農），屬於手段；make it possible 中的 it 是「共存」這個目標，不是其中一項手段。"
+   },
+   "C": {
+    "why": "To encourage consumers to choose ... 也是該組織的做法之一，而且文章說的是 brands that take precautions to protect elephants，不是泛指「高品質」品牌，所以不符。"
+   },
+   "D": {
+    "why": "正確。前一句問 elephants 能否和 tea business 共存，make it possible 的 it 指這件事；選項 to create a win-win situation for elephants and tea farms 是同一件事的概括說法。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "take the initiative to V",
+    "zh": "主動（率先）去做某事",
+    "note": "第 3 段 takes the initiative to make it possible；initiative 在此指主動採取行動。另有 on one's own initiative（主動地）。",
+    "coll": [
+     "take the initiative"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "coexist",
+    "pos": "v.",
+    "zh": "共存",
+    "note": "co-（共同）＋ exist；第 3 段 coexist with the prosperous tea business；名詞 coexistence。",
+    "coll": [
+     "coexist with sth/sb"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "prosperous",
+    "pos": "adj.",
+    "zh": "興盛的、繁榮的",
+    "note": "名詞 prosperity，動詞 prosper；第 3 段 the prosperous tea business。"
+   },
+   {
+    "type": "word",
+    "t": "certification",
+    "pos": "n.",
+    "zh": "認證",
+    "note": "動詞 certify，過去分詞 certified 表示「已獲認證的」；第 3 段 certification program 與 only smaller tea brands have been certified。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "第一句 Is it possible for elephants to coexist ...? 的 it 是形式主詞，真主詞是 for elephants to coexist ...。第二句 make it possible 是 make O C 的句型：it 是 make 的受詞，possible 是受詞補語；這個 it 依上下文回指「讓大象與茶業共存」這件事。判斷 it 指什麼，要同時看句型與上下文，不能只靠單一規則。",
+  "zh": "第 3 段前兩句：大象有可能與興盛的茶業共存嗎？Elephant Friendly Tea 這個組織主動採取行動，要讓這件事成為可能。\n題目與正確選項：最後一段中的 “it” 指什麼？(D) 為大象和茶園創造雙贏的局面。",
+  "aiFlags": [
+   "選項 (D) 的 win-win 不是原文用字，是對「大象與興盛的茶業共存」的概括改寫；(A)(B)(C) 都是該組織的做法，不是 it 的內容。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-43": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "題目問 the earliest traders，所以鎖定第 2 段最前面幾句，找最早的商人與最早的永久居民之間的時間關係。",
+   "第 2 段第 2 句：Traders from Asia had already visited the islands 900 years before the arrival of its first permanent settlers from the African mainland (around 1000 AD). 亞洲商人在非洲大陸來的第一批永久居民之前 900 年就已到訪，所以亞洲商人早了好幾個世紀（約 900 年；由 1000 AD 往前推約為西元 100 年左右，這是計算推算）。",
+   "(A) 把「900 years before」誤當成「900 AD」；(B) 最早的商人是亞洲來的，非洲大陸來的是之後的永久居民；(D) 文章說波斯商人在 8 世紀建立聚落（built settlements），但沒有說他們約 1000 AD 永久定居；約 1000 AD 的 first permanent settlers 來自非洲大陸。建立聚落不必然等於永久定居，所以 (D) 是文章沒有支持的說法。",
+   "所以選 (C)，依據是第 2 段第 2 句（文章明說），其中 centuries 由 900 years 概括而來。"
+  ],
+  "options": {
+   "A": {
+    "why": "文章寫的是亞洲商人在第一批永久居民（約 1000 AD）之前 900 年就到訪，900 是「年數」不是年代。"
+   },
+   "B": {
+    "why": "文章說最早到訪的是 Traders from Asia；來自非洲大陸的是第一批 permanent settlers，比亞洲商人晚了約 900 年才抵達，所以文章不支持「最早的商人多來自非洲」。"
+   },
+   "C": {
+    "why": "正確。第 2 段第 2 句說亞洲商人比約 1000 AD 才到的非洲大陸永久居民早 900 年，就是早了數個世紀（centuries），與選項一致。"
+   },
+   "D": {
+    "why": "第 2 段說約 1000 AD 到的 first permanent settlers 來自 African mainland；波斯商人是在 8 世紀 built settlements。文章沒有說波斯商人約 1000 AD 永久定居，而建立聚落不必然等於永久定居，所以 (D) 沒有文章依據。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "settler",
+    "pos": "n.",
+    "zh": "移居者、定居者",
+    "note": "動詞 settle（定居），名詞 settlement 指聚落或定居點；第 2 段 permanent settlers 指永久居民。",
+    "coll": [
+     "settle down",
+     "a settlement"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "permanent",
+    "pos": "adj.",
+    "zh": "永久的",
+    "note": "反義字為 temporary；第 2 段 first permanent settlers 與之前只是來訪的商人形成對比。"
+   },
+   {
+    "type": "word",
+    "t": "mainland",
+    "pos": "n.",
+    "zh": "大陸（相對於島嶼）",
+    "note": "第 2 段 the African mainland 指非洲大陸本土，與島嶼 Zanzibar 對比。"
+   },
+   {
+    "type": "word",
+    "t": "trading post",
+    "pos": "n.",
+    "zh": "貿易站",
+    "note": "第 2 段 their trading posts 指商人設立的貿易據點；post 在此是「據點」。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：自古以來，由於地處阿拉伯與非洲之間的貿易路線，Zanzibar 就是貿易重地。來自亞洲的商人在第一批來自非洲大陸的永久居民抵達（約西元 1000 年）之前 900 年，就已造訪這些島嶼。8 世紀時，波斯商人在此建立聚落，在之後四個世紀中發展為他們的貿易站。\n題目與正確選項：下列關於 Zanzibar 最早的商人何者為真？(C) 亞洲商人比非洲居民早了好幾個世紀抵達。",
+  "aiFlags": [
+   "(D) 的排除依據是文章沒有說波斯商人約 1000 AD 永久定居，約 1000 AD 的第一批永久居民來自非洲大陸；built settlements 不必然等於永久定居，詳解不把兩者視為矛盾。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-44": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "①原文證據（文章明說）：第 1 段 Situated off the coast of Tanzania、washed by ... the Indian Ocean；第 2 段 on the trade route between Arabia and Africa，且第一批永久居民來自 the African mainland。a tropical archipelago、warm waters 只是氣候與海水的敘述，與 B、D 都不衝突，只能作輔助，不能單獨確定 B。",
+   "②外部地理常識（文章沒有給，共兩點）：(i) Tanzania 是非洲國家，文章從未說 Tanzania 在非洲；(ii) Tanzania 位於東非中段沿岸，比非洲南端偏北很多。排除 (C) 需要 (i)，區分 (B) 與 (D) 需要 (ii)。",
+   "排除 (A)(C)：(A) 在非洲西北端靠地中海入口的海岸，與文章的印度洋不合（依原文與圖上位置）；(C) 在印度南端東側的島嶼附近，離非洲大陸很遠。文章說 Zanzibar 在「Tanzania 外海」、貿易路線在「阿拉伯與非洲之間」，再加上外部常識 (i)「Tanzania 是非洲國家」，所以 (C) 不合。",
+   "③最終判斷（原文證據＋外部常識，屬推論）：(B) 在非洲東岸、(D) 在非洲東南部，兩者都在非洲沿岸；區分它們文章沒有直接明示，是靠「Tanzania 在東非中段沿岸」的常識，判斷 (B) 比 (D) 更合理，所以選 (B)。"
+  ],
+  "options": {
+   "A": {
+    "why": "圖上 (A) 位在非洲西北端靠近地中海入口的海岸，屬大西洋與地中海交界一帶。文章說 Zanzibar 在印度洋，而且在阿拉伯與非洲之間的貿易路線上，所以與 (A) 的位置不合。"
+   },
+   "B": {
+    "why": "正確（推論）。(B) 在非洲東岸，符合文章的「Tanzania 外海、印度洋、阿拉伯與非洲之間的貿易路線」，再加上外部常識「Tanzania 是非洲國家」。(B) 優於 (D) 需要常識「Tanzania 位於東非中段沿岸」，文章沒有直接說，屬推論。"
+   },
+   "C": {
+    "why": "(C) 在印度南端東側的島嶼附近，雖然也在印度洋，但文章說 Zanzibar 在 Tanzania 外海，且貿易路線在阿拉伯與非洲之間。文章沒有說 Tanzania 在非洲，要排除 (C) 需要外部常識「Tanzania 是非洲國家」，由此 Zanzibar 應在非洲沿岸，而不是印度附近的島嶼。"
+   },
+   "D": {
+    "why": "(D) 在非洲東南部海岸，同樣在非洲沿岸、也在印度洋一側，與文章的 tropical、warm waters 並不衝突，所以是最容易被誤選的位置。要排除它，需要外部常識「Tanzania 位於東非中段沿岸」，位置比圖上 (D) 更靠北；文章沒有直接說，屬推論。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "archipelago",
+    "pos": "n.",
+    "zh": "群島",
+    "note": "文章第 1、2、3 段都用來稱呼 Zanzibar；第 1 段 a tropical archipelago comprised of several scattered islands。"
+   },
+   {
+    "type": "phrase",
+    "t": "off the coast of",
+    "zh": "在……外海",
+    "note": "第 1 段 Situated off the coast of Tanzania；off 表示離岸、在海上，與 on the coast（在海岸上）不同。",
+    "coll": [
+     "off the coast of Africa"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "crossroads",
+    "pos": "n.",
+    "zh": "十字路口；交會處",
+    "note": "單複數同形，第 3 段 sitting at the crossroads of the Spice Route 表示位處香料之路的交會處。"
+   },
+   {
+    "type": "phrase",
+    "t": "trade route",
+    "zh": "貿易路線",
+    "note": "第 2 段 the trade route between Arabia and Africa；第 3 段的 Spice Route 是歐洲與遠東之間的海上香料貿易網絡。",
+    "coll": [
+     "a major trade route"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：Zanzibar 位於 Tanzania 外海，受印度洋溫暖潔淨的海水沖刷，是由數個分散島嶼組成的熱帶群島。\n第 2 段：自古以來，Zanzibar 因地處阿拉伯與非洲之間的貿易路線而成為貿易熱點。\n第 3 段：1498 年，葡萄牙探險家 Vasco da Gama 經非洲最南端完成首次前往印度的海上航行。1499 年，他抵達 Zanzibar，這個位於香料之路交會處的群島。\n題目與正確選項：根據本文，Zanzibar 最可能位於下圖的哪裡？(B) 圖上的 B。",
+  "aiFlags": [
+   "本題圖為原創替代圖（非官方原圖）；A、B、C、D 的位置是繪圖者的設定，並非文章資訊。",
+   "排除 (C) 需要「Tanzania 是非洲國家」的外部常識，文章從未說 Tanzania 在非洲；區分 (B) 與 (D) 需要「Tanzania 位於東非中段沿岸」的外部常識，文章沒有直接說，只能算推論。",
+   "此圖沒有緯度或比例尺，B 與 D 的差別只靠一項外部常識；替代圖與官方原圖 B、D 的相對位置是否一致，建議老師比對原圖確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-45": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "推論題：先分清楚「文章明說」與「由文章推出」。每個選項都回頭查第幾段有沒有依據，再判斷是明說、能推論，還是原文沒有。",
+   "(B) 依據第 4 段末句：The unique cultural intersections, scented with the aroma of cloves, vanilla, and cinnamon floating in the air...。文章明說的是這三種香料的香氣飄在空氣中；再加上第 3 段的香料貿易背景，可合理推論這些香料在當地相當常見（推論）。這不是必然證明；文章沒有直接說它們 common，也不能推論它們全部在當地生產。",
+   "(A) 文章說 Zanzibar 現在（now）以海灘聞名，過去的財富是少有人知的事（few people know ...），沒有提供「幾世紀以來」這個時間範圍；(C) jewels 是比喻，指島嶼，不是珠寶；(D) 第 4 段說統治者是葡萄牙人、阿拉伯人、英國人，沒說 da Gama 是統治者。",
+   "所以選 (B)：它有第 4 段的文章依據，再加上香料貿易的背景，屬合理推論。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 1 段說 Zanzibar 是 now famous 的海灘勝地，而過去的財富是 few people know 的事。文章沒有提供「幾世紀以來」這個時間範圍，也沒有說它長期是海灘愛好者的天堂，所以不能由文章推出。"
+   },
+   "B": {
+    "why": "正確（可由文章推論）。第 4 段說空氣中飄著丁香、香草、肉桂的香氣，再加上第 3 段的香料貿易背景，可合理推論這些香料在當地相當常見；這不是必然證明，文章沒有直接寫 common，也不能推論它們全在當地生產。"
+   },
+   "C": {
+    "why": "第 4 段 these jewels on the Indian Ocean 是把這些島嶼比喻成寶石（jewels），讚美其迷人魅力，並不是說島上以珠寶首飾聞名，文章沒有提到 jewelry。"
+   },
+   "D": {
+    "why": "第 3 段說 da Gama 於 1499 年抵達 Zanzibar，第 4 段說 16 世紀起依序由葡萄牙人、阿拉伯人、英國人統治；文章沒有說 da Gama 本人是統治者，更沒說他是第一位外國統治者。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "infer",
+    "pos": "v.",
+    "zh": "推論、推斷",
+    "note": "infer 是由證據推出結論；名詞 inference。與 imply（暗示）方向相反：說話者 imply，聽者 infer。",
+    "coll": [
+     "infer A from B"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "clove",
+    "pos": "n.",
+    "zh": "丁香",
+    "note": "一種香料；第 4 段 cloves, vanilla, and cinnamon 都是香料。另有「蒜瓣」（a clove of garlic）的意思。"
+   },
+   {
+    "type": "word",
+    "t": "scent",
+    "pos": "v.",
+    "zh": "使充滿香氣",
+    "note": "第 4 段 scented with the aroma of ... 為過去分詞片語；名詞 scent 指氣味，可指香味。",
+    "coll": [
+     "be scented with sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "intersection",
+    "pos": "n.",
+    "zh": "交會點；十字路口",
+    "note": "第 4 段 cultural intersections 指不同文化的交會；動詞 intersect。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 3 段：在大航海時代，Zanzibar 的商業迅速蓬勃，主要是因為香料貿易興起……數百艘行經香料之路的船隻在此靠港，帶來香料與商品進行交易，Zanzibar 成為世界上最大的貿易中心之一。\n第 4 段末句：獨特的文化交會，加上空氣中飄散著丁香、香草與肉桂的香氣，賦予這些印度洋上的寶石一種遠超出熱帶海灘樂趣的驚人魅力。\n題目與正確選項：關於 Zanzibar，從本文可推論出什麼？(B) 丁香、香草與肉桂是 Zanzibar 常見的香料。",
+  "aiFlags": [
+   "(B) 屬推論：第 4 段只明說空氣中飄著丁香、香草、肉桂的香氣，加上第 3 段的香料貿易背景，只能合理推論這些香料在當地相當常見；未明說 common，也不能推論它們是當地所產。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "112-46": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "題目問「文章中用來稱呼 Zanzibar 的詞」，要逐一找四組詞在文章裡指的是不是 Zanzibar 本身。",
+   "(C) 的四個詞各有依據：archipelago（第 1 段 Zanzibar is a tropical archipelago；第 2 段 bringing the archipelago both wealth and power；第 3 段 Zanzibar, an archipelago sitting at the crossroads）、islands（第 1 段 several scattered islands；第 2、3、4 段 the islands）、jewels（第 4 段 these jewels on the Indian Ocean）、destination（第 1 段 This popular beach destination）。",
+   "其他詞組都混入不是指 Zanzibar 的詞：settlements 是第 2 段波斯商人建的聚落，posts 是 trading posts（貿易站），paths 是第 4 段「各宗教的足跡」，crossroads 是 Zanzibar 所處的位置（the crossroads of the Spice Route），而非 Zanzibar 本身。",
+   "答案選 (C)，依據在第 1、2、3、4 段。"
+  ],
+  "options": {
+   "A": {
+    "why": "islands 可指 Zanzibar，但 settlements（第 2 段波斯商人建的聚落）與 posts（trading posts 貿易站）是島上的據點，crossroads 是它所處的位置（the crossroads of the Spice Route），不是 Zanzibar 本身的稱呼。"
+   },
+   "B": {
+    "why": "jewels（第 4 段）與 destination（第 1 段）可指 Zanzibar，islands 也是；但 posts 是波斯商人由聚落發展成的 trading posts，是島上的據點，不是 Zanzibar 本身，所以整組不成立。"
+   },
+   "C": {
+    "why": "正確。archipelago（第 1、2、3 段）、islands（第 1、2、3、4 段）、jewels（第 4 段 these jewels on the Indian Ocean）、destination（第 1 段 This popular beach destination）在文中都用來指 Zanzibar。"
+   },
+   "D": {
+    "why": "archipelago 與 islands 可指 Zanzibar，但 settlements 是波斯商人的聚落、paths 在第 4 段是 The paths of various religions（各宗教的足跡），兩者都不是在稱呼 Zanzibar。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "destination",
+    "pos": "n.",
+    "zh": "目的地",
+    "note": "第 1 段 This popular beach destination 以 destination 指 Zanzibar 這個旅遊地；相關用法 be destined for（注定要往……）。",
+    "coll": [
+     "tourist destination",
+     "popular destination"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "jewel",
+    "pos": "n.",
+    "zh": "寶石；珍寶",
+    "note": "第 4 段 these jewels on the Indian Ocean 以寶石比喻島嶼，為隱喻用法；另有 jewelry 指珠寶首飾。"
+   },
+   {
+    "type": "word",
+    "t": "scattered",
+    "pos": "adj.",
+    "zh": "分散的、零星的",
+    "note": "第 1 段 several scattered islands；來自動詞 scatter（散布）。"
+   },
+   {
+    "type": "word",
+    "t": "comprise",
+    "pos": "v.",
+    "zh": "包含、由……構成",
+    "note": "整體 comprises 各部分（A comprises B ＝ A 包含 B）；各部分 compose／make up 整體；consist of 的主詞也是整體。第 1 段 comprised of 為 be comprised of 的用法，意思近 consist of。be comprised of 在現代英文中確實有人使用，但部分用法指南對此有保留；正式寫作時，建議優先使用 comprise、consist of 或 be composed of。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：Zanzibar 位於 Tanzania 外海，受印度洋溫暖潔淨的海水沖刷，是由數個分散島嶼組成的熱帶群島。這個受歡迎的海灘勝地如今以白沙灘、纖細的棕櫚與碧藍的海聞名。\n第 2 段：12 至 15 世紀間，阿拉伯、波斯與 Zanzibar 之間的貿易增加，為這個群島帶來財富與權力。\n第 3 段：1499 年，他抵達 Zanzibar，這個位於香料之路交會處的群島。\n第 4 段末句：……賦予這些印度洋上的寶石一種遠超出熱帶海灘樂趣的驚人魅力。\n題目與正確選項：文章用哪一組詞來指稱 Zanzibar？(C) archipelago、islands、jewels、destination。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-11-29",
+  "reviewNotes": "2026-11-29 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
  "113-1": {
   "schema": 2,
   "answer": "B",
