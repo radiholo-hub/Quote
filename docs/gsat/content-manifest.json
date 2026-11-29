@@ -832,15 +832,15 @@
    "path": "gsat/exam/exams.js",
    "category": "exam-text",
    "year": null,
-   "bytes": 200467,
-   "sha256": "a2e5993c25f2f14cc37260e8dcd8cee35132af46515cb0d2b0f19e08a1c19edb"
+   "bytes": 200533,
+   "sha256": "1083b7847c9d82f840aa551acbb2bad9739d778a01d0291b8bba8c6d77fe4e08"
   },
   {
    "path": "gsat/exam/explain.js",
    "category": "derived-original",
    "year": null,
-   "bytes": 503665,
-   "sha256": "08a659184d5d1682dcb9e57c7524c6c95e3e15319745943569aaa25e51ea2225"
+   "bytes": 689887,
+   "sha256": "ad671283b63623ccb465d774953ad6d360a33b476c750aafc5fc0b0030706934"
   },
   {
    "path": "gsat/exam/img/109-41.png",
