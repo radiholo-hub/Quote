@@ -40,13 +40,14 @@ def top_of(p, sel):
 
 
 def test_next_step_right_after_score_and_main_weakness(browser):
-    """兩個弱點時：分數 → 主要弱點 → 下一步（免費試學按鈕）→ 第二個弱點 → 各類作答 → 每題解析 → 官方 LINE。"""
+    """兩個弱點時：分數 → 主要弱點＋推薦課程與按鈕（同一張卡）→ 第二個弱點 → 各類作答 → 每題解析 → 官方 LINE。"""
     ctx, p, ev, errs = open_pos(browser)
     try:
         pretest(p, ['ADV_V', 'ADJ_N'])
         order = p.evaluate("""[...document.querySelectorAll('#app .stack > *')].map(e=>
-            e.id==='nextStep'?'next':e.classList.contains('dir')?'dir':e.matches('details')?'review':e.querySelector('#lineQ')?'line':e.tagName==='H1'?'h1':e.tagName==='P'?'score':e.querySelector('table')?'table':'?')""")
-        assert order == ['h1', 'score', 'dir', 'next', 'dir', 'table', 'review', 'line'], order
+            e.id==='nextStep'?'next':e.classList.contains('dir')?'dir':e.matches('details')?'review':e.querySelector('#lineQ')?'line':e.tagName==='H1'?'h1':e.classList.contains('score')?'score':e.tagName==='P'?'note':e.querySelector('table')?'table':'?')""")
+        assert order == ['h1', 'score', 'note', 'next', 'dir', 'table', 'review', 'line'], order
+        assert '修飾動詞的副詞' in p.inner_text('#nextStep') or '名詞前的形容詞' in p.inner_text('#nextStep'), '主要弱點在推薦卡裡'
         b = top_of(p, '#trial')
         assert b['top'] + b['height'] <= 844, '手機第一個畫面就看得到免費試學按鈕'
         assert not errs
@@ -62,13 +63,14 @@ def test_recommends_lesson_by_main_weakness(browser, codes, rec, href):
     ctx, p, ev, errs = open_pos(browser)
     try:
         pretest(p, codes)
-        first = p.inner_text('.dir h3')
+        first = p.inner_text('#nextStep h3')
         assert {1: ('形容詞', '副詞'), 2: ('名詞位置',), 3: ('主要動詞',)}[rec] and any(k in first for k in {1: ('形容詞', '副詞'), 2: ('名詞位置',), 3: ('主要動詞',)}[rec]), first
         if href:
             assert p.get_attribute('#recLesson', 'href') == href
+            assert p.inner_text('#recLesson') == '開始免費補強第 %d 課' % rec
             assert p.inner_text('#trial') == '或從第 1 課開始'
         else:
-            assert not p.query_selector('#recLesson') and p.inner_text('#trial').startswith('免費試學第 1 課')
+            assert not p.query_selector('#recLesson') and p.inner_text('#trial') == '開始免費補強第 1 課'
         assert 'pos_rec_l%d_seen' % rec in ev, '推薦按鈕出現在畫面上就記曝光'
     finally:
         ctx.close()
@@ -212,3 +214,64 @@ def test_promo_copy_and_restore_date(browser, now, promo):
             assert 'NT$499' in t and 'NT$399' not in t and '優惠' not in page.inner_text('#promoDesc')
     finally:
         ctx.close()
+
+
+@pytest.mark.parametrize('codes,score', [([], '15／15'), (['NOUN'], '12／15'), (['ADV_V', 'ADJ_N'], '9／15')])
+def test_score_big_number_and_rate(browser, codes, score):
+    ctx, p, ev, errs = open_pos(browser)
+    try:
+        pretest(p, codes)
+        n, of = score.split('／')
+        assert p.inner_text('#scoreNum').replace('\n', '') == score
+        assert p.inner_text('#scorePct') == '答對率 %d%%' % round(int(n) / int(of) * 100)
+        assert '不換算多益分數' in p.inner_text('#app')
+        fs = p.evaluate("parseFloat(getComputedStyle(document.getElementById('scoreNum')).fontSize)")
+        assert fs >= 36, '分數比內文醒目'
+    finally:
+        ctx.close()
+
+
+def test_perfect_score_card(browser):
+    ctx, p, ev, errs = open_pos(browser)
+    try:
+        pretest(p, [])
+        assert p.inner_text('#nextStep h3') == '本次表現穩定'
+        assert p.inner_text('#trial') == '開始免費試學第 1 課', '滿分沒有要補強的弱點，按鈕改用「試學」'
+        assert not p.query_selector('#recLesson') and not p.query_selector('.dir')
+    finally:
+        ctx.close()
+
+
+@pytest.mark.parametrize('codes', [['ADV_V', 'ADJ_N'], ['NOUN', 'MAIN_V'], ['MAIN_V', 'LINK_ADJ']])
+def test_iphone_se_two_weaknesses_button_in_first_screen(browser, codes):
+    ctx, p, ev, errs = open_pos(browser, 375, 667)
+    try:
+        pretest(p, codes)
+        assert len(p.query_selector_all('.dir')) == 1, '兩個弱點：一個在推薦卡、一個在下面'
+        b = top_of(p, '#recLesson' if p.query_selector('#recLesson') else '#trial')
+        assert b['top'] >= 0 and b['top'] + b['height'] <= 667, ('主要試學按鈕完整出現在 iPhone SE 第一個畫面', b)
+    finally:
+        ctx.close()
+
+
+def test_wrong_sure_wording(browser):
+    ctx, p, ev, errs = open_pos(browser)
+    try:
+        pretest(p, ['NOUN'])   # 答錯時都按「有把握」
+        t = p.inner_text('#nextStep')
+        assert '是你原本有把握、卻答錯的題目' in t and '答錯時有把握' not in t
+    finally:
+        ctx.close()
+
+
+def test_all_event_names_fit_events_table_rule():
+    """所有寫入 events 的名稱都符合正式資料表的檢查規則 ^[a-z0-9_]{1,40}$（正式 Supabase 已另外以 anon 身分實測寫入並回復）。"""
+    import re
+    names = set()
+    for f in ('index.html', 'pos/index.html', 'pos/l2.html', 'pos/l3.html'):
+        src = (ROOT / f).read_text(encoding='utf-8')
+        names |= set(re.findall(r"logEvent\('([^']+)'", src))
+        names |= set(re.findall(r":'((?:pos|diag|result|home|line)_[a-z0-9_]+)'", src))
+    names |= {'pos_rec_l%d_%s' % (n, k) for n in (1, 2, 3) for k in ('seen', 'click')}
+    bad = [n for n in names if not re.fullmatch(r'[a-z0-9_]{1,40}', n)]
+    assert not bad and {'home_view', 'pricing_seen', 'line_pay_click', 'pos_view', 'pos_line_click', 'pos_l3_done'} <= names

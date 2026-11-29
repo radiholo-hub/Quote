@@ -119,7 +119,7 @@ def test_notrack_persists_across_pages_until_cleared(browser):
     ctx.route('**/supabase-js@2*', lambda r: r.fulfill(status=200, content_type='application/javascript', body=stubs['main']))
     page = ctx.new_page()
     ins = []
-    page.on('console', lambda m: m.text.startswith('__ins:') and m.text[6:] not in ('home_view', 'pricing_seen') and ins.append(m.text[6:]))   # 主站瀏覽、方案區曝光另外測
+    page.on('console', lambda m: m.text.startswith('__ins:') and ins.append(m.text[6:]))   # notrack 時連主站瀏覽、方案區曝光都不能記
     try:
         page.goto(TEST_PAGE.as_uri() + '?notrack=1')
         page.wait_for_function('window.__t&&window.__t.S')
@@ -136,11 +136,21 @@ def test_notrack_persists_across_pages_until_cleared(browser):
         page.click('#go')
         page.wait_for_timeout(300)
         assert [n for t, n in page.evaluate("window.__ins||[]") if t == 'events'] == [], '詞性小課也不記'
+        for lesson in ('l2.html', 'l3.html'):   # 第 2、3 課的 start 事件也不記
+            page.goto((ROOT / 'pos' / lesson).as_uri())
+            page.wait_for_function('window.__pos')
+            page.wait_for_timeout(300)
+            assert [n for t, n in page.evaluate("window.__ins||[]") if t == 'events'] == [], lesson + ' 也不記'
         page.goto((ROOT / 'pos' / 'index.html').as_uri() + '?notrack=0')
         page.wait_for_function('window.__pos')
         assert page.locator('text=此瀏覽器不記錄數據').count() == 0
         page.click('#go')
         page.wait_for_timeout(300)
         assert 'pos_pretest_start' in [n for t, n in page.evaluate("window.__ins||[]") if t == 'events']
+        stubs['main'] = STUB
+        page.goto(TEST_PAGE.as_uri())   # notrack=0 之後回主站，也恢復記錄
+        page.wait_for_function('window.__t&&window.__t.S')
+        page.wait_for_timeout(400)
+        assert ins == ['home_view'], '恢復後主站瀏覽照常記錄'
     finally:
         ctx.close()

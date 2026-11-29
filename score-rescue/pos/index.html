@@ -86,6 +86,14 @@ details.more ul{margin-top:6px}
 .pill.maybe{background:var(--warn-soft);color:var(--warn)}
 .dir{border-left:4px solid var(--wine);padding:14px 16px;background:#fff;border-radius:10px}
 .dir h3{color:var(--wine)}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:6px}
+.score-num{font-size:2.6rem;font-weight:800;color:var(--wine);line-height:1.1}
+.score-of{font-size:1.3rem;font-weight:700;color:var(--muted)}
+.score-pct{font-size:1.1rem;font-weight:700;color:var(--ink)}
+.sheet.rec{border-left:4px solid var(--wine)}
+.sheet.rec h3{color:var(--wine)}
+.rec-lesson{margin:12px 0 10px;font-weight:700;color:var(--ink)}
+.textlink{display:block;margin:8px auto 0;min-height:44px;padding:0 8px;background:none;border:0;color:var(--muted);font-size:.95rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .dir p{margin-top:6px}
 table.tbl{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:10px}
 table.tbl th,table.tbl td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
@@ -384,7 +392,7 @@ function analyze(){
   return {list:list,weak:weak,unsure:unsure};
 }
 function evidence(x){
-  return '這次相關 '+x.n+' 題中，你答對 '+x.right+' 題'+(x.wrongSure?'，其中 '+x.wrongSure+' 題答錯時有把握':'')+'。';
+  return '這次相關 '+x.n+' 題中，你答對 '+x.right+' 題'+(x.wrongSure?'；其中 '+x.wrongSure+' 題是你原本有把握、卻答錯的題目':'')+'。';
 }
 var TIP={
   ADJ_N:'建議先確認空格修飾的是名詞還是動作，再做一組新題。',
@@ -397,42 +405,40 @@ var TIP={
 /* 依最需要練的方向推薦課程：形容詞／副詞 → 第 1 課；名詞 → 第 2 課；主要動詞 → 第 3 課（第 1～3 課免費試學） */
 var LESSON_OF={ADJ_N:1,ADV_V:1,ADV_MOD:1,LINK_ADJ:1,NOUN:2,MAIN_V:3};
 var LESSONS={
-  1:{href:null,btn:'免費試學第 1 課：形容詞與副詞怎麼選'},
-  2:{href:'l2.html',btn:'免費試學第 2 課：先找中心名詞'},
-  3:{href:'l3.html',btn:'免費試學第 3 課：先看句子缺不缺主要動詞'}
+  1:{href:null,name:'形容詞與副詞怎麼選'},
+  2:{href:'l2.html',name:'先找中心名詞'},
+  3:{href:'l3.html',name:'先看句子缺不缺主要動詞'}
 };
 function recLesson(R){return R.weak.length?LESSON_OF[R.weak[0].c]:1}
-function lessonLink(R){
+function lessonNote(R,rec){   // 按鈕上方的課程說明（一行），不重複弱點文字
   var codes=R.weak.map(function(x){return x.c});
-  var has=function(c){return codes.indexOf(c)>=0};
-  var rec=recLesson(R),t;
-  if(rec===2)t='名詞位置可以直接看免費第 2 課：先找中心名詞，判斷空格是不是名詞。';
-  else if(rec===3)t='主要動詞可以直接看免費第 3 課：先看句子缺不缺主要動詞，再決定動詞的形式。';
-  else if(has('ADJ_N')||has('ADV_V')||has('ADV_MOD'))t='你的情況可以直接從免費第 1 課開始：第 1 課示範形容詞與副詞怎麼選。';
-  else if(has('LINK_ADJ'))t='免費第 1 課的示範 4，會比較「描述主詞」和「描述動作」，正好可以先練。';
-  else if(R.unsure.length)return '這次沒有答錯，但有不確定的題目。可以用第 1 課的判斷步驟再確認一次。';
-  else return '這次表現穩定。可以用第 1 課確認判斷步驟，或直接繼續 Day 1–7 免費體驗。';
-  var other=R.weak.slice(1).map(function(x){return LESSON_OF[x.c]}).filter(function(n){return n!==rec})[0];
-  if(other)t+='另一個方向可以接著看第 '+other+' 課。';
-  return t;
+  if(rec===1&&codes.indexOf('LINK_ADJ')>=0&&!['ADJ_N','ADV_V','ADV_MOD'].some(function(c){return codes.indexOf(c)>=0}))
+    return '推薦：第 1 課・'+LESSONS[1].name+'（示範 4 比較「描述主詞」和「描述動作」）';
+  return '推薦：第 '+rec+' 課・'+LESSONS[rec].name;
 }
 function viewResult(){
   prog(null);
   var R=analyze(),total=0,rec=recLesson(R);
   PRE.forEach(function(q){if(st.pre.ans[q.id].k===q.a)total++});
-  var dirs='',dirs2='';
+  var head,body,dirs2='';
   if(R.weak.length){
-    var dirOf=function(x){
-      var head=x.wrong===1?'這一題值得複習：'+CAT[x.c]:'建議優先練習：'+CAT[x.c];
-      return '<div class="dir"><h3>'+head+'</h3><p>'+evidence(x)+TIP[x.c]+'</p></div>';
-    };
-    dirs=dirOf(R.weak[0]);                          // 主要弱點放在「下一步」上面
-    dirs2=R.weak.slice(1).map(dirOf).join('');      // 第二個方向放在「下一步」下面
+    var x0=R.weak[0];
+    head=(x0.wrong===1?'這一題值得複習：':'建議優先補強：')+CAT[x0.c];
+    body=evidence(x0)+TIP[x0.c];
+    dirs2=R.weak.slice(1).map(function(x){   // 第二個方向放在推薦卡下面
+      var n=LESSON_OF[x.c];
+      return '<div class="dir"><h3>'+(x.wrong===1?'這一題值得複習：':'也可以補強：')+CAT[x.c]+'</h3><p>'+evidence(x)+TIP[x.c]+
+        (n!==rec?'可以接著看免費第 '+n+' 課。':'')+'</p></div>';
+    }).join('');
   }else if(R.unsure.length){
-    dirs='<div class="dir"><h3>建議確認練習</h3><p>這次全部答對，但在「'+R.unsure.map(function(x){return CAT[x.c]}).join('、')+'」有不確定的題目。建議再練一組，確認判斷方式。</p></div>';
+    head='建議確認練習';
+    body='這次全部答對，但在「'+R.unsure.map(function(x){return CAT[x.c]}).join('、')+'」有不確定的題目。可以用第 1 課的判斷步驟再確認一次。';
   }else{
-    dirs='<div class="dir"><h3>本次表現穩定</h3><p>15 題都答對且有把握。可以試學第 1 課確認判斷步驟，或接著練其他閱讀題型。</p></div>';
+    head='本次表現穩定';
+    body='15 題都答對且有把握。可以用第 1 課確認判斷步驟，或接著練其他閱讀題型。';
   }
+  var pct=Math.round(total/PRE.length*100);
+  var btnText=(R.weak.length?'開始免費補強第 ':'開始免費試學第 ')+rec+' 課';
   var rows=R.list.map(function(x){return '<tr><td>'+CAT[x.c]+'</td><td>'+x.right+' / '+x.n+'</td></tr>'}).join('');
   var review=PRE.map(function(q,i){
     var a=st.pre.ans[q.id],ok=a.k===q.a;
@@ -442,13 +448,15 @@ function viewResult(){
   }).join('');
   render('<div class="stack">'+
     '<h1>你的前測結果</h1>'+
-    '<p class="lead">這次 15 題答對 '+total+' 題。下面是建議先練的方向（最多兩項）。這份結果用來安排練習，不換算多益分數。</p>'+
-    dirs+
-    '<div class="sheet" id="nextStep"><h3>下一步</h3><p style="margin-top:6px">'+lessonLink(R)+'</p>'+
-      '<p class="fine" style="margin-top:4px">第 1～3 課免費試學</p>'+
-      (rec===1?'<div style="margin-top:14px"><button class="btn pri" id="trial">'+LESSONS[1].btn+'</button></div>':
-        '<div class="stack" style="margin-top:14px"><a class="btn pri" id="recLesson" href="'+LESSONS[rec].href+'">'+LESSONS[rec].btn+'</a>'+
-        '<button class="btn line" id="trial">或從第 1 課開始</button></div>')+'</div>'+
+    '<div class="score"><span class="score-num" id="scoreNum">'+total+'<span class="score-of">／'+PRE.length+'</span></span>'+
+      '<span class="score-pct" id="scorePct">答對率 '+pct+'%</span></div>'+
+    '<p class="fine" style="margin-top:-4px">這份結果用來安排練習，不換算多益分數。</p>'+
+    '<div class="sheet rec" id="nextStep"><h3>'+head+'</h3><p style="margin-top:6px">'+body+'</p>'+
+      '<p class="rec-lesson" id="recName">'+lessonNote(R,rec)+'</p>'+
+      (rec===1?'<button class="btn pri" id="trial">'+btnText+'</button>':
+        '<a class="btn pri" id="recLesson" href="'+LESSONS[rec].href+'">'+btnText+'</a>'+
+        '<button class="textlink" id="trial">或從第 1 課開始</button>')+
+      '<p class="fine" style="margin-top:8px">第 1～3 課免費試學</p></div>'+
     dirs2+
     '<div class="sheet"><h3>各類作答情況</h3><table class="tbl"><thead><tr><th>類別</th><th>答對</th></tr></thead><tbody>'+rows+'</tbody></table>'+
       '<p class="fine" style="margin-top:8px">每類只有 2～3 題，只能當作初步線索。</p></div>'+
