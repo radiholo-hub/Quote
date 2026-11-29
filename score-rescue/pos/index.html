@@ -164,7 +164,10 @@ function dbg(name,state){
   if(!d){d=document.createElement('div');d.id='dbg';d.innerHTML='<b>事件紀錄（debug，不送出）</b>';document.body.appendChild(d)}
   var r=document.createElement('div');r.textContent=name+' · '+state;r.setAttribute('data-ev',name);d.appendChild(r);
 }
-var EVENTS={pretest_start:'pos_pretest_start',pretest_done:'pos_pretest_done',trial_click:'pos_trial_click',l1_done:'pos_l1_done',day17_click:'pos_day17_click',l2_click:'pos_l2_click',l2_done:'pos_l2_done'};   // l2_done 只在 l2.html 使用
+var EVENTS={pretest_start:'pos_pretest_start',pretest_done:'pos_pretest_done',trial_click:'pos_trial_click',l1_done:'pos_l1_done',day17_click:'pos_day17_click',l2_click:'pos_l2_click',l2_done:'pos_l2_done',
+  view:'pos_view',line_click:'pos_line_click'};   // l2_done 只在 l2.html 使用
+/* 前測推薦課程：曝光 pos_rec_l{1,2,3}_seen（按鈕至少一半出現在畫面上）、點擊 pos_rec_l{1,2,3}_click（只算推薦的那顆主按鈕） */
+var LINE_URL='https://line.me/R/ti/p/@419zbhxy';   // 官方 LINE（和主站購買視窗相同）
 function logEvent(name){
   var p=Promise.resolve();
   if(!DEBUG&&!EV_HOST)return p;   // 不記錄時也不標成「已記過」，取消 notrack 後同分頁照常記
@@ -336,7 +339,7 @@ function bindPick(onChange){
 
 /* ---------- 1. 起始頁 ---------- */
 function viewIntro(){
-  prog(null);
+  prog(null);logEvent(EVENTS.view);
   render('<div class="stack">'+
     '<h1>15 題詞性判斷前測</h1>'+
     '<p class="lead">找出你在 Part 5 詞性題最需要先練的方向。約 5～8 分鐘，做完會看到建議。第 1～3 課免費試學。</p>'+
@@ -417,12 +420,14 @@ function viewResult(){
   prog(null);
   var R=analyze(),total=0,rec=recLesson(R);
   PRE.forEach(function(q){if(st.pre.ans[q.id].k===q.a)total++});
-  var dirs='';
+  var dirs='',dirs2='';
   if(R.weak.length){
-    dirs=R.weak.map(function(x){
+    var dirOf=function(x){
       var head=x.wrong===1?'這一題值得複習：'+CAT[x.c]:'建議優先練習：'+CAT[x.c];
       return '<div class="dir"><h3>'+head+'</h3><p>'+evidence(x)+TIP[x.c]+'</p></div>';
-    }).join('');
+    };
+    dirs=dirOf(R.weak[0]);                          // 主要弱點放在「下一步」上面
+    dirs2=R.weak.slice(1).map(dirOf).join('');      // 第二個方向放在「下一步」下面
   }else if(R.unsure.length){
     dirs='<div class="dir"><h3>建議確認練習</h3><p>這次全部答對，但在「'+R.unsure.map(function(x){return CAT[x.c]}).join('、')+'」有不確定的題目。建議再練一組，確認判斷方式。</p></div>';
   }else{
@@ -439,16 +444,32 @@ function viewResult(){
     '<h1>你的前測結果</h1>'+
     '<p class="lead">這次 15 題答對 '+total+' 題。下面是建議先練的方向（最多兩項）。這份結果用來安排練習，不換算多益分數。</p>'+
     dirs+
-    '<div class="sheet"><h3>下一步</h3><p style="margin-top:6px">'+lessonLink(R)+'</p>'+
+    '<div class="sheet" id="nextStep"><h3>下一步</h3><p style="margin-top:6px">'+lessonLink(R)+'</p>'+
       '<p class="fine" style="margin-top:4px">第 1～3 課免費試學</p>'+
       (rec===1?'<div style="margin-top:14px"><button class="btn pri" id="trial">'+LESSONS[1].btn+'</button></div>':
         '<div class="stack" style="margin-top:14px"><a class="btn pri" id="recLesson" href="'+LESSONS[rec].href+'">'+LESSONS[rec].btn+'</a>'+
         '<button class="btn line" id="trial">或從第 1 課開始</button></div>')+'</div>'+
+    dirs2+
     '<div class="sheet"><h3>各類作答情況</h3><table class="tbl"><thead><tr><th>類別</th><th>答對</th></tr></thead><tbody>'+rows+'</tbody></table>'+
       '<p class="fine" style="margin-top:8px">每類只有 2～3 題，只能當作初步線索。</p></div>'+
     '<details class="sheet more"><summary>看每一題的答案與判斷</summary>'+review+'</details>'+
+    '<div class="sheet"><h3>有問題想問老師？</h3><p style="margin-top:6px">可以加官方 LINE 問題目或學習方式（選擇性，不加也能繼續免費試學）。</p>'+
+      '<div style="margin-top:12px"><a class="btn line" id="lineQ" href="'+LINE_URL+'" target="_blank" rel="noopener">加官方 LINE 問老師</a></div></div>'+
   '</div>');
-  h('trial').addEventListener('click',function(){logEvent(EVENTS.trial_click);viewLesson()});
+  h('trial').addEventListener('click',function(){logEvent(EVENTS.trial_click);if(rec===1)logEvent('pos_rec_l1_click');viewLesson()});
+  if(h('recLesson'))h('recLesson').addEventListener('click',function(e){
+    e.preventDefault();var href=this.getAttribute('href'),went=false;
+    function goNow(){if(!went){went=true;location.href=href}}
+    if(DEBUG){logEvent('pos_rec_l'+rec+'_click');dbg('（debug 模式不跳轉）','');return}
+    logEvent('pos_rec_l'+rec+'_click').then(goNow);setTimeout(goNow,900);
+  });
+  h('lineQ').addEventListener('click',function(){logEvent(EVENTS.line_click)});   // 新分頁開啟，不擋跳轉
+  var recBtn=h('recLesson')||h('trial');   // 推薦的主按鈕
+  if(!('IntersectionObserver' in window)){logEvent('pos_rec_l'+rec+'_seen');return}
+  var ob=new IntersectionObserver(function(es){
+    if(es.some(function(e){return e.isIntersecting&&e.intersectionRatio>=0.5})){logEvent('pos_rec_l'+rec+'_seen');ob.disconnect()}
+  },{threshold:[0.5]});
+  ob.observe(recBtn);
 }
 
 /* ---------- 4. 免費第1課 ---------- */
@@ -465,7 +486,7 @@ function bindReveal(){
   })});
 }
 function viewLesson(){
-  prog(null);
+  prog(null);logEvent('pos_l1_start');   // 打開第 1 課（同一分頁只記一次）
   render('<div class="stack">'+
     '<div class="qid">詞性小課 第 1 課（第 1～3 課免費試學）</div>'+
     '<h1>形容詞還是副詞？先找它修飾誰</h1>'+

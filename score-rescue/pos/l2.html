@@ -402,6 +402,7 @@ function bindReveal(){
   })});
 }
 function viewLesson(){
+  logEvent('pos_l2_start');   // 打開第 2 課（同一分頁只記一次）
   prog(null);
   render('<div class="stack">'+
     '<div class="qid">詞性小課 第 2 課（第 1～3 課免費試學）</div>'+

@@ -109,7 +109,7 @@ def test_l3_done_screen(open_page):
     assert '第 3 課完成！' in t and '這次答對 4／4 題' in t
     assert p.get_attribute('#d17', 'href') == '../#day1-7'
     p.wait_for_timeout(300)
-    assert p.evaluate('window.__ins') == [], '第 3 課目前不送事件'
+    assert p.evaluate('window.__ins') == [['events', 'pos_l3_start'], ['events', 'pos_l3_done']], '打開第 3 課記 pos_l3_start；完成畫面記 pos_l3_done'
 
 
 def test_l2_done_links_to_l3(open_page):

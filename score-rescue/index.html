@@ -763,7 +763,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
           <span class="badge" id="promoBadge">開賣優惠</span>
           <h3>完整方案</h3>
           <p class="price" data-price>NT$399</p>
-          <p class="desc" id="promoDesc">開賣優惠價，至 11/30 止；之後恢復 NT$499。</p>
+          <p class="desc" id="promoDesc">開賣優惠價，至 11/30 止；12/1 起恢復 NT$499。</p>
           <ul><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li>一次買斷、永久使用、不用月費，不自動續訂</li></ul>
           <details class="more plan-more"><summary>看方案完整內容</summary><ul><li>八大弱點全部輪一遍；一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。</li><li>錯題回顧、閱讀理解、限時混合、期中與總檢測</li><li>新題足夠時可繼續同類加練；符合條件時，可挑戰高一級題目</li><li>每題詳解＋中文翻譯＋發音</li><li>詞性小課結業測驗（製作中）</li></ul></details>
           <button class="btn fire" data-modal="30">轉帳購買完整方案</button>
@@ -1149,11 +1149,12 @@ function priceNow(){
   return Date.now()<=end?{now:PRICE.launch,promo:true}:{now:PRICE.regular,promo:false};
 }
 function promoDate(){const d=PRICE.promoEnd.split('-');return +d[1]+'/'+(+d[2])}
+function restoreDate(){const d=new Date(PRICE.promoEnd+'T12:00:00+08:00');d.setUTCDate(d.getUTCDate()+1);return (d.getUTCMonth()+1)+'/'+d.getUTCDate()}   // 優惠結束隔天（台灣時間）
 function refreshPrices(){
   const pr=priceNow();
   $$('[data-price]').forEach(el=>{el.textContent='NT$'+pr.now});
   const dsc=$('#promoDesc'),bdg=$('#promoBadge');
-  if(dsc)dsc.textContent=pr.promo?'開賣優惠價，至 '+promoDate()+' 止；之後恢復 NT$'+PRICE.regular+'。':'補強最大失分來源。一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。';
+  if(dsc)dsc.textContent=pr.promo?'開賣優惠價，至 '+promoDate()+' 止；'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'。':'補強最大失分來源。一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。';
   if(bdg)bdg.textContent=pr.promo?'開賣優惠':'最適合第一次衝分';
 }
 function coveredDays(){return S.paid?30:7}
@@ -1266,11 +1267,21 @@ async function initCloud(){
   try{
     await loadScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');
     sb=window.supabase.createClient(SB_URL,SB_KEY);
+    logEvent('home_view');watchPricing();   // 主站瀏覽（同一分頁一次）；方案區曝光要等 sb 好了才記得到
     const r=await sb.auth.getSession();
     await onSession(r.data&&r.data.session);
     if(!sbUser&&fallbackUntil()){usePaidFallback();afterPlansChanged()}
     sb.auth.onAuthStateChange((ev,sess)=>{if(ev==='SIGNED_IN'||ev==='SIGNED_OUT')onSession(sess)});
   }catch(e){renderAccount();usePaidFallback();afterPlansChanged()}
+}
+/* 付費方案區曝光：#pricing 至少 30% 出現在畫面上、而且在首頁時記一次 pricing_seen */
+function watchPricing(){
+  const sec=$('#pricing');
+  if(!sec||!('IntersectionObserver' in window))return;
+  const ob=new IntersectionObserver(es=>{
+    if(es.some(e=>e.isIntersecting&&e.intersectionRatio>=0.3&&!$('#view-home').hidden)){logEvent('pricing_seen');ob.disconnect()}
+  },{threshold:[0.3]});
+  ob.observe(sec);
 }
 function renderAccount(){
   const btn=$('#btnAccount');if(!btn||!cloudReady())return;
@@ -2048,7 +2059,7 @@ function renderPlan(){
       '<h2>你已經抓到問題出在哪了，接下來呢？</h2>'+
       '<p class="lead">已完成前 7 天練習？解鎖後可繼續 Day 8–30，依弱點安排練習，並使用 3 回模擬試題的完整詳解。</p>'+
       '<ul class="unlock-list"><li>依診斷結果排出 30 天個人化路線，八大弱點全部輪一遍</li><li>一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。</li><li>錯題回顧、閱讀理解、限時混合、期中與總檢測</li><li>新題足夠時可繼續同類加練；符合條件時，可挑戰高一級題目</li><li>每一題都有詳解＋中文翻譯＋發音</li><li>附 3 份完整模擬試題（閱讀 100 題）</li></ul>'+
-      '<div class="unlock-price"><span class="price-big">NT$'+pr.now+'</span><span class="price-sub">'+(pr.promo?'開賣優惠至 '+promoDate()+'，之後恢復 NT$'+PRICE.regular+'・':'')+'一次付費・沒有自動續訂</span></div>'+
+      '<div class="unlock-price"><span class="price-big">NT$'+pr.now+'</span><span class="price-sub">'+(pr.promo?'開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'・':'')+'一次付費・沒有自動續訂</span></div>'+
       '<button class="btn fire lg" type="button" data-modal="30">解鎖完整方案</button>'+
       '<div class="code-box">'+codeBox+'</div></section>';
   const nd=specs.find(x=>x.day<=covered&&!dd[x.day]),nT=nd&&nd.tag?TAGS[nd.tag]:null;
@@ -2899,7 +2910,7 @@ function copyText(text,btn){
 let lastFocus=null;
 function openModal(plan){
   lastFocus=document.activeElement;
-  logEvent('buy_modal_open');const pr=priceNow();$('#mPlan').textContent='完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，之後恢復 NT$'+PRICE.regular+'）':'');
+  logEvent('buy_modal_open');const pr=priceNow();$('#mPlan').textContent='完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'）':'');
   $('#payBank').textContent=PAY_INFO.bank;
   $('#payAcct').textContent=PAY_INFO.acct;
   $('#lineBtn').href='https://line.me/R/ti/p/'+PAY_INFO.lineId;
@@ -2908,6 +2919,7 @@ function openModal(plan){
 }
 function closeModal(){$('#modal').hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 $('#mClose').addEventListener('click',closeModal);
+$('#lineBtn').addEventListener('click',()=>logEvent('line_pay_click'));   // 購買視窗：轉帳後加官方 LINE
 $('#modal').addEventListener('mousedown',e=>{if(e.target.id==='modal')closeModal()});
 $('#modal').addEventListener('keydown',e=>{
   if(e.key==='Escape'){closeModal();return}

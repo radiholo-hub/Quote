@@ -7,7 +7,8 @@ from conftest import ROOT, TEST_PAGE
 
 POS = ROOT / 'pos' / 'index.html'
 AT = ['pos_pretest_at%d' % n for n in (3, 6, 9, 12)]   # 前測做到第幾題
-EVENTS = ['pos_pretest_start', *AT, 'pos_pretest_done', 'pos_trial_click', 'pos_l1_done', 'pos_day17_click']
+EVENTS = ['pos_view', 'pos_pretest_start', *AT, 'pos_pretest_done', 'pos_rec_l1_seen', 'pos_trial_click', 'pos_rec_l1_click',
+          'pos_l1_start', 'pos_l1_done', 'pos_day17_click']
 
 # 假 Supabase：記下每一筆 insert（資料表與事件名稱），不連到真的資料庫
 POS_STUB = ("window.__ins=[];window.supabase={createClient:function(){return {from:function(t){return {insert:function(row){"
@@ -306,6 +307,8 @@ def test_home_card_to_pretest_keeps_debug(browser, http_root, debug):
             assert ins == [], '首頁和前測頁在 debug 模式都不送事件'
             assert 'pos_pretest_start' in page.inner_text('#dbg'), '前測頁的 debug 面板有顯示事件'
         else:
-            assert ins == ['pos_home_card_click', 'pos_pretest_start', *AT, 'pos_pretest_done']
+            main = [e for e in ins if e not in ('home_view', 'pricing_seen', 'pos_view', 'pos_rec_l1_seen')]   # 頁面瀏覽、曝光另外測
+            assert main == ['pos_home_card_click', 'pos_pretest_start', *AT, 'pos_pretest_done']
+            assert ins[0] == 'home_view' and 'pos_view' in ins
     finally:
         ctx.close()
