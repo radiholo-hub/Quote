@@ -4,6 +4,3568 @@
 // 已簽核的題目(目前有 114-1 ～ 114-46 與 115-1 ～ 115-46)必須有 docs/gsat/signoffs/<題號>.json,且內容指紋一致(python3 tools/gsat_signoff.py check);已簽核的內容被改動後檢查會失敗,需重新審核。
 // 審核方式:python3 tools/gsat_review_sheet.py --out <版本庫以外的資料夾> 產生含題目與檢核欄位的審核表(內含試題,請勿公開)。
 window.EXPLAIN = {
+ "111-1": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先看句型：has it ______ to his house 是使役 have 的結構「have + 受詞 + 過去分詞」，表示「讓某物被…／請人把某物…」。主要子句 Jeffery … orders pizza online and has it … 本身是主動語態，被動關係只存在於受詞 it（pizza）與空格中的動詞之間，pizza 是被送的對象，所以空格要填過去分詞，而且動作與 to his house 的方向相符。",
+   "前文 orders pizza online 與 doesn’t feel like cooking 說明他不想煮飯、改在網路上訂披薩，因此空格要表達「把披薩送到家」，deliver 正是外送、遞送的意思。",
+   "比較選項：advanced 作過去分詞是「被推進／預付」，offered 是「被提供」，stretched 是「被拉長、伸展」；delivered to + 地點 是最自然、語意最貼切的搭配，其他三個字雖然文法上也能放進 has it ______，但語意都不是「被送到某處」。",
+   "結論：have + 物 + delivered (to + 地點) 表示請人把東西送到某處，故選 (B) delivered。"
+  ],
+  "options": {
+   "A": {
+    "why": "advanced 可作形容詞「先進的、高等的」，或動詞 advance 的過去分詞，意思是「前進、推進、預付」。這個字本身用法正確，但 have it advanced to his house 並不表示把披薩送到家，不符合本題「外送」的語意。"
+   },
+   "B": {
+    "why": "delivered 是動詞 deliver（遞送、投遞）的過去分詞，與 have it ______ 構成「讓它被送到」，it 指的是 pizza，是被送的對象，所以用過去分詞（使役 have 的受詞與動詞之間是被動關係；整個主要子句仍是主動語態）。後面接 to his house 表示送達的地點，與 orders pizza online 的情境相符，所以是官方答案。"
+   },
+   "C": {
+    "why": "offered 是 offer（提供、提議）的過去分詞，常見用法是 offer sb sth 或 be offered a job。這個字本身用法正確，但強調「提供」而非「運送到某處」，與 to his house 的方向性搭配不自然，不符合本題語境。"
+   },
+   "D": {
+    "why": "stretched 是 stretch（拉長、伸展）的過去分詞，可表示道路、土地「延伸」或身體「伸展」。這個字本身用法正確，但 has it stretched to his house 與訂披薩的情境無關，無法表達送餐。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "deliver",
+    "pos": "v.",
+    "zh": "遞送、運送；發表（演說）",
+    "note": "本題為「把物品送到某處」的意思，常用 deliver sth to + 地點／人。名詞為 delivery（遞送、外送服務），delivery person 是送貨員。",
+    "coll": [
+     "deliver food to sb",
+     "home delivery",
+     "deliver a speech"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "have + 受詞 + 過去分詞",
+    "zh": "讓某物被…（使役用法）",
+    "note": "受詞與動詞之間是被動關係，表示請別人做或讓某事發生在受詞身上。本句 has it delivered 即請餐廳把披薩送來。",
+    "coll": [
+     "have a car repaired",
+     "have one’s hair cut"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "feel like + V-ing",
+    "zh": "想要做…",
+    "note": "feel like 後接動名詞或名詞，常用於否定或疑問句，表示想不想做某事。本句 doesn’t feel like cooking 即「不想下廚」。",
+    "coll": [
+     "feel like going out"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "order",
+    "pos": "v.",
+    "zh": "訂購、點（餐）",
+    "note": "order sth online 表示在網路上訂購，也可作名詞「訂單、順序、命令」，與 deliver 常同時出現在外送情境。",
+    "coll": [
+     "order food online",
+     "place an order"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "offer",
+    "pos": "v.",
+    "zh": "提供、提議",
+    "note": "offer sb sth 或 offer to + V 為常見用法，與 deliver 不同，重點在『提出給予』而不是『運送』。",
+    "coll": [
+     "offer help",
+     "job offer"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "advance",
+    "pos": "v.",
+    "zh": "前進、推進；預付",
+    "note": "可作及物或不及物動詞，也可作名詞「進展」。形容詞 advanced 為「先進的、高等的」，例如 advanced technology。",
+    "coll": [
+     "in advance",
+     "advance payment"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "stretch",
+    "pos": "v.",
+    "zh": "伸展、拉長、延伸",
+    "note": "指物體或地區延伸，或身體、肢體伸展。名詞也可指「一段距離或時間」。",
+    "coll": [
+     "stretch one’s legs",
+     "stretch out"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "have + 受詞 + 過去分詞\n意思：讓（某物）被…；請別人替自己做某事\n例如：Jeffery has the pizza delivered to his house.（Jeffery 請人把披薩送到他家。）\n注意：受詞 pizza 與 deliver 是被動關係，所以用過去分詞 delivered，而不是原形 deliver；整個句子仍是主動語態，不是被動語態。"
+  ],
+  "grammar": "has it delivered 是使役 have（have + 受詞 + 過去分詞）：主要子句仍是主動語態，Jeffery 是發出動作的人（請人送餐），只有受詞 it（pizza）與 delivered 之間是被動關係，所以用過去分詞。整個句子並不是被動語態。",
+  "zh": "當 Jeffery 不想煮飯時，他常在網路上訂披薩，並請人把它送到他家。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-2": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：the best ______ I have ever had 中，空格是 the best 之後的名詞，後面是省略關係代名詞的關係子句 I have ever had（我至今曾擁有的…），用最高級表示「到目前為止最好的」。",
+   "第二句 I cannot imagine running my office without her help 說明 Jane 是辦公室運作不可少的幫手；Jane 是一個人，因此空格要能指稱「協助工作的人」，assistant（助理）最符合。",
+   "比較選項：influence 是影響（力）、contribution 是貢獻、politician 是政治人物。influence 本身也可指「對人有影響的人」（a good influence），單看第一句並非不通；關鍵在第二句 running my office without her help，說明 Jane 的角色是辦公室的協助者，因此選 assistant。",
+   "結論：選 (A) assistant；也可由 help 呼應 assistant（assist 的名詞），形成語意連貫。"
+  ],
+  "options": {
+   "A": {
+    "why": "assistant 是名詞「助理、助手」，源自 assist（協助），與後句的 her help、running my office 直接呼應；the best assistant I have ever had 也是自然的說法，所以是官方答案。"
+   },
+   "B": {
+    "why": "influence 是名詞「影響（力）」，也可用 a good influence 指對人有好影響的人或事。這個字本身用法正確，但 the best influence I have ever had 並沒有說明她在辦公室幫忙的角色，與 running my office without her help 的語境不符。"
+   },
+   "C": {
+    "why": "contribution 是名詞「貢獻、捐款」，指的是做出的付出或成果，通常不拿來稱呼一個人。這個字本身用法正確，但 the best contribution I have ever had 與 I cannot imagine running my office without her help 所描述的「一位幫手」不合，所以不符合本題語境。"
+   },
+   "D": {
+    "why": "politician 是名詞「政治人物」，這個字本身用法正確，但本句談的是辦公室裡協助工作的人，後句也沒有任何與政治有關的線索，因此不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "assistant",
+    "pos": "n.",
+    "zh": "助理、助手",
+    "note": "本題指辦公室中協助處理事務的人。動詞 assist 表示協助，名詞 assistance 是協助、幫助；也可放在職稱前表示「副…、助理…」，如 assistant manager（副理）、assistant professor（助理教授）。",
+    "coll": [
+     "a personal assistant",
+     "assistant professor"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "influence",
+    "pos": "n.",
+    "zh": "影響（力）",
+    "note": "可指對人或事的影響，也可指有影響力的人，如 a good influence on sb。動詞是 influence（影響）。",
+    "coll": [
+     "have an influence on",
+     "under the influence of"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "contribution",
+    "pos": "n.",
+    "zh": "貢獻、捐獻",
+    "note": "與介系詞 to 連用，如 make a contribution to sth。動詞 contribute，名詞 contributor 指貢獻者。",
+    "coll": [
+     "make a contribution to"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "politician",
+    "pos": "n.",
+    "zh": "政治人物、政客",
+    "note": "與 politics（政治）、political（政治的）同源，指從事政治的人。",
+    "coll": [
+     "a local politician"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "run",
+    "pos": "v.",
+    "zh": "經營、管理",
+    "note": "本句 running my office 的 run 是「經營、管理」，不是「跑」。run a business、run a shop 都是同類用法。",
+    "coll": [
+     "run a business",
+     "run an office"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "cannot imagine + V-ing",
+    "zh": "無法想像做…",
+    "note": "imagine 後接動名詞，表示難以想像某種情況。本句 cannot imagine running my office without her help 強調離不開她的幫忙。",
+    "coll": [
+     "can’t imagine living without"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "the best + 名詞 + (that) I have ever had\n意思：我所擁有過最好的…\n例如：This is the best teacher I have ever had.（這是我遇過最好的老師。）\n注意：最高級常搭配 have ever + 過去分詞，表示『至今為止』的經驗。"
+  ],
+  "grammar": "the best ______ I have ever had 中，I have ever had 是省略關係代名詞的關係子句，修飾名詞，並以現在完成式表示至今的經驗。",
+  "zh": "Jane 是我至今遇過最好的助理。我無法想像沒有她的幫忙，該怎麼管理我的辦公室。",
+  "aiFlags": [
+   "(B) influence 本身可指人（a good influence），第一句獨立看也能成立，是靠第二句 running my office without her help 才區分出 assistant，請老師確認說明語氣。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-3": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "先看語法位置：hand ______ shows 中，空格在 hand 與 shows 之間，是前一個名詞修飾後一個名詞的複合名詞結構（hand ___ show），因此空格要填名詞，且要與 hand 形成固定詞組。",
+   "文中列舉節慶活動 lion dances, Taiwanese operas, and traditional hand ______ shows，都是傳統民間表演；traditional 與前面的 lion dances、Taiwanese operas 都在列舉廟會傳統表演，hand puppet 是「手偶」，hand puppet show 即手偶戲，屬於傳統的偶戲表演。",
+   "比較選項：chat show（談話節目）、quiz show（益智節目）、variety show（綜藝節目）本身都是自然的詞組，但它們與 hand 無法組成有意義的 hand + 名詞；只有 puppet 能和 hand 合成 hand puppet。",
+   "結論：選 (C) puppet；判斷關鍵是『hand + 名詞』的固定搭配，而不是單看哪種節目名稱較常見。"
+  ],
+  "options": {
+   "A": {
+    "why": "chat 作名詞表示「閒聊」，chat show 是英式英語常用的「談話節目」。這個字本身用法正確，但 hand chat shows 不是固定詞組，也不符合廟會傳統表演的語境。"
+   },
+   "B": {
+    "why": "quiz 是名詞「測驗、問答」，quiz show 是「益智問答節目」。這個詞本身用法正確，但與 hand 不能構成固定詞組，hand quiz shows 也不是廟會慶典常見的傳統表演。"
+   },
+   "C": {
+    "why": "puppet 是名詞「木偶、布偶」，hand puppet 指套在手上操作的手偶，hand puppet show 即手偶戲。它與 lion dances、Taiwanese operas 同屬傳統表演，所以是官方答案。"
+   },
+   "D": {
+    "why": "variety 是名詞「多樣性、種類」，variety show 是「綜藝節目」。這個詞本身用法正確，但 hand variety shows 不成固定詞組，語意上也無法描述傳統手工操作的表演。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "puppet",
+    "pos": "n.",
+    "zh": "木偶、布偶、傀儡",
+    "note": "hand puppet 指手套式的手偶，string puppet 是線偶（提線木偶）。puppet 也可比喻受人操控的傀儡，如 a puppet government。",
+    "coll": [
+     "hand puppet",
+     "puppet show",
+     "puppet master"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "celebrate",
+    "pos": "v.",
+    "zh": "慶祝",
+    "note": "celebrate sth by V-ing 表示以…方式慶祝。名詞為 celebration。",
+    "coll": [
+     "celebrate a festival",
+     "celebrate by hosting"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "host",
+    "pos": "v.",
+    "zh": "舉辦、主持；作東",
+    "note": "本句 hosting 指舉辦活動。名詞 host 是主人、主持人。",
+    "coll": [
+     "host a party",
+     "host the Olympics"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "chat show",
+    "zh": "談話節目",
+    "note": "英式英語常用，美式常說 talk show。這個詞組本身用法正確，但不能與 hand 構成 hand chat show。"
+   },
+   {
+    "type": "word",
+    "t": "quiz",
+    "pos": "n.",
+    "zh": "小考、問答比賽",
+    "note": "可作動詞 quiz sb about sth（盤問）。quiz show 是益智問答節目。",
+    "coll": [
+     "a pop quiz",
+     "quiz show"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "variety",
+    "pos": "n.",
+    "zh": "多樣性、種類",
+    "note": "a variety of + 複數名詞 表示各式各樣的…；variety show 是綜藝節目。",
+    "coll": [
+     "a variety of",
+     "variety show"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "traditional",
+    "pos": "adj.",
+    "zh": "傳統的",
+    "note": "名詞為 tradition；副詞 traditionally。修飾後面的 hand puppet shows，說明表演具有傳統色彩。",
+    "coll": [
+     "traditional culture",
+     "traditional customs"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "hand + 名詞（複合名詞）\n意思：以手操作或與手有關的…\n例如：a hand puppet（手偶）、a hand drum（手鼓）\n注意：英文中名詞可直接修飾名詞，要看兩個字是否是固定詞組。"
+  ],
+  "grammar": "hand puppet shows 中，hand 與 puppet 先組成複合名詞 hand puppet，再與 shows 組成更長的名詞片語。",
+  "zh": "這間廟宇以連續十天的舞獅、歌仔戲及傳統手偶戲（布袋戲）表演來慶祝媽祖祭典。",
+  "aiFlags": [
+   "hand puppet show 在台灣文化脈絡可對應「布袋戲」，譯文以「手偶戲（布袋戲）」呈現，請老師確認譯名選擇。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-4": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：空格位置在 its 與 fatal 之間，fatal 是形容詞（致命的），修飾形容詞的要用副詞，所以空格填副詞；四個選項都是 -ly 副詞，需靠語意區分。",
+   "句意是疫苗被食品藥物管理局禁止使用，原因與副作用有關；副作用被視為禁用理由，所以空格要表示「可能致命」的程度，potentially fatal 表示「有可能造成死亡」，是正常的醫藥用語，能表達可能性而非確定。",
+   "比較其他副詞：delicately 指『細膩、精巧地』，ambiguously 指『含糊不清地』，optionally 指『可選擇地』，這些字都無法描述副作用「有可能致命」的程度。",
+   "結論：選 (A) potentially；潛在性的副詞常置於形容詞前，如 potentially dangerous、potentially harmful。"
+  ],
+  "options": {
+   "A": {
+    "why": "potentially 是副詞，由形容詞 potential（潛在的）而來，意思是「有可能地、潛在地」。potentially fatal side effects 表示可能致命的副作用，與疫苗被禁的原因吻合，所以是官方答案。"
+   },
+   "B": {
+    "why": "delicately 是副詞，意思是「精緻地、微妙地、小心翼翼地」，常修飾動作，如 handle sth delicately。這個字本身用法正確，但無法用來描述副作用的致命程度，不符合本題語境。"
+   },
+   "C": {
+    "why": "ambiguously 是副詞「含糊地、模稜兩可地」，常用於描述說法或字詞意思不明確。這個字本身用法正確，但 ambiguously fatal 並不是表達「可能致命」的自然搭配，不符合本題語境。"
+   },
+   "D": {
+    "why": "optionally 是副詞「可選擇地、非強制地」，例如 optionally available。這個字本身用法正確，但 optionally fatal side effects 無法表示副作用的危險程度，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "potentially",
+    "pos": "adv.",
+    "zh": "潛在地、有可能地",
+    "note": "由形容詞 potential（潛在的、可能的）加 -ly 而成。本題 potentially fatal 表示『有造成死亡的可能』，不代表一定會發生。名詞 potential 是潛力，如 have great potential；potential 強調『尚未發生但具備可能性』，與 possible 相近。",
+    "coll": [
+     "potentially dangerous",
+     "potentially harmful",
+     "potential customers"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "fatal",
+    "pos": "adj.",
+    "zh": "致命的",
+    "note": "名詞為 fatality（死亡、死者），副詞 fatally。fatal 也可指『造成嚴重後果的』，如 a fatal mistake。",
+    "coll": [
+     "a fatal disease",
+     "a fatal accident"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "side effect",
+    "zh": "副作用",
+    "note": "常用複數 side effects，指藥物或治療所帶來的非預期影響，也可泛指事情的附帶影響。",
+    "coll": [
+     "serious side effects"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "ban",
+    "pos": "v.",
+    "zh": "禁止",
+    "note": "ban sb from V-ing 或 ban sth 表示禁止；被動語態 be banned by… 如本句。名詞也是 ban，如 a ban on smoking。",
+    "coll": [
+     "ban sth",
+     "a ban on"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "due to",
+    "zh": "由於、因為",
+    "note": "due to 後接名詞或名詞片語，本句後接 its … fatal side effects。",
+    "coll": [
+     "due to bad weather"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "delicately",
+    "pos": "adv.",
+    "zh": "精緻地、微妙地",
+    "note": "形容詞為 delicate（細緻的、脆弱的、微妙的）。",
+    "coll": [
+     "handle delicately"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "ambiguously",
+    "pos": "adv.",
+    "zh": "含糊地",
+    "note": "形容詞 ambiguous（含糊的），名詞 ambiguity（含糊、歧義）。",
+    "coll": [
+     "ambiguous answer"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "optionally",
+    "pos": "adv.",
+    "zh": "可選擇地、非強制地",
+    "note": "副詞，由形容詞 optional（可選擇的、非強制的）加 -ly 而成；名詞 option 是選項、選擇。常修飾 available、included 等，表示「可選配」，如 optionally available。",
+    "coll": [
+     "optionally available",
+     "optional extras",
+     "have no option"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "空格位於形容詞 fatal 之前，修飾形容詞要用副詞（potentially），而不是形容詞 potential；副詞 + 形容詞 + 名詞 構成名詞片語。",
+  "zh": "這款新疫苗因為其可能致命的副作用，而遭到食品藥物管理局禁止使用。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-5": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：空格在句首，後面接 the photos…（受詞），而整句的動詞是 help，所以句首要有一個能當主詞又能帶受詞的成分；動名詞 V-ing + 受詞 能當主詞，選項四個都是 V-ing 形式。",
+   "句中 with dates and keywords 搭配 tag sth with sth（用…標記）；再看後半 help you sort them easily in your file，說明這個動作能幫助整理照片，故主詞的動作是『替照片加標籤』。",
+   "比較選項：Flocking 是群聚，Rolling 是滾動，Snapping 在拍照情境中指『快速拍攝』；但 with dates and keywords 與 help you sort them easily 說明這個動作的目的是替照片分類、方便整理，Flocking、Rolling、Snapping 都無法表達這種整理目的。",
+   "結論：選 (A) Tagging；tag 作動詞表示加上標籤、標記，tag the photos with dates and keywords 表示用日期與關鍵字替照片貼標籤，方便整理。"
+  ],
+  "options": {
+   "A": {
+    "why": "Tagging 是動詞 tag（加標籤）的動名詞，在本句當主詞。tag sth with sth 表示用…標記，與 with dates and keywords 搭配，也能說明為何有助於整理照片，所以是官方答案。"
+   },
+   "B": {
+    "why": "Flocking 是動詞 flock（群聚、蜂擁）的動名詞，常用於人或鳥成群聚集，如 flock to the beach。這個字本身用法正確，但不能用來描述替照片加上日期與關鍵字，不符合本題語境。"
+   },
+   "C": {
+    "why": "Rolling 是動詞 roll（滾動、捲）的動名詞，也可用於 rolling the dice、rolling a ball。這個字本身用法正確，但 rolling the photos with dates and keywords 不能說明整理照片的方法，不符合本題語境。"
+   },
+   "D": {
+    "why": "Snapping 是動詞 snap 的動名詞，snap photos 表示快速拍照。這個字本身用法正確，但 snapping 是拍攝的動作，而本句 with dates and keywords 與 help you sort them easily 說明的是為了分類整理而做的標記，不是拍攝方式，因此不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "tag",
+    "pos": "v.",
+    "zh": "加標籤、標記",
+    "note": "本題 Tagging 作動名詞（Tagging the photos…）當主詞，是動詞 tag 的 V-ing 形式。tag sth with sth 表示用…標記。名詞 tag 是標籤、吊牌。",
+    "coll": [
+     "tag sb in a photo",
+     "price tag"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "keyword",
+    "pos": "n.",
+    "zh": "關鍵字",
+    "note": "指搜尋或分類用的關鍵詞。搭配 search by keyword。",
+    "coll": [
+     "search by keyword",
+     "enter a keyword"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sort",
+    "pos": "v.",
+    "zh": "整理、分類",
+    "note": "sort sth out 是整理、解決；sort A into B 是把 A 分成 B 類。名詞 sort 也是『種類』。",
+    "coll": [
+     "sort sth out",
+     "sort … into"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "flock",
+    "pos": "v.",
+    "zh": "群聚、蜂擁",
+    "note": "可作不及物動詞，如 flock to sth。名詞 flock 是（鳥、羊的）群。",
+    "coll": [
+     "flock to",
+     "a flock of birds"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "roll",
+    "pos": "v.",
+    "zh": "滾動、捲",
+    "note": "可作及物或不及物動詞；rolling 在本題是動名詞形式。名詞也可指麵包捲。",
+    "coll": [
+     "roll a ball",
+     "roll up"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "snap",
+    "pos": "v.",
+    "zh": "啪地一聲斷；快速拍照；厲聲說",
+    "note": "snap photos 表示快速拍照，也可指突然折斷。本題照片已經存在，因此不是拍攝照片。",
+    "coll": [
+     "snap a picture",
+     "snap one’s fingers"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "help sb (to) V",
+    "zh": "幫助某人做…",
+    "note": "help 後可接原形動詞或 to V。本句 help you sort them 是省略 to 的用法。",
+    "coll": [
+     "help sb (to) do sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "Tagging + 受詞 + with …\n意思：用…替（某物）加上標籤\n例如：Tagging the files with colors helps me find them.（用顏色標記檔案能幫我找到它們。）\n注意：動名詞片語當主詞時，一般視為單數。"
+  ],
+  "grammar": "動名詞（V-ing）可帶受詞並當句子主詞，如 Tagging the photos…。注意：依一般用法，動名詞片語當主詞時動詞多用單數（helps），但本題原卷作 help，不影響選項判斷。",
+  "zh": "用日期與關鍵字替照片加上標籤，可以幫助你在檔案中輕鬆地將它們分類。",
+  "aiFlags": [
+   "題幹動詞為 help（官方原卷如此）。Tagging the photos… 為動名詞片語當主詞，一般用法動詞多為單數 helps，原卷用 help 與慣例不一致，但不影響解題；四個選項皆為 V-ing，仍照官方答案 (A)。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-6": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "先看冠詞線索：空格前是 An，後面是 person，因此空格是以母音音素開頭的形容詞；四個選項 enormous、intimate、agreeable、ultimate 都以母音開頭，所以冠詞無法幫助區分，要靠語意判斷。",
+   "句子描述這種人 usually pleasant and easy to get along with（通常令人愉快且好相處），agreeable 在此指「隨和、好相處」；但它也容易被誤解成「凡事點頭」，所以後面用 but 提醒 don’t expect… always say “yes”：隨和不等於什麼都答應。",
+   "比較選項：enormous 是巨大的，指大小或數量；intimate 是親密的，常修飾關係，如 an intimate friend，不等於『隨和』；ultimate 是最終、極致的。",
+   "結論：選 (C) agreeable；agreeable person 指個性隨和、好相處的人，但這不代表他們什麼都答應，因此後半句才提醒不要期待他總是說 yes。"
+  ],
+  "options": {
+   "A": {
+    "why": "enormous 是形容詞「巨大的、龐大的」，用於尺寸、數量或影響，如 an enormous building。這個字本身用法正確，但 enormous person 只能描述體型，不能說明 pleasant 與 easy to get along with，所以不符合本題語境。"
+   },
+   "B": {
+    "why": "intimate 是形容詞「親密的、私密的」，如 an intimate friend、an intimate relationship。這個字本身用法正確，但描述的是關係親近，而不是個性隨和，且與 don’t expect… say “yes” 的轉折關係不如 agreeable 對應。"
+   },
+   "C": {
+    "why": "agreeable 是形容詞，意思是「令人愉快的、隨和的」，也可指願意同意。an agreeable person 與 pleasant and easy to get along with 直接對應，也與 say “yes” 相呼應，所以是官方答案。"
+   },
+   "D": {
+    "why": "ultimate 是形容詞「最終的、極致的」，如 the ultimate goal。這個字本身用法正確，但 ultimate person 無法表達個性隨和，與 pleasant、easy to get along with 的描述不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "agreeable",
+    "pos": "adj.",
+    "zh": "令人愉快的、隨和的；願意同意的",
+    "note": "本題指個性隨和、好相處，可修飾人，也可修飾氣候、氣氛等令人愉快的事物。動詞 agree，名詞 agreement。",
+    "coll": [
+     "an agreeable person",
+     "agreeable weather"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "get along with",
+    "zh": "與…相處",
+    "note": "get along with sb 表示和某人處得來；easy to get along with 是『好相處的』。",
+    "coll": [
+     "get along well with"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "pleasant",
+    "pos": "adj.",
+    "zh": "令人愉快的",
+    "note": "可修飾人、事物或氣氛；反義字 unpleasant。",
+    "coll": [
+     "a pleasant surprise",
+     "a pleasant person"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "intimate",
+    "pos": "adj.",
+    "zh": "親密的、私密的",
+    "note": "作形容詞時唸法與動詞 intimate（暗示）不同；名詞 intimacy 是親密。",
+    "coll": [
+     "an intimate friend",
+     "an intimate dinner"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "enormous",
+    "pos": "adj.",
+    "zh": "巨大的",
+    "note": "與 huge、giant 近義，用於尺寸、數量或程度，如 an enormous effort。",
+    "coll": [
+     "an enormous amount of"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "ultimate",
+    "pos": "adj.",
+    "zh": "最終的、極致的",
+    "note": "副詞 ultimately 是最終；名詞 the ultimate 指極致。",
+    "coll": [
+     "the ultimate goal",
+     "ultimately"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "expect that",
+    "zh": "預期、期待（發生）",
+    "note": "expect + that 子句表示預期某事會發生，本句用否定祈使 don’t expect that… 提醒不要有這種期待。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "連接詞 but 連接兩個相反的方向：前半說這種人好相處，後半提醒不要期待他們什麼都答應。冠詞 An 只能顯示空格以母音音素開頭，不能單獨決定答案。",
+  "zh": "隨和的人通常令人愉快又好相處，但不要期待他或她總是對每件事都說「好」。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-7": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：空格在 is barely ______ to passersby 中，位於 be 動詞與 barely（幾乎不）之後，需要形容詞；to passersby 說明『對路人而言』，所以要找適合接 to 的形容詞。",
+   "句首分詞片語 Hidden deep in a small alley among various tiny shops 說明入口隱藏在小巷的商店之間，因此路人『幾乎看不到』，barely visible 恰好描述這種情況。",
+   "比較其他形容詞：identical 是完全相同，available 是可取得、可使用，這兩個都不是在說看不看得見；remarkable 是值得注意的，barely remarkable 勉強可讀成「不起眼」，但 Hidden deep in a small alley 描述的是位置隱蔽、不易被看到，與 visible 直接對應，所以 visible 最貼切。",
+   "結論：選 (B) visible；be visible to sb 表示對某人而言看得見，barely 修飾它，意思是幾乎看不見。"
+  ],
+  "options": {
+   "A": {
+    "why": "identical 是形容詞「完全相同的」，常用 be identical to/with sth。這個字本身用法正確，但 barely identical to passersby 並不能描述入口隱藏，也沒有比較對象，不符合本題語境。"
+   },
+   "B": {
+    "why": "visible 是形容詞「看得見的」，be visible to sb 表示對某人而言看得到。barely visible 即『幾乎看不到』，與 Hidden deep in a small alley 的線索吻合，所以是官方答案。"
+   },
+   "C": {
+    "why": "available 是形容詞「可取得的、有空的」，也能接 to，如 be available to the public。這個字本身用法正確，但本句的重點是入口很隱蔽、不容易被看見，而不是能否取得或使用，因此不符合本題語境。"
+   },
+   "D": {
+    "why": "remarkable 是形容詞「顯著的、非凡的」。barely remarkable 也可以理解為『不太起眼』，這個字本身用法正確；但句首 Hidden deep in a small alley 的 hidden（隱藏的）與 visible（看得見的）直接語意呼應，指向『幾乎看不見』，所以 visible 比 remarkable 更貼切。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "visible",
+    "pos": "adj.",
+    "zh": "看得見的",
+    "note": "be visible to sb 表示對某人而言看得到。反義字 invisible；名詞 visibility 指能見度；副詞 visibly。",
+    "coll": [
+     "barely visible",
+     "visible to the naked eye"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "barely",
+    "pos": "adv.",
+    "zh": "幾乎不、勉強",
+    "note": "本句 barely visible 指幾乎看不見；barely 帶有否定意味，也可表示『勉強才…』，如 barely made it。",
+    "coll": [
+     "barely enough",
+     "can barely see"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "passerby",
+    "pos": "n.",
+    "zh": "路人",
+    "note": "複數為 passersby，指路過的人。",
+    "coll": [
+     "a passerby",
+     "passersby"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "hidden",
+    "pos": "adj.",
+    "zh": "隱藏的",
+    "note": "本句 Hidden… 為過去分詞構句（= Because it is hidden…），說明入口所在位置，並導出『不易被看到』的結果。",
+    "coll": [
+     "hidden away",
+     "hidden treasure"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "available",
+    "pos": "adj.",
+    "zh": "可得到的、有空的",
+    "note": "be available to sb 表示某人可取得／使用；也可指人有空。",
+    "coll": [
+     "be available for"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "remarkable",
+    "pos": "adj.",
+    "zh": "顯著的、非凡的",
+    "note": "可表示值得注意、了不起；名詞 remark 是評論，動詞 remark 是評論。",
+    "coll": [
+     "a remarkable achievement"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "identical",
+    "pos": "adj.",
+    "zh": "完全相同的",
+    "note": "be identical to/with sth；identical twins 是同卵雙胞胎。",
+    "coll": [
+     "identical twins"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "Hidden deep in a small alley… 是過去分詞構句，表示原因或狀態；主要子句主詞 the entrance 即被 hidden 的對象。",
+  "zh": "這家米其林星級餐廳的入口隱藏在小巷深處，周圍是各式各樣的小店，路人幾乎看不到。",
+  "aiFlags": [
+   "本題 (D) remarkable 也可構成 barely remarkable（不太起眼）這種自然說法；只是句首 Hidden deep in a small alley 的線索更直接指向『看不見』，因此依官方答案選 (B) visible。老師審稿時可留意此干擾項的合理性。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-8": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：空格在 the ______ cost 中，位於冠詞與名詞之間，需要形容詞；並且要與 original budget 形成對比，說明預算與最後花費的差異。",
+   "句中的 but 說明轉折：The original budget was NT$5,000，但 the ______ cost is likely to be 50 percent higher。original（最初的）對應的是『最終的、實際最後的』，eventual 正是『最後結果的』。",
+   "比較選項：moderate 是適度的、不極端的；absolute 是絕對的；promising 是有前途的。它們都不表示時間上的最終結果，也無法與 original 構成對比。",
+   "結論：選 (D) eventual；eventual 指「經過一段時間或一連串事件後最終發生的」，與 original 形成「一開始 vs. 最後」的對比；副詞 eventually 是「最後、終究」。"
+  ],
+  "options": {
+   "A": {
+    "why": "moderate 是形容詞「適度的、中等的」，可修飾價格、天氣、意見等，如 a moderate price。這個字本身用法正確，但 moderate cost 描述的是花費的程度，無法與 original budget 形成時間上的對比，不符合本題語境。"
+   },
+   "B": {
+    "why": "absolute 是形容詞「絕對的、完全的」，這個字本身用法正確，但它說的是程度完整，不具有 eventual 所表達的「經過一段時間後最終發生的結果」這種時間上的最終之意，無法與 original budget 構成「一開始 vs. 最後」的對比，不符合本題語境。"
+   },
+   "C": {
+    "why": "promising 是形容詞「有前途的、有希望的」，常描述人才、成果或前景，如 a promising young actor。這個字本身用法正確，但 the promising cost 無法描述旅費增加，不符合本題語境。"
+   },
+   "D": {
+    "why": "eventual 是形容詞「最後的、最終發生的」，eventual cost 即最後的花費，與 original budget 形成前後對比，並符合「最後花費可能高出 50%」的描述，所以是官方答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "eventual",
+    "pos": "adj.",
+    "zh": "最後的、最終的",
+    "note": "指在經過一段時間或一連串事件後最後發生的結果。副詞 eventually 是最後、終究；eventually 與 finally 常見。",
+    "coll": [
+     "the eventual winner",
+     "the eventual outcome"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "eventually",
+    "pos": "adv.",
+    "zh": "最後、終究",
+    "note": "由 eventual 轉成副詞，指經過一段時間後終於發生。",
+    "coll": [
+     "eventually succeed"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "budget",
+    "pos": "n.",
+    "zh": "預算",
+    "note": "可作名詞或動詞；on a budget 表示預算有限。",
+    "coll": [
+     "a tight budget",
+     "over budget"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "original",
+    "pos": "adj.",
+    "zh": "最初的、原本的",
+    "note": "名詞 origin 是起源；originally 是原本。",
+    "coll": [
+     "the original plan"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "moderate",
+    "pos": "adj.",
+    "zh": "適度的、溫和的",
+    "note": "可作動詞「使緩和」，發音與形容詞略異。與 modest 近義，但語意不完全相同。",
+    "coll": [
+     "moderate exercise"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "absolute",
+    "pos": "adj.",
+    "zh": "絕對的、完全的",
+    "note": "副詞 absolutely（絕對地、完全地）；absolute truth（絕對的真理）。",
+    "coll": [
+     "absolute majority",
+     "absolute zero"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "promising",
+    "pos": "adj.",
+    "zh": "有前途的、有希望的",
+    "note": "由 promise（承諾、前景）而來；作動詞 promise 表示承諾。",
+    "coll": [
+     "a promising future"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "percent",
+    "pos": "n.",
+    "zh": "百分之…",
+    "note": "50 percent higher 表示高出 50%，注意 percent 本身不加 s。",
+    "coll": [
+     "by 50 percent"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "the original budget … but the eventual cost 是前後對比結構，original 與 eventual 分別代表開始與最終；形容詞置於冠詞與名詞之間。",
+  "zh": "我環島旅行的原始預算是新台幣 5,000 元，但最終的花費可能會高出 50%。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-9": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：空格在 a ______ for dinosaur fossils 中，a 之後要接單數可數名詞，後面又有介系詞 for，因此要找可接 for 的名詞。",
+   "前半句 After watching a TV program on natural history 說明他看完自然史節目後，決定出發去…；go on a quest for sth 表示出發去尋找某物，與 dinosaur fossils（恐龍化石）搭配，意思是為了尋找化石而前往 South Dakota。",
+   "比較選項：trial 是試驗、審判，route 是路線，strike 是罷工或打擊；它們或不能與 go on a … for 構成『去尋找』的意思，或語意與找化石無關。",
+   "結論：選 (D) quest；quest for sth 指對某事物的探尋，帶有尋找、追求的意味，go on a quest 是固定搭配。"
+  ],
+  "options": {
+   "A": {
+    "why": "trial 是名詞「試驗、審判」，如 a clinical trial、stand trial。這個字本身用法正確，但 go on a trial for dinosaur fossils 並不是自然的說法，無法表示去尋找化石。"
+   },
+   "B": {
+    "why": "route 是名詞「路線、途徑」，如 the route to the museum。這個字本身用法正確，但 go on a route 並不構成『出發去尋找』的意思，與 dinosaur fossils 也沒有合理連結。"
+   },
+   "C": {
+    "why": "strike 可作名詞「罷工、打擊」或動詞「打、襲擊」。這個字本身用法正確，但 go on strike 是「罷工」，通常不加 a；即使寫成 a strike for dinosaur fossils，也不是「尋找」的意思，因此不符合本題語境。"
+   },
+   "D": {
+    "why": "quest 是名詞「探尋、追尋」，常用 a quest for sth。go on a quest for dinosaur fossils 就是外出尋找恐龍化石，與看完自然史節目後受啟發的情境吻合，所以是官方答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "quest",
+    "pos": "n.",
+    "zh": "探尋、追尋",
+    "note": "a quest for sth 指對某物或某目標的探尋，常帶冒險或長期追求的意味；也可作動詞，但用法較文雅。",
+    "coll": [
+     "a quest for knowledge",
+     "go on a quest for",
+     "in quest of"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "fossil",
+    "pos": "n.",
+    "zh": "化石",
+    "note": "dinosaur fossils 指恐龍化石；fossil fuel 是化石燃料。",
+    "coll": [
+     "fossil fuel",
+     "dinosaur fossil"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "natural history",
+    "zh": "自然史（博物學）",
+    "note": "指研究自然界中生物與地質的學科，常見於博物館與紀錄片。"
+   },
+   {
+    "type": "phrase",
+    "t": "decide to + V",
+    "zh": "決定做…",
+    "note": "decide 後接不定詞；名詞 decision。本句 decided to go on a quest。",
+    "coll": [
+     "decide on sth",
+     "decide to do sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "trial",
+    "pos": "n.",
+    "zh": "試驗、審判",
+    "note": "on trial 是受審；trial and error 是嘗試錯誤；with a trial period 表示試用期。",
+    "coll": [
+     "trial and error",
+     "stand trial"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "route",
+    "pos": "n.",
+    "zh": "路線、途徑",
+    "note": "可指行駛或步行的路線，也可比喻方法；en route 是在途中。",
+    "coll": [
+     "bus route",
+     "en route"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "strike",
+    "pos": "n.",
+    "zh": "罷工；打擊",
+    "note": "go on strike 為固定用法，不加冠詞；也可作動詞，過去式 struck。",
+    "coll": [
+     "go on strike",
+     "a strike"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "go on a quest for + 名詞\n意思：展開尋找…的探求\n例如：They went on a quest for treasure.（他們展開尋寶之旅。）\n注意：quest 後多接 for 引出所探尋的對象。"
+  ],
+  "grammar": "After watching a TV program… 是「介系詞 after ＋ 動名詞片語」，表示時間先後，動作主詞與主要子句主詞相同（Adam）；可改寫為 After he watched a TV program…。",
+  "zh": "看完一個關於自然史的電視節目後，Adam 決定前往南達科他州尋找恐龍化石。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-10": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先判斷詞性：the valley ______ like a young bride 中，the valley 是單數主詞，空格後是 like a young bride，沒有受詞，所以要找能單獨作謂語、能與「像新娘」比喻搭配的動詞（四個選項都是第三人稱單數形，差異在語意）。",
+   "前面的線索 With pink cherry blossoms blooming everywhere 提供視覺畫面：山谷到處是粉紅色櫻花；blush 本義是臉紅，常與害羞或尷尬連在一起，這裡用來比喻山谷被粉紅色櫻花染出紅暈，像新娘泛紅的臉頰（「羞澀」是比喻聯想）。",
+   "比較選項：bounces 是彈跳，polishes 是擦亮（通常接受詞），transfers 是轉移或轉車；與櫻花盛開的粉紅畫面無法形成『像新娘臉紅』的比喻。",
+   "結論：選 (B) blushes；本題 blush 作不及物動詞，指（臉）泛紅，轉用於山谷被粉紅櫻花染紅，like a young bride 補充『嬌羞』的意象。"
+  ],
+  "options": {
+   "A": {
+    "why": "bounces 是動詞 bounce 的第三人稱單數形，意思是「彈跳、反彈」。這個字本身用法正確，但 the valley bounces like a young bride 無法對應粉紅櫻花盛開的視覺畫面，不符合本題語境。"
+   },
+   "B": {
+    "why": "blushes 是動詞 blush 的第三人稱單數形，意思是「臉紅、泛紅」。本題用 blush 作比喻，描述山谷因櫻花而泛紅，like a young bride 補充泛紅臉頰的意象，所以是官方答案。"
+   },
+   "C": {
+    "why": "polishes 是動詞 polish（擦亮、磨光）的第三人稱單數形，通常需要受詞，如 polishes the shoes。這個字本身用法正確，但與 pink cherry blossoms 描述的色彩景象無關，不符合本題語境。"
+   },
+   "D": {
+    "why": "transfers 是動詞 transfer（轉移、轉車、轉學）的第三人稱單數形。這個字本身用法正確，但 the valley transfers like a young bride 不能描述櫻花盛開，語意不通順，不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "blush",
+    "pos": "v.",
+    "zh": "臉紅；泛紅",
+    "note": "本題為不及物動詞，指（因害羞、尷尬而）臉紅，這裡擬人化形容山谷在櫻花盛開時泛起粉紅色。也可作名詞，如 a blush。",
+    "coll": [
+     "blush with shame",
+     "blush at"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "bride",
+    "pos": "n.",
+    "zh": "新娘",
+    "note": "相對詞為 bridegroom（新郎）；bridal 是形容詞，如 bridal gown。",
+    "coll": [
+     "bride and groom",
+     "young bride"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "blossom",
+    "pos": "n.",
+    "zh": "花（尤指果樹的花）",
+    "note": "cherry blossoms 是櫻花；也可作動詞，表示開花或比喻成長。in blossom 是開花中。",
+    "coll": [
+     "cherry blossoms",
+     "in full blossom"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "bounce",
+    "pos": "v.",
+    "zh": "彈跳、反彈",
+    "note": "可作及物或不及物動詞，如 The ball bounces. 也可比喻從挫折中恢復，如 bounce back（重新振作、反彈回升）。",
+    "coll": [
+     "bounce back"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "polish",
+    "pos": "v.",
+    "zh": "擦亮、磨光；潤飾",
+    "note": "polish one’s skills 表示精進技巧，也可作名詞「亮光劑」。",
+    "coll": [
+     "polish the shoes",
+     "polish one’s English"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "transfer",
+    "pos": "v.",
+    "zh": "轉移、轉車、轉學",
+    "note": "transfer to 表示轉到…；名詞也是 transfer。",
+    "coll": [
+     "transfer to",
+     "transfer money"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "like",
+    "pos": "prep.",
+    "zh": "像…一樣",
+    "note": "本句 like 是介系詞，後接名詞片語 a young bride 表示比喻；與動詞 like（喜歡）詞性不同。",
+    "coll": [
+     "look like",
+     "sing like a bird"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "With pink cherry blossoms blooming everywhere 是 with + 受詞 + 現在分詞的附帶狀況結構，描述背景；主要子句 the valley ______ like a young bride 用現在式描寫景象。",
+  "zh": "粉紅色的櫻花處處綻放，在明亮的春日陽光下，山谷像年輕的新娘般泛起紅暈。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-11": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "空格前是 was，後面接 by Richard Booth，可知是被動語態，空格要填過去分詞，四個選項都符合形式，所以要靠語意判斷。",
+   "主詞 The concept 指「書鎮」這個概念；by Richard Booth 後文說他 opened the first second-hand bookshop in Hay-on-Wye，表示他是最早開創這件事的人。",
+   "initiate 是「發起、開創」，The concept was initiated by Richard Booth 正是「這個概念由 Booth 首創」；後接的關係子句 who opened the first second-hand bookshop 說他是第一位，Following him 表示別人是跟進者，所以空格需要「開創」義的動詞。",
+   "比較其他選項：represent（代表）、acknowledge（承認）、manipulate（操縱）放進被動句文法都成立，但沒有表達「由他開創」的意思，與後文的跟隨者敘述不連貫。"
+  ],
+  "options": {
+   "A": {
+    "why": "initiate 作及物動詞，意為「發起、開創」，被動式 was initiated by 表示「由某人首創」，與 Booth 開了第一家書店、他人隨後跟進的情節吻合，故為正確答案。"
+   },
+   "B": {
+    "why": "represented 是 represent（代表、象徵）的過去分詞，文法上可用於被動，但「概念被 Booth 代表」不符合他是開創者的事實，本句語境不適合。"
+   },
+   "C": {
+    "why": "acknowledged 是 acknowledge（承認、認可）的過去分詞，這個字本身用法正確，但「概念被 Booth 承認」無法說明 Booth 是創始者，與後文語意不連貫。"
+   },
+   "D": {
+    "why": "manipulated 是 manipulate（操縱、巧妙處理）的過去分詞，字本身自然，但帶有操控的意味，說 Booth 操縱這個概念，無法對應後文 first、Following him 所顯示的「開創者」關係。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "initiate",
+    "pos": "v.",
+    "zh": "發起、開創",
+    "note": "作動詞時常見 initiate a plan／a discussion／a reform。相關名詞有 initiation（開始、啟動；入會儀式）與 initiative（主動權、倡議；新方案），字義不同，不是單一對應；形容詞 initial 意為「最初的」。",
+    "coll": [
+     "initiate a project",
+     "initiate reforms"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "antiquarian",
+    "pos": "adj.",
+    "zh": "古物的、古書的",
+    "note": "本文 antiquarian bookshops 指販售古書與舊書的書店，與 second-hand 並列。",
+    "coll": [
+     "antiquarian books"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "sustainable",
+    "pos": "adj.",
+    "zh": "可永續的",
+    "note": "由 sustain（維持）加 -able 構成，a model of sustainable rural development 意為「永續鄉村發展的典範」。",
+    "coll": [
+     "sustainable development"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "這個概念是由 Richard Booth 首創的，他於 1961 年在英國的 Hay-on-Wye 開了第一家二手書店。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-12": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "空格前有 Since the 1970s，表示從 1970 年代起算；本句的時間背景是動作從過去延續到現在，適合用完成式；主詞 book towns 是複數，後面接 up all over the world。",
+   "spring up 是「（如雨後春筍般）冒出來」，描述書鎮不斷在世界各地出現，是持續、反覆發生的過程，因此現在完成進行式 have been springing up 最能表現「這些年一直陸續冒出」。",
+   "(A) spring 是現在簡單式，表示一般事實或習慣，不能表示從 1970 年代延續到現在的期間；(B) sprang 是過去式，把動作視為已結束，與 Since the 1970s 所指的起點至今不相配；(C) had sprung 是過去完成式，需要有另一個過去時間點作參照，本句沒有。",
+   "Since the 1970s 在本句是表示起點的介系詞片語（不是 since 子句），說明動作從 1970 年代延續到現在，所以這裡的時間背景適合用完成式；這是依本句的時間背景判斷，不是所有 since 結構都必須用現在完成式。"
+  ],
+  "options": {
+   "A": {
+    "why": "spring 為現在簡單式，文法上本身正確，但 Since the 1970s 所指的是從過去延續到現在的期間，這個時間背景適合用完成式，現在簡單式不能表示這段持續的期間。"
+   },
+   "B": {
+    "why": "sprang 是 spring 的過去式，這個形式本身正確，但過去式把動作視為已結束，與 Since the 1970s 所指的「起點至今」不相配，因為句意重點是這段期間延續至今。"
+   },
+   "C": {
+    "why": "had sprung 是過去完成式，用於比另一個過去事件更早發生的動作，本句沒有另一個過去參照點；而 Since the 1970s 所指的期間延續到現在，與現在相連，故不適合。"
+   },
+   "D": {
+    "why": "have been springing 是現在完成進行式，強調從 1970 年代起到現在書鎮持續不斷地出現，與 Since the 1970s 的持續期間及 all over the world 的反覆出現相符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "spring up",
+    "zh": "如雨後春筍般出現",
+    "note": "spring 的三態為 spring－sprang－sprung，spring up 常描述新事物突然或大量出現。",
+    "coll": [
+     "new shops spring up",
+     "spring up like mushrooms"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "since",
+    "pos": "prep.",
+    "zh": "自從",
+    "note": "since 可作介系詞（since 1990）、連接詞或副詞；本句 Since the 1970s 是介系詞片語，表示起點。從過去延續到現在的情況常用現在完成式或現在完成進行式，但不是所有 since 結構都必須如此。",
+    "coll": [
+     "since 1990",
+     "since then"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "現在完成進行式 have/has been＋Ving：表示從過去某時開始、持續到現在，並強調動作的持續或反覆。例如：Cafes have been opening in this area since 2010.（自 2010 年以來這個地區陸續開了許多咖啡店。）",
+  "zh": "自 1970 年代以來，像 Hay-on-Wye 這樣的書鎮已經在世界各地陸續冒出來。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-13": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "空格所在句是 that's where the similarities ___，前一句已說 all book towns have a great number of bookshops（共同點），後一句說 Each of these towns shows unique features of its own（各有特色）。",
+   "句意是「共同點到此為止」，前後形成讓步轉折（Although…, that's where the similarities end）。",
+   "the similarities end 是常見說法（到此為止）；空格接在主詞 the similarities 之後，後面沒有受詞，需要能單獨作謂語的動詞；end 的「結束」義配合 that’s where（到此為止）最自然。",
+   "(A) form、(B) count、(D) matter 都可作動詞，但放進去不能表達「相似之處到此結束」，且與後文講各自特色的轉折不符。"
+  ],
+  "options": {
+   "A": {
+    "why": "form 作動詞有「形成、組成」義，the similarities form 文法上可成立，但意思是「相似處形成」，無法表示「共通處到此為止」，與前後轉折不合，不是文法錯誤。"
+   },
+   "B": {
+    "why": "count 作不及物動詞有「算數、重要」之意，the similarities count 是「這些相似處有分量」，文法可成立，但與後文要說的「各有特色」轉折不符。"
+   },
+   "C": {
+    "why": "end 作不及物動詞，意為「結束」，that's where the similarities end 為慣用表達，與前面 Although 讓步及後文各自特色連貫，故為正確答案。"
+   },
+   "D": {
+    "why": "matter 作不及物動詞意為「重要」，the similarities matter 文法可成立，但表示相似處重要，與前後句的轉折語意不連貫。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "end",
+    "pos": "v.",
+    "zh": "結束",
+    "note": "作不及物動詞時，常見 That's where it ends. 或 That's where the story ends.，表示到某處為止。",
+    "coll": [
+     "end here",
+     "end at"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "steer",
+    "pos": "v.",
+    "zh": "引導、掌舵",
+    "note": "本文 organizations steered by volunteers 意為「由志工主導／引導的組織」，steer 原指駕駛船、車的方向。",
+    "coll": [
+     "steer a boat",
+     "steer the conversation"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "That’s where S + V 表示「事情到這一點就……」，where 引導表示範圍或點的子句；例：That’s where my knowledge ends.（我懂的就到這裡為止。）Although 子句則引導讓步。",
+  "zh": "雖然所有書鎮都有大量的書店，但相似之處就到此為止。",
+  "aiFlags": [
+   "count 與 matter 作不及物動詞文法上成立，只是語意不合「到此為止」；說明已寫成語意理由，請老師確認 that’s where 的搭配判斷。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-14": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "空格前是 hosts authors to discuss their latest ___，latest 為形容詞，空格要填名詞，而且是作者「最新的」可討論對象，所以要看 authors 的作品。",
+   "Clunes 每月舉辦 book talk，邀請 authors 來討論 their latest releases，release 指新發行的書或作品，與 authors 與 book talk 的主題一致。",
+   "(A) trends（趨勢）、(C) agendas（議程）、(D) announcements（公告）名詞形式都成立，但作者本人去討論『最新的趨勢』『最新的議程』『最新的公告』都不像舉辦新書座談的內容。",
+   "latest releases 為常見搭配，指最新發行的書、專輯、電影等。"
+  ],
+  "options": {
+   "A": {
+    "why": "trends 是名詞，意為「趨勢」，their latest trends 文法上可成立，但 trends 指整體走向，不是某位作者個人的成果，與 their（authors）所有格搭配不如 releases，也不符合 book talk 邀請作者談自己新作的語境。"
+   },
+   "B": {
+    "why": "releases 作名詞，指新發行的作品，their latest releases 即作者最新出版的書，與 book talk 的目的相符，故為正確答案。"
+   },
+   "C": {
+    "why": "agendas 是名詞，意為「議程、待辦事項」，字本身用法正確，文法上可接 latest；但 book talk 邀請作者的目的是談作品，作者談自己最新的議程不符合這個語境。"
+   },
+   "D": {
+    "why": "announcements 是名詞，意為「宣布、公告」，their latest announcements 文法上可成立，但 book talk 邀請作者的目的是談作品，而不是公告事項。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "release",
+    "pos": "n.",
+    "zh": "發行、新發行的作品",
+    "note": "可指新書、專輯、電影等；動詞 release 意為「釋出、發行」。",
+    "coll": [
+     "latest release",
+     "press release"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "host",
+    "pos": "v.",
+    "zh": "招待、邀請（來賓出席）",
+    "note": "本文 a monthly book talk that hosts authors 的主語是活動（座談），受詞是作者，指座談邀請作者出席並參與；名詞 host 為「主人、主持人」。",
+    "coll": [
+     "host a show",
+     "host an event"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "annual",
+    "pos": "adj.",
+    "zh": "每年的",
+    "note": "an annual book festival 意為「一年一度的書展」；monthly 為「每月的」。",
+    "coll": [
+     "annual meeting",
+     "annual report"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "澳洲的 Clunes 每個月舉辦一場書籍講座，邀請作者來談談他們最新發行的作品。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-15": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "空格在 particularly important to ___ 之後，是 important to 後的動詞片語，說明書鎮對什麼特別重要；句首說數位閱讀正在改變傳統閱讀方式，需靠下一句的主題判斷。",
+   "下一句說 the importance of preserving the physical book，可知書鎮的角色是保存紙本書，與 keep the printed word alive（讓印刷文字延續下去）相呼應。",
+   "本句 particularly important to ___ 中的 to 是不定詞 to，後接原形動詞片語，四個選項都是原形動詞片語，所以要靠語意與後句判斷。（注意：important to 不一定都接原形動詞，例如 important to me 的 to 是介系詞。）",
+   "(A) 出名、(B) 順應新潮流、(C) 讓訪客滿意都和『保存實體書』主題不吻合，其中 (B) 與前句強調數位閱讀改變傳統、需要保存紙本的方向不同。"
+  ],
+  "options": {
+   "A": {
+    "why": "get their worldwide fame 文法完整，但名聲不是本段談的重點，後文談的是實體書的價值（preserving the physical book）。"
+   },
+   "B": {
+    "why": "conform to the new mode 意為「順應新模式」，片語本身自然，但與數位閱讀相對、強調保存實體書的上下文方向相反。"
+   },
+   "C": {
+    "why": "make their visitors satisfied 本身文法正確，是 make＋受詞＋形容詞，但本段談的是保存實體書，而不是遊客的滿意度。"
+   },
+   "D": {
+    "why": "keep the printed word alive 意為「讓印刷文字／紙本書持續存在」，與下一句 preserving the physical book 同義呼應，故為正確答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "preserve",
+    "pos": "v.",
+    "zh": "保存、維護",
+    "note": "名詞為 preservation，常見 preserve cultural heritage（保存文化遺產）。",
+    "coll": [
+     "preserve the environment",
+     "preserve tradition"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "complement",
+    "pos": "n.",
+    "zh": "補充物、互補",
+    "note": "complement 與 compliment（讚美）拼法相近、容易混淆；本文 as a complement to technology 指作為科技的補充。",
+    "coll": [
+     "a complement to"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "keep... alive",
+    "zh": "使……持續存在",
+    "note": "keep 後接受詞再接形容詞 alive，表示讓某事物不消失。例：keep the tradition alive。",
+    "coll": [
+     "keep a tradition alive"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "隨著數位閱讀改變我們傳統的閱讀方式，像 Hay-on-Wye 這樣的書鎮對於讓印刷文字延續下去格外重要。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-16": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "空格前是 reasons，空格後是 aesthetics（美學），空格要填一個能銜接兩個名詞的片語，表示「除了美觀以外的原因」。",
+   "前一句說圓窗好看，but 後面說 they actually were designed for reasons ___ aesthetics，轉折表示設計原因不只是美觀。",
+   "reasons other than aesthetics 是固定說法，other than 意為「除了……之外」，常放在名詞後修飾。",
+   "(A) contrary to（與……相反）(B) except for（除了……之外）(C) more of（更像是）在句型與語意上都不如 other than 自然。"
+  ],
+  "options": {
+   "A": {
+    "why": "contrary to 意為「與……相反」，本身用法正確，但 reasons contrary to aesthetics 表示與美學相反的理由，與 but they actually... 的語意不符。"
+   },
+   "B": {
+    "why": "except for 意為「除了……之外」，字面上與 other than 相近；except for 通常引出「整體中被排除的例外」，多接在句中表示「除了……以外，整體皆為如此」，不太用來直接修飾前面的名詞 reasons，語意與結構都不如 reasons other than aesthetics 自然。"
+   },
+   "C": {
+    "why": "more of 通常用在 more of a／more of + 名詞（更像是……）的結構；在此沒有承接 reasons 與 aesthetics 的「除外」關係，reasons more of aesthetics 無法表示「美觀以外的理由」，結構與語意都不成立。"
+   },
+   "D": {
+    "why": "other than 意為「除了……之外」，reasons other than aesthetics 即『除了美觀之外的原因』，與 but 轉折和後文安全考量吻合，故為正確答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "other than",
+    "zh": "除了……之外",
+    "note": "other than 可置於名詞後修飾，也可置於句首。例：There was nothing other than rain.",
+    "coll": [
+     "anyone other than"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "aesthetics",
+    "pos": "n.",
+    "zh": "美學、美感",
+    "note": "字尾帶 -s，但作「美學、美感」時通常當不可數名詞，動詞用單數；形容詞為 aesthetic；本文 aesthetics 指外觀美感。",
+    "coll": [
+     "aesthetic value"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "圓形窗戶確實賞心悅目，但它們其實是出於美觀以外的原因而設計的。",
+  "aiFlags": [
+   "except for 與 other than 在「除了」義上接近；(B) 的排除依據是修飾 reasons 的搭配傾向，而非文法錯誤，請老師確認說明語氣。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-17": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "空格前有 In the early days of aviation，說明過去早期，空格後 square in shape，要填 be 動詞的過去狀態。",
+   "後文 Then as commercial air travel became popular in the 1950s 交代方形窗在 1950 年代出事，可知空格句描述的是「更早以前的狀態」，與後來不同；used to be 表示過去曾經如此、現已不同。",
+   "(B) were to be 是『預定將要』的過去式；(C) would have been 常用於過去反事實假設，也可在適當語境表示對過去情況的推測或預期；(D) must have been 則表示對過去情況有高度把握的推論。本題前文 In the early days of aviation 是直接在敘述航空發展早期的狀態，後文又說明後來的改變，所以用 used to be 描述「過去如此、現在已不同」，不需要引入假設或推測。",
+   "used to be 常用來描述過去的持續狀態，與現在對照，本題是最自然的選擇。"
+  ],
+  "options": {
+   "A": {
+    "why": "used to be 表示過去曾經是、現在已不是，符合早期窗戶是方形而後來改為圓形的歷史敘述，故為正確答案。"
+   },
+   "B": {
+    "why": "were to be 文法上可成立，但通常表示預定、未來在過去的計畫或假設，這裡是陳述歷史事實，不是預定或假設。"
+   },
+   "C": {
+    "why": "would have been 常用於過去反事實假設（與過去事實相反），也可在適當語境表示對過去情況的推測或預期。這個形式本身用法正確，但本句是直接敘述航空早期窗戶的狀態，並以後文說明後來的改變，不需要引入假設或推測，所以不符合本題語境。"
+   },
+   "D": {
+    "why": "must have been 表示對過去情況有高度把握的推論，例如根據證據推斷。這個形式本身用法正確，但本句是直接陳述航空早期窗戶的樣貌，並與後文的改變對照，不是在做推論，所以不符合本題語境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "used to",
+    "zh": "過去曾經",
+    "note": "used to＋原形動詞，表示過去的習慣或狀態，現在已不再如此。與 be used to＋Ving（習慣於）易混淆。",
+    "coll": [
+     "used to be",
+     "used to live"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "aviation",
+    "pos": "n.",
+    "zh": "航空",
+    "note": "In the early days of aviation 意為『航空業早期』，常見於 aviation industry。",
+    "coll": [
+     "aviation industry"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "在航空發展的早期，飛機的窗戶是方形的。",
+  "aiFlags": [
+   "(C) would have been 常用於過去反事實假設，也可在適當語境表示對過去情況的推測或預期；(D) must have been 表示對過去情況有高度把握的推論。本題是因為 In the early days of aviation 直接敘述早期狀態、並與後文的改變對照，所以選 used to be，請老師確認說明語氣。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-18": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "空格所在句 The problem is ___ when airplanes fly at higher altitudes，主詞是 The problem，is 後接形容詞或過去分詞，要說明問題在高空時的變化。",
+   "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以需要表示「加劇」的 intensified（被加劇）。本句需要表達問題受到外在因素影響而加劇，因此採用 is intensified 的被動結構。若使用不及物動詞 worsen，則可寫成 The problem worsens。",
+   "intensify 意為「加劇、強化」，The problem is intensified when... 即『問題在……時會加劇』。",
+   "(A) disguised（偽裝）、(B) understood（被理解）、(C) confronted（被面對）放進被動句文法皆可，但與後文『壓力差使應力增加』的因果不符。"
+  ],
+  "options": {
+   "A": {
+    "why": "disguised 是 disguise 的過去分詞，意為「被偽裝、被掩飾」，字本身正確，但後文講的是應力增加，而不是被掩飾。"
+   },
+   "B": {
+    "why": "understood 是 understand 的過去分詞，The problem is understood 文法成立，但 when 子句談壓力差增加，重點是問題變嚴重，不是被理解。"
+   },
+   "C": {
+    "why": "confronted 是 confront（面對、對抗）的過去分詞，本身用法正確，但本句後面說明的是壓力造成額外應力，並非在說有人面對問題。"
+   },
+   "D": {
+    "why": "intensified 是 intensify 的過去分詞，意為「加劇」，與後面 causing added stress 的因果一致，故為正確答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "intensify",
+    "pos": "v.",
+    "zh": "加劇、強化",
+    "note": "形容詞為 intense，名詞為 intensity。常用被動 be intensified by。",
+    "coll": [
+     "intensify the pressure"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "altitude",
+    "pos": "n.",
+    "zh": "海拔、高度",
+    "note": "指離海平面的高度，本文 higher altitudes 指飛機飛得更高。at high altitudes 意為「在高海拔處」。",
+    "coll": [
+     "at high altitude"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "stress",
+    "pos": "n.",
+    "zh": "應力、壓力",
+    "note": "本文 stress 指材料承受的應力，也可指心理壓力，要依語境判斷。",
+    "coll": [
+     "stress concentrates",
+     "added stress"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "當飛機飛到更高的高度時，這個問題會加劇；在那樣的高度，機艙內外的壓力差會增加，造成額外的應力。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-19": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "空格所在句 the four corners on a square window may ___，主詞是 four corners，may 後接原形動詞片語。",
+   "前文已說明 sharp corners are natural weak spots where stress concentrates，加上 repeated pressurization，因此四個角在高空反覆加壓後可能出問題。",
+   "spell disaster 為慣用語，意為『預示災難』，與前文三架飛機在空中解體的事件相呼應。",
+   "(A) cause conflict（引起衝突）、(B) rebuild strength（重建強度）、(D) endure shock（承受衝擊）文法都成立，但語意與弱點被反覆加壓的後果不符。"
+  ],
+  "options": {
+   "A": {
+    "why": "cause conflict 意為「引起衝突」，片語本身正確，但本句主詞是窗戶的角落，與衝突無關。"
+   },
+   "B": {
+    "why": "rebuild strength 意為「重建強度」，文法可成立，但角落是弱點，不會在受壓中恢復強度，且上文已說明角落是弱點。"
+   },
+   "C": {
+    "why": "spell disaster 為慣用語，意為「預示災難、導致災難」，與前文說明方形窗角容易成為弱點，並導致飛機空中解體的情節一致，故為正確答案。"
+   },
+   "D": {
+    "why": "endure shock 意為「承受衝擊」，片語本身自然，但本句要說的是方形窗角在反覆加壓下的風險，下一段才說圓窗更能分散應力，所以這裡寫承受衝擊與文意相反。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "spell",
+    "pos": "v.",
+    "zh": "意味著、招致",
+    "note": "spell disaster／trouble 為慣用語，spell 在此不是拼字，而是『預示（壞事）』。",
+    "coll": [
+     "spell disaster",
+     "spell trouble"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "pressurization",
+    "pos": "n.",
+    "zh": "加壓",
+    "note": "由動詞 pressurize 加 -ation 而成，指在飛機高空時使機艙內保持壓力。",
+    "coll": [
+     "cabin pressurization"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "subject to",
+    "zh": "使遭受",
+    "note": "本文 When subjected to repeated pressurization 是被動分詞構句，意為「當反覆承受加壓時」。注意 subject A to B（動詞，使 A 承受 B）與 be subject to（形容詞用法，易受……影響）的區別。",
+    "coll": [
+     "be subject to"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "When subjected to repeated pressurization… 是省略 they are 的分詞構句，省略的主詞與主要子句主詞 the four corners 相同，意思是「當四個角反覆承受加壓時」。",
+  "zh": "方形窗戶的四個角若在高空反覆承受加壓，可能會釀成災難。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-20": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "空格所在句 Circular shapes are also stronger and resist deformation, and therefore can ___ extreme differences in pressure，can 後接原形動詞，後面受詞是 extreme differences in pressure。",
+   "前半說圓形更強、能抵抗變形，therefore 引出前面「更強、抵抗變形」導出的結果；再看受詞是 extreme differences in pressure，空格需要與 resist deformation 同方向的「承受」義動詞，只有 tolerate 能連結。",
+   "tolerate 意為「容忍、承受」，tolerate extreme differences in pressure 即承受極端壓力差。",
+   "(B) improve（改善）(C) justify（證明合理）(D) obtain（獲得）都是自然的及物動詞，但本句強調圓窗「承受」壓力差的功能，這三個字的語意都沒有表達這個功能。"
+  ],
+  "options": {
+   "A": {
+    "why": "tolerate 意為「忍受、承受」，tolerate extreme differences in pressure 表示圓形窗能承受極端壓力差，與前文 resist deformation 與 therefore 的因果一致，故為正確答案。"
+   },
+   "B": {
+    "why": "improve 意為「改善」，字本身用法正確；但本句要說的是圓形因為更強、能抵抗變形，所以能承受極端壓力差，重點在「承受」，不是「改善」壓力差，所以不符合本題語境。"
+   },
+   "C": {
+    "why": "justify 意為「證明……合理」，字本身用法正確；但本句談的是圓窗的結構功能：能承受極端壓力差，而不是在說明或證明壓力差是否合理，所以語意不符。"
+   },
+   "D": {
+    "why": "obtain 意為「獲得」，字本身用法正確；但本句強調圓窗因為更強且抗變形而能承受壓力差，圓窗的功能不是去獲得壓力差，語意不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "tolerate",
+    "pos": "v.",
+    "zh": "容忍、承受",
+    "note": "可用於人對事物的容忍，也可用於材料承受壓力或溫度；名詞為 tolerance，形容詞為 tolerant。",
+    "coll": [
+     "tolerate pain",
+     "tolerate heat"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "deformation",
+    "pos": "n.",
+    "zh": "變形",
+    "note": "由 deform（使變形）加 -ation，resist deformation 為『抵抗變形』。",
+    "coll": [
+     "resist deformation"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "distribute",
+    "pos": "v.",
+    "zh": "分散、分配",
+    "note": "Curved windows distribute stress around more evenly 意為『曲面窗將應力更平均地分散』。",
+    "coll": [
+     "distribute evenly"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "圓形也比較堅固，能抵抗變形，因此可以承受飛機內外極端的壓力差。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-21": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 deemed too ___ for the regular actor to perform 中，位於 too 之後、for 之前，需要形容詞，構成 too＋adj.＋for sb to V（對某人而言太……而無法做）。",
+   "上下文線索：前句說 stunt person 表演 dangerous acts，後面列出 jumping from heights, crashing cars, fighting with weapons，都是有受傷風險的動作，所以空格要表達「危險、有風險」，說明為何一般演員不適合做。",
+   "選定字庫字：(C) risky（有風險的）。deemed too risky for the regular actor to perform＝被認為對一般演員而言風險太高、不適合他們演出（並不必然是客觀上完全無法做到），與 dangerous 同一語意方向。",
+   "排除：(A) possible 也是形容詞，但 too possible 語意不通，與 dangerous 的負面方向不合；(F) professional 也是形容詞，too professional for the regular actor 文法可成立，但語意變成「太專業」，無法說明 jumping from heights 等為何由特技演員代演；名詞字庫字（B、D、I、J）無法放在 too 之後。"
+  ],
+  "options": {
+   "A": {
+    "why": "possible 是形容詞，但 too possible for the regular actor to perform 的語意不通；本句要表達「危險」，possible 沒有負面或風險的意思。它在第 29 格 it is now possible to create 才自然。"
+   },
+   "C": {
+    "why": "官方答案。risky 是形容詞，意思是「有風險的、冒險的」，與前面 dangerous acts 及後面從高處跳下、撞車、持械打鬥等例子一致，too risky for … to perform 說明為何需要特技演員。"
+   },
+   "F": {
+    "why": "professional 是形容詞，too professional 在文法上可成立，字面是「太專業」，但本句重點是動作危險而非專業程度，且後文列出的是從高處跳下、撞車等高風險動作，所以 risky 較貼切。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "deem",
+    "pos": "v.",
+    "zh": "認為、視為",
+    "note": "常用 be deemed (to be)＋adj. 或 deem sth＋adj.，語氣較正式。本句 acts that are deemed too risky＝被認為太危險的動作。",
+    "coll": [
+     "be deemed necessary",
+     "deem it wise to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "risky",
+    "pos": "adj.",
+    "zh": "有風險的",
+    "note": "由名詞 risk 加 -y 構成；risky business 指有風險的事，反義字可用 safe。"
+   },
+   {
+    "type": "phrase",
+    "t": "too…for sb to V",
+    "zh": "對某人而言太……，以致無法或不適合做某事",
+    "note": "too＋形容詞＋for sb＋to V：對某人而言太……，以致無法或不適合做某事，須依上下文判斷。本句 too risky 強調風險過高、不宜由一般演員演出。",
+    "coll": [
+     "too difficult for me to solve"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "too＋adj.＋for sb to V\n意思：對某人而言太……而不適合／無法做某事\n例如：The task is too risky for beginners to try.（這項任務對初學者來說太冒險而不宜嘗試。）"
+  ],
+  "grammar": "",
+  "zh": "在這一行，這個人受僱領酬，負責做出被認為對一般演員而言太冒險、不適合他們演出的大膽動作，包括從高處跳下、撞毀汽車，或使用武器打鬥。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-22": {
+  "schema": 2,
+  "answer": "I",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 emerged out of ___ over time 中，介系詞 of 後面可接名詞或名詞片語；此處沒有冠詞，所以可優先考慮不可數名詞或其他不需冠詞的適當名詞形式（抽象名詞不等於不可數名詞）。",
+   "上下文線索：第 2 段先說早期演員自己拍危險場面，直到開始受傷，製作人只好找 anyone crazy or desperate enough，顯示特技工作是因為「有需要」而逐漸形成。",
+   "選定字庫字：(I) necessity（需要、必要）。out of necessity＝出於需要，stunt work emerged out of necessity over time＝特技工作是隨時間因需求而出現。",
+   "排除：(D) cost、(B) sensation、(J) career 也是名詞，但 emerged out of cost／sensation／career 語意不合，不是自然的說法，也無法說明為何會出現特技工作；(E)(G)(H) 是過去式或過去分詞，介系詞 of 之後無法接；(A)(C)(F) 是形容詞。"
+  ],
+  "options": {
+   "B": {
+    "why": "sensation 是名詞，意思是「感覺、轟動」，本身用法正確，但 emerged out of sensation 沒有「因需要而產生」的語意，與後面講早期缺人、受傷的背景無關。"
+   },
+   "D": {
+    "why": "cost 是名詞，意思是「成本、代價」，本身用法正確，但 emerged out of cost 語意不通，文中並沒有說特技工作是因為成本而出現；它在第 25 格當動詞 cost some their lives 才符合語境。"
+   },
+   "I": {
+    "why": "官方答案。necessity 是名詞，out of necessity 表示「出於必要」，與後文演員受傷、需要有人代替演出的背景相呼應，也符合 over time 的逐漸演變。"
+   },
+   "J": {
+    "why": "career 是名詞，意思是「職業、生涯」，本身用法正確，但 emerged out of career 不是自然的說法，也無法交代特技工作出現的原因；它適合第 27 格 found a new career。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "out of necessity",
+    "zh": "出於需要",
+    "note": "out of＋名詞表示動機或原因，如 out of curiosity（出於好奇）。necessity 也可指必需品，如 daily necessities。",
+    "coll": [
+     "out of necessity",
+     "a basic necessity"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "emerge",
+    "pos": "v.",
+    "zh": "出現、浮現",
+    "note": "常用 emerge from／out of 表示由某處或某情況中出現或形成，名詞為 emergence。"
+   },
+   {
+    "type": "word",
+    "t": "necessity",
+    "pos": "n.",
+    "zh": "必要、必需品",
+    "note": "形容詞為 necessary；of necessity 意為「必然地」。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "特技工作是隨著時間，因需要而逐漸形成的。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-23": {
+  "schema": 2,
+  "answer": "F",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 no ___ crew members 中，位於 no 與名詞片語 crew members 之間，需要形容詞來修飾 crew members。",
+   "上下文線索：前一句說早期是演員自己拍特技，後面說製作人只能找 anyone crazy or desperate，且這些人 were not trained to perform stunts，可見當時沒有受過專業訓練的工作人員。",
+   "選定字庫字：(F) professional（專業的）。no professional crew members to perform impressive stunts＝沒有能表演驚人特技的專業工作人員。",
+   "排除：(C) risky 與 (A) possible 也是形容詞，no risky crew members 把人說成「有風險的人員」，no possible crew members 則語意不清，都與後文「沒有受過訓練」的對比不符；名詞字庫字（如 cost、career）放在此處會變成名詞修飾名詞，語意上不合「能表演驚人特技的…工作人員」，動詞形式的字庫字詞性不合。"
+  ],
+  "options": {
+   "A": {
+    "why": "possible 是形容詞，no possible crew members 也許文法可通，但語意不自然，沒有交代這些人欠缺訓練或專業；本句後文強調的是 not trained，所以 professional 才切題。"
+   },
+   "C": {
+    "why": "risky 是形容詞，意思是「有風險的」，本身用法正確，但用來修飾 crew members 變成「有風險的工作人員」，不符本句想說的「沒有專業人員」，它適合第 21 格形容動作。"
+   },
+   "F": {
+    "why": "官方答案。professional 是形容詞，意思是「專業的」；no professional crew members 說明早期沒有受過專業訓練的特技人員，與下文 not trained 相互呼應。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "professional",
+    "pos": "adj.",
+    "zh": "專業的",
+    "note": "也可作名詞，指專業人士，如 a professional stunt person；反義字 amateur（業餘的）。名詞為 profession。",
+    "coll": [
+     "professional training",
+     "a professional athlete"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "crew",
+    "pos": "n.",
+    "zh": "工作人員、全體船員",
+    "note": "常用於拍片或船、飛機上的團隊；crew 是集合名詞，指整個工作團隊；單一成員用 a crew member。"
+   },
+   {
+    "type": "word",
+    "t": "impressive",
+    "pos": "adj.",
+    "zh": "令人印象深刻的",
+    "note": "由動詞 impress 衍生，impressive stunts 指令人讚嘆的特技。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "不過當時沒有能表演驚人特技的專業工作人員。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-24": {
+  "schema": 2,
+  "answer": "H",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 they often ___ things for the first time 中，主詞 they 之後、副詞 often 之後，需要動詞，且前文以 were、began 等過去式敘述，所以要用過去式。",
+   "上下文線索：前句 These people were not trained to perform stunts，後句 They had to learn from their own mistakes，說明這些人沒受過訓練，所以做動作時多半是第一次嘗試。",
+   "選定字庫字：(H) tried out（嘗試）。try out things for the first time＝第一次嘗試某些事物，語意連貫「沒受訓練→實際拍攝時才試→從錯誤中學習」。",
+   "排除：(E) witnessed 也是過去式動詞，they witnessed things for the first time 文法可成立，但只是「目睹」，沒有「親自嘗試」的語意，與 not trained 及 learn from mistakes 的方向不符；(G) called for 文法可成立，但意思是「要求某些事物」，與「沒受過訓練、第一次做」無關；(D) cost things 語意不通。"
+  ],
+  "options": {
+   "D": {
+    "why": "cost 作動詞時多用 cost sb sth（使某人付出……）或 cost＋金額，they often cost things 的語意不通，無法表示嘗試新動作。"
+   },
+   "E": {
+    "why": "witnessed 是過去式動詞，意思是「目擊、見證」，they often witnessed things 在文法上可成立，但語意是旁觀而非親自嘗試，無法說明為何這些人會從自己的錯誤中學習。"
+   },
+   "G": {
+    "why": "called for 是 call for（需要、要求）的過去式，本身用法正確，但 they often called for things 的意思是「他們常要求某些事物」，與本句描述的「第一次嘗試動作」不符。"
+   },
+   "H": {
+    "why": "官方答案。tried out 是 try out（嘗試、試驗）的過去式，後接 things，表示他們在實際拍攝時才第一次嘗試這些動作，與 not trained、learn from their own mistakes 的情況一致。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "try out",
+    "zh": "嘗試、試用",
+    "note": "try sth out 或 try out sth，表示為了了解效果而試做、試用；try out for 則指參加選拔。本句用過去式 tried out。",
+    "coll": [
+     "try out a new method",
+     "try out for the team"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "for the first time",
+    "zh": "第一次",
+    "note": "介系詞片語，常放句尾表示首次做某事。",
+    "coll": [
+     "for the first time in years"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "這些人沒有受過特技訓練，所以在實際拍攝時，他們常常是第一次嘗試某些動作。",
+  "aiFlags": [
+   "(E) witnessed things for the first time 文法與語意皆可成立（目睹新事物），只因與 not trained／learn from mistakes 的脈絡不合而被排除，請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-25": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 which ___ some their lives 中，which 是關係代名詞當主詞，後面需要動詞；some 在此是代名詞（＝some people，一些人），their lives 是另一個受詞，cost sb sth 能接這兩個受詞，且前文是過去式敘述。",
+   "上下文線索：前句 They had to learn from their own mistakes，後面說 almost all suffered light or severe injuries，可見這些錯誤有人付出了生命代價。",
+   "選定字庫字：(D) cost（使付出代價）。cost sb sth＝使某人失去某物，which cost some their lives＝這使得一些人喪命；過去式與原形同形 cost。",
+   "排除：(E) witnessed、(H) tried out、(G) called for 都是過去式動詞，但 witnessed some their lives、called for some their lives 無法接 some 與 their lives 兩個受詞，語意也不通；tried out 後接 some their lives 同樣不合。"
+  ],
+  "options": {
+   "D": {
+    "why": "官方答案。cost 作動詞時可用 cost sb sth，意思是「使某人失去、付出某物」，which cost some their lives＝這使一些人失去性命，過去式與原形同形，也符合前文的過去敘述。"
+   },
+   "E": {
+    "why": "witnessed 是過去式動詞，意思是「目擊」，本身用法正確，但 witnessed some their lives 的受詞結構無法成立，語意也沒有「付出生命」的因果。"
+   },
+   "G": {
+    "why": "called for 是「需要、要求」的過去式，本身用法正確，但後接 some their lives 結構不合，也無法表達錯誤導致喪生的結果。"
+   },
+   "H": {
+    "why": "tried out 是「嘗試」，本身用法正確，但 tried out some their lives 結構與語意都不通，無法表示前面的錯誤帶來的後果。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "cost sb sth",
+    "zh": "使某人付出（代價）",
+    "note": "cost 可接雙受詞，表示使某人失去或付出某物；過去式與過去分詞都是 cost。",
+    "coll": [
+     "cost sb his life",
+     "cost sb a fortune"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "suffer",
+    "pos": "v.",
+    "zh": "遭受、受苦",
+    "note": "suffer injuries 表示受傷，suffer from 表示苦於某種病痛或問題；名詞為 suffering。"
+   },
+   {
+    "type": "word",
+    "t": "severe",
+    "pos": "adj.",
+    "zh": "嚴重的",
+    "note": "severe injuries 指重傷，與 light injuries 輕傷相對。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "which 的先行詞可理解為 their own mistakes（最近的名詞），也可理解為前句整件事；cost 的過去式與原形同形，兩種讀法語意相近。which cost some their lives 是 cost sb sth 的雙受詞結構：cost some (of them) their lives＝使其中一些人喪命。",
+  "zh": "他們得從自己的錯誤中學習，而這些錯誤使一些人喪命，而且幾乎所有人都受過輕重不一的傷。",
+  "aiFlags": [
+   "which 的先行詞有兩種讀法（their own mistakes 或整個前句），some 作代名詞受詞的結構（cost some their lives）需老師確認講法。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-26": {
+  "schema": 2,
+  "answer": "G",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 serial action movies, which ___ the use of dedicated stunt people 中，which 作主詞，後面需要動詞；前面 audiences developed 為過去式，所以空格要用過去式。",
+   "上下文線索：前面說觀眾愛上連續動作片，後面接 Such demand increased，可見空格需要表示動作片「需要」特技人員。",
+   "選定字庫字：(G) called for（需要、要求）。call for sth＝要求、需要，movies called for the use of dedicated stunt people＝這些電影需要專門的特技人員。",
+   "排除：(E) witnessed 也是過去式，但 movies witnessed the use 是把電影當作見證者，語意不合，且與下文 Such demand increased 的「需求」脫節；(D) cost 作動詞多為 cost sb sth，且意思是「使…付出代價」，無「需要」之意；(H) tried out 是「嘗試」，無法表示「需要」。"
+  ],
+  "options": {
+   "D": {
+    "why": "cost 作動詞多用 cost sb sth，後面接 the use of dedicated stunt people 的結構不合，也沒有「需要」的意思。"
+   },
+   "E": {
+    "why": "witnessed 是過去式動詞，意思是「目擊」，本身用法正確，但 which witnessed the use 把動作片說成見證使用特技人員的主體，語意不自然，也沒有帶出「需求」；witnessed 較適合第 28 格以年代作主詞。"
+   },
+   "G": {
+    "why": "官方答案。called for 是 call for 的過去式，意思是「需要、要求」，which called for the use of dedicated stunt people＝這些電影需要專門的特技人員，並引出下一句的 Such demand。"
+   },
+   "H": {
+    "why": "tried out 是「嘗試」，本身用法正確，which tried out the use of dedicated stunt people 的意思變成電影嘗試使用特技人員，與緊接的 Such demand increased 沒有承接關係。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "call for",
+    "zh": "需要、要求",
+    "note": "call for sth 表示某情況需要某物或要求某事，如 The situation calls for action. 過去式為 called for。",
+    "coll": [
+     "call for help",
+     "call for attention"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "dedicated",
+    "pos": "adj.",
+    "zh": "專門的、專職的",
+    "note": "dedicated stunt people 指專職的特技人員；dedicated 也可表示「全心投入的」。"
+   },
+   {
+    "type": "word",
+    "t": "serial",
+    "pos": "adj.",
+    "zh": "連續的、系列的",
+    "note": "serial action movies 指一集接一集推出的動作片。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "大約從 1910 年開始，觀眾培養出對連續動作片的喜好，而這類電影需要專職的特技人員來演出危險的場面。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-27": {
+  "schema": 2,
+  "answer": "J",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 found a new ___ as a stunt person 中，冠詞 a 與形容詞 new 之後需要單數可數名詞。",
+   "上下文線索：前面說 many cowboys with masterful skills on horseback，之後 as a stunt person，表示牛仔改行當特技演員，所以空格要是「職業」。",
+   "選定字庫字：(J) career（職業、生涯）。found a new career as a stunt person＝找到當特技演員的新職業。",
+   "排除：(B) sensation 也是名詞，但 a new sensation as a stunt person 的意思是「新的轟動」，與牛仔改行的語意不合；(D) cost 作名詞時，a new cost as a stunt person 無法表示「新職業」；(I) necessity 雖是名詞，a new necessity as a stunt person 語意不通；(F) professional 作名詞時指人，a new professional as a stunt person 語意重複。"
+  ],
+  "options": {
+   "B": {
+    "why": "sensation 是可數名詞，a new sensation 在英文中可指「新的轟動話題」，本身用法正確，但本句說的是牛仔改行成特技演員，不是成為話題，所以不符語境。"
+   },
+   "F": {
+    "why": "professional 作名詞指「專業人士」，a new professional 文法上可行，但接 as a stunt person 時語意重複，也不是在說他們找到新工作，不如 career 精確。"
+   },
+   "I": {
+    "why": "necessity 是名詞，意思是「必需品、必要」，本身用法正確，但 a new necessity as a stunt person 語意不通，無法表示牛仔的新出路。"
+   },
+   "J": {
+    "why": "官方答案。career 是可數名詞，意思是「職業、生涯」，find a new career as ...＝找到當……的新職業，符合牛仔憑馬術改行為特技演員的情境。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "career",
+    "pos": "n.",
+    "zh": "職業、生涯",
+    "note": "常用 a career as＋職業名稱，如 a career as a teacher；career 也可放在名詞前作修飾語，如 career woman（職業婦女）、career change（轉職）。",
+    "coll": [
+     "pursue a career",
+     "a career as a doctor"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "masterful",
+    "pos": "adj.",
+    "zh": "精湛的、高明的",
+    "note": "masterful skills 指高超的技術；與 masterly 意思相近。"
+   },
+   {
+    "type": "word",
+    "t": "stunt",
+    "pos": "n.",
+    "zh": "特技",
+    "note": "可數名詞，指危險的特技動作，如 perform a stunt；stunt person 指特技演員。",
+    "coll": [
+     "perform a stunt",
+     "stunt double"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "隨著西部片興起，這樣的需求也增加，許多擅長騎馬的牛仔找到了當特技演員的新職業。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-28": {
+  "schema": 2,
+  "answer": "E",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 The 1960s and ’70s ___ the development of most modern stunt technology 中，主詞是年代 The 1960s and ’70s，後面需要及物動詞，且後文 has continued to evolve into the present，說明這是過去的事。",
+   "上下文線索：句末 like air rams and bullet squibs 舉出現代特技科技，空格要表達這些年代「見證」了技術的發展。",
+   "選定字庫字：(E) witnessed（見證）。以時間作主詞，witness 表示「某時期發生了某事」，The 1960s and ’70s witnessed the development of ...＝六、七○年代見證了……的發展。",
+   "排除：(G) called for 也是過去式，年代 called for the development 的意思是「年代要求發展」，主詞與動詞不搭；(H) tried out 是「嘗試」，主詞是年代，語意不合；(D) cost 作動詞，cost the development 結構與語意都不通。"
+  ],
+  "options": {
+   "E": {
+    "why": "官方答案。witness 作動詞可用年代或時期作主詞，表示該時期見證了某事發生，The 1960s and ’70s witnessed the development of ...＝六、七○年代見證了現代特技科技的發展。"
+   },
+   "G": {
+    "why": "called for 是「需要、要求」，本身用法正確，但 The 1960s and ’70s called for the development 把年代說成提出要求的人，語意不自然；若主詞是 the film industry，才較合理。"
+   },
+   "H": {
+    "why": "tried out 是「嘗試」，本身用法正確，但年代無法自己嘗試某事，The 1960s and ’70s tried out the development 語意不合，無法交代科技的演進。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "witness",
+    "pos": "v.",
+    "zh": "見證、目睹",
+    "note": "以時間或地點作主詞時，表示在該時期發生了重大事件，如 The decade witnessed many changes. 也可作名詞，指目擊者。",
+    "coll": [
+     "witness a change",
+     "witness an accident"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "development",
+    "pos": "n.",
+    "zh": "發展",
+    "note": "由動詞 develop 衍生；the development of ...＝……的發展。"
+   },
+   {
+    "type": "word",
+    "t": "squib",
+    "pos": "n.",
+    "zh": "爆破裝置",
+    "note": "bullet squibs 是電影中模擬中彈效果的特效裝置；air rams 是特技用氣動彈射裝置。這裡只需知道字義，不必深究技術細節。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "witness 的主詞可以是時期或地點，表示該時期見證了某事，如 The 1960s and ’70s witnessed ...。",
+  "zh": "1960 與 1970 年代見證了大多數現代特技科技的發展，像是 air rams（特技用氣動彈射裝置）與 bullet squibs（模擬中彈效果的特效裝置）。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-29": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 it is now ___ to create very lifelike scenes 中，it 是虛主詞，is now 後需要形容詞，後面 to create ... 是真主詞。",
+   "上下文線索：前面說 CGI is widely used in filmmaking，後面 without using real stunt people，表示現在有科技可用，所以可以不靠真人特技創造逼真場景。",
+   "選定字庫字：(A) possible（可能的）。it is possible to V＝做某事是可能的，與 now 搭配表示現在科技使其成為可能。",
+   "排除：(C) risky 也能放在 it is ___ to V，it is risky to create ... 文法可成立，但語意變成「創造場景有風險」，與 CGI 讓人不必使用特技演員的正面語氣不合；(F) professional 作形容詞，it is professional to V 語意不合；名詞字庫字（B、D、I、J）在 it is now 之後無法單獨當補語。"
+  ],
+  "options": {
+   "A": {
+    "why": "官方答案。possible 是形容詞，it is possible to V 是常見句型；CGI 普及後，現在可以不用真人特技演員就做出逼真場景，與 now 的時間轉變相符。"
+   },
+   "C": {
+    "why": "risky 是形容詞，it is risky to V 文法成立，但本句 CGI 的作用是讓人不必冒險，說 it is now risky to create ... 與上下文的轉折方向不合；risky 較適合第 21 格。"
+   },
+   "F": {
+    "why": "professional 是形容詞，本身用法正確，但 it is now professional to create ... 沒有自然的語意，無法表達科技使某事成為可能。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "it is possible (for sb) to V",
+    "zh": "（某人）有可能做某事",
+    "note": "it 為虛主詞，真主詞是不定詞片語。possible 通常不直接以人作主詞，如不說 He is possible to come，而說 It is possible for him to come。",
+    "coll": [
+     "make it possible to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "lifelike",
+    "pos": "adj.",
+    "zh": "逼真的",
+    "note": "由 life＋like 構成，形容與真實事物很相似，如 a lifelike statue。"
+   },
+   {
+    "type": "word",
+    "t": "CGI",
+    "pos": "n.",
+    "zh": "電腦生成影像",
+    "note": "computer generated imagery 的縮寫，本文指用電腦製作的視覺效果。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [
+   "It is possible (for sb) to V\n意思：（某人）有可能做某事\n例如：It is now possible to talk to friends abroad for free.（現在可以免費與國外朋友通話了。）\n注意：possible 不以人作主詞。"
+  ],
+  "grammar": "",
+  "zh": "如今 CGI（電腦生成影像）廣泛運用在電影製作中，現在已經可以在不使用真正特技演員的情況下，創造出非常逼真的場景。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-30": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "詞性：空格在 the realism and thrilling ___ of an actual stunt 中，thrilling 是形容詞，之後需要名詞，與 realism 並列作 the ... of an actual stunt 的核心名詞。",
+   "上下文線索：前面說 CGI has difficulties of its own，並說真實特技仍有需求，所以空格要表示真實特技帶給觀眾的「刺激感受」。",
+   "選定字庫字：(B) sensation（感覺）。thrilling sensation＝令人興奮的感覺，與 realism 並列，說明真人特技的魅力。",
+   "排除：(D) cost 是名詞，the thrilling cost of an actual stunt 變成「刺激的代價」，語意與真實感、吸引力不合；(I) necessity 與 (J) career 也是名詞，但 thrilling necessity、thrilling career 沒有「臨場感」的語意；動詞和形容詞形式的字庫字無法接在 thrilling 之後。"
+  ],
+  "options": {
+   "B": {
+    "why": "官方答案。sensation 是名詞，意思是「感覺、感受」，thrilling sensation＝令人興奮的感受，與 realism 並列，說明真實特技提供 CGI 難以取代的臨場刺激感。"
+   },
+   "D": {
+    "why": "cost 是名詞，意思是「成本、代價」，本身用法正確，但 the thrilling cost of an actual stunt 把重點放在代價，與上文強調真實特技的魅力不符。"
+   },
+   "J": {
+    "why": "career 是名詞，意思是「職業」，本身用法正確，但 the thrilling career of an actual stunt 語意不通，無法表示觀眾的觀影感受。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "sensation",
+    "pos": "n.",
+    "zh": "感覺、轟動",
+    "note": "可數名詞，指身體或情緒上的感受，如 a burning sensation；也可指轟動的人或事，如 become a sensation。本句為第一個意思。",
+    "coll": [
+     "a thrilling sensation",
+     "create a sensation"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "thrilling",
+    "pos": "adj.",
+    "zh": "令人興奮的",
+    "note": "由動詞 thrill 衍生；thrilling 修飾引起興奮的事物，thrilled 則形容感到興奮的人。"
+   },
+   {
+    "type": "phrase",
+    "t": "die off",
+    "zh": "逐漸消失、死光",
+    "note": "出自下一句的 dying off，指行業逐漸消亡；die off 常指一群生物或事物逐漸消失。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "不過 CGI 也有它自己的難處，而人們對真實特技所帶來的真實感與刺激感，將永遠有需求。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-31": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "Before：第 1 句 Obon, or the Bon Festival, is a Japanese holiday that honors the spirits of the dead. 先介紹 Obon 是日本祭祀亡靈的節日，句子主題是 Obon 的性質。",
+   "Candidate：(D) “Originating from the Chinese Ghost Festival, this annual event has evolved into a time of family reunion.” 補充 Obon 的來源與演變，說明它如今成為家人團聚的時刻。",
+   "After：後句 The festival usually lasts for four to five days in August 用 The festival 接續談舉辦時間，之後再談人們返鄉與親人團聚，與 (D) 的 family reunion 銜接。",
+   "Link：this annual event 指前句的 Obon（節日），後面 The festival 又再次指同一事物；(D) 的 a time of family reunion 與 After 部分的 travel back to their hometowns and spend time with loved ones 互相呼應。"
+  ],
+  "options": {
+   "A": {
+    "why": "“Some people also visit the cemetery...” 放在【31】語法上可行，但 also 暗示前面已有其他習俗，【31】前只有節日定義，沒有可供「也」的習俗，所以不如 (D) 自然。"
+   },
+   "B": {
+    "why": "“Such festive activities...” 放在【31】時，Such festive activities 缺少前面已描述的具體活動可概括（前句只有節日定義），後句又談日期，銜接不如官方位置。"
+   },
+   "C": {
+    "why": "“Obon concludes with another bonfire...” 放在【31】也可讀得通，但 another bonfire 暗示前面已有一次營火，而【31】前並未提到，且節日尚未開始介紹就先談結束，時序不如官方位置自然。"
+   },
+   "D": {
+    "why": "官方答案。放在【31】先交代節日的來源與意義，this annual event 回指 Obon，再用 time of family reunion 為後面的返鄉、團聚鋪路。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "originate from",
+    "zh": "源自、起源於",
+    "note": "originate from／in 表示事物的起源；分詞構句 Originating from ..., S＋V 在句首作原因或背景說明。",
+    "coll": [
+     "originate from China"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "evolve",
+    "pos": "v.",
+    "zh": "演變、進化",
+    "note": "evolve into＋名詞 表示逐漸發展成某事物；名詞為 evolution。",
+    "coll": [
+     "evolve into"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "reunion",
+    "pos": "n.",
+    "zh": "團聚、重聚",
+    "note": "family reunion 指家人團聚；動詞為 reunite。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "Originating from ...（分詞構句）：Originating from the Chinese Ghost Festival, this annual event has evolved ... 中，分詞構句的意義主詞與主句主詞 this annual event 相同，表示來源或背景。",
+  "zh": "Obon（或稱 Bon Festival）是日本祭祀亡者靈魂的節日。／【插入句】這個每年舉行的節日源自中國的鬼節，現已演變為家人團聚的時刻。／這個節日通常在八月持續四到五天。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-32": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "Before：前句說慶祝通常從 mukaebi（迎火）開始，人們在家門前點小營火，引導亡靈回家，屬於迎接祖先的習俗。",
+   "Candidate：(A) “Some people also visit the cemetery to clean up the family graves and pray for their ancestors.” 在迎火之外，補充另一項祭祖習俗：掃墓、祈禱。",
+   "After：後句 Food offerings are presented at house altars and temples 是另一項祭拜祖先的做法，再由此帶出以蔬菜做成馬、牛的習俗，語意延續在列舉祭祖活動。",
+   "Link：also 表示在前面的 mukaebi 之外再增加一項；清掃墓地與 pray for their ancestors 和後面的 food offerings、altars 同屬「對祖先的祭拜行為」，形成列舉。"
+  ],
+  "options": {
+   "A": {
+    "why": "官方答案。also 把掃墓祭祖列為迎火之外的另一項習俗，後句 food offerings 再補一項祭拜方式，三者同在說明節日開始階段的祭祖行為。"
+   },
+   "B": {
+    "why": "“Such festive activities...” 放在【32】時，Such festive activities 可勉強指前面的營火，但前句只有一項迎火習俗，而插入句後半談的是公園、寺廟等公共場所，與下一句家中祭壇與寺廟的供品不易銜接，所以不如官方位置。"
+   },
+   "C": {
+    "why": "“Obon concludes with another bonfire...” 放在【32】也可讀得通，因為 another bonfire 可與前句的迎火呼應；但它講節日結束，後面接 Food offerings 與準備馬、牛迎接亡靈回來的習俗，時序會倒退，所以官方位置銜接更好。"
+   },
+   "D": {
+    "why": "“Originating from the Chinese Ghost Festival...” 放在【32】時，this annual event 雖可指 Obon，但此處是在列舉具體習俗，突然回到來源與演變會中斷列舉。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "offering",
+    "pos": "n.",
+    "zh": "供品、獻祭",
+    "note": "food offerings 指供奉的食物；動詞為 offer，意思是「提供、供奉」。"
+   },
+   {
+    "type": "word",
+    "t": "altar",
+    "pos": "n.",
+    "zh": "祭壇",
+    "note": "house altars 指家中祭祀祖先的神龕或祭壇。"
+   },
+   {
+    "type": "phrase",
+    "t": "pray for",
+    "zh": "為……祈禱",
+    "note": "pray for sb／sth 表示為某人或某事祈禱；pray to 則是向神祈禱。",
+    "coll": [
+     "pray for peace"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "慶祝通常以 mukaebi（迎火）開始，人們在家門前點燃小營火，引導亡靈回到家中。／【插入句】有些人也會到墓園清掃家族墳墓，為祖先祈禱。／供品會擺放在家中祭壇與寺廟。",
+  "aiFlags": [
+   "【32】的位置也可考慮 (C)，因為 another bonfire 可回指前句的迎火；但依節日時序，結束的送火較適合放在第 3 段開頭，請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-33": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "Before：第 2 段最後說有些地區用小黃瓜做馬、茄子做牛，希望亡靈騎馬快快回來、騎牛慢慢離開，內容已談到亡靈「離開」的意象，並結束對迎靈習俗的列舉。",
+   "Candidate：(C) “Obon concludes with another bonfire, okuribi, lighting up the sky to see the ancestors’ spirits off.” 說明節日以送火收尾，把視角從迎靈轉到送靈。",
+   "After：後句 Paper lanterns and offerings are sent floating down rivers to accompany the ancestors back to their resting place 同樣是送祖先返回，與 (C) 的 see off 同一情境。",
+   "Link：another bonfire 回指第 2 段的 mukaebi 營火，與迎火首尾相對；see the ancestors’ spirits off 與後句 accompany the ancestors back 形成「送別」的連貫，也為後面 also organize bon-odori 引入其他活動。"
+  ],
+  "options": {
+   "A": {
+    "why": "“Some people also visit the cemetery...” 放在【33】也可讀得通，但第 3 段後文談的是送別與舞蹈，掃墓屬於迎接與祭拜階段的習俗，放在【32】銜接更好。"
+   },
+   "B": {
+    "why": "“Such festive activities...” 放在【33】時也可讀得通，但 Such festive activities 概括的是前面已描述的慶典活動；【33】前只有迎靈與供品習俗，下一句又轉到紙燈籠漂流，插入後地點說明與前後文都不如官方位置自然。"
+   },
+   "C": {
+    "why": "官方答案。放在第 3 段開頭，another bonfire 回指第 2 段的迎火，concludes 標示節日結束，後句紙燈籠隨河漂走也在送祖先返回，語意連貫。"
+   },
+   "D": {
+    "why": "“Originating from the Chinese Ghost Festival...” 放在【33】時，this annual event 雖可指 Obon，但此處在談習俗細節，回到來源與演變會中斷敘述，且與後面的紙燈籠沒有銜接。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "see sb off",
+    "zh": "為某人送行",
+    "note": "see sb off 指送某人離開，如到機場送行；本句用 to see the ancestors’ spirits off 表示送走祖先的靈魂。",
+    "coll": [
+     "see sb off at the airport"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "conclude",
+    "pos": "v.",
+    "zh": "結束、作結",
+    "note": "conclude with＋名詞 表示以……作結；也可指「推斷出」。名詞為 conclusion。",
+    "coll": [
+     "conclude with a song"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "bonfire",
+    "pos": "n.",
+    "zh": "營火",
+    "note": "在戶外點燃的大火，okuribi 即文中說的送火。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "有些地區會準備用小黃瓜做成的馬與茄子做成的牛，希望亡靈乘馬快快回到世間，再騎牛慢慢離開。／【插入句】Obon 以另一次營火 okuribi 作結，火光照亮夜空，為祖先的靈魂送行。／紙燈籠與供品被放入河中漂流，陪伴祖先回到安息之處。",
+  "aiFlags": [
+   "【33】的 (C) 也可勉強放在【32】（another bonfire 回指迎火），但官方位置依節日時序與段落劃分較自然，請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-34": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "Before：前句說參加者常穿著輕便棉質和服，被鼓勵在舞台周圍隨著音樂跳舞，描述盆踊（bon-odori）的活動場景。",
+   "Candidate：(B) “Such festive activities are usually held in parks, temples, and other public places around Japan.” 概括前面的舞蹈表演與參與，補充舉辦地點。",
+   "After：後句 Originally dedicated to the deceased, the dances have now become a symbol of the summer festival themselves 回頭談 the dances 的演變，承接前面的舞蹈主題。",
+   "Link：Such festive activities 概括前面的 bon-odori 舞蹈表演與參與（例證→歸納），後面的 the dances 又接回舞蹈；補充地點後，再談歷史與象徵，由場景說明轉向意義說明。"
+  ],
+  "options": {
+   "A": {
+    "why": "“Some people also visit the cemetery...” 放在【34】時，會把話題從舞蹈轉到掃墓，而後句 Originally dedicated to the deceased, the dances ... 又要回到舞蹈，敘述中斷，所以不如官方位置。"
+   },
+   "B": {
+    "why": "官方答案。Such festive activities 概括前文 bon-odori 的舞台、燈籠、參與者等描述，補上舉辦地點，之後 the dances 再回到舞蹈的演變，銜接順暢。"
+   },
+   "C": {
+    "why": "“Obon concludes with another bonfire...” 放在【34】也可讀得通，但後句的 the dances 緊接舞蹈，插入送火會把主題拉開，且 Originally dedicated 應直接承接舞蹈描述，所以官方位置銜接更好。"
+   },
+   "D": {
+    "why": "“Originating from the Chinese Ghost Festival...” 放在【34】時，this annual event 指整個節日而非舞蹈，位置在舞蹈說明之後，與後句 the dances 無法順接。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "festive",
+    "pos": "adj.",
+    "zh": "節慶的、歡樂的",
+    "note": "festive activities 指與節慶有關的活動；名詞為 festival 或 festivity。"
+   },
+   {
+    "type": "phrase",
+    "t": "be dedicated to",
+    "zh": "獻給、專門用於",
+    "note": "be dedicated to＋名詞 表示專供某目的或獻給某人。本句 Originally dedicated to the deceased 是過去分詞片語，作補充說明，意義主詞是 the dances，可改寫成完整的被動子句：The dances were originally dedicated to the deceased.",
+    "coll": [
+     "be dedicated to the memory of sb"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "deceased",
+    "pos": "adj./n.",
+    "zh": "已故的；死者",
+    "note": "the deceased 指已故者（單複數皆可），為正式用語。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "參加者通常穿著輕便的棉質和服，並被鼓勵繞著舞台隨音樂起舞。／【插入句】這類慶祝活動通常在日本各地的公園、寺廟及其他公共場所舉行。／這些舞蹈起初是獻給亡者的，如今本身已成為夏季祭典的象徵。",
+  "aiFlags": [
+   "(C) 放在【34】也可讀得通（another bonfire 承接 bon-odori 之後以 concludes 收尾），但官方位置與後句 the dances 的指涉銜接更好，請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-35": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "先抓題幹關鍵：要選的是「典型馬賽戰士」的形象，所以只看文章中對戰士服飾與武器的描述，逐項當作檢查清單。圖片是灰階，不能用顏色判斷。",
+   "第 3 段：shúkà 是「包裹在身上的一塊布」，是最容易辨認的衣物；同段「A Maasai warrior is rarely seen without his spear and shield」說戰士很少沒有長矛和盾牌。第 1 段也提到披著毯子並帶著彩繪盾牌。因此主要判斷依據是「包裹式服飾、長矛、盾牌」這三項的組合。",
+   "串珠與項鍊只是輔助線索：第 4 段說多彩串珠男女皆受歡迎，但文章沒有專門說戰士一定戴串珠；文章描述的是典型特徵，不等於所有戰士的必備條件，所以不能用有沒有串珠來決定答案。",
+   "逐圖對照：(A) 沒有呈現文章描述的包裹式服飾，也沒有長矛與盾牌；(C) 有大型盾牌，但沒有呈現包裹式服飾，圖中也沒有長矛；(D) 有長矛，但沒有盾牌，也沒有呈現包裹式服飾；只有 (B) 同時有包裹式服飾、長矛與盾牌，故選 (B)。"
+  ],
+  "options": {
+   "A": {
+    "why": "此圖人物持的是弓與箭，沒有呈現文章描述的包裹式服飾，也沒有長矛與盾牌。文章提到的戰士武器是長矛與盾牌（第 3 段），完全沒有提到弓箭，三項主要特徵都不符合，與典型戰士形象差距最大。"
+   },
+   "B": {
+    "why": "官方答案。包裹式服飾對應第 3 段的 shúkà（a sheet of fabric worn wrapped around the body）；長矛與大型盾牌對應「rarely seen without his spear and shield」。三項主要特徵同時符合，是唯一符合的選項。圖中的項鍊與第 4 段的串珠工藝相符，但只是輔助線索，不是判斷的必要條件。"
+   },
+   "C": {
+    "why": "此圖人物有大型盾牌，但沒有呈現文章描述的包裹式服飾，圖中也沒有長矛。文章把包裹在身上的 shúkà 當作最具代表性的衣物，並說戰士很少沒有長矛與盾牌，所以三項主要特徵只符合其中一項，不如 (B)。"
+   },
+   "D": {
+    "why": "此圖人物持長矛，但沒有盾牌，也沒有呈現文章描述的包裹式服飾。第 3 段說戰士很少沒有長矛與盾牌，又以包裹式 shúkà 為最具代表性的衣物，所以三項主要特徵只符合其中一項，不如 (B)。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "shield",
+    "pos": "n.",
+    "zh": "盾牌",
+    "note": "本題指戰士手持的防護武器。也可當動詞，表示保護、遮蔽。",
+    "coll": [
+     "a painted shield",
+     "shield sb from sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "spear",
+    "pos": "n.",
+    "zh": "長矛",
+    "note": "第 2 段提到男孩曾以長矛獨自獵殺獅子；第 3 段說戰士很少沒有長矛與盾牌。",
+    "coll": [
+     "carry a spear"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "wrap",
+    "pos": "v.",
+    "zh": "包裹、裹住",
+    "note": "文中 worn wrapped around the body 是過去分詞片語，修飾 a sheet of fabric，說明布料的穿法。名詞 wrapper 指包裝紙。",
+    "coll": [
+     "wrap A around B",
+     "be wrapped in"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "beadwork",
+    "pos": "n.",
+    "zh": "串珠工藝",
+    "note": "bead（珠子）加 work 組成的複合名詞，為不可數名詞；beaded 是形容詞，表示用珠子裝飾的，例如 beaded jewelry。"
+   },
+   {
+    "type": "phrase",
+    "t": "be rarely seen without",
+    "zh": "很少沒有……地被看見",
+    "note": "rarely 是否定意味的副詞，與 without 合用，語意上等於「幾乎總是帶著」。本句說明戰士通常隨身帶著長矛與盾牌。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：矗立在莽原上、披著紅色毯子並帶著彩繪盾牌的馬賽人，是東非廣為人知的象徵之一。\n第 3 段：馬賽人的服飾因年齡、性別與地區而異。最容易辨認的衣物是 shúkà，是一塊包裹在身上穿的布。紅色是受歡迎的顏色……很少看到馬賽戰士身邊沒有長矛與盾牌。\n第 4 段：串珠工藝是馬賽文化重要的一部分……多彩的串珠飾品在男性與女性之間都很受歡迎。\n題目與正確選項：下列哪一張圖最能代表典型馬賽戰士的形象？(B) 身上披著包裹式布料、一手持長矛、旁邊有大型盾牌的人物（圖為灰階，顏色不作為判斷依據）。",
+  "aiFlags": [
+   "本題選項為四張替代圖，依官方原圖可見的包裹式服飾、長矛、盾牌等特徵重新繪製成灰階簡化圖；原圖無法確認的細節（顏色、材質、手中其他物品）一律沒有畫，也不作判斷依據，請老師確認。",
+   "文章第 4 段只說多彩串珠男女皆受歡迎，並未說戰士一定戴串珠；項鍊或串珠只是輔助線索，典型特徵不等於所有戰士的必備條件。",
+   "(B)(C)(D) 的區別依賴文章把 shúkà 稱為 most recognizable piece，以及 spear and shield 並列，並非明說戰士不穿其他服飾，請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-36": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "本題問「文章能讓我們得知馬賽人的什麼」，屬於細節辨識題，要把四個選項逐一回文章查證，注意是否有被改寫或過度推論。",
+   "第 2 段：馬賽人 resisted the urging of the Kenyan and Tanzanian governments to adopt a more modern lifestyle，並且 retained most of their traditions。文章沒有直接說 leave behind traditions，但明說政府催促他們採用較現代的生活方式，而他們保留了大部分傳統，可合理推知現代化的催促就是要他們放下部分傳統；四個選項中只有 (A) 有這樣的依據。",
+   "(B) 把「抵抗奴役」與「抵抗外來影響」硬連成因果，文章沒有這樣說；(C) 第 2 段說的是 Up until recently，過去的做法，不是現在一定要做；(D) 串珠由女性製作屬實，但文章說他們靠牲畜的肉、血、奶維生，沒有提到農耕。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 2 段說馬賽人抵抗了肯亞與坦尚尼亞政府「adopt a more modern lifestyle」的催促，並保留了大部分傳統；由此可合理推得政府曾敦促他們放下傳統（較現代的生活方式相對於傳統而言）。這是由原文合理推得，不是逐字陳述。"
+   },
+   "B": {
+    "why": "文章確實提到他們抵抗奴役（stood strong against slavery）和抵抗政府要求現代化，但沒有說他們「因為」過去被奴役而抵抗外來影響，也沒有說他們排斥外來影響的原因。這個因果關係是選項自行加上的，文章沒有提供。"
+   },
+   "C": {
+    "why": "第 2 段末句說「Up until recently」，表示那是直到最近之前的做法，且原文條件是取得戰士身分（warrior status），不是成為成年人；選項用現在式 has to，並把 warrior 換成 adult，兩處都與原文不符。"
+   },
+   "D": {
+    "why": "第 4 段說串珠飾品由女性製作，這一半是對的；但第 2 段說馬賽人幾乎完全靠牲畜的肉、血與奶維生，全文沒有提到女性務農，所以「good at beadwork and farming」的後半沒有依據。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "resist",
+    "pos": "v.",
+    "zh": "抵抗、抗拒",
+    "note": "文中 resisted the urging of... to adopt... 指抗拒政府的催促。名詞 resistance，形容詞 resistant（有抵抗力的）。",
+    "coll": [
+     "resist temptation",
+     "resist change"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "urge",
+    "pos": "v.",
+    "zh": "催促、力勸",
+    "note": "urge sb to V 表示力勸某人做某事；文中的 urging 是名詞，意為催促、敦促。",
+    "coll": [
+     "urge sb to V",
+     "the urging of sb"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "retain",
+    "pos": "v.",
+    "zh": "保留、保持",
+    "note": "文中 retained most of their traditions 指保留多數傳統；與 keep 相近但較正式。名詞 retention。",
+    "coll": [
+     "retain control",
+     "retain information"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "semi-nomadic",
+    "pos": "adj.",
+    "zh": "半游牧的",
+    "note": "semi- 表示「半」，nomadic 指游牧的；文中說馬賽人 wander in bands，即成群四處遷移。"
+   },
+   {
+    "type": "phrase",
+    "t": "up until recently",
+    "zh": "直到最近之前",
+    "note": "表示某種情況持續到不久之前才改變，暗示現在已不同，因此可用來判斷 (C) 的時間不合。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：馬賽人是肯亞與坦尚尼亞北部的半游牧民族，成群四處遷徙，幾乎完全以牲畜的肉、血和奶維生。多年來，這些無畏的男子抵擋了奴役，也抗拒了肯亞與坦尚尼亞政府要他們採取較現代生活方式的催促。事實上，他們是少數仍保留了大部分傳統的部落之一。直到最近，馬賽男孩要取得戰士的身分，唯一的方式是單獨用長矛殺死一頭獅子。\n題目與正確選項：從這篇文章我們可以得知馬賽人的什麼？(A) 他們曾被政府敦促放下傳統。",
+  "aiFlags": [
+   "(A)「政府敦促放下傳統」是由 adopt a more modern lifestyle 與 retained most of their traditions 兩處合理推得，並非原文逐字陳述，請老師確認是否採用「合理推論」的標示。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-37": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "本題問「關於馬賽服飾與串珠，何者為真」，四個選項分別對應第 3 段（服飾）和第 4 段（串珠），要逐項回原文核對主詞與對象。",
+   "(A) 第 3 段說偏好 checked, striped, or patterned 布料的是 women，不是 young adults；(B) 第 3 段說年輕男子在割禮後穿黑色數個月，並沒有說在成為戰士之前不能穿黑色；(D) 顏色有意義的是串珠（第 4 段 each color holds a special meaning），不是 shúkà。",
+   "(C) 第 4 段：原文是「19 世紀與歐洲人貿易之後，彩色玻璃珠取代天然材料」；選項說彩色玻璃珠飾在 19 世紀之後變得流行，是四個選項中最符合文章的答案，所以官方答案是 (C)。不過原文並沒有說玻璃珠要到 19 世紀結束後才開始流行，選項的時間表述不夠精確（見 aiFlags）。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 3 段說 women generally opt for checked, striped, or patterned pieces of cloth，偏好格紋、條紋與圖案布料的是「女性」，不是「年輕成人」。選項把主詞換掉了，與原文不符。"
+   },
+   "B": {
+    "why": "第 3 段只說年輕男子在割禮（circumcision）後穿黑色數個月，用來標示成年；文章沒有說他們在成為戰士之前就不得穿黑色，選項的「until they become warriors」是自行加上的條件。"
+   },
+   "C": {
+    "why": "第 4 段說天然材料在 19 世紀與歐洲人交易之前使用，之後被 colorful glass beads 取代，使串珠做得更精細。這表示彩色玻璃珠飾是在與歐洲人貿易之後普及，與選項最接近，其餘三項與原文不符或缺乏原文依據，所以官方答案是 (C)。但原文並沒有說玻璃珠要到 19 世紀結束後才開始流行，選項的時間表述不夠精確（見 aiFlags）。"
+   },
+   "D": {
+    "why": "第 4 段末句說每種顏色都有特殊意義（白色代表和平、綠色代表土地與生產、紅色代表團結與勇敢），這裡談的是串珠的顏色；第 3 段只說紅色是受歡迎的布料顏色，並沒有說 shúkà 的顏色代表部落中的重要性。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "circumcision",
+    "pos": "n.",
+    "zh": "割禮",
+    "note": "文中指標示男孩成年的儀式（a ritual signifying their coming of age）。注意拼字 circum-。"
+   },
+   {
+    "type": "phrase",
+    "t": "opt for",
+    "zh": "選擇",
+    "note": "文中 women generally opt for checked... 指女性通常選擇格紋、條紋或圖案的布料；opt 後面常接 for 加所選的東西（opt for sth），或接 to V（opt to V）。",
+    "coll": [
+     "opt for sth",
+     "opt to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "replace",
+    "pos": "v.",
+    "zh": "取代",
+    "note": "文中被動語態 They were then replaced by colorful glass beads，意思是天然材料被玻璃珠取代；replace A with B 與 A be replaced by B 同義。",
+    "coll": [
+     "replace A with B",
+     "A be replaced by B"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "signify",
+    "pos": "v.",
+    "zh": "象徵、表示",
+    "note": "文中 a ritual signifying their coming of age 為現在分詞片語修飾 a ritual。名詞 significance，形容詞 significant。"
+   },
+   {
+    "type": "phrase",
+    "t": "stand for",
+    "zh": "代表、象徵",
+    "note": "第 4 段 White stands for peace 指白色象徵和平；後面 green for land... 省略了重複的 stands。",
+    "coll": [
+     "A stands for B"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 3 段：馬賽人的服飾依年齡、性別與地區而異……紅色是受歡迎的顏色，女性通常選擇格紋、條紋或有圖案的布料。年輕男子在割禮後的數個月內穿黑色，這個儀式象徵他們進入成年。\n第 4 段：串珠飾品由女性製作，以工藝繁複而聞名。在 19 世紀與歐洲人貿易之前，人們使用黏土、貝殼、象牙等天然材料。這些材料後來被彩色玻璃珠取代，使串珠工藝能有更細緻的設計與配色。多彩的串珠在男女之間都很受歡迎。每種顏色都有特殊的意義：白色代表和平，綠色代表土地與生產，而紅色是馬賽人最喜愛的顏色，象徵團結與勇敢。\n題目與正確選項：下列關於馬賽服飾與串珠的敘述何者正確？(C) 彩色玻璃珠飾在 19 世紀之後變得流行。",
+  "aiFlags": [
+   "(C) 的 after the 19th century 若嚴格解讀為「19 世紀結束之後」，與原文「19 世紀與歐洲人貿易之後」略有出入；原文只說玻璃珠在與歐洲人貿易後取代天然材料，並未寫明確切年代。解析依官方答案，視為對該時間點的概括改寫。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-38": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "本題問作者「為什麼」在第 3 段最後引用 Blixen 的話，是寫作目的題，要看被引用句的上下文：引文前一句是 A Maasai warrior is rarely seen without his spear and shield。",
+   "引文說 their weapons and finery are as much a part of their being as are a stag’s antlers：如同鹿角之於雄鹿，武器與裝飾品也是戰士身分與存在不可分割的一部分。這是用比喻來加強前一句「戰士幾乎總帶著長矛與盾牌」的意思。",
+   "比較選項：(A) 鹿只是比喻的喻依，文章不是在講狩獵；(B) 引文沒有列舉武器種類；(D) 比較的是「武器與戰士」像「鹿角與雄鹿」，不是戰士的行為與雄鹿的行為相似；所以選 (C)。"
+  ],
+  "options": {
+   "A": {
+    "why": "引文中的 stag 是用來打比方的雄鹿，括號註明 a male deer’s horns 只是幫讀者理解 antlers；整段與整篇都沒有談馬賽戰士如何在野外獵鹿，把比喻當成真實狩獵情境是誤讀。"
+   },
+   "B": {
+    "why": "引文提到 weapons and finery，但沒有說明有哪些種類的武器；第 3 段前面提到的長矛與盾牌是作者自己的陳述，引文的功能是強調武器與服飾的重要，而不是舉例列出武器種類。"
+   },
+   "C": {
+    "why": "引文把武器與裝飾品比作鹿角，說它們與戰士的存在密不可分（as much a part of their being as...），緊接在「戰士很少沒有長矛與盾牌」之後，目的就是強調武器是戰士裝扮中不可分割的一部分。"
+   },
+   "D": {
+    "why": "引文的比較對象是「武器與裝飾品」和「鹿角」：都是主體不可分的一部分，並不是在比較戰士的行為與雄鹿的行為。選項把比較的對象換成 behavior，與引文的邏輯不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "antler",
+    "pos": "n.",
+    "zh": "鹿角",
+    "note": "指雄鹿的分叉角，通常用複數 antlers；文中括號補充 a male deer’s horns 說明其意思。"
+   },
+   {
+    "type": "word",
+    "t": "finery",
+    "pos": "n.",
+    "zh": "華麗的服飾、裝飾",
+    "note": "不可數名詞，指盛裝與飾品；文中與 weapons 並列，指戰士的裝備與裝飾。"
+   },
+   {
+    "type": "phrase",
+    "t": "as much A as B",
+    "zh": "和 B 一樣是 A",
+    "note": "文中 are as much a part of their being as are a stag’s antlers，意思是武器與服飾之於戰士，和鹿角之於雄鹿一樣是不可分的一部分；as 後面的 are 與主詞倒裝為書面用法。",
+    "coll": [
+     "as much a part of sth as..."
+    ]
+   },
+   {
+    "type": "word",
+    "t": "exemplify",
+    "pos": "v.",
+    "zh": "舉例說明、作為……的例子",
+    "note": "(B) 選項用字，To exemplify 指以例子說明；與 emphasize（強調）功能不同，是解題時要區分的寫作目的。"
+   },
+   {
+    "type": "word",
+    "t": "inseparable",
+    "pos": "adj.",
+    "zh": "不可分割的",
+    "note": "in- 表否定，separable 為可分開的；常搭配 be inseparable from sth。",
+    "coll": [
+     "be inseparable from sth"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 3 段末：很少看到馬賽戰士身邊沒有他的長矛與盾牌。用 Blixen 的話來說：「他們的武器與裝飾，就像雄鹿的鹿角一樣，是他們存在的一部分。」（鹿角是雄鹿的角。）\n題目與正確選項：作者為什麼在第 3 段末引用 Blixen 的評論？(C) 為了強調武器是馬賽戰士裝扮中不可分割的一部分。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-39": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "本題是 NOT 題，要找文章「沒有討論」的面向，所以把四個選項各自回文章找依據，找不到依據的就是答案。",
+   "Functions：第 1 段說安全帽用來保護頭部免受墜落物傷害，第 2 段有 suspension system 減緩衝擊；Appearances：第 2 段的黑色油漆、第 3 段的顏色代碼；Materials：第 2、3 段的 canvas and leather、aluminum、fiberglass、thermoplastic。",
+   "Limitations（限制、缺點）：全文談功能、外觀、材質、演進與市場，沒有一段討論安全帽本身的限制或缺點，所以 (D) 是沒有被討論的面向。"
+  ],
+  "options": {
+   "A": {
+    "why": "文章有談功能：第 1 段說安全帽保護頭部不受墜落物傷害，第 2 段說懸吊系統可減緩衝擊，第 3 段說通風設計讓配戴者較涼爽、面罩讓人看清危險物，這些都屬於功能，所以這個面向有被討論。"
+   },
+   "B": {
+    "why": "文章有談外觀：第 2 段說最早的 Hard Boiled Hat 外面塗黑色油漆，第 3 段說黃色、白色（或黑色）、綠色的安全帽各有不同使用者，這些都是安全帽外觀上的特徵，所以這個面向有被討論。"
+   },
+   "C": {
+    "why": "文章有談材質：第 2 段說早期使用蒸過的帆布與皮革，第 3 段說後來演進到鋁、玻璃纖維，最後是熱塑性塑膠，是材質演變的完整描述，所以這個面向有被討論。"
+   },
+   "D": {
+    "why": "文章全篇談的是安全帽的發明、演進、配件與市場，沒有說明它的限制或缺點（例如保護不了什麼情況），也沒有討論可能的不足，因此「限制」是文章沒有討論的面向，故為答案。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "limitation",
+    "pos": "n.",
+    "zh": "限制、局限",
+    "note": "常用複數 limitations 指缺點、不足之處；也可指規定的限度。動詞 limit。",
+    "coll": [
+     "have limitations",
+     "a limitation on sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "suspension",
+    "pos": "n.",
+    "zh": "懸吊、懸掛",
+    "note": "文中 suspension system 指安全帽內部的懸吊結構，用來減少衝擊；suspension 也可指暫停、停學等，要看語境。"
+   },
+   {
+    "type": "word",
+    "t": "ventilated",
+    "pos": "adj.",
+    "zh": "通風的",
+    "note": "文中 a ventilated hard hat 指有通風設計的安全帽；動詞 ventilate，名詞 ventilation。"
+   },
+   {
+    "type": "word",
+    "t": "thermoplastic",
+    "pos": "n.",
+    "zh": "熱塑性塑膠",
+    "note": "第 3 段列出的最後一種材質；題目只需知道它屬於「材質」的一例即可。"
+   },
+   {
+    "type": "phrase",
+    "t": "mandatory",
+    "zh": "強制的、義務的",
+    "note": "第 2 段 made mandatory 指被規定為必須使用（形容詞 mandatory）；近義字 compulsory。",
+    "coll": [
+     "be made mandatory",
+     "mandatory courses"
+    ]
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：安全帽是一種主要用於工地的頭盔，用來保護頭部免受墜落物造成的傷害……\n第 2 段：……Bullard……決定製造一種每位工人都買得起、又輕到可以整天戴的頭部防護裝置。Hard Boiled Hat 因此誕生，以蒸過的帆布與皮革製成，外層塗上黑漆，並有減緩衝擊的懸吊系統……\n第 3 段：過去一個世紀，安全帽已大幅進步，從帆布與皮革演進到鋁、玻璃纖維，最後是熱塑性塑膠……後來還發展出通用的顏色代碼，用來辨識工地上的人員與角色。\n題目與正確選項：下列哪一個關於安全帽的面向在文中沒有被討論？(D) 它們的限制。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-40": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先把四個項目回文章定位：d（hats with tar）在第 2 段第 2 句 Before the war, workers used to smear their hats with coal tar；c（canvas and leather）在第 2 段 The Hard Boiled Hat... using steamed canvas and leather；a（fiberglass）和 b（see-through face shields）都在第 3 段。",
+   "d 與 c 的先後有明確時序詞：Before the war 工人在帽子上塗煤焦油，之後 1919 年 Bullard 才做出帆布與皮革製的 Hard Boiled Hat，所以 d → c。",
+   "c 與 a 的先後：第 3 段 evolving from canvas and leather to aluminum, fiberglass, and, eventually, to thermoplastic，帆布與皮革在前、玻璃纖維在後，所以 c → a。",
+   "a 與 b 的先後屬於推論：文章先說材質演進（Over the past century），再說 Recently, new models... see-through face shields were attached，面罩是近年的新款，所以 a → b；因此順序為 d → c → a → b，選 (A)。"
+  ],
+  "options": {
+   "A": {
+    "why": "d 出現在戰前（第 2 段 Before the war 塗煤焦油）、c 是 1919 年的 Hard Boiled Hat、a 是第 3 段材質演進中帆布與皮革之後的玻璃纖維、b 是第 3 段 Recently 才出現的透明面罩，順序為 d → c → a → b，符合全部線索。"
+   },
+   "B": {
+    "why": "此選項把 c 放在 d 前面，但第 2 段明說 Before the war 工人用煤焦油塗帽子，Bullard 的帆布皮革帽是戰後（1919 年）才發明的，所以 d 應在 c 之前，選項的開頭兩項順序與原文相反。"
+   },
+   "C": {
+    "why": "此選項把 d 放在最後，但煤焦油是戰前工人保護頭部的方式，是最早出現的，不可能晚於玻璃纖維與透明面罩；同時 b 排在 a 前面也與第 3 段的先材質、後近年新款的順序不合。"
+   },
+   "D": {
+    "why": "前兩項 d → c 正確，但 b 排在 a 前面。第 3 段先寫材質從帆布皮革演進到鋁、玻璃纖維、熱塑性塑膠，再以 Recently 引入新款與配件（如透明面罩），因此玻璃纖維較早、透明面罩較晚，選項後兩項顛倒。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "smear",
+    "pos": "v.",
+    "zh": "塗抹",
+    "note": "文中 smear their hats with coal tar 指把煤焦油抹在帽子上；用法為 smear A with B，也可說 smear B on A。",
+    "coll": [
+     "smear A with B",
+     "smear B on A"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "canvas",
+    "pos": "n.",
+    "zh": "帆布",
+    "note": "文中指蒸過（steamed）的帆布材料，不可數；也可指畫布。"
+   },
+   {
+    "type": "word",
+    "t": "fiberglass",
+    "pos": "n.",
+    "zh": "玻璃纖維",
+    "note": "文中列為安全帽材質演進中的一種，不可數名詞；英式拼法為 fibreglass。"
+   },
+   {
+    "type": "phrase",
+    "t": "evolve from A to B",
+    "zh": "從 A 演變成 B",
+    "note": "第 3 段 evolving from canvas and leather to aluminum... 表示材質的演進順序，可用來判斷先後；名詞 evolution。",
+    "coll": [
+     "evolve into sth"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "see-through",
+    "zh": "透明的",
+    "note": "see-through face shields 指能透視的面罩；是由 see through 變成的複合形容詞。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：在戰前，工人習慣在帽子上塗煤焦油來保護頭部……Hard Boiled Hat 因此誕生，以蒸過的帆布與皮革製成，外層塗上黑漆……\n第 3 段：過去一個世紀，安全帽已大幅進步，從帆布與皮革演進到鋁、玻璃纖維，最後是熱塑性塑膠。近年來，新款式被推出，配件也不斷增加，以符合在各種工作場所勞動者的需求。例如，發展出通風的安全帽讓配戴者更涼爽，並加裝透明面罩以便更清楚看到潛伏在上方的危險。\n題目與正確選項：下列保護性帽子出現的順序為何？(A) d → c → a → b（塗煤焦油的帽子 → 帆布與皮革帽 → 玻璃纖維帽 → 有透明面罩的帽子）。",
+  "aiFlags": [
+   "a（玻璃纖維）與 b（透明面罩）的先後，文章沒有給出明確年代，是依第 3 段「材質演進（過去一個世紀）」在前、「Recently... 新款與配件」在後的敘述順序推論。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-41": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "本題是 true 題，要拿每個選項回文章查證，特別注意數字、時間與主詞是否被改動。",
+   "(A) 第 4 段：2016 年 21 億美元、預期 2025 年 31.9 億美元，九年成長約一半，不是每十年翻倍；(C) 第 2 段列舉了 1931 年胡佛水壩與 1933 年金門大橋等要求配戴安全帽的大型工程，沒有提供首次強制使用的年份，也沒有說 1920 年代已是標準配備；(D) 第 3 段的顏色是用來辨識人員角色，但依據是工地上的職位（一般工人、主管、檢查員），不是不同產業。",
+   "(B) 第 2 段：Bullard 從戰場回來，having witnessed the life-saving power of the metal helmet in the War，decided to produce a head protection device，所以靈感與戰時經驗有關。文章沒有用 inspiration 一字，但分詞構句交代了他決定製造的背景，屬合理概括。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 4 段只給兩個數字：2016 年 21 億美元，預期 2025 年 31.9 億美元。九年間約成長一半，不到翻倍，也沒有「每十年」的說法，選項把數字誇大，與原文不符。"
+   },
+   "B": {
+    "why": "第 2 段說安全帽的發明者 Bullard 剛從一次大戰返國，目睹金屬頭盔在戰爭中的救命力量（having witnessed the life-saving power of the metal helmet），因而決定做出工人可用的頭部防護裝置，所以靈感來自戰時經驗。"
+   },
+   "C": {
+    "why": "第 2 段說安全帽在 1919 年發明，之後「Soon, hard hats became widely used」，並列舉 1931 年胡佛水壩與 1933 年金門大橋等要求配戴安全帽的大型工程。文章沒有提供首次強制使用的年份；widely used 也只說明廣泛使用，並未指出 1920 年代已成為建築工人的標準配備，所以這個選項缺乏原文依據。"
+   },
+   "D": {
+    "why": "第 3 段的顏色代碼是為了辨識「工地上人員與其角色」：黃色給一般工人與承包商，白色或黑色給主管，綠色給檢查員與新進者，是依職務區分，不是依不同產業區分。選項把分類依據換掉了。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "witness",
+    "pos": "v.",
+    "zh": "目睹、親眼見到",
+    "note": "文中 having witnessed 是完成式分詞構句，表示在「決定製造」之前已經看過；witness 也可作名詞，指目擊者。",
+    "coll": [
+     "witness an accident",
+     "a witness to sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "affordable",
+    "pos": "adj.",
+    "zh": "負擔得起的、價格合理的",
+    "note": "文中 affordable for every worker 指價格是每位工人都買得起；動詞 afford。",
+    "coll": [
+     "affordable prices",
+     "be affordable for sb"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "mandatory",
+    "pos": "adj.",
+    "zh": "強制的",
+    "note": "第 2 段 made mandatory 指被規定為必須使用；make + 受詞 + 形容詞 為使受詞成為某種狀態。"
+   },
+   {
+    "type": "phrase",
+    "t": "be expected to V",
+    "zh": "預期會……",
+    "note": "第 4 段 are expected to reach USD 3.19 billion in 2025 表示預測值；與已發生的 totaled 對比，一個是事實、一個是預期。",
+    "coll": [
+     "be expected to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "total",
+    "pos": "v.",
+    "zh": "總計達",
+    "note": "文中 Global sales ... totaled USD 2.1 billion 的 total 是動詞，表示總額為；也可作名詞與形容詞。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：安全帽由 Edward W. Bullard 在 1919 年發明，他剛從第一次世界大戰回來。……Bullard 目睹了金屬頭盔在戰爭中救命的力量，決定製造一種每位工人都買得起、又輕到可以整天戴的頭部防護裝置……後來在 1931 年的胡佛水壩與 1933 年的金門大橋等大型工程中，這種頭部護具被規定為工地必備。\n第 4 段：2016 年全球安全帽銷售額共計 21 億美元，預計 2025 年將達到 31.9 億美元。\n題目與正確選項：根據本文，下列關於安全帽的敘述何者正確？(B) 其靈感來自發明者的戰時經驗。",
+  "aiFlags": [
+   "文章沒有使用「inspiration」一字；(B) 是依第 2 段 having witnessed the life-saving power of the metal helmet in the War, decided to produce... 的敘述所做的合理概括。",
+   "(C) 的排除依賴 Soon, hard hats became widely used 與「標準配備」的語意落差（文章只列舉 1931、1933 年兩個要求配戴安全帽的工程，沒有說明首次強制使用的年份），請老師確認。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-42": {
+  "schema": 2,
+  "answer": "B",
+  "status": "reviewed",
+  "key": [
+   "本題問文章用哪些字來指稱 hard hat，所以要回文章找「指同一個東西的名詞」，不是找文章出現過的字就行。",
+   "逐項查證：a. tool 見第 1 段 the number one safety tool；c. device 見第 2 段 a head protection device；d. helmet 見第 1 段 A hard hat is a helmet；f. headgear 見第 1 段與第 2 段 the headgear。",
+   "b. code 出現在第 3 段 color code，指顏色代碼，不是安全帽；e. accessory 見第 3 段 accessories added，指加裝的配件，不是安全帽本身，所以答案是 a, c, d, f，選 (B)。"
+  ],
+  "options": {
+   "A": {
+    "why": "此選項含 b（code）和 e（accessory）。code 在文中是 a common color code，指顏色代碼；accessory 指加在安全帽上的配件，兩者都不是指安全帽本身，所以這組合不正確。"
+   },
+   "B": {
+    "why": "tool（第 1 段 safety tool）、device（第 2 段 head protection device）、helmet（第 1 段 A hard hat is a helmet）、headgear（第 1、2 段 the headgear）都指安全帽本身，四個字剛好是 a, c, d, f。"
+   },
+   "C": {
+    "why": "此選項含 e（accessory）。第 3 段 new models have been introduced and accessories added 中，accessories 是額外加上去的配件（如收音機、感測器），並非安全帽本身；且漏掉了指稱安全帽的 a（tool）。"
+   },
+   "D": {
+    "why": "此選項同樣含 e（accessory），指的是附加配件而非安全帽；同時漏掉 c（device），而第 2 段 a head protection device 確實是用來指安全帽的字，所以組合不完整。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "headgear",
+    "pos": "n.",
+    "zh": "頭部穿戴物、頭盔類",
+    "note": "文中兩次用來指代 hard hat（the headgear has saved countless lives；The headgear was later made mandatory），為不可數名詞。"
+   },
+   {
+    "type": "word",
+    "t": "device",
+    "pos": "n.",
+    "zh": "裝置、設備",
+    "note": "文中 a head protection device 指頭部防護裝置，是 hard hat 的另一種說法；動詞 devise 為設計、想出（拼法不同，不要混淆）。"
+   },
+   {
+    "type": "word",
+    "t": "accessory",
+    "pos": "n.",
+    "zh": "配件、附件",
+    "note": "第 3 段 accessories added 指加裝在安全帽上的東西，如收音機、感測器、相機，與安全帽本身是不同層次。",
+    "coll": [
+     "fashion accessories"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "refer to",
+    "zh": "指稱",
+    "note": "題目 used in the passage to refer to the hard hat 的 refer to 指某詞所指的對象；refer to A as B 表示把 A 稱為 B。",
+    "coll": [
+     "refer to A as B"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "code",
+    "pos": "n.",
+    "zh": "代碼、規範",
+    "note": "文中 color code 指用顏色代表職務角色的規則，並非安全帽的別稱；code 也可指程式碼、密碼。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 1 段：安全帽是主要用於工地、保護頭部免受墜落物傷害的頭盔。自二十世紀初問世以來，這種頭部護具拯救了無數生命，被視為建築工人的頭號安全工具。\n第 2 段：……一種頭部防護裝置……\n第 3 段：……新款式被推出，配件也不斷增加……通用的顏色代碼……\n題目與正確選項：文中用下列哪些字來指稱安全帽？a. 工具 b. 代碼 c. 裝置 d. 頭盔 e. 配件 f. 頭部護具；(B) a, c, d, f。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-43": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "本題問「從文章可得知斑馬魚的什麼」，是整篇主旨與細節的綜合題，選項是四個以疑問詞開頭的說法，要看文章是否真的回答了這些問題。",
+   "全文脈絡：第 1 段介紹斑馬魚的自我修復能力，第 2 段指出人類與斑馬魚基因相似、科學家希望有朝一日人類能再生器官，第 3、4 段是視網膜與 GABA 研究，第 5 段說若人體試驗成功，許多盲人可能受益。這些都說明斑馬魚在醫療上可能的貢獻。",
+   "排除：(A) 文章沒有講如何在實驗室研究；(B) 第 2 段說自我修復仍是 mystery，第 4 段的 GABA 研究只是找到線索，沒有說清楚再生能力從何而來；(C) 只說共有 70% 基因，沒有解釋為什麼；所以選 (D)。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 1 段只說斑馬魚適合當實驗對象的原因（體型小、容易繁殖、成長快、身體透明），沒有教人應該如何在實驗室研究牠們。選項的 how they should be studied 在文中沒有被回答。"
+   },
+   "B": {
+    "why": "第 2 段把再生能力稱為 mystery，第 4 段的研究只指出 GABA 在其中扮演重要角色，仍是研究中的線索，沒有說明這能力究竟從哪裡來，所以文章沒有真正回答 where they derive their regenerative ability。"
+   },
+   "C": {
+    "why": "第 2 段只陳述人類與斑馬魚共有 70% 的基因、84% 的人類疾病相關基因在斑馬魚身上有對應者，這是描述相似程度，並沒有解釋斑馬魚「為什麼」和人類共享遺傳密碼。"
+   },
+   "D": {
+    "why": "文章從第 2 段（科學家希望人類能再生眼睛、心臟、脊椎）到第 3 段（可能帶來視網膜損傷導致失明的新療法）到第 5 段（近 4 千萬名盲人或許受惠），反覆談斑馬魚可能對醫學帶來的貢獻，是文章最能回答的問題。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "regenerate",
+    "pos": "v.",
+    "zh": "使再生、再生",
+    "note": "第 2 段 allow humans to regenerate such organs as eyes... 中 regenerate 作及物動詞，指讓器官重新長出；名詞 regeneration（第 3、4 段出現）。",
+    "coll": [
+     "regenerate tissue"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "counterpart",
+    "pos": "n.",
+    "zh": "對應的人或物",
+    "note": "第 2 段 find a counterpart in zebrafish 指在斑馬魚身上找得到對應的基因；常用於兩個系統中功能相當的東西。",
+    "coll": [
+     "find a counterpart in sth"
+    ]
+   },
+   {
+    "type": "phrase",
+    "t": "above all",
+    "zh": "最重要的是、尤其",
+    "note": "第 1 段 Above all, they possess some amazing “self-healing” power 用來引出最突出的一點；是篇首列舉優點後的重點標示。"
+   },
+   {
+    "type": "phrase",
+    "t": "in captivity",
+    "zh": "在人工飼養下",
+    "note": "第 1 段 breed easily in captivity 指在人工環境中容易繁殖；相對於 in the wild（在野外）。"
+   },
+   {
+    "type": "phrase",
+    "t": "give rise to",
+    "zh": "引起、導致",
+    "note": "第 3 段 may give rise to new treatments 指可能產生新的療法；後接結果。",
+    "coll": [
+     "give rise to sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "advancement",
+    "pos": "n.",
+    "zh": "進步、進展",
+    "note": "選項 (D) medical advancements 指醫學上的進步；動詞 advance。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：近期研究顯示，人類與斑馬魚擁有相同的主要器官，並共有 70% 的基因。此外，人類與疾病相關的基因有 84% 能在斑馬魚身上找到對應者。因此，科學家希望了解這種魚自我修復的奧祕，或許有一天能讓人類再生眼睛、心臟與脊椎等器官。\n第 5 段：……若這項研究在人類身上證實成功，全世界近 4 千萬名失明者當中，有些人或許有一天會感謝一條小小的、有條紋的魚。\n題目與正確選項：從本文我們可以得知斑馬魚的什麼？(D) 牠們可能為醫學進步帶來什麼。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-44": {
+  "schema": 2,
+  "answer": "C",
+  "status": "reviewed",
+  "key": [
+   "本題問關於斑馬魚體內 GABA 何者為真，答案集中在第 4 段，要特別看 GABA 的定義與實驗結果。",
+   "第 4 段先定義 GABA：a chemical messenger in the brain that reduces the activity of neurons；再說 lowering GABA levels in zebrafish can trigger retina regeneration，而 a high level of GABA concentration will suppress the regeneration process。",
+   "(C) 對應「降低 GABA 會觸發視網膜再生」。(A) 與定義相反（GABA 是抑制神經活動）；(B) 文章沒有說斑馬魚腦中 GABA 含量高；(D) 文章沒有說 GABA 含有促進神經生長的化學元素；所以選 (C)。選項的 in the brain 是依 GABA 為腦中的化學訊息物質所補的細節。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 4 段把 GABA 定義為會降低神經元活動的腦內化學訊息物質（reduces the activity of neurons），所以提高 GABA 會減弱而非促進神經活動；且高濃度 GABA 在實驗中是抑制再生，選項與原文方向相反。"
+   },
+   "B": {
+    "why": "文章沒有提到斑馬魚腦中 GABA 的含量本來高或低，只說降低 GABA 可觸發再生、高濃度會抑制再生。選項「there is a high level of GABA」是文章沒有提供的資訊。"
+   },
+   "C": {
+    "why": "第 4 段 They found that lowering GABA levels in zebrafish can trigger retina regeneration，降低 GABA 濃度能啟動視網膜再生，選項 stimulate retina regrowth 為同義改寫；GABA 是腦中的化學訊息物質，故 in the brain 是合理的補述。"
+   },
+   "D": {
+    "why": "第 4 段只說 GABA 是腦中的化學訊息物質，作用是減少神經元活動，沒有說它含有某些「化學元素」去促進神經元生長；選項對 GABA 的描述與原文的定義和實驗結果都不符。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "neurotransmitter",
+    "pos": "n.",
+    "zh": "神經傳導物質",
+    "note": "第 4 段說 GABA 是一種 neurotransmitter，並以 a chemical messenger in the brain 解釋；neuro- 表神經。"
+   },
+   {
+    "type": "word",
+    "t": "trigger",
+    "pos": "v.",
+    "zh": "觸發、引發",
+    "note": "第 4 段 lowering GABA levels... can trigger retina regeneration 指降低 GABA 會啟動再生；與選項 (C) 的 stimulate 意思相近。",
+    "coll": [
+     "trigger a reaction",
+     "trigger an alarm"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "suppress",
+    "pos": "v.",
+    "zh": "抑制、壓制",
+    "note": "第 4 段 a high level of GABA concentration will suppress the regeneration process，高濃度抑制再生；與 trigger 相對。名詞 suppression。",
+    "coll": [
+     "suppress a cough",
+     "suppress growth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "concentration",
+    "pos": "n.",
+    "zh": "濃度；專注",
+    "note": "本題指化學物質的濃度（GABA concentration）；也常用於 concentration on... 表示專注。"
+   },
+   {
+    "type": "word",
+    "t": "retina",
+    "pos": "n.",
+    "zh": "視網膜",
+    "note": "眼睛內感光的組織；retinal 是形容詞（第 3 段 retinal damage），retina 是名詞。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 4 段：為了確切了解斑馬魚的視網膜如何再生，研究團隊觀察了神經傳導物質 γ-胺基丁酸（GABA），這是一種腦中的化學訊息物質，會降低神經元的活動。他們發現，降低斑馬魚體內的 GABA 濃度能觸發視網膜再生，而高濃度的 GABA 則會抑制再生過程。這顯示 GABA 在這種魚恢復視力的能力中扮演重要角色。\n題目與正確選項：下列關於斑馬魚的 GABA 的敘述何者正確？(C) 降低腦中的 GABA 濃度可以刺激視網膜重新生長。",
+  "aiFlags": [
+   "原文說的是 lowering GABA levels in zebrafish，選項 (C) 補上 in the brain；GABA 在文中被定義為 chemical messenger in the brain，故視為合理的補述，但這是依定義推得，不是原文逐字陳述。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-45": {
+  "schema": 2,
+  "answer": "A",
+  "status": "reviewed",
+  "key": [
+   "先回第 3 段找 replicated 的句子：If the process can be replicated in humans, it may give rise to new treatments... 其中 the process 指斑馬魚視網膜在三到四週內恢復視力的再生過程。",
+   "替換的方法：把四個選項代回去看語意，replicate the process in humans 指把斑馬魚身上的再生過程在人類身上「重現、複製」。reproduce 有「複製、重現」的意思，最貼近。",
+   "排除：(B) reassemble 是把零件重新組裝；(C) recycle 是回收再利用；(D) restore 是恢復原狀，同段不遠處剛出現 vision is restored，容易被誤導，但這裡被複製的是「過程」，不是把視力恢復，所以選 (A)。"
+  ],
+  "options": {
+   "A": {
+    "why": "reproduce 除了「繁殖」，也有「複製、重現」之意，可指在別處重現同樣的結果或過程。replicated in humans 就是把斑馬魚的再生過程在人類身上重現，與 reproduced 語意最接近。"
+   },
+   "B": {
+    "why": "reassemble 是「重新組裝、重新集合」，指把拆開的部件裝回去，著重零件的組合；本句談的是把一個生理過程在人類身上做出相同的結果，不是組裝零件，所以語意不符。"
+   },
+   "C": {
+    "why": "recycle 是「回收再利用」，指把廢棄物或舊物再加工使用；本句 the process 是再生的生理過程，並不是廢棄後再用的東西，這個字本身用法正常，但不符合本句語境。"
+   },
+   "D": {
+    "why": "restore 是「恢復」，與同段不遠處 vision is restored 的用字有關，所以容易誤選；但句子是被動語態，被 replicated 的對象是 the process（過程），要在人類身上「重現」這個過程，而不是「恢復」這個過程，語意不合。"
+   }
+  },
+  "notes": [
+   {
+    "type": "word",
+    "t": "replicate",
+    "pos": "v.",
+    "zh": "複製、重現",
+    "note": "文中 the process can be replicated in humans 是被動語態，指在人類身上重現同樣的過程；也常用於實驗結果被其他研究者重現。名詞 replication。",
+    "coll": [
+     "replicate the results",
+     "replicate a study"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "reproduce",
+    "pos": "v.",
+    "zh": "複製、重現；繁殖",
+    "note": "第一義是「複製、重現」，如 reproduce the results；第二義是生物「繁殖」；名詞 reproduction。這裡取第一義。",
+    "coll": [
+     "reproduce the results"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "restore",
+    "pos": "v.",
+    "zh": "恢復、修復",
+    "note": "第 3 段 vision is restored 指視力被恢復；restore 強調回到原有狀態，與 replicate 的「重現」不同。",
+    "coll": [
+     "restore order",
+     "restore sb’s sight"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "recycle",
+    "pos": "v.",
+    "zh": "回收再利用",
+    "note": "指將廢物處理後重新使用，名詞 recycling；本題為干擾選項。"
+   },
+   {
+    "type": "word",
+    "t": "reassemble",
+    "pos": "v.",
+    "zh": "重新組裝",
+    "note": "re- 表再次，assemble 為組裝、集合；本題為干擾選項。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 3 段：……他們已經知道，視網膜受損可能導致斑馬魚失明，但視力只需要三到四週就能恢復。斑馬魚視網膜的結構與細胞種類，與人類的幾乎完全相同。如果這個過程能在人類身上重現（replicated），或許就能帶來治療視網膜受損所導致失明的新方法。\n題目與正確選項：下列何者在意義上最接近第 3 段中的 “replicated”？(A) 重現、複製（Reproduced）。",
+  "aiFlags": [],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
+ "111-46": {
+  "schema": 2,
+  "answer": "D",
+  "status": "reviewed",
+  "key": [
+   "本題問哪一句是「opinion 而不是 fact」，所以要把每個選項回文章看：是已確認的資料或事件（fact），還是推測、期望（opinion／預測）。",
+   "(A) 第 2 段 share 70 percent of the genes 是研究顯示的數據；(B) 第 1 段 When blinded, they can quickly regain the ability to see 與第 3 段 only takes about three to four weeks 是已觀察到的結果；(C) 第 5 段 The team is beginning to test the GABA theory on mice 是正在進行的事。",
+   "(D) 對應第 2 段 Scientists thus hope that understanding... may one day allow humans to regenerate...：用 hope、may、one day 表達期待與可能性，是尚未證實的期望，所以是 opinion 而非 fact，選 (D)。"
+  ],
+  "options": {
+   "A": {
+    "why": "第 2 段 Recent studies show... share 70 percent of the genes 說明這是研究所顯示的資料，可以查證與量測，屬於事實性的陳述，不是個人意見或期望。"
+   },
+   "B": {
+    "why": "第 1 段說斑馬魚失明後能很快恢復視力，第 3 段也說視網膜損傷後約三到四週視力便恢復，這是已被觀察到的現象，屬於事實，不是意見。"
+   },
+   "C": {
+    "why": "第 5 段 The team is beginning to test the GABA theory on mice 說研究團隊開始在小鼠身上測試，這是正在進行的研究行動，屬於事實。選項說的是測試的內容，沒有預測結果。"
+   },
+   "D": {
+    "why": "原文是 Scientists thus hope that understanding... may one day allow humans to regenerate...，hope、may、one day 都表示科學家的期望和尚未證實的可能性，所以這句屬於期望或推測（opinion），不是已證實的事實。"
+   }
+  },
+  "notes": [
+   {
+    "type": "phrase",
+    "t": "may one day",
+    "zh": "有朝一日或許會",
+    "note": "第 2 段 may one day allow humans to regenerate... 用 may 表可能性，one day 表不確定的未來，用來判斷這是期望而非事實。"
+   },
+   {
+    "type": "word",
+    "t": "hope",
+    "pos": "v.",
+    "zh": "希望",
+    "note": "第 2 段 Scientists thus hope that... 表示科學家的期望。hope＋that 子句可以表達對未來結果的期望，也可以表達希望目前或過去的情況為真，例如 I hope you are well. 本題依 hope、may、one day 判定為尚未證實的未來可能性。",
+    "coll": [
+     "hope that S + V",
+     "hope to V"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "associated",
+    "pos": "adj.",
+    "zh": "相關的",
+    "note": "第 2 段 human genes associated with disease 中 associated 是過去分詞當後置形容詞，修飾 genes；associate A with B 為「把 A 與 B 聯想或關聯在一起」。",
+    "coll": [
+     "be associated with sth"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "agenda",
+    "pos": "n.",
+    "zh": "議程、待辦事項",
+    "note": "第 5 段 human trials will be next on the agenda 指人體試驗是下一步要進行的事項；on the agenda 表示列入計畫。",
+    "coll": [
+     "on the agenda"
+    ]
+   },
+   {
+    "type": "word",
+    "t": "opinion",
+    "pos": "n.",
+    "zh": "意見、看法",
+    "note": "題目 an opinion, but NOT a fact 的意思是主觀的看法或期望，不是可查證的事實；形容詞 opinionated 指固執己見的。"
+   }
+  ],
+  "words": [],
+  "phrases": [],
+  "patterns": [],
+  "grammar": "",
+  "zh": "第 2 段：近期研究顯示，人類與斑馬魚擁有相同的主要器官，並共有 70% 的基因……因此，科學家希望了解這種魚自我修復的奧祕，或許有一天能讓人類再生眼睛、心臟與脊椎等器官。\n第 5 段：研究團隊開始在小鼠身上測試 GABA 理論。若成功，接下來就會進行人體試驗……\n題目與正確選項：根據本文，下列何者是意見而非事實？(D) 了解斑馬魚的再生機制，也許能讓人類重新長出器官。",
+  "aiFlags": [
+   "題目用 opinion 對比 fact；(D) 嚴格說是科學家的期望與尚未證實的預測，而非一般意義的個人意見。解析依官方答案，把「期望或推測」視為此題所指的 opinion。"
+  ],
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
+ },
  "112-1": {
   "schema": 2,
   "answer": "A",
