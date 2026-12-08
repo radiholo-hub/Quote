@@ -7,7 +7,7 @@ window.EXPLAIN = {
  "111-1": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先看句型：has it ______ to his house 是使役 have 的結構「have + 受詞 + 過去分詞」，表示「讓某物被…／請人把某物…」。主要子句 Jeffery … orders pizza online and has it … 本身是主動語態，被動關係只存在於受詞 it（pizza）與空格中的動詞之間，pizza 是被送的對象，所以空格要填過去分詞，而且動作與 to his house 的方向相符。",
    "前文 orders pizza online 與 doesn’t feel like cooking 說明他不想煮飯、改在網路上訂披薩，因此空格要表達「把披薩送到家」，deliver 正是外送、遞送的意思。",
@@ -113,14 +113,14 @@ window.EXPLAIN = {
   "grammar": "has it delivered 是使役 have（have + 受詞 + 過去分詞）：主要子句仍是主動語態，Jeffery 是發出動作的人（請人送餐），只有受詞 it（pizza）與 delivered 之間是被動關係，所以用過去分詞。整個句子並不是被動語態。",
   "zh": "當 Jeffery 不想煮飯時，他常在網路上訂披薩，並請人把它送到他家。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-2": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：the best ______ I have ever had 中，空格是 the best 之後的名詞，後面是省略關係代名詞的關係子句 I have ever had（我至今曾擁有的…），用最高級表示「到目前為止最好的」。",
    "第二句 I cannot imagine running my office without her help 說明 Jane 是辦公室運作不可少的幫手；Jane 是一個人，因此空格要能指稱「協助工作的人」，assistant（助理）最符合。",
@@ -215,14 +215,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(B) influence 本身可指人（a good influence），第一句獨立看也能成立，是靠第二句 running my office without her help 才區分出 assistant，請老師確認說明語氣。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-3": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先看語法位置：hand ______ shows 中，空格在 hand 與 shows 之間，是前一個名詞修飾後一個名詞的複合名詞結構（hand ___ show），因此空格要填名詞，且要與 hand 形成固定詞組。",
    "文中列舉節慶活動 lion dances, Taiwanese operas, and traditional hand ______ shows，都是傳統民間表演；traditional 與前面的 lion dances、Taiwanese operas 都在列舉廟會傳統表演，hand puppet 是「手偶」，hand puppet show 即手偶戲，屬於傳統的偶戲表演。",
@@ -328,14 +328,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "hand puppet show 在台灣文化脈絡可對應「布袋戲」，譯文以「手偶戲（布袋戲）」呈現，請老師確認譯名選擇。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-4": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：空格位置在 its 與 fatal 之間，fatal 是形容詞（致命的），修飾形容詞的要用副詞，所以空格填副詞；四個選項都是 -ly 副詞，需靠語意區分。",
    "句意是疫苗被食品藥物管理局禁止使用，原因與副作用有關；副作用被視為禁用理由，所以空格要表示「可能致命」的程度，potentially fatal 表示「有可能造成死亡」，是正常的醫藥用語，能表達可能性而非確定。",
@@ -448,14 +448,14 @@ window.EXPLAIN = {
   "grammar": "空格位於形容詞 fatal 之前，修飾形容詞要用副詞（potentially），而不是形容詞 potential；副詞 + 形容詞 + 名詞 構成名詞片語。",
   "zh": "這款新疫苗因為其可能致命的副作用，而遭到食品藥物管理局禁止使用。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-5": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：空格在句首，後面接 the photos…（受詞），而整句的動詞是 help，所以句首要有一個能當主詞又能帶受詞的成分；動名詞 V-ing + 受詞 能當主詞，選項四個都是 V-ing 形式。",
    "句中 with dates and keywords 搭配 tag sth with sth（用…標記）；再看後半 help you sort them easily in your file，說明這個動作能幫助整理照片，故主詞的動作是『替照片加標籤』。",
@@ -563,14 +563,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "題幹動詞為 help（官方原卷如此）。Tagging the photos… 為動名詞片語當主詞，一般用法動詞多為單數 helps，原卷用 help 與慣例不一致，但不影響解題；四個選項皆為 V-ing，仍照官方答案 (A)。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-6": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先看冠詞線索：空格前是 An，後面是 person，因此空格是以母音音素開頭的形容詞；四個選項 enormous、intimate、agreeable、ultimate 都以母音開頭，所以冠詞無法幫助區分，要靠語意判斷。",
    "句子描述這種人 usually pleasant and easy to get along with（通常令人愉快且好相處），agreeable 在此指「隨和、好相處」；但它也容易被誤解成「凡事點頭」，所以後面用 but 提醒 don’t expect… always say “yes”：隨和不等於什麼都答應。",
@@ -668,14 +668,14 @@ window.EXPLAIN = {
   "grammar": "連接詞 but 連接兩個相反的方向：前半說這種人好相處，後半提醒不要期待他們什麼都答應。冠詞 An 只能顯示空格以母音音素開頭，不能單獨決定答案。",
   "zh": "隨和的人通常令人愉快又好相處，但不要期待他或她總是對每件事都說「好」。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-7": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：空格在 is barely ______ to passersby 中，位於 be 動詞與 barely（幾乎不）之後，需要形容詞；to passersby 說明『對路人而言』，所以要找適合接 to 的形容詞。",
    "句首分詞片語 Hidden deep in a small alley among various tiny shops 說明入口隱藏在小巷的商店之間，因此路人『幾乎看不到』，barely visible 恰好描述這種情況。",
@@ -780,14 +780,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "本題 (D) remarkable 也可構成 barely remarkable（不太起眼）這種自然說法；只是句首 Hidden deep in a small alley 的線索更直接指向『看不見』，因此依官方答案選 (B) visible。老師審稿時可留意此干擾項的合理性。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-8": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：空格在 the ______ cost 中，位於冠詞與名詞之間，需要形容詞；並且要與 original budget 形成對比，說明預算與最後花費的差異。",
    "句中的 but 說明轉折：The original budget was NT$5,000，但 the ______ cost is likely to be 50 percent higher。original（最初的）對應的是『最終的、實際最後的』，eventual 正是『最後結果的』。",
@@ -899,14 +899,14 @@ window.EXPLAIN = {
   "grammar": "the original budget … but the eventual cost 是前後對比結構，original 與 eventual 分別代表開始與最終；形容詞置於冠詞與名詞之間。",
   "zh": "我環島旅行的原始預算是新台幣 5,000 元，但最終的花費可能會高出 50%。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-9": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：空格在 a ______ for dinosaur fossils 中，a 之後要接單數可數名詞，後面又有介系詞 for，因此要找可接 for 的名詞。",
    "前半句 After watching a TV program on natural history 說明他看完自然史節目後，決定出發去…；go on a quest for sth 表示出發去尋找某物，與 dinosaur fossils（恐龍化石）搭配，意思是為了尋找化石而前往 South Dakota。",
@@ -1009,14 +1009,14 @@ window.EXPLAIN = {
   "grammar": "After watching a TV program… 是「介系詞 after ＋ 動名詞片語」，表示時間先後，動作主詞與主要子句主詞相同（Adam）；可改寫為 After he watched a TV program…。",
   "zh": "看完一個關於自然史的電視節目後，Adam 決定前往南達科他州尋找恐龍化石。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-10": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先判斷詞性：the valley ______ like a young bride 中，the valley 是單數主詞，空格後是 like a young bride，沒有受詞，所以要找能單獨作謂語、能與「像新娘」比喻搭配的動詞（四個選項都是第三人稱單數形，差異在語意）。",
    "前面的線索 With pink cherry blossoms blooming everywhere 提供視覺畫面：山谷到處是粉紅色櫻花；blush 本義是臉紅，常與害羞或尷尬連在一起，這裡用來比喻山谷被粉紅色櫻花染出紅暈，像新娘泛紅的臉頰（「羞澀」是比喻聯想）。",
@@ -1121,14 +1121,14 @@ window.EXPLAIN = {
   "grammar": "With pink cherry blossoms blooming everywhere 是 with + 受詞 + 現在分詞的附帶狀況結構，描述背景；主要子句 the valley ______ like a young bride 用現在式描寫景象。",
   "zh": "粉紅色的櫻花處處綻放，在明亮的春日陽光下，山谷像年輕的新娘般泛起紅暈。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-11": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格前是 was，後面接 by Richard Booth，可知是被動語態，空格要填過去分詞，四個選項都符合形式，所以要靠語意判斷。",
    "主詞 The concept 指「書鎮」這個概念；by Richard Booth 後文說他 opened the first second-hand bookshop in Hay-on-Wye，表示他是最早開創這件事的人。",
@@ -1188,14 +1188,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "這個概念是由 Richard Booth 首創的，他於 1961 年在英國的 Hay-on-Wye 開了第一家二手書店。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-12": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格前有 Since the 1970s，表示從 1970 年代起算；本句的時間背景是動作從過去延續到現在，適合用完成式；主詞 book towns 是複數，後面接 up all over the world。",
    "spring up 是「（如雨後春筍般）冒出來」，描述書鎮不斷在世界各地出現，是持續、反覆發生的過程，因此現在完成進行式 have been springing up 最能表現「這些年一直陸續冒出」。",
@@ -1245,14 +1245,14 @@ window.EXPLAIN = {
   "grammar": "現在完成進行式 have/has been＋Ving：表示從過去某時開始、持續到現在，並強調動作的持續或反覆。例如：Cafes have been opening in this area since 2010.（自 2010 年以來這個地區陸續開了許多咖啡店。）",
   "zh": "自 1970 年代以來，像 Hay-on-Wye 這樣的書鎮已經在世界各地陸續冒出來。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-13": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格所在句是 that's where the similarities ___，前一句已說 all book towns have a great number of bookshops（共同點），後一句說 Each of these towns shows unique features of its own（各有特色）。",
    "句意是「共同點到此為止」，前後形成讓步轉折（Although…, that's where the similarities end）。",
@@ -1305,14 +1305,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "count 與 matter 作不及物動詞文法上成立，只是語意不合「到此為止」；說明已寫成語意理由，請老師確認 that’s where 的搭配判斷。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-14": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格前是 hosts authors to discuss their latest ___，latest 為形容詞，空格要填名詞，而且是作者「最新的」可討論對象，所以要看 authors 的作品。",
    "Clunes 每月舉辦 book talk，邀請 authors 來討論 their latest releases，release 指新發行的書或作品，與 authors 與 book talk 的主題一致。",
@@ -1374,14 +1374,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "澳洲的 Clunes 每個月舉辦一場書籍講座，邀請作者來談談他們最新發行的作品。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-15": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格在 particularly important to ___ 之後，是 important to 後的動詞片語，說明書鎮對什麼特別重要；句首說數位閱讀正在改變傳統閱讀方式，需靠下一句的主題判斷。",
    "下一句說 the importance of preserving the physical book，可知書鎮的角色是保存紙本書，與 keep the printed word alive（讓印刷文字延續下去）相呼應。",
@@ -1440,14 +1440,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "隨著數位閱讀改變我們傳統的閱讀方式，像 Hay-on-Wye 這樣的書鎮對於讓印刷文字延續下去格外重要。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-16": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格前是 reasons，空格後是 aesthetics（美學），空格要填一個能銜接兩個名詞的片語，表示「除了美觀以外的原因」。",
    "前一句說圓窗好看，but 後面說 they actually were designed for reasons ___ aesthetics，轉折表示設計原因不只是美觀。",
@@ -1497,14 +1497,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "except for 與 other than 在「除了」義上接近；(B) 的排除依據是修飾 reasons 的搭配傾向，而非文法錯誤，請老師確認說明語氣。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-17": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格前有 In the early days of aviation，說明過去早期，空格後 square in shape，要填 be 動詞的過去狀態。",
    "後文 Then as commercial air travel became popular in the 1950s 交代方形窗在 1950 年代出事，可知空格句描述的是「更早以前的狀態」，與後來不同；used to be 表示過去曾經如此、現已不同。",
@@ -1555,14 +1555,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(C) would have been 常用於過去反事實假設，也可在適當語境表示對過去情況的推測或預期；(D) must have been 表示對過去情況有高度把握的推論。本題是因為 In the early days of aviation 直接敘述早期狀態、並與後文的改變對照，所以選 used to be，請老師確認說明語氣。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-18": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格所在句 The problem is ___ when airplanes fly at higher altitudes，主詞是 The problem，is 後接形容詞或過去分詞，要說明問題在高空時的變化。",
    "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以需要表示「加劇」的 intensified（被加劇）。本句需要表達問題受到外在因素影響而加劇，因此採用 is intensified 的被動結構。若使用不及物動詞 worsen，則可寫成 The problem worsens。",
@@ -1622,14 +1622,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "當飛機飛到更高的高度時，這個問題會加劇；在那樣的高度，機艙內外的壓力差會增加，造成額外的應力。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-19": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格所在句 the four corners on a square window may ___，主詞是 four corners，may 後接原形動詞片語。",
    "前文已說明 sharp corners are natural weak spots where stress concentrates，加上 repeated pressurization，因此四個角在高空反覆加壓後可能出問題。",
@@ -1688,14 +1688,14 @@ window.EXPLAIN = {
   "grammar": "When subjected to repeated pressurization… 是省略 they are 的分詞構句，省略的主詞與主要子句主詞 the four corners 相同，意思是「當四個角反覆承受加壓時」。",
   "zh": "方形窗戶的四個角若在高空反覆承受加壓，可能會釀成災難。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-20": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "空格所在句 Circular shapes are also stronger and resist deformation, and therefore can ___ extreme differences in pressure，can 後接原形動詞，後面受詞是 extreme differences in pressure。",
    "前半說圓形更強、能抵抗變形，therefore 引出前面「更強、抵抗變形」導出的結果；再看受詞是 extreme differences in pressure，空格需要與 resist deformation 同方向的「承受」義動詞，只有 tolerate 能連結。",
@@ -1755,14 +1755,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "圓形也比較堅固，能抵抗變形，因此可以承受飛機內外極端的壓力差。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-21": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 deemed too ___ for the regular actor to perform 中，位於 too 之後、for 之前，需要形容詞，構成 too＋adj.＋for sb to V（對某人而言太……而無法做）。",
    "上下文線索：前句說 stunt person 表演 dangerous acts，後面列出 jumping from heights, crashing cars, fighting with weapons，都是有受傷風險的動作，所以空格要表達「危險、有風險」，說明為何一般演員不適合做。",
@@ -1817,14 +1817,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "在這一行，這個人受僱領酬，負責做出被認為對一般演員而言太冒險、不適合他們演出的大膽動作，包括從高處跳下、撞毀汽車，或使用武器打鬥。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-22": {
   "schema": 2,
   "answer": "I",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 emerged out of ___ over time 中，介系詞 of 後面可接名詞或名詞片語；此處沒有冠詞，所以可優先考慮不可數名詞或其他不需冠詞的適當名詞形式（抽象名詞不等於不可數名詞）。",
    "上下文線索：第 2 段先說早期演員自己拍危險場面，直到開始受傷，製作人只好找 anyone crazy or desperate enough，顯示特技工作是因為「有需要」而逐漸形成。",
@@ -1877,14 +1877,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "特技工作是隨著時間，因需要而逐漸形成的。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-23": {
   "schema": 2,
   "answer": "F",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 no ___ crew members 中，位於 no 與名詞片語 crew members 之間，需要形容詞來修飾 crew members。",
    "上下文線索：前一句說早期是演員自己拍特技，後面說製作人只能找 anyone crazy or desperate，且這些人 were not trained to perform stunts，可見當時沒有受過專業訓練的工作人員。",
@@ -1935,14 +1935,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "不過當時沒有能表演驚人特技的專業工作人員。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-24": {
   "schema": 2,
   "answer": "H",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 they often ___ things for the first time 中，主詞 they 之後、副詞 often 之後，需要動詞，且前文以 were、began 等過去式敘述，所以要用過去式。",
    "上下文線索：前句 These people were not trained to perform stunts，後句 They had to learn from their own mistakes，說明這些人沒受過訓練，所以做動作時多半是第一次嘗試。",
@@ -1992,14 +1992,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(E) witnessed things for the first time 文法與語意皆可成立（目睹新事物），只因與 not trained／learn from mistakes 的脈絡不合而被排除，請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-25": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 which ___ some their lives 中，which 是關係代名詞當主詞，後面需要動詞；some 在此是代名詞（＝some people，一些人），their lives 是另一個受詞，cost sb sth 能接這兩個受詞，且前文是過去式敘述。",
    "上下文線索：前句 They had to learn from their own mistakes，後面說 almost all suffered light or severe injuries，可見這些錯誤有人付出了生命代價。",
@@ -2054,14 +2054,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "which 的先行詞有兩種讀法（their own mistakes 或整個前句），some 作代名詞受詞的結構（cost some their lives）需老師確認講法。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-26": {
   "schema": 2,
   "answer": "G",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 serial action movies, which ___ the use of dedicated stunt people 中，which 作主詞，後面需要動詞；前面 audiences developed 為過去式，所以空格要用過去式。",
    "上下文線索：前面說觀眾愛上連續動作片，後面接 Such demand increased，可見空格需要表示動作片「需要」特技人員。",
@@ -2114,14 +2114,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "大約從 1910 年開始，觀眾培養出對連續動作片的喜好，而這類電影需要專職的特技人員來演出危險的場面。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-27": {
   "schema": 2,
   "answer": "J",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 found a new ___ as a stunt person 中，冠詞 a 與形容詞 new 之後需要單數可數名詞。",
    "上下文線索：前面說 many cowboys with masterful skills on horseback，之後 as a stunt person，表示牛仔改行當特技演員，所以空格要是「職業」。",
@@ -2179,14 +2179,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "隨著西部片興起，這樣的需求也增加，許多擅長騎馬的牛仔找到了當特技演員的新職業。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-28": {
   "schema": 2,
   "answer": "E",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 The 1960s and ’70s ___ the development of most modern stunt technology 中，主詞是年代 The 1960s and ’70s，後面需要及物動詞，且後文 has continued to evolve into the present，說明這是過去的事。",
    "上下文線索：句末 like air rams and bullet squibs 舉出現代特技科技，空格要表達這些年代「見證」了技術的發展。",
@@ -2237,14 +2237,14 @@ window.EXPLAIN = {
   "grammar": "witness 的主詞可以是時期或地點，表示該時期見證了某事，如 The 1960s and ’70s witnessed ...。",
   "zh": "1960 與 1970 年代見證了大多數現代特技科技的發展，像是 air rams（特技用氣動彈射裝置）與 bullet squibs（模擬中彈效果的特效裝置）。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-29": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 it is now ___ to create very lifelike scenes 中，it 是虛主詞，is now 後需要形容詞，後面 to create ... 是真主詞。",
    "上下文線索：前面說 CGI is widely used in filmmaking，後面 without using real stunt people，表示現在有科技可用，所以可以不靠真人特技創造逼真場景。",
@@ -2295,14 +2295,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "如今 CGI（電腦生成影像）廣泛運用在電影製作中，現在已經可以在不使用真正特技演員的情況下，創造出非常逼真的場景。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-30": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "詞性：空格在 the realism and thrilling ___ of an actual stunt 中，thrilling 是形容詞，之後需要名詞，與 realism 並列作 the ... of an actual stunt 的核心名詞。",
    "上下文線索：前面說 CGI has difficulties of its own，並說真實特技仍有需求，所以空格要表示真實特技帶給觀眾的「刺激感受」。",
@@ -2352,14 +2352,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "不過 CGI 也有它自己的難處，而人們對真實特技所帶來的真實感與刺激感，將永遠有需求。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-31": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "Before：第 1 句 Obon, or the Bon Festival, is a Japanese holiday that honors the spirits of the dead. 先介紹 Obon 是日本祭祀亡靈的節日，句子主題是 Obon 的性質。",
    "Candidate：(D) “Originating from the Chinese Ghost Festival, this annual event has evolved into a time of family reunion.” 補充 Obon 的來源與演變，說明它如今成為家人團聚的時刻。",
@@ -2414,14 +2414,14 @@ window.EXPLAIN = {
   "grammar": "Originating from ...（分詞構句）：Originating from the Chinese Ghost Festival, this annual event has evolved ... 中，分詞構句的意義主詞與主句主詞 this annual event 相同，表示來源或背景。",
   "zh": "Obon（或稱 Bon Festival）是日本祭祀亡者靈魂的節日。／【插入句】這個每年舉行的節日源自中國的鬼節，現已演變為家人團聚的時刻。／這個節日通常在八月持續四到五天。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-32": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "Before：前句說慶祝通常從 mukaebi（迎火）開始，人們在家門前點小營火，引導亡靈回家，屬於迎接祖先的習俗。",
    "Candidate：(A) “Some people also visit the cemetery to clean up the family graves and pray for their ancestors.” 在迎火之外，補充另一項祭祖習俗：掃墓、祈禱。",
@@ -2475,14 +2475,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "【32】的位置也可考慮 (C)，因為 another bonfire 可回指前句的迎火；但依節日時序，結束的送火較適合放在第 3 段開頭，請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-33": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "Before：第 2 段最後說有些地區用小黃瓜做馬、茄子做牛，希望亡靈騎馬快快回來、騎牛慢慢離開，內容已談到亡靈「離開」的意象，並結束對迎靈習俗的列舉。",
    "Candidate：(C) “Obon concludes with another bonfire, okuribi, lighting up the sky to see the ancestors’ spirits off.” 說明節日以送火收尾，把視角從迎靈轉到送靈。",
@@ -2539,14 +2539,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "【33】的 (C) 也可勉強放在【32】（another bonfire 回指迎火），但官方位置依節日時序與段落劃分較自然，請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-34": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "Before：前句說參加者常穿著輕便棉質和服，被鼓勵在舞台周圍隨著音樂跳舞，描述盆踊（bon-odori）的活動場景。",
    "Candidate：(B) “Such festive activities are usually held in parks, temples, and other public places around Japan.” 概括前面的舞蹈表演與參與，補充舉辦地點。",
@@ -2600,14 +2600,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(C) 放在【34】也可讀得通（another bonfire 承接 bon-odori 之後以 concludes 收尾），但官方位置與後句 the dances 的指涉銜接更好，請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-35": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先抓題幹關鍵：要選的是「典型馬賽戰士」的形象，所以只看文章中對戰士服飾與武器的描述，逐項當作檢查清單。圖片是灰階，不能用顏色判斷。",
    "第 3 段：shúkà 是「包裹在身上的一塊布」，是最容易辨認的衣物；同段「A Maasai warrior is rarely seen without his spear and shield」說戰士很少沒有長矛和盾牌。第 1 段也提到披著毯子並帶著彩繪盾牌。因此主要判斷依據是「包裹式服飾、長矛、盾牌」這三項的組合。",
@@ -2685,14 +2685,14 @@ window.EXPLAIN = {
    "文章第 4 段只說多彩串珠男女皆受歡迎，並未說戰士一定戴串珠；項鍊或串珠只是輔助線索，典型特徵不等於所有戰士的必備條件。",
    "(B)(C)(D) 的區別依賴文章把 shúkà 稱為 most recognizable piece，以及 spear and shield 並列，並非明說戰士不穿其他服飾，請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-36": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問「文章能讓我們得知馬賽人的什麼」，屬於細節辨識題，要把四個選項逐一回文章查證，注意是否有被改寫或過度推論。",
    "第 2 段：馬賽人 resisted the urging of the Kenyan and Tanzanian governments to adopt a more modern lifestyle，並且 retained most of their traditions。文章沒有直接說 leave behind traditions，但明說政府催促他們採用較現代的生活方式，而他們保留了大部分傳統，可合理推知現代化的催促就是要他們放下部分傳統；四個選項中只有 (A) 有這樣的依據。",
@@ -2768,14 +2768,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(A)「政府敦促放下傳統」是由 adopt a more modern lifestyle 與 retained most of their traditions 兩處合理推得，並非原文逐字陳述，請老師確認是否採用「合理推論」的標示。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-37": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問「關於馬賽服飾與串珠，何者為真」，四個選項分別對應第 3 段（服飾）和第 4 段（串珠），要逐項回原文核對主詞與對象。",
    "(A) 第 3 段說偏好 checked, striped, or patterned 布料的是 women，不是 young adults；(B) 第 3 段說年輕男子在割禮後穿黑色數個月，並沒有說在成為戰士之前不能穿黑色；(D) 顏色有意義的是串珠（第 4 段 each color holds a special meaning），不是 shúkà。",
@@ -2849,14 +2849,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "(C) 的 after the 19th century 若嚴格解讀為「19 世紀結束之後」，與原文「19 世紀與歐洲人貿易之後」略有出入；原文只說玻璃珠在與歐洲人貿易後取代天然材料，並未寫明確切年代。解析依官方答案，視為對該時間點的概括改寫。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-38": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問作者「為什麼」在第 3 段最後引用 Blixen 的話，是寫作目的題，要看被引用句的上下文：引文前一句是 A Maasai warrior is rarely seen without his spear and shield。",
    "引文說 their weapons and finery are as much a part of their being as are a stag’s antlers：如同鹿角之於雄鹿，武器與裝飾品也是戰士身分與存在不可分割的一部分。這是用比喻來加強前一句「戰士幾乎總帶著長矛與盾牌」的意思。",
@@ -2924,14 +2924,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "第 3 段末：很少看到馬賽戰士身邊沒有他的長矛與盾牌。用 Blixen 的話來說：「他們的武器與裝飾，就像雄鹿的鹿角一樣，是他們存在的一部分。」（鹿角是雄鹿的角。）\n題目與正確選項：作者為什麼在第 3 段末引用 Blixen 的評論？(C) 為了強調武器是馬賽戰士裝扮中不可分割的一部分。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-39": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題是 NOT 題，要找文章「沒有討論」的面向，所以把四個選項各自回文章找依據，找不到依據的就是答案。",
    "Functions：第 1 段說安全帽用來保護頭部免受墜落物傷害，第 2 段有 suspension system 減緩衝擊；Appearances：第 2 段的黑色油漆、第 3 段的顏色代碼；Materials：第 2、3 段的 canvas and leather、aluminum、fiberglass、thermoplastic。",
@@ -3001,14 +3001,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "第 1 段：安全帽是一種主要用於工地的頭盔，用來保護頭部免受墜落物造成的傷害……\n第 2 段：……Bullard……決定製造一種每位工人都買得起、又輕到可以整天戴的頭部防護裝置。Hard Boiled Hat 因此誕生，以蒸過的帆布與皮革製成，外層塗上黑漆，並有減緩衝擊的懸吊系統……\n第 3 段：過去一個世紀，安全帽已大幅進步，從帆布與皮革演進到鋁、玻璃纖維，最後是熱塑性塑膠……後來還發展出通用的顏色代碼，用來辨識工地上的人員與角色。\n題目與正確選項：下列哪一個關於安全帽的面向在文中沒有被討論？(D) 它們的限制。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-40": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先把四個項目回文章定位：d（hats with tar）在第 2 段第 2 句 Before the war, workers used to smear their hats with coal tar；c（canvas and leather）在第 2 段 The Hard Boiled Hat... using steamed canvas and leather；a（fiberglass）和 b（see-through face shields）都在第 3 段。",
    "d 與 c 的先後有明確時序詞：Before the war 工人在帽子上塗煤焦油，之後 1919 年 Bullard 才做出帆布與皮革製的 Hard Boiled Hat，所以 d → c。",
@@ -3079,14 +3079,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "a（玻璃纖維）與 b（透明面罩）的先後，文章沒有給出明確年代，是依第 3 段「材質演進（過去一個世紀）」在前、「Recently... 新款與配件」在後的敘述順序推論。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-41": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題是 true 題，要拿每個選項回文章查證，特別注意數字、時間與主詞是否被改動。",
    "(A) 第 4 段：2016 年 21 億美元、預期 2025 年 31.9 億美元，九年成長約一半，不是每十年翻倍；(C) 第 2 段列舉了 1931 年胡佛水壩與 1933 年金門大橋等要求配戴安全帽的大型工程，沒有提供首次強制使用的年份，也沒有說 1920 年代已是標準配備；(D) 第 3 段的顏色是用來辨識人員角色，但依據是工地上的職位（一般工人、主管、檢查員），不是不同產業。",
@@ -3162,14 +3162,14 @@ window.EXPLAIN = {
    "文章沒有使用「inspiration」一字；(B) 是依第 2 段 having witnessed the life-saving power of the metal helmet in the War, decided to produce... 的敘述所做的合理概括。",
    "(C) 的排除依賴 Soon, hard hats became widely used 與「標準配備」的語意落差（文章只列舉 1931、1933 年兩個要求配戴安全帽的工程，沒有說明首次強制使用的年份），請老師確認。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-42": {
   "schema": 2,
   "answer": "B",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問文章用哪些字來指稱 hard hat，所以要回文章找「指同一個東西的名詞」，不是找文章出現過的字就行。",
    "逐項查證：a. tool 見第 1 段 the number one safety tool；c. device 見第 2 段 a head protection device；d. helmet 見第 1 段 A hard hat is a helmet；f. headgear 見第 1 段與第 2 段 the headgear。",
@@ -3237,14 +3237,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "第 1 段：安全帽是主要用於工地、保護頭部免受墜落物傷害的頭盔。自二十世紀初問世以來，這種頭部護具拯救了無數生命，被視為建築工人的頭號安全工具。\n第 2 段：……一種頭部防護裝置……\n第 3 段：……新款式被推出，配件也不斷增加……通用的顏色代碼……\n題目與正確選項：文中用下列哪些字來指稱安全帽？a. 工具 b. 代碼 c. 裝置 d. 頭盔 e. 配件 f. 頭部護具；(B) a, c, d, f。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-43": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問「從文章可得知斑馬魚的什麼」，是整篇主旨與細節的綜合題，選項是四個以疑問詞開頭的說法，要看文章是否真的回答了這些問題。",
    "全文脈絡：第 1 段介紹斑馬魚的自我修復能力，第 2 段指出人類與斑馬魚基因相似、科學家希望有朝一日人類能再生器官，第 3、4 段是視網膜與 GABA 研究，第 5 段說若人體試驗成功，許多盲人可能受益。這些都說明斑馬魚在醫療上可能的貢獻。",
@@ -3320,14 +3320,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "第 2 段：近期研究顯示，人類與斑馬魚擁有相同的主要器官，並共有 70% 的基因。此外，人類與疾病相關的基因有 84% 能在斑馬魚身上找到對應者。因此，科學家希望了解這種魚自我修復的奧祕，或許有一天能讓人類再生眼睛、心臟與脊椎等器官。\n第 5 段：……若這項研究在人類身上證實成功，全世界近 4 千萬名失明者當中，有些人或許有一天會感謝一條小小的、有條紋的魚。\n題目與正確選項：從本文我們可以得知斑馬魚的什麼？(D) 牠們可能為醫學進步帶來什麼。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-44": {
   "schema": 2,
   "answer": "C",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問關於斑馬魚體內 GABA 何者為真，答案集中在第 4 段，要特別看 GABA 的定義與實驗結果。",
    "第 4 段先定義 GABA：a chemical messenger in the brain that reduces the activity of neurons；再說 lowering GABA levels in zebrafish can trigger retina regeneration，而 a high level of GABA concentration will suppress the regeneration process。",
@@ -3400,14 +3400,14 @@ window.EXPLAIN = {
   "aiFlags": [
    "原文說的是 lowering GABA levels in zebrafish，選項 (C) 補上 in the brain；GABA 在文中被定義為 chemical messenger in the brain，故視為合理的補述，但這是依定義推得，不是原文逐字陳述。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-45": {
   "schema": 2,
   "answer": "A",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "先回第 3 段找 replicated 的句子：If the process can be replicated in humans, it may give rise to new treatments... 其中 the process 指斑馬魚視網膜在三到四週內恢復視力的再生過程。",
    "替換的方法：把四個選項代回去看語意，replicate the process in humans 指把斑馬魚身上的再生過程在人類身上「重現、複製」。reproduce 有「複製、重現」的意思，最貼近。",
@@ -3481,14 +3481,14 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "第 3 段：……他們已經知道，視網膜受損可能導致斑馬魚失明，但視力只需要三到四週就能恢復。斑馬魚視網膜的結構與細胞種類，與人類的幾乎完全相同。如果這個過程能在人類身上重現（replicated），或許就能帶來治療視網膜受損所導致失明的新方法。\n題目與正確選項：下列何者在意義上最接近第 3 段中的 “replicated”？(A) 重現、複製（Reproduced）。",
   "aiFlags": [],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "111-46": {
   "schema": 2,
   "answer": "D",
-  "status": "draft",
+  "status": "reviewed",
   "key": [
    "本題問哪一句是「opinion 而不是 fact」，所以要把每個選項回文章看：是已確認的資料或事件（fact），還是推測、期望（opinion／預測）。",
    "(A) 第 2 段 share 70 percent of the genes 是研究顯示的數據；(B) 第 1 段 When blinded, they can quickly regain the ability to see 與第 3 段 only takes about three to four weeks 是已觀察到的結果；(C) 第 5 段 The team is beginning to test the GABA theory on mice 是正在進行的事。",
@@ -3562,9 +3562,9 @@ window.EXPLAIN = {
   "aiFlags": [
    "題目用 opinion 對比 fact；(D) 嚴格說是科學家的期望與尚未證實的預測，而非一般意義的個人意見。解析依官方答案，把「期望或推測」視為此題所指的 opinion。"
   ],
-  "reviewer": null,
-  "reviewedAt": null,
-  "reviewNotes": null
+  "reviewer": "教師（負責人）",
+  "reviewedAt": "2026-12-09",
+  "reviewNotes": "2026-12-09 教師（負責人）核准：本題文字詳解經 AI 輔助內容審查後，由負責人最終核准並正式簽核，並非逐項人工審閱。簽核範圍僅限文字詳解；音檔、完整詞條與延伸練習未經教師審核，音檔狀態以 signoff 的 audio 區塊為準。"
  },
  "112-1": {
   "schema": 2,
