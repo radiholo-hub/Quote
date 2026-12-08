@@ -57,7 +57,8 @@ def test_every_reviewed_question_has_a_complete_valid_signoff(data, recs):
 
 def test_all_46_questions_are_signed_off_and_q11_to_q46_audio_stays_pending(data, recs):
     assert set(recs) == {f'{y}-{n}' for y in (112, 113, 114, 115) for n in range(1, 47)}
-    assert [i for i in data['items'] if i['key'] not in recs] == [] and len(data['items']) == 184                  # 112、113、114、115 年 Q1–Q46 都有簽核紀錄
+    others = [i for i in data['items'] if i['key'] not in recs]
+    assert all(i['key'].startswith('111-') and i['e']['status'] == 'draft' for i in others) and len(others) == 46 and len(data['items']) == 230      # 112、113、114、115 年 Q1–Q46 都有簽核紀錄；111 年 Q1–Q46 是尚未教師審核的草稿，不得有簽核紀錄
     for key, date in [(f'115-{n}', '2026-11-18') for n in range(11, 47)] + [(f'114-{n}', '2026-11-19') for n in range(1, 47)] + [(f'113-{n}', '2026-11-24') for n in range(1, 47)] + [(f'112-{n}', '2026-11-29') for n in range(1, 47)]:      # 115 Q11–Q46（2026-11-18）、114 Q1–Q46（2026-11-19）教師文字簽核；音檔一律 pending
         r = recs[key]; n = key
         assert (r['status'], r['reviewer'], r['signedAt']) == ('passed', '教師（負責人）', date), n

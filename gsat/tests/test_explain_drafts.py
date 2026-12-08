@@ -14,14 +14,15 @@ SIGNED = [f'115-{n}' for n in range(1, 11)]
 Y114 = [f'114-{n}' for n in range(1, 47)]             # 114 年 Q1–Q46：2026-11-19 教師文字簽核
 Y113 = [f'113-{n}' for n in range(1, 47)]             # 113 年 Q1–Q46：2026-11-24 教師文字簽核
 Y112 = [f'112-{n}' for n in range(1, 47)]             # 112 年 Q1–Q46：2026-11-29 AI 輔助審查＋負責人最終核准的文字簽核
-DRAFT_KEYS = Y115 + Y114 + Y113 + Y112
+Y111 = [f'111-{n}' for n in range(1, 47)]             # 111 年 Q1–Q46：AI 草稿（尚未教師審核，不公開）
+DRAFT_KEYS = Y115 + Y114 + Y113 + Y112 + Y111
 
 
 def load():
     js = """global.window={};for (const f of ['data/vocab.js','exam/exams.js','exam/answers.js','exam/explain.js']) require(process.argv[1]+'/gsat/'+f);
 const qs={};
-for (const e of window.EXAMS) if (['112','113','114','115'].includes(e.year)) for (const s of e.sections) for (const g of s.groups) for (const q of g.questions) qs[e.year+'-'+q.n]={type:s.type,n:q.n,nopts:(s.type==='bank'||s.type==='structure')?g.bank.length:q.opts.length,bank:g.bank||null};
-console.log(JSON.stringify({explain:window.EXPLAIN,ans:{112:window.ANSWERS['112'],113:window.ANSWERS['113'],114:window.ANSWERS['114'],115:window.ANSWERS['115']},qs,vocab:Object.keys(window.VOCAB.entries),phrases:Object.keys(window.VOCAB.phrases)}));"""
+for (const e of window.EXAMS) if (['111','112','113','114','115'].includes(e.year)) for (const s of e.sections) for (const g of s.groups) for (const q of g.questions) qs[e.year+'-'+q.n]={type:s.type,n:q.n,nopts:(s.type==='bank'||s.type==='structure')?g.bank.length:q.opts.length,bank:g.bank||null};
+console.log(JSON.stringify({explain:window.EXPLAIN,ans:{111:window.ANSWERS['111'],112:window.ANSWERS['112'],113:window.ANSWERS['113'],114:window.ANSWERS['114'],115:window.ANSWERS['115']},qs,vocab:Object.keys(window.VOCAB.entries),phrases:Object.keys(window.VOCAB.phrases)}));"""
     return json.loads(subprocess.run(['node', '-e', js, str(ROOT.parent)], capture_output=True, text=True, check=True).stdout)
 
 
@@ -55,6 +56,16 @@ def test_112_has_46_text_signed_explanations_that_state_the_ai_assisted_review_a
     assert sorted(k for k in ex if k.startswith('112-')) == sorted(Y112)                                    # 112 年只有這 46 題
     flagged = sorted(int(k.split('-')[1]) for k in Y112 if ex[k].get('aiFlags'))
     assert flagged == [3, 4, 7, 8, 10, 11, 12, 18, 19, 22, 26, 28, 30, 37, 39, 40, 41, 42, 43, 44, 45]     # 21 題 aiFlags 保留
+
+
+def test_111_has_46_ai_drafts_none_reviewed_no_review_metadata(D):
+    ex = D['explain']
+    assert [k for k in Y111 if k not in ex] == []
+    for k in Y111:
+        e = ex[k]
+        assert e['status'] == 'draft', k                                                   # 教師審核之前一律是 draft
+        assert e.get('reviewer') is None and e.get('reviewedAt') is None and e.get('reviewNotes') is None, k
+    assert sorted(k for k in ex if k.startswith('111-')) == sorted(Y111)                    # 111 年只有這 46 題
 
 
 def test_113_has_46_signed_explanations_with_text_only_review_notes(D):
