@@ -92,7 +92,7 @@ def test_phone_layers_the_explanation_and_collapses_the_long_parts(make_page):
 @needs_exam
 def test_question_without_explanation_says_so_instead_of_inventing_one(make_page):
     page = make_page()
-    run_exam(page, '111', correct=lambda q: q['n'] > 3)
+    run_exam(page, '110', correct=lambda q: q['n'] > 3)
     page.locator('.nav a.bad').first.click()
     page.wait_for_selector('.explain')
     t = page.inner_text('.explain')

@@ -9,7 +9,7 @@ window.EXPLAIN = {
   "answer": "B",
   "status": "draft",
   "key": [
-   "先看句型：has it ______ to his house 是 have + 受詞 + 過去分詞，表示「讓某物被…」；it 指前面的 pizza，pizza 是被送的對象，所以空格要填過去分詞，而且動作與 to his house 的方向相符。",
+   "先看句型：has it ______ to his house 是使役 have 的結構「have + 受詞 + 過去分詞」，表示「讓某物被…／請人把某物…」。主要子句 Jeffery … orders pizza online and has it … 本身是主動語態，被動關係只存在於受詞 it（pizza）與空格中的動詞之間，pizza 是被送的對象，所以空格要填過去分詞，而且動作與 to his house 的方向相符。",
    "前文 orders pizza online 與 doesn’t feel like cooking 說明他不想煮飯、改在網路上訂披薩，因此空格要表達「把披薩送到家」，deliver 正是外送、遞送的意思。",
    "比較選項：advanced 作過去分詞是「被推進／預付」，offered 是「被提供」，stretched 是「被拉長、伸展」；delivered to + 地點 是最自然、語意最貼切的搭配，其他三個字雖然文法上也能放進 has it ______，但語意都不是「被送到某處」。",
    "結論：have + 物 + delivered (to + 地點) 表示請人把東西送到某處，故選 (B) delivered。"
@@ -19,7 +19,7 @@ window.EXPLAIN = {
     "why": "advanced 可作形容詞「先進的、高等的」，或動詞 advance 的過去分詞，意思是「前進、推進、預付」。這個字本身用法正確，但 have it advanced to his house 並不表示把披薩送到家，不符合本題「外送」的語意。"
    },
    "B": {
-    "why": "delivered 是動詞 deliver（遞送、投遞）的過去分詞，與 have it ______ 構成「讓它被送到」，it 指的是 pizza，是被送的對象，所以用過去分詞表示被動。後面接 to his house 表示送達的地點，與 orders pizza online 的情境相符，所以是官方答案。"
+    "why": "delivered 是動詞 deliver（遞送、投遞）的過去分詞，與 have it ______ 構成「讓它被送到」，it 指的是 pizza，是被送的對象，所以用過去分詞（使役 have 的受詞與動詞之間是被動關係；整個主要子句仍是主動語態）。後面接 to his house 表示送達的地點，與 orders pizza online 的情境相符，所以是官方答案。"
    },
    "C": {
     "why": "offered 是 offer（提供、提議）的過去分詞，常見用法是 offer sb sth 或 be offered a job。這個字本身用法正確，但強調「提供」而非「運送到某處」，與 to his house 的方向性搭配不自然，不符合本題語境。"
@@ -108,9 +108,9 @@ window.EXPLAIN = {
   "words": [],
   "phrases": [],
   "patterns": [
-   "have + 受詞 + 過去分詞\n意思：讓（某物）被…；請別人替自己做某事\n例如：Jeffery has the pizza delivered to his house.（Jeffery 請人把披薩送到他家。）\n注意：受詞 pizza 與 deliver 是被動關係，所以用過去分詞 delivered，而不是原形 deliver。"
+   "have + 受詞 + 過去分詞\n意思：讓（某物）被…；請別人替自己做某事\n例如：Jeffery has the pizza delivered to his house.（Jeffery 請人把披薩送到他家。）\n注意：受詞 pizza 與 deliver 是被動關係，所以用過去分詞 delivered，而不是原形 deliver；整個句子仍是主動語態，不是被動語態。"
   ],
-  "grammar": "has it delivered 屬於使役 have 的被動結構：it（pizza）是被送的對象，故用過去分詞。",
+  "grammar": "has it delivered 是使役 have（have + 受詞 + 過去分詞）：主要子句仍是主動語態，Jeffery 是發出動作的人（請人送餐），只有受詞 it（pizza）與 delivered 之間是被動關係，所以用過去分詞。整個句子並不是被動語態。",
   "zh": "當 Jeffery 不想煮飯時，他常在網路上訂披薩，並請人把它送到他家。",
   "aiFlags": [],
   "reviewer": null,
@@ -122,7 +122,7 @@ window.EXPLAIN = {
   "answer": "A",
   "status": "draft",
   "key": [
-   "先判斷詞性：the best ______ I have ever had 中，空格是 the best 之後的名詞，後面是關係子句 I have ever had（我曾經擁有過的…），表示在她之前也有過其他同類人選。",
+   "先判斷詞性：the best ______ I have ever had 中，空格是 the best 之後的名詞，後面是省略關係代名詞的關係子句 I have ever had（我至今曾擁有的…），用最高級表示「到目前為止最好的」。",
    "第二句 I cannot imagine running my office without her help 說明 Jane 是辦公室運作不可少的幫手；Jane 是一個人，因此空格要能指稱「協助工作的人」，assistant（助理）最符合。",
    "比較選項：influence 是影響（力）、contribution 是貢獻、politician 是政治人物。influence 本身也可指「對人有影響的人」（a good influence），單看第一句並非不通；關鍵在第二句 running my office without her help，說明 Jane 的角色是辦公室的協助者，因此選 assistant。",
    "結論：選 (A) assistant；也可由 help 呼應 assistant（assist 的名詞），形成語意連貫。"
@@ -211,7 +211,7 @@ window.EXPLAIN = {
    "the best + 名詞 + (that) I have ever had\n意思：我所擁有過最好的…\n例如：This is the best teacher I have ever had.（這是我遇過最好的老師。）\n注意：最高級常搭配 have ever + 過去分詞，表示『至今為止』的經驗。"
   ],
   "grammar": "the best ______ I have ever had 中，I have ever had 是省略關係代名詞的關係子句，修飾名詞，並以現在完成式表示至今的經驗。",
-  "zh": "Jane 是我所擁有過最好的助理。我無法想像沒有她的幫忙要如何經營我的辦公室。",
+  "zh": "Jane 是我至今遇過最好的助理。我無法想像沒有她的幫忙，該怎麼管理我的辦公室。",
   "aiFlags": [
    "(B) influence 本身可指人（a good influence），第一句獨立看也能成立，是靠第二句 running my office without her help 才區分出 assistant，請老師確認說明語氣。"
   ],
@@ -362,21 +362,11 @@ window.EXPLAIN = {
     "t": "potentially",
     "pos": "adv.",
     "zh": "潛在地、有可能地",
-    "note": "由形容詞 potential 加 -ly 而成。本題 potentially fatal 表示『有造成死亡的可能』，不代表一定會發生。",
+    "note": "由形容詞 potential（潛在的、可能的）加 -ly 而成。本題 potentially fatal 表示『有造成死亡的可能』，不代表一定會發生。名詞 potential 是潛力，如 have great potential；potential 強調『尚未發生但具備可能性』，與 possible 相近。",
     "coll": [
      "potentially dangerous",
-     "potentially harmful"
-    ]
-   },
-   {
-    "type": "word",
-    "t": "potential",
-    "pos": "adj.",
-    "zh": "潛在的、可能的",
-    "note": "名詞 potential 是潛力，如 have great potential。與 possible 相近，但 potential 強調『尚未發生但具備可能性』。",
-    "coll": [
-     "potential customers",
-     "realize one’s potential"
+     "potentially harmful",
+     "potential customers"
     ]
    },
    {
@@ -438,6 +428,18 @@ window.EXPLAIN = {
     "coll": [
      "ambiguous answer"
     ]
+   },
+   {
+    "type": "word",
+    "t": "optionally",
+    "pos": "adv.",
+    "zh": "可選擇地、非強制地",
+    "note": "副詞，由形容詞 optional（可選擇的、非強制的）加 -ly 而成；名詞 option 是選項、選擇。常修飾 available、included 等，表示「可選配」，如 optionally available。",
+    "coll": [
+     "optionally available",
+     "optional extras",
+     "have no option"
+    ]
    }
   ],
   "words": [],
@@ -457,7 +459,7 @@ window.EXPLAIN = {
   "key": [
    "先判斷詞性：空格在句首，後面接 the photos…（受詞），而整句的動詞是 help，所以句首要有一個能當主詞又能帶受詞的成分；動名詞 V-ing + 受詞 能當主詞，選項四個都是 V-ing 形式。",
    "句中 with dates and keywords 搭配 tag sth with sth（用…標記）；再看後半 help you sort them easily in your file，說明這個動作能幫助整理照片，故主詞的動作是『替照片加標籤』。",
-   "比較選項：Flocking 是群聚，Rolling 是滾動，Snapping 在拍照情境中指『拍攝』，但照片已經存在（the photos），這些動作都不是用日期與關鍵字替照片分類的方式。",
+   "比較選項：Flocking 是群聚，Rolling 是滾動，Snapping 在拍照情境中指『快速拍攝』；但 with dates and keywords 與 help you sort them easily 說明這個動作的目的是替照片分類、方便整理，Flocking、Rolling、Snapping 都無法表達這種整理目的。",
    "結論：選 (A) Tagging；tag 作動詞表示加上標籤、標記，tag the photos with dates and keywords 表示用日期與關鍵字替照片貼標籤，方便整理。"
   ],
   "options": {
@@ -471,7 +473,7 @@ window.EXPLAIN = {
     "why": "Rolling 是動詞 roll（滾動、捲）的動名詞，也可用於 rolling the dice、rolling a ball。這個字本身用法正確，但 rolling the photos with dates and keywords 不能說明整理照片的方法，不符合本題語境。"
    },
    "D": {
-    "why": "Snapping 是動詞 snap 的動名詞，snap photos 表示快速拍照。這個字本身用法正確，但本句的照片已經存在，且 with dates and keywords 是標記方式，不是拍攝方式，因此不符合本題語境。"
+    "why": "Snapping 是動詞 snap 的動名詞，snap photos 表示快速拍照。這個字本身用法正確，但 snapping 是拍攝的動作，而本句 with dates and keywords 與 help you sort them easily 說明的是為了分類整理而做的標記，不是拍攝方式，因此不符合本題語境。"
    }
   },
   "notes": [
@@ -691,7 +693,7 @@ window.EXPLAIN = {
     "why": "available 是形容詞「可取得的、有空的」，也能接 to，如 be available to the public。這個字本身用法正確，但本句的重點是入口很隱蔽、不容易被看見，而不是能否取得或使用，因此不符合本題語境。"
    },
    "D": {
-    "why": "remarkable 是形容詞「顯著的、非凡的」。barely remarkable 也可以理解為『不太起眼』，這個字本身用法正確；但 Hidden deep in a small alley 的線索更直接指向『看不見』，visible 的語意比 remarkable 更貼切。"
+    "why": "remarkable 是形容詞「顯著的、非凡的」。barely remarkable 也可以理解為『不太起眼』，這個字本身用法正確；但句首 Hidden deep in a small alley 的 hidden（隱藏的）與 visible（看得見的）直接語意呼應，指向『幾乎看不見』，所以 visible 比 remarkable 更貼切。"
    }
   },
   "notes": [
@@ -764,7 +766,7 @@ window.EXPLAIN = {
     "t": "identical",
     "pos": "adj.",
     "zh": "完全相同的",
-    "note": "be identical to/with sth；identical twins 是同卵雙胞胎。與 remark（動詞：評論、說起；名詞：言論）同字根的是 remarkable，兩者不要混淆。",
+    "note": "be identical to/with sth；identical twins 是同卵雙胞胎。",
     "coll": [
      "identical twins"
     ]
@@ -797,7 +799,7 @@ window.EXPLAIN = {
     "why": "moderate 是形容詞「適度的、中等的」，可修飾價格、天氣、意見等，如 a moderate price。這個字本身用法正確，但 moderate cost 描述的是花費的程度，無法與 original budget 形成時間上的對比，不符合本題語境。"
    },
    "B": {
-    "why": "absolute 是形容詞「絕對的、完全的」，absolute cost（絕對成本）在經濟或會計中是專門用法。這個字本身用法正確，但本句要與 original budget 對比的是「最後的花費」，absolute 說的是程度完整，不表示時間上的最終結果，不符合本題語境。"
+    "why": "absolute 是形容詞「絕對的、完全的」，這個字本身用法正確，但它說的是程度完整，不具有 eventual 所表達的「經過一段時間後最終發生的結果」這種時間上的最終之意，無法與 original budget 構成「一開始 vs. 最後」的對比，不符合本題語境。"
    },
    "C": {
     "why": "promising 是形容詞「有前途的、有希望的」，常描述人才、成果或前景，如 a promising young actor。這個字本身用法正確，但 the promising cost 無法描述旅費增加，不符合本題語境。"
@@ -896,9 +898,7 @@ window.EXPLAIN = {
   "patterns": [],
   "grammar": "the original budget … but the eventual cost 是前後對比結構，original 與 eventual 分別代表開始與最終；形容詞置於冠詞與名詞之間。",
   "zh": "我環島旅行的原始預算是新台幣 5,000 元，但最終的花費可能會高出 50%。",
-  "aiFlags": [
-   "(B) absolute cost 在經濟學有專門用法，干擾性比一般詞彙高，說明已寫明這個字本身用法正確，請老師確認。"
-  ],
+  "aiFlags": [],
   "reviewer": null,
   "reviewedAt": null,
   "reviewNotes": null
@@ -994,7 +994,7 @@ window.EXPLAIN = {
     "t": "strike",
     "pos": "n.",
     "zh": "罷工；打擊",
-    "note": "go on strike 為固定用法，不加冠詞；也可作動詞，過去式 struck。trial period（試用期）、on trial（受審；試用）。",
+    "note": "go on strike 為固定用法，不加冠詞；也可作動詞，過去式 struck。",
     "coll": [
      "go on strike",
      "a strike"
@@ -1132,7 +1132,7 @@ window.EXPLAIN = {
   "key": [
    "空格前是 was，後面接 by Richard Booth，可知是被動語態，空格要填過去分詞，四個選項都符合形式，所以要靠語意判斷。",
    "主詞 The concept 指「書鎮」這個概念；by Richard Booth 後文說他 opened the first second-hand bookshop in Hay-on-Wye，表示他是最早開創這件事的人。",
-   "initiate 是「發起、開創」，The concept was initiated by Richard Booth 正是「這個概念由 Booth 首創」；前句 who opened the first second-hand bookshop 說他是第一位，Following him 表示別人是跟進者，所以空格需要「開創」義的動詞。",
+   "initiate 是「發起、開創」，The concept was initiated by Richard Booth 正是「這個概念由 Booth 首創」；後接的關係子句 who opened the first second-hand bookshop 說他是第一位，Following him 表示別人是跟進者，所以空格需要「開創」義的動詞。",
    "比較其他選項：represent（代表）、acknowledge（承認）、manipulate（操縱）放進被動句文法都成立，但沒有表達「由他開創」的意思，與後文的跟隨者敘述不連貫。"
   ],
   "options": {
@@ -1155,7 +1155,7 @@ window.EXPLAIN = {
     "t": "initiate",
     "pos": "v.",
     "zh": "發起、開創",
-    "note": "作動詞時常見 initiate a plan／a discussion／a reform；名詞為 initiative（主動權、倡議），形容詞 initial 意為「最初的」。",
+    "note": "作動詞時常見 initiate a plan／a discussion／a reform。相關名詞有 initiation（開始、啟動；入會儀式）與 initiative（主動權、倡議；新方案），字義不同，不是單一對應；形容詞 initial 意為「最初的」。",
     "coll": [
      "initiate a project",
      "initiate reforms"
@@ -1197,20 +1197,20 @@ window.EXPLAIN = {
   "answer": "D",
   "status": "draft",
   "key": [
-   "空格前有 Since the 1970s，表示從 1970 年代到現在的一段時間，要用完成式；主詞 book towns 是複數，後面接 up all over the world。",
+   "空格前有 Since the 1970s，表示從 1970 年代起算；本句的時間背景是動作從過去延續到現在，適合用完成式；主詞 book towns 是複數，後面接 up all over the world。",
    "spring up 是「（如雨後春筍般）冒出來」，描述書鎮不斷在世界各地出現，是持續、反覆發生的過程，因此現在完成進行式 have been springing up 最能表現「這些年一直陸續冒出」。",
    "(A) spring 是現在簡單式，表示一般事實或習慣，不能表示從 1970 年代延續到現在的期間；(B) sprang 是過去式，把動作視為已結束，與 Since the 1970s 所指的起點至今不相配；(C) had sprung 是過去完成式，需要有另一個過去時間點作參照，本句沒有。",
-   "since＋過去時間點常搭配現在完成式或現在完成進行式，這是判斷本題的關鍵。"
+   "Since the 1970s 在本句是表示起點的介系詞片語（不是 since 子句），說明動作從 1970 年代延續到現在，所以這裡的時間背景適合用完成式；這是依本句的時間背景判斷，不是所有 since 結構都必須用現在完成式。"
   ],
   "options": {
    "A": {
-    "why": "spring 為現在簡單式，文法上本身正確，但 Since the 1970s 要求以完成式表達從過去延續到現在，現在簡單式不能表示這段持續的期間。"
+    "why": "spring 為現在簡單式，文法上本身正確，但 Since the 1970s 所指的是從過去延續到現在的期間，這個時間背景適合用完成式，現在簡單式不能表示這段持續的期間。"
    },
    "B": {
     "why": "sprang 是 spring 的過去式，這個形式本身正確，但過去式把動作視為已結束，與 Since the 1970s 所指的「起點至今」不相配，因為句意重點是這段期間延續至今。"
    },
    "C": {
-    "why": "had sprung 是過去完成式，用於比另一個過去事件更早發生的動作，本句沒有另一個過去參照點，且 since 子句要與現在相連，故不適合。"
+    "why": "had sprung 是過去完成式，用於比另一個過去事件更早發生的動作，本句沒有另一個過去參照點；而 Since the 1970s 所指的期間延續到現在，與現在相連，故不適合。"
    },
    "D": {
     "why": "have been springing 是現在完成進行式，強調從 1970 年代起到現在書鎮持續不斷地出現，與 Since the 1970s 的持續期間及 all over the world 的反覆出現相符。"
@@ -1221,7 +1221,7 @@ window.EXPLAIN = {
     "type": "phrase",
     "t": "spring up",
     "zh": "如雨後春筍般出現",
-    "note": "spring 的三態為 spring－sprang－sprung，spring up 常描述新事物突然或大量出現。",
+    "note": "since 可作介系詞（since 1990）、連接詞或副詞；本句 Since the 1970s 是介系詞片語，表示起點。從過去延續到現在的情況常用現在完成式或現在完成進行式。",
     "coll": [
      "new shops spring up",
      "spring up like mushrooms"
@@ -1385,7 +1385,7 @@ window.EXPLAIN = {
   "key": [
    "空格在 particularly important to ___ 之後，是 important to 後的動詞片語，說明書鎮對什麼特別重要；句首說數位閱讀正在改變傳統閱讀方式，需靠下一句的主題判斷。",
    "下一句說 the importance of preserving the physical book，可知書鎮的角色是保存紙本書，與 keep the printed word alive（讓印刷文字延續下去）相呼應。",
-   "important to 後接原形動詞片語，四個選項都是原形動詞片語，所以要靠語意與後句判斷。",
+   "本句 particularly important to ___ 中的 to 是不定詞 to，後接原形動詞片語，四個選項都是原形動詞片語，所以要靠語意與後句判斷。（注意：important to 不一定都接原形動詞，例如 important to me 的 to 是介系詞。）",
    "(A) 出名、(B) 順應新潮流、(C) 讓訪客滿意都和『保存實體書』主題不吻合，其中 (B) 與前句強調數位閱讀改變傳統、需要保存紙本的方向不同。"
   ],
   "options": {
@@ -1508,7 +1508,7 @@ window.EXPLAIN = {
   "key": [
    "空格前有 In the early days of aviation，說明過去早期，空格後 square in shape，要填 be 動詞的過去狀態。",
    "後文 Then as commercial air travel became popular in the 1950s 交代方形窗在 1950 年代出事，可知空格句描述的是「更早以前的狀態」，與後來不同；used to be 表示過去曾經如此、現已不同。",
-   "(B) were to be 是『預定將要』的過去式，(C) would have been 表示與過去事實相反的假設，(D) must have been 表示對過去的推測，都不符合敘述歷史事實的語氣。",
+   "(B) were to be 是『預定將要』的過去式；(C) would have been 與 (D) must have been 除了假設或推測，也都能在適當語境表示對過去情況的推測或預期（must have been 是對過去情況有高度把握的推論）。但本句前文 In the early days of aviation 是直接在敘述航空發展早期的狀態，後文又說明後來的改變，所以用 used to be 描述「過去如此、現在已不同」，不需要引入假設或推測。",
    "used to be 常用來描述過去的持續狀態，與現在對照，本題是最自然的選擇。"
   ],
   "options": {
@@ -1519,10 +1519,10 @@ window.EXPLAIN = {
     "why": "were to be 文法上可成立，但通常表示預定、未來在過去的計畫或假設，這裡是陳述歷史事實，不是預定或假設。"
    },
    "C": {
-    "why": "would have been 是假設語氣，通常暗示與事實相反；本句是真實的歷史陳述，且後文說明早期確實是方形窗，因此不適合。"
+    "why": "would have been 常用於過去反事實假設（與過去事實相反），也可在適當語境表示對過去情況的推測或預期。這個形式本身用法正確，但本句是直接敘述航空早期窗戶的狀態，並以後文說明後來的改變，不需要引入假設或推測，所以不符合本題語境。"
    },
    "D": {
-    "why": "must have been 表示對過去事實的推測，語氣不確定；此處作者陳述確定的歷史事實，不需要用推測語氣。"
+    "why": "must have been 表示對過去情況有高度把握的推論，例如根據證據推斷。這個形式本身用法正確，但本句是直接陳述航空早期窗戶的樣貌，並與後文的改變對照，不是在做推論，所以不符合本題語境。"
    }
   },
   "notes": [
@@ -1553,7 +1553,7 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "在航空發展的早期，飛機的窗戶是方形的。",
   "aiFlags": [
-   "would have been／must have been 也可表示過去推測，本題是以「敘述歷史事實」及 used to 與後文 Then 的對比來排除，請老師確認說明語氣。"
+   "(C) would have been 與 (D) must have been 在適當語境也可表示對過去情況的推測或預期（must have been 為有高度把握的推論）；本題是因為 In the early days of aviation 直接敘述早期狀態、並與後文的改變對照，所以選 used to be，請老師確認說明語氣。"
   ],
   "reviewer": null,
   "reviewedAt": null,
@@ -1565,7 +1565,7 @@ window.EXPLAIN = {
   "status": "draft",
   "key": [
    "空格所在句 The problem is ___ when airplanes fly at higher altitudes，主詞是 The problem，is 後接形容詞或過去分詞，要說明問題在高空時的變化。",
-   "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以要選表示「加劇」的 worsens。",
+   "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以需要表示「加劇」的 intensified（被加劇）。補充：The problem worsens when… 也是正確的表達，但那是不使用 is 的另一種句型；本句已有 is，後面要接過去分詞。",
    "intensify 意為「加劇、強化」，The problem is intensified when... 即『問題在……時會加劇』。",
    "(A) disguised（偽裝）、(B) understood（被理解）、(C) confronted（被面對）放進被動句文法皆可，但與後文『壓力差使應力增加』的因果不符。"
   ],
@@ -1700,20 +1700,20 @@ window.EXPLAIN = {
    "空格所在句 Circular shapes are also stronger and resist deformation, and therefore can ___ extreme differences in pressure，can 後接原形動詞，後面受詞是 extreme differences in pressure。",
    "前半說圓形更強、能抵抗變形，therefore 引出前面「更強、抵抗變形」導出的結果；再看受詞是 extreme differences in pressure，空格需要與 resist deformation 同方向的「承受」義動詞，只有 tolerate 能連結。",
    "tolerate 意為「容忍、承受」，tolerate extreme differences in pressure 即承受極端壓力差。",
-   "(B) improve（改善）(C) justify（證明合理）(D) obtain（獲得）都是及物動詞，但與『壓力差』搭配語意不通。"
+   "(B) improve（改善）(C) justify（證明合理）(D) obtain（獲得）都是自然的及物動詞，但本句強調圓窗「承受」壓力差的功能，這三個字的語意都沒有表達這個功能。"
   ],
   "options": {
    "A": {
     "why": "tolerate 意為「忍受、承受」，tolerate extreme differences in pressure 表示圓形窗能承受極端壓力差，與前文 resist deformation 與 therefore 的因果一致，故為正確答案。"
    },
    "B": {
-    "why": "improve 意為「改善」，是自然的及物動詞，但 improve 通常接可變好的事物，壓力差不屬於這類；圓窗的功能是承受，不是改善。"
+    "why": "improve 意為「改善」，字本身用法正確；但本句要說的是圓形因為更強、能抵抗變形，所以能承受極端壓力差，重點在「承受」，不是「改善」壓力差，所以不符合本題語境。"
    },
    "C": {
-    "why": "justify 意為「證明……合理」，字本身用法正確，但 justify 通常接行為或決定，不適合接 extreme differences in pressure，語意不符。"
+    "why": "justify 意為「證明……合理」，字本身用法正確；但本句談的是圓窗的結構功能：能承受極端壓力差，而不是在說明或證明壓力差是否合理，所以語意不符。"
    },
    "D": {
-    "why": "obtain 意為「獲得」，字本身用法正確，但 obtain 通常接可取得的東西，壓力差不屬於這類，圓窗也不是要獲得壓力差，語意不符。"
+    "why": "obtain 意為「獲得」，字本身用法正確；但本句強調圓窗因為更強且抗變形而能承受壓力差，圓窗的功能不是去獲得壓力差，語意不符。"
    }
   },
   "notes": [
@@ -1766,7 +1766,7 @@ window.EXPLAIN = {
   "key": [
    "詞性：空格在 deemed too ___ for the regular actor to perform 中，位於 too 之後、for 之前，需要形容詞，構成 too＋adj.＋for sb to V（對某人而言太……而無法做）。",
    "上下文線索：前句說 stunt person 表演 dangerous acts，後面列出 jumping from heights, crashing cars, fighting with weapons，都是有受傷風險的動作，所以空格要表達「危險、有風險」，說明為何一般演員不適合做。",
-   "選定字庫字：(C) risky（有風險的）。deemed too risky for the regular actor to perform＝被認為對一般演員而言太冒險而不宜演出，與 dangerous 同一語意方向。",
+   "選定字庫字：(C) risky（有風險的）。deemed too risky for the regular actor to perform＝被認為對一般演員而言風險太高、不適合他們演出（並不必然是客觀上完全無法做到），與 dangerous 同一語意方向。",
    "排除：(A) possible 也是形容詞，但 too possible 語意不通，與 dangerous 的負面方向不合；(F) professional 也是形容詞，too professional for the regular actor 文法可成立，但語意變成「太專業」，無法說明 jumping from heights 等為何由特技演員代演；名詞字庫字（B、D、I、J）無法放在 too 之後。"
   ],
   "options": {
@@ -1774,10 +1774,10 @@ window.EXPLAIN = {
     "why": "possible 是形容詞，但 too possible for the regular actor to perform 的語意不通；本句要表達「危險」，possible 沒有負面或風險的意思。它在第 29 格 it is now possible to create 才自然。"
    },
    "C": {
-    "why": "官方答案。risky 是形容詞，意思是「有風險的、冒險的」，與前面 dangerous acts 及後面跳樓、撞車、持械打鬥等例子一致，too risky for … to perform 說明為何需要特技演員。"
+    "why": "官方答案。risky 是形容詞，意思是「有風險的、冒險的」，與前面 dangerous acts 及後面從高處跳下、撞車、持械打鬥等例子一致，too risky for … to perform 說明為何需要特技演員。"
    },
    "F": {
-    "why": "professional 是形容詞，too professional 在文法上可成立，字面是「太專業」，但本句重點是動作危險而非專業程度，且後文列出的是跳高、撞車等高風險動作，所以 risky 較貼切。"
+    "why": "professional 是形容詞，too professional 在文法上可成立，字面是「太專業」，但本句重點是動作危險而非專業程度，且後文列出的是從高處跳下、撞車等高風險動作，所以 risky 較貼切。"
    }
   },
   "notes": [
@@ -1802,8 +1802,8 @@ window.EXPLAIN = {
    {
     "type": "phrase",
     "t": "too…for sb to V",
-    "zh": "對某人而言太……而無法做",
-    "note": "too＋形容詞＋for sb＋to V，表示程度過高以致不適合或無法做某事。",
+    "zh": "對某人而言太……而不適合做",
+    "note": "too＋形容詞＋for sb＋to V，表示程度過高而不適合某人做某事；不必然指客觀上完全做不到。",
     "coll": [
      "too difficult for me to solve"
     ]
@@ -1815,7 +1815,7 @@ window.EXPLAIN = {
    "too＋adj.＋for sb to V\n意思：對某人而言太……而不適合／無法做某事\n例如：The task is too risky for beginners to try.（這項任務對初學者來說太冒險而不宜嘗試。）"
   ],
   "grammar": "",
-  "zh": "在這一行，特技演員的工作是做出被認為對一般演員而言太冒險的大膽動作，包括從高處跳下、撞毀汽車，或使用武器打鬥。",
+  "zh": "在這一行，這個人受僱領酬，負責做出被認為對一般演員而言太冒險、不適合他們演出的大膽動作，包括從高處跳下、撞毀汽車，或使用武器打鬥。",
   "aiFlags": [],
   "reviewer": null,
   "reviewedAt": null,
@@ -1826,7 +1826,7 @@ window.EXPLAIN = {
   "answer": "I",
   "status": "draft",
   "key": [
-   "詞性：空格在 emerged out of ___ over time 中，介系詞 of 之後需要名詞（或名詞片語），且前面沒有冠詞，所以可考慮不可數名詞或抽象名詞。",
+   "詞性：空格在 emerged out of ___ over time 中，介系詞 of 後面可接名詞或名詞片語；此處沒有冠詞，所以可優先考慮不可數名詞或其他不需冠詞的適當名詞形式（抽象名詞不等於不可數名詞）。",
    "上下文線索：第 2 段先說早期演員自己拍危險場面，直到開始受傷，製作人只好找 anyone crazy or desperate enough，顯示特技工作是因為「有需要」而逐漸形成。",
    "選定字庫字：(I) necessity（需要、必要）。out of necessity＝出於需要，stunt work emerged out of necessity over time＝特技工作是隨時間因需求而出現。",
    "排除：(D) cost、(B) sensation、(J) career 也是名詞，但 emerged out of cost／sensation／career 語意不合，不是自然的說法，也無法說明為何會出現特技工作；(E)(G)(H) 是過去式或過去分詞，介系詞 of 之後無法接；(A)(C)(F) 是形容詞。"
@@ -2148,7 +2148,7 @@ window.EXPLAIN = {
     "t": "career",
     "pos": "n.",
     "zh": "職業、生涯",
-    "note": "常用 a career as＋職業名稱，如 a career as a teacher；也可作形容詞 career woman。",
+    "note": "常用 a career as＋職業名稱，如 a career as a teacher；career 也可放在名詞前作修飾語，如 career woman（職業婦女）、career change（轉職）。",
     "coll": [
      "pursue a career",
      "a career as a doctor"
@@ -2228,14 +2228,14 @@ window.EXPLAIN = {
     "t": "squib",
     "pos": "n.",
     "zh": "爆破裝置",
-    "note": "bullet squibs 是電影中模擬中彈效果的小型爆破裝置，本句為專有技術名詞，不必深究。"
+    "note": "bullet squibs 是電影中模擬中彈效果的特效裝置；air rams 是特技用氣動彈射裝置。這裡只需知道字義，不必深究技術細節。"
    }
   ],
   "words": [],
   "phrases": [],
   "patterns": [],
   "grammar": "witness 的主詞可以是時期或地點，表示該時期見證了某事，如 The 1960s and ’70s witnessed ...。",
-  "zh": "1960 與 1970 年代見證了大多數現代特技科技的發展，像是 air rams 與 bullet squibs。",
+  "zh": "1960 與 1970 年代見證了大多數現代特技科技的發展，像是 air rams（特技用氣動彈射裝置）與 bullet squibs（模擬中彈效果的特效裝置）。",
   "aiFlags": [],
   "reviewer": null,
   "reviewedAt": null,
@@ -2579,7 +2579,7 @@ window.EXPLAIN = {
     "type": "phrase",
     "t": "be dedicated to",
     "zh": "獻給、專門用於",
-    "note": "be dedicated to＋名詞 表示專供某目的或獻給某人；本句 Originally dedicated to the deceased 為過去分詞（被動）構句，省略 Being，意義主詞是主句主詞 the dances。",
+    "note": "be dedicated to＋名詞 表示專供某目的或獻給某人。本句 Originally dedicated to the deceased 是過去分詞片語，作補充說明，意義主詞是 the dances，可改寫成完整的被動子句：The dances were originally dedicated to the deceased.",
     "coll": [
      "be dedicated to the memory of sb"
     ]
@@ -2779,7 +2779,7 @@ window.EXPLAIN = {
   "key": [
    "本題問「關於馬賽服飾與串珠，何者為真」，四個選項分別對應第 3 段（服飾）和第 4 段（串珠），要逐項回原文核對主詞與對象。",
    "(A) 第 3 段說偏好 checked, striped, or patterned 布料的是 women，不是 young adults；(B) 第 3 段說年輕男子在割禮後穿黑色數個月，並沒有說在成為戰士之前不能穿黑色；(D) 顏色有意義的是串珠（第 4 段 each color holds a special meaning），不是 shúkà。",
-   "(C) 第 4 段：天然材料在 19 世紀與歐洲人貿易之前使用，其後被彩色玻璃珠取代，所以彩色玻璃珠飾在 19 世紀之後變得流行，符合原文；不過 after the 19th century 的說法略寬，屬原文時間點的改寫。"
+   "(C) 第 4 段：原文是「19 世紀與歐洲人貿易之後，彩色玻璃珠取代天然材料」；選項說彩色玻璃珠飾在 19 世紀之後變得流行，是四個選項中最符合文章的答案，所以官方答案是 (C)。不過原文並沒有說玻璃珠要到 19 世紀結束後才開始流行，選項的時間表述不夠精確（見 aiFlags）。"
   ],
   "options": {
    "A": {
@@ -2789,7 +2789,7 @@ window.EXPLAIN = {
     "why": "第 3 段只說年輕男子在割禮（circumcision）後穿黑色數個月，用來標示成年；文章沒有說他們在成為戰士之前就不得穿黑色，選項的「until they become warriors」是自行加上的條件。"
    },
    "C": {
-    "why": "第 4 段說天然材料在 19 世紀與歐洲人交易之前使用，之後被 colorful glass beads 取代，使串珠做得更精細。這表示彩色玻璃珠飾是在與歐洲人貿易之後普及，與選項最接近，其餘三項都有明確衝突，所以是官方答案；時間點的說法略為寬鬆（見 aiFlags）。"
+    "why": "第 4 段說天然材料在 19 世紀與歐洲人交易之前使用，之後被 colorful glass beads 取代，使串珠做得更精細。這表示彩色玻璃珠飾是在與歐洲人貿易之後普及，與選項最接近，其餘三項與原文不符或缺乏原文依據，所以官方答案是 (C)。但原文並沒有說玻璃珠要到 19 世紀結束後才開始流行，選項的時間表述不夠精確（見 aiFlags）。"
    },
    "D": {
     "why": "第 4 段末句說每種顏色都有特殊意義（白色代表和平、綠色代表土地與生產、紅色代表團結與勇敢），這裡談的是串珠的顏色；第 3 段只說紅色是受歡迎的布料顏色，並沒有說 shúkà 的顏色代表部落中的重要性。"
@@ -2859,7 +2859,7 @@ window.EXPLAIN = {
   "status": "draft",
   "key": [
    "本題問作者「為什麼」在第 3 段最後引用 Blixen 的話，是寫作目的題，要看被引用句的上下文：引文前一句是 A Maasai warrior is rarely seen without his spear and shield。",
-   "引文說 their weapons and finery are as much a part of their being as are a stag’s antlers：武器與裝飾品之於戰士，就像鹿角之於雄鹿，是身體的一部分。這是用比喻來加強前一句「戰士幾乎總帶著長矛與盾牌」的意思。",
+   "引文說 their weapons and finery are as much a part of their being as are a stag’s antlers：如同鹿角之於雄鹿，武器與裝飾品也是戰士身分與存在不可分割的一部分。這是用比喻來加強前一句「戰士幾乎總帶著長矛與盾牌」的意思。",
    "比較選項：(A) 鹿只是比喻的喻依，文章不是在講狩獵；(B) 引文沒有列舉武器種類；(D) 比較的是「武器與戰士」像「鹿角與雄鹿」，不是戰士的行為與雄鹿的行為相似；所以選 (C)。"
   ],
   "options": {
@@ -3089,7 +3089,7 @@ window.EXPLAIN = {
   "status": "draft",
   "key": [
    "本題是 true 題，要拿每個選項回文章查證，特別注意數字、時間與主詞是否被改動。",
-   "(A) 第 4 段：2016 年 21 億美元、預期 2025 年 31.9 億美元，九年成長約一半，不是每十年翻倍；(C) 第 2 段說 1931、1933 年的大型工程才強制使用，沒有說 1920 年代已是標準配備；(D) 第 3 段的顏色是用來辨識人員角色，但依據是工地上的職位（一般工人、主管、檢查員），不是不同產業。",
+   "(A) 第 4 段：2016 年 21 億美元、預期 2025 年 31.9 億美元，九年成長約一半，不是每十年翻倍；(C) 第 2 段列舉了 1931 年胡佛水壩與 1933 年金門大橋等要求配戴安全帽的大型工程，沒有提供首次強制使用的年份，也沒有說 1920 年代已是標準配備；(D) 第 3 段的顏色是用來辨識人員角色，但依據是工地上的職位（一般工人、主管、檢查員），不是不同產業。",
    "(B) 第 2 段：Bullard 從戰場回來，having witnessed the life-saving power of the metal helmet in the War，decided to produce a head protection device，所以靈感與戰時經驗有關。文章沒有用 inspiration 一字，但分詞構句交代了他決定製造的背景，屬合理概括。"
   ],
   "options": {
@@ -3100,7 +3100,7 @@ window.EXPLAIN = {
     "why": "第 2 段說安全帽的發明者 Bullard 剛從一次大戰返國，目睹金屬頭盔在戰爭中的救命力量（having witnessed the life-saving power of the metal helmet），因而決定做出工人可用的頭部防護裝置，所以靈感來自戰時經驗。"
    },
    "C": {
-    "why": "第 2 段說安全帽在 1919 年發明，之後「Soon, hard hats became widely used」，並在 1931 年胡佛水壩與 1933 年金門大橋等大型工程才被強制使用。widely used 只說明廣泛使用，並未指出 1920 年代已成為建築工人的標準配備；文章唯一明說的強制規定是 1931、1933 年的大型工程，所以這個選項沒有原文依據。"
+    "why": "第 2 段說安全帽在 1919 年發明，之後「Soon, hard hats became widely used」，並列舉 1931 年胡佛水壩與 1933 年金門大橋等要求配戴安全帽的大型工程。文章沒有提供首次強制使用的年份；widely used 也只說明廣泛使用，並未指出 1920 年代已成為建築工人的標準配備，所以這個選項缺乏原文依據。"
    },
    "D": {
     "why": "第 3 段的顏色代碼是為了辨識「工地上人員與其角色」：黃色給一般工人與承包商，白色或黑色給主管，綠色給檢查員與新進者，是依職務區分，不是依不同產業區分。選項把分類依據換掉了。"
@@ -3160,7 +3160,7 @@ window.EXPLAIN = {
   "zh": "第 2 段：安全帽由 Edward W. Bullard 在 1919 年發明，他剛從第一次世界大戰回來。……Bullard 目睹了金屬頭盔在戰爭中救命的力量，決定製造一種每位工人都買得起、又輕到可以整天戴的頭部防護裝置……後來在 1931 年的胡佛水壩與 1933 年的金門大橋等大型工程中，這種頭部護具被規定為工地必備。\n第 4 段：2016 年全球安全帽銷售額共計 21 億美元，預計 2025 年將達到 31.9 億美元。\n題目與正確選項：根據本文，下列關於安全帽的敘述何者正確？(B) 其靈感來自發明者的戰時經驗。",
   "aiFlags": [
    "文章沒有使用「inspiration」一字；(B) 是依第 2 段 having witnessed the life-saving power of the metal helmet in the War, decided to produce... 的敘述所做的合理概括。",
-   "(C) 的排除依賴 Soon, hard hats became widely used 與「標準配備」的語意落差（文章只明說 1931、1933 年的強制規定），請老師確認。"
+   "(C) 的排除依賴 Soon, hard hats became widely used 與「標準配備」的語意落差（文章只列舉 1931、1933 年兩個要求配戴安全帽的工程，沒有說明首次強制使用的年份），請老師確認。"
   ],
   "reviewer": null,
   "reviewedAt": null,
@@ -3520,7 +3520,7 @@ window.EXPLAIN = {
     "t": "hope",
     "pos": "v.",
     "zh": "希望",
-    "note": "第 2 段 Scientists thus hope that... 表示科學家的期望；hope 後接 that 子句，表示尚未成真的事。",
+    "note": "第 2 段 Scientists thus hope that... 表示科學家的期望。hope＋that 子句可以表達對未來結果的期望，也可以表達希望目前或過去的情況為真，例如 I hope you are well. 本題依 hope、may、one day 判定為尚未證實的未來可能性。",
     "coll": [
      "hope that S + V",
      "hope to V"
