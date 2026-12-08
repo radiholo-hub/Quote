@@ -1221,7 +1221,7 @@ window.EXPLAIN = {
     "type": "phrase",
     "t": "spring up",
     "zh": "如雨後春筍般出現",
-    "note": "since 可作介系詞（since 1990）、連接詞或副詞；本句 Since the 1970s 是介系詞片語，表示起點。從過去延續到現在的情況常用現在完成式或現在完成進行式。",
+    "note": "spring 的三態為 spring－sprang－sprung，spring up 常描述新事物突然或大量出現。",
     "coll": [
      "new shops spring up",
      "spring up like mushrooms"
@@ -1232,7 +1232,7 @@ window.EXPLAIN = {
     "t": "since",
     "pos": "prep.",
     "zh": "自從",
-    "note": "since＋過去時間點，主要子句常用現在完成式或現在完成進行式。",
+    "note": "since 可作介系詞（since 1990）、連接詞或副詞；本句 Since the 1970s 是介系詞片語，表示起點。從過去延續到現在的情況常用現在完成式或現在完成進行式，但不是所有 since 結構都必須如此。",
     "coll": [
      "since 1990",
      "since then"
@@ -1508,7 +1508,7 @@ window.EXPLAIN = {
   "key": [
    "空格前有 In the early days of aviation，說明過去早期，空格後 square in shape，要填 be 動詞的過去狀態。",
    "後文 Then as commercial air travel became popular in the 1950s 交代方形窗在 1950 年代出事，可知空格句描述的是「更早以前的狀態」，與後來不同；used to be 表示過去曾經如此、現已不同。",
-   "(B) were to be 是『預定將要』的過去式；(C) would have been 與 (D) must have been 除了假設或推測，也都能在適當語境表示對過去情況的推測或預期（must have been 是對過去情況有高度把握的推論）。但本句前文 In the early days of aviation 是直接在敘述航空發展早期的狀態，後文又說明後來的改變，所以用 used to be 描述「過去如此、現在已不同」，不需要引入假設或推測。",
+   "(B) were to be 是『預定將要』的過去式；(C) would have been 常用於過去反事實假設，也可在適當語境表示對過去情況的推測或預期；(D) must have been 則表示對過去情況有高度把握的推論。本題前文 In the early days of aviation 是直接在敘述航空發展早期的狀態，後文又說明後來的改變，所以用 used to be 描述「過去如此、現在已不同」，不需要引入假設或推測。",
    "used to be 常用來描述過去的持續狀態，與現在對照，本題是最自然的選擇。"
   ],
   "options": {
@@ -1553,7 +1553,7 @@ window.EXPLAIN = {
   "grammar": "",
   "zh": "在航空發展的早期，飛機的窗戶是方形的。",
   "aiFlags": [
-   "(C) would have been 與 (D) must have been 在適當語境也可表示對過去情況的推測或預期（must have been 為有高度把握的推論）；本題是因為 In the early days of aviation 直接敘述早期狀態、並與後文的改變對照，所以選 used to be，請老師確認說明語氣。"
+   "(C) would have been 常用於過去反事實假設，也可在適當語境表示對過去情況的推測或預期；(D) must have been 表示對過去情況有高度把握的推論。本題是因為 In the early days of aviation 直接敘述早期狀態、並與後文的改變對照，所以選 used to be，請老師確認說明語氣。"
   ],
   "reviewer": null,
   "reviewedAt": null,
@@ -1565,7 +1565,7 @@ window.EXPLAIN = {
   "status": "draft",
   "key": [
    "空格所在句 The problem is ___ when airplanes fly at higher altitudes，主詞是 The problem，is 後接形容詞或過去分詞，要說明問題在高空時的變化。",
-   "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以需要表示「加劇」的 intensified（被加劇）。補充：The problem worsens when… 也是正確的表達，但那是不使用 is 的另一種句型；本句已有 is，後面要接過去分詞。",
+   "後面 where the difference between the inside and outside pressure increases, causing added stress 說明壓力差增加、應力變大；higher altitudes、increases、added stress 都指向程度增加，所以需要表示「加劇」的 intensified（被加劇）。本句需要表達問題受到外在因素影響而加劇，因此採用 is intensified 的被動結構。若使用不及物動詞 worsen，則可寫成 The problem worsens。",
    "intensify 意為「加劇、強化」，The problem is intensified when... 即『問題在……時會加劇』。",
    "(A) disguised（偽裝）、(B) understood（被理解）、(C) confronted（被面對）放進被動句文法皆可，但與後文『壓力差使應力增加』的因果不符。"
   ],
@@ -1802,8 +1802,8 @@ window.EXPLAIN = {
    {
     "type": "phrase",
     "t": "too…for sb to V",
-    "zh": "對某人而言太……而不適合做",
-    "note": "too＋形容詞＋for sb＋to V，表示程度過高而不適合某人做某事；不必然指客觀上完全做不到。",
+    "zh": "對某人而言太……，以致無法或不適合做某事",
+    "note": "too＋形容詞＋for sb＋to V：對某人而言太……，以致無法或不適合做某事，須依上下文判斷。本句 too risky 強調風險過高、不宜由一般演員演出。",
     "coll": [
      "too difficult for me to solve"
     ]
@@ -2609,23 +2609,23 @@ window.EXPLAIN = {
   "answer": "B",
   "status": "draft",
   "key": [
-   "先抓題幹關鍵：要選的是「典型馬賽戰士」的形象，所以只看文章中對戰士服飾、串珠與武器的描述，逐項當作檢查清單。",
-   "第 3 段：shúkà 是「包裹在身上的一塊布」，紅色是受歡迎的顏色；同段「A Maasai warrior is rarely seen without his spear and shield」說戰士很少沒有長矛和盾牌，所以典型形象應兩者兼有。第 1 段也提到紅色毯子與彩繪盾牌。",
-   "第 4 段：「Multicolored beadwork is popular among both men and women」，多彩串珠男女皆喜愛，因此圖中人物應戴有彩色串珠（這一項是由「男女皆喜愛」推得，文章沒有專門說戰士一定戴串珠）。",
-   "逐圖對照：(A) 缺盾牌；(C) 穿的是上衣加長褲，不是包裹式布料；(D) 沒有長矛也沒有串珠；只有 (B) 同時有紅色包裹式布料、彩色串珠、長矛與盾牌，故選 (B)。"
+   "先抓題幹關鍵：要選的是「典型馬賽戰士」的形象，所以只看文章中對戰士服飾與武器的描述，逐項當作檢查清單。圖片是灰階，不能用顏色判斷。",
+   "第 3 段：shúkà 是「包裹在身上的一塊布」，是最容易辨認的衣物；同段「A Maasai warrior is rarely seen without his spear and shield」說戰士很少沒有長矛和盾牌。第 1 段也提到披著毯子並帶著彩繪盾牌。因此主要判斷依據是「包裹式服飾、長矛、盾牌」這三項的組合。",
+   "串珠與項鍊只是輔助線索：第 4 段說多彩串珠男女皆受歡迎，但文章沒有專門說戰士一定戴串珠；文章描述的是典型特徵，不等於所有戰士的必備條件，所以不能用有沒有串珠來決定答案。",
+   "逐圖對照：(A) 沒有呈現文章描述的包裹式服飾，也沒有長矛與盾牌；(C) 有大型盾牌，但沒有呈現包裹式服飾，圖中也沒有長矛；(D) 有長矛，但沒有盾牌，也沒有呈現包裹式服飾；只有 (B) 同時有包裹式服飾、長矛與盾牌，故選 (B)。"
   ],
   "options": {
    "A": {
-    "why": "此圖人物穿紅色包裹式布料、戴彩色串珠、拿長矛，服飾與串珠都對，但沒有盾牌。第 3 段明說戰士很少沒有長矛與盾牌（spear and shield），第 1 段也提到彩繪盾牌，因此少了盾牌就不如 (B) 完整。"
+    "why": "此圖人物持的是弓與箭，沒有呈現文章描述的包裹式服飾，也沒有長矛與盾牌。文章提到的戰士武器是長矛與盾牌（第 3 段），完全沒有提到弓箭，三項主要特徵都不符合，與典型戰士形象差距最大。"
    },
    "B": {
-    "why": "紅色包裹式布料對應第 3 段的 shúkà（a sheet of fabric worn wrapped around the body）與紅色受歡迎；彩色串珠對應第 4 段男女皆愛多彩串珠；一手長矛、一手盾牌對應第 3 段「rarely seen without his spear and shield」。四項特徵都符合，是最佳答案。"
+    "why": "官方答案。包裹式服飾對應第 3 段的 shúkà（a sheet of fabric worn wrapped around the body）；長矛與大型盾牌對應「rarely seen without his spear and shield」。三項主要特徵同時符合，是唯一符合的選項。圖中的項鍊與第 4 段的串珠工藝相符，但只是輔助線索，不是判斷的必要條件。"
    },
    "C": {
-    "why": "此圖人物戴彩色串珠、拿長矛與盾牌，武器和串珠都符合，但穿的是紅色上衣與長褲。文章把包裹在身上的 shúkà 當作最具代表性的衣物，上衣加長褲不符合這個典型描述。"
+    "why": "此圖人物有大型盾牌，但沒有呈現文章描述的包裹式服飾，圖中也沒有長矛。文章把包裹在身上的 shúkà 當作最具代表性的衣物，並說戰士很少沒有長矛與盾牌，所以三項主要特徵只符合其中一項，不如 (B)。"
    },
    "D": {
-    "why": "此圖人物穿紅色包裹式布料、拿盾牌，但沒有長矛，也沒有串珠。第 3 段說戰士很少沒有長矛與盾牌，第 4 段說串珠男女皆受歡迎，這張圖缺了兩樣文章中提到的特徵，與典型戰士形象差距最大。"
+    "why": "此圖人物持長矛，但沒有盾牌，也沒有呈現文章描述的包裹式服飾。第 3 段說戰士很少沒有長矛與盾牌，又以包裹式 shúkà 為最具代表性的衣物，所以三項主要特徵只符合其中一項，不如 (B)。"
    }
   },
   "notes": [
@@ -2679,11 +2679,11 @@ window.EXPLAIN = {
   "phrases": [],
   "patterns": [],
   "grammar": "",
-  "zh": "第 1 段：矗立在莽原上、披著紅色毯子並帶著彩繪盾牌的馬賽人，是東非廣為人知的象徵之一。\n第 3 段：馬賽人的服飾因年齡、性別與地區而異。最容易辨認的衣物是 shúkà，是一塊包裹在身上穿的布。紅色是受歡迎的顏色……很少看到馬賽戰士身邊沒有長矛與盾牌。\n第 4 段：串珠工藝是馬賽文化重要的一部分……多彩的串珠飾品在男性與女性之間都很受歡迎。\n題目與正確選項：下列哪一張圖最能代表典型馬賽戰士的形象？(B) 穿紅色包裹式布料、戴彩色串珠、一手持長矛一手持盾牌的人物。",
+  "zh": "第 1 段：矗立在莽原上、披著紅色毯子並帶著彩繪盾牌的馬賽人，是東非廣為人知的象徵之一。\n第 3 段：馬賽人的服飾因年齡、性別與地區而異。最容易辨認的衣物是 shúkà，是一塊包裹在身上穿的布。紅色是受歡迎的顏色……很少看到馬賽戰士身邊沒有長矛與盾牌。\n第 4 段：串珠工藝是馬賽文化重要的一部分……多彩的串珠飾品在男性與女性之間都很受歡迎。\n題目與正確選項：下列哪一張圖最能代表典型馬賽戰士的形象？(B) 身上披著包裹式布料、一手持長矛、旁邊有大型盾牌的人物（圖為灰階，顏色不作為判斷依據）。",
   "aiFlags": [
-   "本題選項為四張替代圖（依圖檔標示的人物特徵判斷），圖中的繪圖細節（例如串珠的位置、顏色數量）是繪圖者的設定，不是文章資訊；本解析只使用圖中可見的服飾、串珠與武器特徵。",
-   "文章第 4 段只說多彩串珠男女皆受歡迎，並未明說「戰士戴串珠」；解析以此推得戰士的形象可包含串珠，這是合理推論而非原文直接陳述。",
-   "(B) 與 (C) 的區別（包裹式布料 vs 上衣加長褲）依賴文章把 shúkà 稱為 most recognizable piece，並非明說戰士不穿上衣長褲，請老師確認。"
+   "本題選項為四張替代圖，依官方原圖可見的包裹式服飾、長矛、盾牌等特徵重新繪製成灰階簡化圖；原圖無法確認的細節（顏色、材質、手中其他物品）一律沒有畫，也不作判斷依據，請老師確認。",
+   "文章第 4 段只說多彩串珠男女皆受歡迎，並未說戰士一定戴串珠；項鍊或串珠只是輔助線索，典型特徵不等於所有戰士的必備條件。",
+   "(B)(C)(D) 的區別依賴文章把 shúkà 稱為 most recognizable piece，以及 spear and shield 並列，並非明說戰士不穿其他服飾，請老師確認。"
   ],
   "reviewer": null,
   "reviewedAt": null,
