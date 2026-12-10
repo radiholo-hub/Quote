@@ -2,6 +2,14 @@ name: Deploy site
 on:
   push:
     branches: [claude/daily-quotes-website-lbh2wi]
+  # 只改部署流程本身時，用 PR 乾跑驗證：build（整理並上傳）加上唯讀的 verify_pr（用 GitHub API 查 artifact），絕不部署（見 deploy job 的 if）
+  pull_request:
+    branches: [claude/daily-quotes-website-lbh2wi]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'tools/wait_for_pages_artifact.sh'
+      - 'gsat/tests/test_deploy_workflow.py'
+      - '.github/workflows/gsat-tests.yml'
   workflow_run:
     workflows: ["Generate audio"]
     types: [completed]
@@ -9,24 +17,88 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
+# 正式部署一律使用 group「pages」（新的部署取代排隊中的舊部署）；
+# PR 乾跑用自己的 group，永遠不會取消正式部署。
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: true
+env:
+  PRODUCTION_BRANCH: claude/daily-quotes-website-lbh2wi
 jobs:
-  deploy:
+  # 第一段：整理網站並上傳 artifact。只有唯讀權限，拿不到部署權限（pages: write／id-token: write）。
+  # 查詢延遲（上傳後 deploy-pages 暫時看不到 artifact）不應讓已成功的建置被標為失敗，所以可見性檢查放在 deploy。
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      artifact_name: ${{ steps.meta.outputs.artifact_name }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
+      commit_sha: ${{ steps.meta.outputs.commit_sha }}
+    steps:
+      - uses: actions/checkout@v4
+      # 和 Cloudflare Pages 共用同一支整理腳本，兩邊部署的內容相同
+      - name: Stage site files
+        run: bash tools/stage_site.sh _site
+      - id: meta
+        run: |
+          echo "artifact_name=github-pages-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
+          echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - id: upload
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: ${{ steps.meta.outputs.artifact_name }}
+          path: _site
+          retention-days: 7
+  # 第二段：只部署 build 上傳的那一份 artifact（名稱與 ID 由 build 的 outputs 傳來，不在這裡用目前的 run_attempt 重算）。
+  # 只重跑失敗的 job 時只會重跑這一段：不會重新整理網站，也不會重新上傳 artifact。
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # 只取得 build 實際整理的那個 commit，用來執行檢查腳本；不整理網站、不上傳
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.build.outputs.commit_sha }}
       - uses: actions/configure-pages@v5
-      # 和 Cloudflare Pages 共用同一支整理腳本，兩邊部署的內容相同
-      - name: Stage site files
-        run: bash tools/stage_site.sh _site
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: _site }
+      - name: Verify the artifact and that the production branch has not moved on
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          EXPECTED_SHA: ${{ needs.build.outputs.commit_sha }}
+        run: bash tools/wait_for_pages_artifact.sh
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+  # PR 乾跑專用（唯讀）：用與正式部署同一支腳本，實際向 GitHub API 查詢 build 上傳的 artifact（名稱與 ID 由 build 傳來），
+  # 並核對保存期限是 7 天。不建立 deployment、不用 configure-pages／deploy-pages、不重建、不重新上傳。
+  # PR 的建置 commit 不是上線分支的 HEAD，所以用 artifact-only 模式（腳本只允許在 pull_request 事件使用）；
+  # 正式部署的 deploy job 不設定 ARTIFACT_ONLY，仍然做前後兩次上線分支 HEAD 檢查。
+  verify_pr:
+    if: github.event_name == 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the uploaded artifact through the GitHub API (dry run, never deploys)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          ARTIFACT_ONLY: '1'
+          EXPECT_RETENTION_DAYS: '7'
+        run: bash tools/wait_for_pages_artifact.sh
