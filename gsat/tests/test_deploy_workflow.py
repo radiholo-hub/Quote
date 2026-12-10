@@ -6,6 +6,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import time
 
@@ -32,7 +33,7 @@ def job_lines(name):
     lines = text().splitlines()
     start = next(i for i, l in enumerate(lines) if l == f'  {name}:')
     end = next((j for j in range(start + 1, len(lines)) if re.match(r'^  [A-Za-z_-]+:\s*$', lines[j])), len(lines))
-    return lines[start:end]
+    return [l for l in lines[start:end] if not l.lstrip().startswith('#')]            # 註解不算（註解可能提到其他 job 的名稱）
 
 
 def job_text(name):
@@ -65,12 +66,12 @@ def test_workflow_keeps_name_triggers_and_only_official_action_versions():
     assert 'pull_request_target' not in t                                                    # 不使用 pull_request_target
     assert 'secrets.' not in t                                                               # 不新增 secrets
     uses = sorted(re.findall(r'uses: (\S+)', t))
-    assert uses == sorted(['actions/checkout@v4', 'actions/checkout@v4', 'actions/configure-pages@v5', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'])   # 版本不變、只用官方 actions
+    assert uses == sorted(['actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/configure-pages@v5', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'])   # 版本不變、只用官方 actions
 
 
 def test_build_and_deploy_are_separate_jobs_and_deploy_needs_build():
     jobs = re.findall(r'^  ([A-Za-z_-]+):\s*$', text().split('\njobs:\n')[1], re.M)
-    assert jobs == ['build', 'deploy']
+    assert jobs == ['build', 'deploy', 'verify_pr']
     assert re.search(r'^    needs: build$', job_text('deploy'), re.M)
     assert 'needs:' not in job_text('build')
     # 各自只做自己的事：build 整理並上傳，deploy 只部署（不整理、不上傳、不重建）
@@ -84,8 +85,11 @@ def test_permissions_are_minimal_and_deploy_rights_never_reach_build():
     assert block(text().splitlines(), 'permissions', 0) == {'contents': 'read'}
     assert block(job_lines('build'), 'permissions', 4) == {'contents': 'read'}
     assert block(job_lines('deploy'), 'permissions', 4) == {'contents': 'read', 'actions': 'read', 'pages': 'write', 'id-token': 'write'}
+    assert block(job_lines('verify_pr'), 'permissions', 4) == {'contents': 'read', 'actions': 'read'}         # PR 驗證：只讀
     b = job_text('build')
     assert 'pages: write' not in b and 'id-token' not in b and 'actions:' not in b
+    v = job_text('verify_pr')
+    assert 'pages:' not in v and 'id-token' not in v and 'write' not in v
 
 
 def test_production_and_pr_dry_run_concurrency_are_isolated():
@@ -99,14 +103,36 @@ def test_production_and_pr_dry_run_concurrency_are_isolated():
     assert pr_group != 'pages' and pr_group.startswith('pages-pr-')
 
 
-def test_pull_request_dry_run_never_deploys_and_covers_the_three_files():
+def test_pull_request_dry_run_never_deploys_and_covers_the_four_files():
     t = text()
     m = re.search(r"^  pull_request:\n    branches: \[claude/daily-quotes-website-lbh2wi\]\n    paths:\n((?:      - '.+'\n)+)", t, re.M)
     assert m
-    assert re.findall(r"'(.+)'", m.group(1)) == ['.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', 'gsat/tests/test_deploy_workflow.py']
+    assert re.findall(r"'(.+)'", m.group(1)) == ['.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', 'gsat/tests/test_deploy_workflow.py', '.github/workflows/gsat-tests.yml']   # 本輪四個檔案
     assert re.search(r"^    if: github.event_name != 'pull_request'$", job_text('deploy'), re.M)   # PR 事件跳過 deploy，不會建立 github-pages deployment
     assert 'if:' not in job_text('build')                                                          # build 在 PR 乾跑也要實際跑
     assert 'environment:' not in job_text('build')
+
+
+def test_verify_pr_job_is_a_read_only_artifact_check_that_cannot_deploy():
+    v = job_text('verify_pr')
+    assert re.search(r"^    if: github.event_name == 'pull_request'$", v, re.M)                      # 只在 PR 事件執行
+    assert re.search(r'^    needs: build$', v, re.M)
+    assert 'environment:' not in v                                                                  # 不建立 github-pages environment／deployment
+    for forbidden in ('configure-pages', 'deploy-pages', 'upload-pages-artifact', 'stage_site.sh', 'id-token', 'pages:', 'write'):
+        assert forbidden not in v, forbidden                                                        # 不部署、不重建、不重新上傳、沒有寫入權限
+    assert re.search(r'^          ARTIFACT_NAME: \$\{\{ needs.build.outputs.artifact_name \}\}$', v, re.M)     # 同一個 build artifact 的名稱與 ID
+    assert re.search(r'^          ARTIFACT_ID: \$\{\{ needs.build.outputs.artifact_id \}\}$', v, re.M)
+    assert re.search(r"^          ARTIFACT_ONLY: '1'$", v, re.M)
+    assert re.search(r"^          EXPECT_RETENTION_DAYS: '7'$", v, re.M)                              # 實際核對保存期限是 7 天
+    assert re.search(r'^          GH_TOKEN: \$\{\{ github.token \}\}$', v, re.M)
+    assert 'bash tools/wait_for_pages_artifact.sh' in v                                             # 與正式部署同一支腳本
+    assert 'run_attempt' not in v
+
+
+def test_production_deploy_can_never_use_the_artifact_only_mode():
+    d = job_text('deploy')
+    assert 'ARTIFACT_ONLY' not in d and 'EXPECT_RETENTION_DAYS' not in d                           # deploy 不設定 artifact-only
+    assert 'ARTIFACT_ONLY' not in '\n'.join(l for l in text().splitlines() if l.startswith('env:') or l.startswith('  PRODUCTION_BRANCH'))   # 也不在 workflow 層級設定
 
 
 def test_stage_command_retention_and_artifact_naming():
@@ -151,9 +177,9 @@ def test_script_constants_and_it_never_deletes_or_recomputes_the_attempt():
 
 
 # ------------------------------------------------------------------ 檢查腳本：行為（假 gh、假 sleep）
-def art(name=NAME, id=AID, size=2048, expired=False, run=RUN, created='2026-12-10T02:27:58Z'):
+def art(name=NAME, id=AID, size=2048, expired=False, run=RUN, created='2026-12-10T02:27:58Z', expires='2026-12-17T02:27:52Z'):
     return {'id': int(id), 'name': name, 'size_in_bytes': size, 'expired': expired, 'created_at': created,
-            'expires_at': '2026-12-17T02:27:52Z', 'workflow_run': {'id': int(run)}}
+            'expires_at': expires, 'workflow_run': {'id': int(run)}}
 
 
 def listing(*arts):
@@ -166,6 +192,7 @@ def branch(sha=SHA):
 
 FAKE_GH = r'''#!/bin/sh
 D="$FAKE_DIR"
+[ -f "$D/ignore_term" ] && trap '' TERM
 echo "$*" >> "$D/calls"
 case "$*" in
   *"/branches/"*) kind=b ;;
@@ -181,6 +208,7 @@ rc=0; [ -f "$(pick rc)" ] && rc=$(cat "$(pick rc)")
 cat "$(pick json)"
 '''
 FAKE_SLEEP = '#!/bin/sh\necho "$@" >> "$FAKE_DIR/sleeps"\n'
+FAKE_TIMEOUT = '#!/bin/sh\necho "$@" >> "$FAKE_DIR/timeouts"\nexec ' + (shutil.which('timeout') or 'timeout') + ' "$@"\n'
 
 
 class Env:
@@ -190,7 +218,7 @@ class Env:
         env = {k: v for k, v in os.environ.items() if k not in ('GH_TOKEN', 'GITHUB_RUN_ATTEMPT')}
         env.update({'GH_TOKEN': 'test-token', 'GITHUB_REPOSITORY': 'owner/repo', 'GITHUB_RUN_ID': RUN, 'PRODUCTION_BRANCH': 'claude/daily-quotes-website-lbh2wi',
                     'ARTIFACT_NAME': NAME, 'ARTIFACT_ID': AID, 'EXPECTED_SHA': SHA, 'FAKE_DIR': str(self.dir),
-                    'GH_BIN': str(self.dir / 'gh'), 'SLEEP_CMD': str(self.dir / 'sleep')})
+                    'GH_BIN': str(self.dir / 'gh'), 'SLEEP_CMD': str(self.dir / 'sleep'), 'TIMEOUT_BIN': str(self.dir / 'timeout')})
         env.update(over)
         t0 = time.time()
         p = subprocess.run(['bash', str(SCRIPT)], env=env, capture_output=True, text=True, timeout=60)
@@ -200,6 +228,12 @@ class Env:
     def sleeps(self):
         f = self.dir / 'sleeps'
         return f.read_text().split() if f.exists() else []
+
+    def artifact_timeouts(self):
+        """每次查 artifact 清單時，傳給 timeout 的秒數（-k 2 <秒數> gh api …）。"""
+        f = self.dir / 'timeouts'
+        lines = f.read_text().splitlines() if f.exists() else []
+        return [int(l.split()[2]) for l in lines if '/artifacts' in l]
 
     def calls(self, kind):
         f = self.dir / 'calls'
@@ -215,7 +249,7 @@ def make(tmp_path, *arts, branches=None):
     e = Env()
     e.dir = tmp_path / 'fake'
     e.dir.mkdir(parents=True)
-    for name, body in (('gh', FAKE_GH), ('sleep', FAKE_SLEEP)):
+    for name, body in (('gh', FAKE_GH), ('sleep', FAKE_SLEEP), ('timeout', FAKE_TIMEOUT)):
         (e.dir / name).write_text(body)
         (e.dir / name).chmod(0o755)
     for kind, items in (('a', seq(*arts)), ('b', seq(*(branches if branches is not None else [branch()])))):
@@ -270,7 +304,7 @@ def test_never_found_fails_within_the_90_second_limit(tmp_path):
     p = e.run()
     assert p.returncode != 0 and 'timeout' in p.stderr and '90' in p.stderr
     assert e.sleeps() == ['5'] * 18                                                          # 18 × 5 秒 = 90 秒上限，不會無限等待
-    assert len(e.calls('/artifacts')) == 19
+    assert len(e.calls('/artifacts')) == 18                                                  # t=0,5,…,85 各查一次；t=90 時已用完上限，不再查詢
 
 
 @pytest.mark.parametrize('rc,err', [(1, 'gh: Resource not accessible by integration (HTTP 403)'), (1, 'gh: Bad credentials (HTTP 401)'), (1, 'gh: Not Found (HTTP 404)')])
@@ -361,3 +395,165 @@ def test_malformed_inputs_are_rejected_before_any_api_call(tmp_path, over):
     e = make(tmp_path, listing(art()))
     p = e.run(**over)
     assert p.returncode != 0 and not (e.dir / 'calls').exists()
+
+
+# ------------------------------------------------------------------ artifact-only 模式（PR 乾跑）
+PR = {'GITHUB_EVENT_NAME': 'pull_request', 'ARTIFACT_ONLY': '1', 'EXPECTED_SHA': '', 'PRODUCTION_BRANCH': ''}
+
+
+def test_artifact_only_mode_checks_the_artifact_and_never_touches_the_production_branch(tmp_path):
+    e = make(tmp_path, listing(), listing(art()), branches=[branch(OTHER_SHA)])
+    p = e.run(**PR)
+    assert p.returncode == 0, p.stderr + p.stdout
+    assert e.calls('/branches/') == [] and len(e.calls('/artifacts')) == 2                       # 完全不查上線分支（PR 的 commit 本來就不是它的 HEAD）
+    assert 'artifact-only' in p.stdout
+
+
+@pytest.mark.parametrize('event', ['push', 'workflow_dispatch', 'workflow_run', 'schedule', ''])
+def test_artifact_only_mode_is_refused_on_every_non_pull_request_event(tmp_path, event):
+    e = make(tmp_path, listing(art()))
+    p = e.run(**{**PR, 'GITHUB_EVENT_NAME': event})
+    assert p.returncode != 0 and 'artifact-only' in p.stderr and 'pull_request' in p.stderr
+    assert not (e.dir / 'calls').exists()                                                         # 沒有任何 API 呼叫、更沒有成功
+
+
+@pytest.mark.parametrize('value', ['true', '0', 'yes', '11'])
+def test_only_the_exact_value_1_enables_artifact_only(tmp_path, value):
+    e = make(tmp_path, listing(art()))
+    p = e.run(**{**PR, 'ARTIFACT_ONLY': value})
+    assert p.returncode != 0 and 'ARTIFACT_ONLY' in p.stderr and not (e.dir / 'calls').exists()
+
+
+def test_production_mode_cannot_skip_the_two_head_checks(tmp_path):
+    # 正式部署沒有設定 ARTIFACT_ONLY：前後各查一次上線分支；就算事件名稱剛好被設成 pull_request 也一樣
+    for env in ({}, {'GITHUB_EVENT_NAME': 'push'}, {'GITHUB_EVENT_NAME': 'workflow_dispatch'}):
+        e = make(tmp_path / env.get('GITHUB_EVENT_NAME', 'none'), listing(art()))
+        p = e.run(**env)
+        assert p.returncode == 0 and len(e.calls('/branches/')) == 2
+    e2 = make(tmp_path / 'stale', listing(art()), branches=[branch(OTHER_SHA)])
+    assert e2.run(GITHUB_EVENT_NAME='push').returncode != 0
+
+
+def test_retention_is_checked_only_when_requested_and_must_match(tmp_path):
+    seven = listing(art())                                                                        # 預設 fixture：7 天
+    one = listing(art(expires='2026-12-11T02:27:52Z'))                                           # 1 天
+    assert make(tmp_path / 'a', seven).run(**PR, EXPECT_RETENTION_DAYS='7').returncode == 0
+    p = make(tmp_path / 'b', one).run(**PR, EXPECT_RETENTION_DAYS='7')
+    assert p.returncode != 0 and 'retention mismatch' in p.stderr and '1.00' in p.stderr         # 不足 7 天：失敗並說清楚
+    assert make(tmp_path / 'c', one).run(**PR).returncode == 0                                    # 沒有要求就不檢查（正式部署不會因全域保存期限設定而失敗）
+    bad = listing(art(expires='garbage'))
+    assert make(tmp_path / 'd', bad).run(**PR, EXPECT_RETENTION_DAYS='7').returncode != 0
+    assert make(tmp_path / 'e', seven).run(**PR, EXPECT_RETENTION_DAYS='0').returncode != 0
+
+
+# ------------------------------------------------------------------ 時間上限
+def test_the_last_sleep_never_exceeds_the_remaining_wait(tmp_path):
+    e = make(tmp_path, listing())
+    p = e.run(MAX_WAIT='7', POLL_INTERVAL='5')
+    assert p.returncode != 0 and 'timeout' in p.stderr
+    assert e.sleeps() == ['5', '2']                                                               # 剩餘 2 秒時只睡 2 秒，不會完整睡 5 秒
+    assert e.artifact_timeouts() == [7, 2]                                                        # API 逾時也不超過剩餘時間（7 秒、2 秒），不是 20 秒
+
+
+def test_default_api_timeout_is_capped_by_the_remaining_wait_over_the_whole_90_seconds(tmp_path):
+    e = make(tmp_path, listing())
+    p = e.run()
+    assert p.returncode != 0
+    ts, ss = e.artifact_timeouts(), [int(x) for x in e.sleeps()]
+    assert ts[0] == 20 and max(ts) <= 20 and ts[-1] == 5                                          # 一開始 20 秒，最後一次只剩 5 秒
+    assert sum(ss) == 90 and max(ss) == 5                                                         # 睡眠總和正好是上限、單次不超過 5 秒
+    for i, tmo in enumerate(ts):
+        assert tmo <= 90 - 5 * i                                                                  # 每次查詢的逾時都不超過當時的剩餘時間
+
+
+def test_head_lookups_are_separate_from_the_artifact_wait(tmp_path):
+    # HEAD 查詢很慢也不會吃掉 artifact 的等待時間：睡眠次數與秒數仍然完整
+    e = make(tmp_path, listing(), branches=[{'json': branch(), 'delay': '1'}])
+    p = e.run(MAX_WAIT='10')
+    assert p.returncode != 0 and 'timeout' in p.stderr
+    assert e.sleeps() == ['5', '5']
+    assert len(e.calls('/branches/')) == 1                                                        # 逾時失敗不會再做第二次 HEAD 查詢（不能在 artifact 沒確認時放行）
+
+
+def test_real_elapsed_time_is_bounded_even_when_the_api_hangs_and_ignores_sigterm(tmp_path):
+    e = make(tmp_path, {'json': listing(art()), 'delay': '30'})
+    (e.dir / 'ignore_term').write_text('1')
+    t0 = time.time()
+    p = e.run(MAX_WAIT='4', POLL_INTERVAL='2', API_TIMEOUT='2', SLEEP_CMD='sleep')                # 真的 sleep，不用假的
+    wall = time.time() - t0
+    assert p.returncode != 0 and 'timeout' in p.stderr
+    assert wall < 20, wall                                                                        # 上限 4 秒 + 最後一次 KILL 緩衝，絕不會等到 30 秒
+
+
+def test_real_elapsed_time_with_real_sleep_matches_the_limit(tmp_path):
+    e = make(tmp_path, listing())
+    t0 = time.time()
+    p = e.run(MAX_WAIT='3', POLL_INTERVAL='1', SLEEP_CMD='sleep')
+    wall = time.time() - t0
+    assert p.returncode != 0 and 3 <= wall < 10, wall                                             # 真的睡滿 3 秒後失敗
+
+
+# ------------------------------------------------------------------ GSAT CI 的 sparse-checkout
+GSAT_CI = ROOT / '.github' / 'workflows' / 'gsat-tests.yml'
+
+
+def ci_sparse_entries():
+    lines = GSAT_CI.read_text(encoding='utf8').splitlines()
+    i = next(n for n, l in enumerate(lines) if l.strip() == 'sparse-checkout: |')
+    out = []
+    for l in lines[i + 1:]:
+        if l.startswith(' ' * 12) and l.strip():
+            out.append(l.strip())
+        else:
+            break
+    return out
+
+
+def ci_push_paths():
+    lines = GSAT_CI.read_text(encoding='utf8').splitlines()
+    i = next(n for n, l in enumerate(lines) if l == '  push:')
+    j = next(n for n in range(i, len(lines)) if lines[n] == '    paths:')
+    out = []
+    for l in lines[j + 1:]:
+        m = re.match(r"^      - '(.+)'$", l)
+        if not m:
+            break
+        out.append(m.group(1))
+    return out
+
+
+def covered(path, entries):
+    return any(path == e or path.startswith(e.rstrip('/') + '/') for e in entries)
+
+
+def test_gsat_ci_checks_out_every_file_this_test_needs_instead_of_skipping():
+    entries = ci_sparse_entries()
+    for needed in ('.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', '.github/workflows/gsat-tests.yml', 'gsat/tests/test_deploy_workflow.py'):
+        assert covered(needed, entries), f'GSAT CI 的 sparse-checkout 沒有 {needed}（測試會因缺檔失敗或被略過）'
+    assert 'gsat' in entries and 'tools/stage_site.sh' in entries                                  # 原有項目還在
+
+
+def test_gsat_ci_runs_again_when_only_the_deploy_workflow_or_script_changes_after_merge():
+    paths = ci_push_paths()
+    for must in ('.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', '.github/workflows/gsat-tests.yml', 'gsat/**'):
+        assert must in paths, must
+
+
+def test_gsat_ci_settings_that_must_not_change_are_unchanged():
+    c = GSAT_CI.read_text(encoding='utf8')
+    assert 'container: mcr.microsoft.com/playwright/python:v1.63.0-noble' in c
+    assert "GSAT_REQUIRE_WEBKIT: '1'" in c
+    assert 'run: python3 -m pytest gsat/tests -q -rs -p no:cacheprovider --junitxml=/tmp/gsat-junit.xml' in c
+    assert 'sparse-checkout-cone-mode: false' in c
+
+
+def test_simulated_sparse_checkout_contains_everything_the_deployment_tests_read(tmp_path):
+    """把 CI 的 sparse 清單套在 repo 上（只複製清單內的路徑），這些檔案都必須在。"""
+    entries = ci_sparse_entries()
+    for needed in ('.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', '.github/workflows/gsat-tests.yml', 'gsat/tests/test_deploy_workflow.py'):
+        src = ROOT / needed
+        assert src.is_file() and covered(needed, entries)
+        dst = tmp_path / needed
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(src, dst)
+    assert (tmp_path / 'tools' / 'wait_for_pages_artifact.sh').is_file()

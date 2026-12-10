@@ -2,13 +2,14 @@ name: Deploy site
 on:
   push:
     branches: [claude/daily-quotes-website-lbh2wi]
-  # 只改部署流程本身時，用 PR 乾跑驗證：只跑 build 與 artifact 上傳，絕不部署（見 deploy job 的 if）
+  # 只改部署流程本身時，用 PR 乾跑驗證：build（整理並上傳）加上唯讀的 verify_pr（用 GitHub API 查 artifact），絕不部署（見 deploy job 的 if）
   pull_request:
     branches: [claude/daily-quotes-website-lbh2wi]
     paths:
       - '.github/workflows/pages.yml'
       - 'tools/wait_for_pages_artifact.sh'
       - 'gsat/tests/test_deploy_workflow.py'
+      - '.github/workflows/gsat-tests.yml'
   workflow_run:
     workflows: ["Generate audio"]
     types: [completed]
@@ -80,3 +81,24 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: ${{ needs.build.outputs.artifact_name }}
+  # PR 乾跑專用（唯讀）：用與正式部署同一支腳本，實際向 GitHub API 查詢 build 上傳的 artifact（名稱與 ID 由 build 傳來），
+  # 並核對保存期限是 7 天。不建立 deployment、不用 configure-pages／deploy-pages、不重建、不重新上傳。
+  # PR 的建置 commit 不是上線分支的 HEAD，所以用 artifact-only 模式（腳本只允許在 pull_request 事件使用）；
+  # 正式部署的 deploy job 不設定 ARTIFACT_ONLY，仍然做前後兩次上線分支 HEAD 檢查。
+  verify_pr:
+    if: github.event_name == 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the uploaded artifact through the GitHub API (dry run, never deploys)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          ARTIFACT_ONLY: '1'
+          EXPECT_RETENTION_DAYS: '7'
+        run: bash tools/wait_for_pages_artifact.sh
