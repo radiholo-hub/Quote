@@ -486,11 +486,17 @@ def test_real_elapsed_time_is_bounded_even_when_the_api_hangs_and_ignores_sigter
 
 
 def test_real_elapsed_time_with_real_sleep_matches_the_limit(tmp_path):
+    # 腳本用 Bash 的 SECONDS 計時，它只有整數秒的精度（依 shell 啟動時間對齊），所以實際等待時間
+    # 可能比 MAX_WAIT 少最多 1 秒（例如 MAX_WAIT=3 時可能是 2.1 秒就停）。因此下限是 max_wait - 1，
+    # 上限仍然是 10 秒：只要真的有等待、而且不會無限等待，就符合設計。
+    max_wait = 3
     e = make(tmp_path, listing())
-    t0 = time.time()
-    p = e.run(MAX_WAIT='3', POLL_INTERVAL='1', SLEEP_CMD='sleep')
-    wall = time.time() - t0
-    assert p.returncode != 0 and 3 <= wall < 10, wall                                             # 真的睡滿 3 秒後失敗
+    t0 = time.monotonic()
+    p = e.run(MAX_WAIT=str(max_wait), POLL_INTERVAL='1', SLEEP_CMD='sleep')
+    wall = time.monotonic() - t0
+    assert p.returncode != 0, p.stdout + p.stderr
+    assert 'timeout' in p.stderr, p.stderr
+    assert max_wait - 1 <= wall < 10, wall                                                        # 真的有睡（不是立刻失敗），而且有上限
 
 
 # ------------------------------------------------------------------ GSAT CI 的 sparse-checkout
