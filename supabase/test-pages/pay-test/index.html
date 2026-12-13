@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>綠界測試結帳（測試環境）</title>
+<style>
+body{font-family:system-ui,"Noto Sans TC",sans-serif;background:#faf6ef;color:#262626;max-width:560px;margin:0 auto;padding:24px 18px;line-height:1.6}
+h1{font-size:22px;color:#7a1f2b;margin:0 0 4px}
+.warn{background:#fff3c4;border-radius:10px;padding:10px 14px;font-size:14px}
+.card{background:#fff;border:1px solid #e6ddd0;border-radius:14px;padding:16px;margin:16px 0}
+button{background:#7a1f2b;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;font-weight:700;cursor:pointer}
+button[disabled]{opacity:.5}
+input{font-size:16px;padding:10px;border:1px solid #d8d0c4;border-radius:8px;width:100%;box-sizing:border-box;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #eee;padding:6px 4px;text-align:left}
+.muted{color:#8a8178;font-size:13px}
+</style>
+</head>
+<body>
+<h1>綠界測試結帳</h1>
+<p class="warn">這是<b>測試環境</b>：付款頁是綠界 payment-stage，只能用測試卡，不會真的扣款。<br>
+測試卡號 4311-9522-2222-2222，有效月年填未來日期，安全碼 222，簡訊驗證碼依頁面提示。</p>
+
+<div class="card" id="who">檢查登入狀態中…</div>
+<div class="card" id="buy" hidden>
+  <p>方案：多益詞性課程完整方案（一次買斷）。<b>金額由伺服器決定</b>，這頁不能改。</p>
+  <button id="go">前往綠界測試付款</button>
+  <p class="muted" id="msg"></p>
+</div>
+<div class="card">
+  <b>我的訂單</b> <button id="ref" style="padding:4px 10px;font-size:13px">重新整理</button>
+  <table><thead><tr><th>訂單</th><th>金額</th><th>狀態</th><th>通知次數</th></tr></thead><tbody id="orders"><tr><td colspan="4" class="muted">登入後顯示</td></tr></tbody></table>
+  <p class="muted">付款完成後回到這頁按「重新整理」。狀態變成 paid，代表伺服器已收到綠界通知並開通。</p>
+</div>
+<div class="card"><b>付費資格</b>：<span id="paid">—</span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+var SB_URL='https://qxjrhqylsfuvdayazcfy.supabase.co',SB_KEY='sb_publishable_XwyBGigxg4Dngz_Jtlho9Q_YIhu8b2r';
+var sb=window.supabase.createClient(SB_URL,SB_KEY), $=function(s){return document.querySelector(s)};
+var ST={pending:'待付款',paid:'paid（已開通）',failed:'付款失敗',amount_mismatch:'金額不符（未開通）'};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+async function refresh(){
+  var s=(await sb.auth.getSession()).data.session;
+  if(!s){
+    $('#who').innerHTML='<p>請先用<b>測試 Email</b>登入網站會員（不是 Cloudflare 的驗證）。</p><form id="lf"><input type="email" id="lm" required placeholder="測試 Email"><button>寄登入連結</button></form><p class="muted" id="lmsg"></p>';
+    $('#lf').onsubmit=async function(e){e.preventDefault();var r=await sb.auth.signInWithOtp({email:$('#lm').value.trim(),options:{emailRedirectTo:location.origin+location.pathname}});$('#lmsg').textContent=r.error?'寄送失敗：'+r.error.message:'已寄出，請到信箱點登入連結。'};
+    $('#buy').hidden=true;return;
+  }
+  $('#who').innerHTML='已登入：<b>'+esc(s.user.email)+'</b> <button id="out" style="padding:4px 10px;font-size:13px">登出</button>';
+  $('#out').onclick=async function(){await sb.auth.signOut();location.reload()};
+  $('#buy').hidden=false;
+  var o=await sb.from('orders').select('trade_no,amount,status,notify_count,created_at').order('created_at',{ascending:false});
+  $('#orders').innerHTML=(o.data||[]).map(function(r){return '<tr><td>'+esc(r.trade_no)+'</td><td>'+esc(r.amount)+'</td><td>'+esc(ST[r.status]||r.status)+'</td><td>'+esc(r.notify_count)+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">尚無訂單</td></tr>';
+  var f=await sb.storage.from('lessons').download('listening-paid.json',{},{cache:'no-store'}).catch(function(e){return {error:e}});
+  $('#paid').textContent=f&&f.data?'有（可以下載付費詳解）':'沒有';
+}
+$('#ref').onclick=refresh;
+$('#go').onclick=async function(){
+  $('#go').disabled=true;$('#msg').textContent='建立訂單中…';
+  try{
+    var s=(await sb.auth.getSession()).data.session;
+    var r=await fetch(SB_URL+'/functions/v1/ecpay-create',{method:'POST',headers:{'Authorization':'Bearer '+s.access_token,'apikey':SB_KEY,'Content-Type':'application/json'},body:'{}'});
+    var j=await r.json();
+    if(j.already){$('#msg').textContent='這個帳號已經有完整方案，不需要再付款。';$('#go').disabled=false;return}
+    if(!r.ok||!j.fields){$('#msg').textContent='建立訂單失敗：'+(j.error||r.status);$('#go').disabled=false;return}
+    $('#msg').textContent='訂單 '+j.tradeNo+'，金額 '+j.amount+' 元，前往綠界…';
+    var form=document.createElement('form');form.method='POST';form.action=j.action;
+    Object.keys(j.fields).forEach(function(k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=j.fields[k];form.appendChild(i)});
+    document.body.appendChild(form);form.submit();
+  }catch(e){$('#msg').textContent='發生錯誤：'+e;$('#go').disabled=false}
+};
+sb.auth.onAuthStateChange(function(){refresh()});
+refresh();
+</script>
+</body>
+</html>

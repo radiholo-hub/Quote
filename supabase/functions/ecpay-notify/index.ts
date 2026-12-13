@@ -11,9 +11,14 @@ Deno.serve(async (req) => {
   // 正式環境若誤用公開測試商店金鑰，任何人都能偽造通知：直接拒絕
   if ((mode !== 'stage' && mode !== 'prod') || (mode === 'prod' && env('ECPAY_MERCHANT_ID') === '3002607'))
     return new Response('0|not configured', { status: 503 });
-  const form = new URLSearchParams(await req.text());
+  // 綠界送 application/x-www-form-urlencoded；另接受 JSON（伺服器端自動化測試用）。兩者都必須通過檢查碼驗證。
+  const raw = await req.text();
   const params: Record<string, string> = {};
-  for (const [k, v] of form) params[k] = v;
+  if ((req.headers.get('Content-Type') || '').includes('application/json')) {
+    try { for (const [k, v] of Object.entries(JSON.parse(raw) || {})) params[k] = String(v ?? ''); } catch { /* 交給檢查碼驗證拒絕 */ }
+  } else {
+    for (const [k, v] of new URLSearchParams(raw)) params[k] = v;
+  }
 
   const admin = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
   const db = {
