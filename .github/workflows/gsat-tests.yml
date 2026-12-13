@@ -28,6 +28,8 @@ on:
       - 'tools/make_score_rescue_audio.py'
       - 'docs/gsat/**'
       - '.github/workflows/gsat-tests.yml'
+      - '.github/workflows/pages.yml'
+      - 'tools/wait_for_pages_artifact.sh'
   workflow_dispatch:
 permissions:
   contents: read
@@ -59,6 +61,9 @@ jobs:
             tools/gsat_audio_test_page.py
             tools/build_gsat_audio_manifest.py
             tools/make_score_rescue_audio.py
+            .github/workflows/pages.yml
+            .github/workflows/gsat-tests.yml
+            tools/wait_for_pages_artifact.sh
           sparse-checkout-cone-mode: false
       - name: Install node and ffmpeg (so the node / ffprobe checks run instead of being skipped)
         timeout-minutes: 5
