@@ -1,0 +1,110 @@
+// node --test supabase/tests/ecpay.test.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { checkMac, verifyMac, handleNotify, buildOrderFields, priceFor, newTradeNo, tradeDate } from '../functions/_shared/ecpay.js';
+
+// 綠界公開的測試環境金鑰（官方文件公開值，只能用於 payment-stage）
+const KEY = 'pwFHCqoQZGmho4w6', IV = 'EkRm7iFT261dpevs', MID = '3002607';
+
+test('建單檢查碼：綠界官方範例', async () => {
+  const p = { ChoosePayment: 'ALL', EncryptType: '1', ItemName: 'myItem', MerchantID: '3002607',
+    MerchantTradeDate: '2025/02/08 09:27:23', MerchantTradeNo: 'ECPay1738978043', PaymentType: 'aio',
+    ReturnURL: 'https://08f6-211-23-76-78.ngrok-free.app/returnurl.php', TotalAmount: '30', TradeDesc: 'Trade' };
+  assert.equal(await checkMac(p, KEY, IV), 'F1FB466ED0D6713DAC7158AB6705914E37C93BD44FB8FA44C17F80CD17BB5728');
+});
+
+const NOTIFY = { CustomField1: '', CustomField2: '', CustomField3: '', CustomField4: '', MerchantID: '3002607',
+  MerchantTradeNo: 'ECPay1738978034', PaymentDate: '2025/02/08 09:32:20', PaymentType: 'Credit_CreditCard',
+  PaymentTypeChargeFee: '1', RtnCode: '1', RtnMsg: '交易成功', SimulatePaid: '0', StoreID: '', TradeAmt: '30',
+  TradeDate: '2025/02/08 09:27:18', TradeNo: '2502080927183709',
+  CheckMacValue: 'C66199663DD43BF01058218601BEE874315E5FF57A1FE112A9114AC3701947BA' };
+
+test('付款通知檢查碼：綠界官方範例（含中文 RtnMsg）', async () => {
+  assert.equal(await verifyMac(NOTIFY, KEY, IV), true);
+  assert.equal(await verifyMac({ ...NOTIFY, TradeAmt: '3000' }, KEY, IV), false, '改金額後檢查碼不符');
+});
+
+function fakeDb(order) {
+  const s = { order: order && { ...order }, notifies: 0, grants: [] };
+  return { s, db: {
+    async getOrder(no) { return s.order && s.order.trade_no === no ? { ...s.order } : null; },
+    async recordNotify() { s.notifies++; },
+    async setStatus(no, from, patch) { if (s.order.status !== from) return false; Object.assign(s.order, patch); return true; },
+    async grant(email, no) { if (!s.grants.includes(email)) s.grants.push(email); },
+  } };
+}
+const CFG = { merchantId: MID, hashKey: KEY, hashIV: IV, allowSimulate: false };
+async function signed(over) { const p = { ...NOTIFY, ...over }; delete p.CheckMacValue; p.CheckMacValue = await checkMac(p, KEY, IV); return p; }
+const ORDER = { trade_no: 'ECPay1738978034', email: 'buyer@example.com', amount: 30, status: 'pending' };
+
+test('付款成功：開通一次', async () => {
+  const { s, db } = fakeDb(ORDER);
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.deepEqual([r.body, r.outcome, s.order.status, s.grants], ['1|OK', 'paid', 'paid', ['buyer@example.com']]);
+});
+
+test('重複通知：回 1|OK、不重複開通', async () => {
+  const { s, db } = fakeDb(ORDER);
+  await handleNotify(NOTIFY, CFG, db);
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.equal(r.outcome, 'duplicate'); assert.equal(s.grants.length, 1); assert.equal(s.notifies, 2);
+});
+
+test('檢查碼錯誤（偽造通知）：拒絕、不開通、不碰訂單', async () => {
+  const { s, db } = fakeDb(ORDER);
+  const r = await handleNotify({ ...NOTIFY, CheckMacValue: 'A'.repeat(64) }, CFG, db);
+  assert.equal(r.status, 400); assert.equal(s.order.status, 'pending'); assert.equal(s.grants.length, 0); assert.equal(s.notifies, 0);
+});
+
+test('金額不符（通知金額 ≠ 後端訂單金額）：不開通', async () => {
+  const { s, db } = fakeDb({ ...ORDER, amount: 499 });
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.equal(r.outcome, 'amount_mismatch'); assert.equal(s.order.status, 'amount_mismatch'); assert.equal(s.grants.length, 0);
+});
+
+test('付款失敗：標記 failed、不開通', async () => {
+  const { s, db } = fakeDb(ORDER);
+  const r = await handleNotify(await signed({ RtnCode: '10100058', RtnMsg: '付款失敗' }), CFG, db);
+  assert.equal(r.outcome, 'failed'); assert.equal(s.order.status, 'failed'); assert.equal(s.grants.length, 0);
+});
+
+test('失敗後同一訂單改付成功：可開通', async () => {
+  const { s, db } = fakeDb(ORDER);
+  await handleNotify(await signed({ RtnCode: '10100058' }), CFG, db);
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.equal(r.outcome, 'paid'); assert.equal(s.grants.length, 1);
+});
+
+test('模擬付款（SimulatePaid=1）：正式設定不開通；測試設定可開通', async () => {
+  const sim = await signed({ SimulatePaid: '1' });
+  let f = fakeDb(ORDER); let r = await handleNotify(sim, CFG, f.db);
+  assert.equal(r.outcome, 'simulate_ignored'); assert.equal(f.s.grants.length, 0);
+  f = fakeDb(ORDER); r = await handleNotify(sim, { ...CFG, allowSimulate: true }, f.db);
+  assert.equal(r.outcome, 'paid'); assert.equal(f.s.grants.length, 1);
+});
+
+test('不明訂單、錯誤商店代號：拒絕', async () => {
+  let f = fakeDb(ORDER);
+  assert.equal((await handleNotify(await signed({ MerchantTradeNo: 'NOPE' }), CFG, f.db)).outcome, 'no_order');
+  assert.equal((await handleNotify(await signed({ MerchantID: '9999999' }), CFG, f.db)).outcome, 'bad_merchant');
+  assert.equal(f.s.grants.length, 0);
+});
+
+test('建單參數：金額由後端決定且檢查碼正確', async () => {
+  const now = new Date('2026-12-13T01:00:00Z');
+  const f = await buildOrderFields({ merchantId: MID, hashKey: KEY, hashIV: IV, tradeNo: 'SR2612130900ABCD', amount: priceFor(now), now,
+    returnURL: 'https://example.supabase.co/functions/v1/ecpay-notify', clientBackURL: 'https://example.com/back' });
+  assert.equal(f.TotalAmount, '499'); assert.equal(f.MerchantTradeDate, '2026/12/13 09:00:00');
+  assert.equal(await verifyMac(f, KEY, IV), true);
+});
+
+test('售價：11/30 23:59 台灣時間為 399，12/1 00:00 為 499', () => {
+  assert.equal(priceFor(new Date('2026-11-30T15:59:59Z')), 399);
+  assert.equal(priceFor(new Date('2026-11-30T16:00:00Z')), 499);
+});
+
+test('訂單編號：18 碼英數、可重複產生不同值', () => {
+  const a = newTradeNo(), b = newTradeNo();
+  assert.match(a, /^SR\d{12}[0-9A-Z]{4}$/); assert.equal(a.length, 18); assert.notEqual(a, b);
+  assert.equal(tradeDate(new Date('2026-01-02T03:04:05Z')), '2026/01/02 11:04:05');
+});

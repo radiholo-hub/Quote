@@ -1,0 +1,42 @@
+// 綠界付款結果通知（ReturnURL）。驗證檢查碼、商店代號、金額後才開通；重複通知不重複開通。
+// 部署時需關閉 JWT 驗證（綠界不會帶 Supabase 登入憑證），安全性由 CheckMacValue 保證。
+import { createClient } from 'npm:@supabase/supabase-js@2';
+import { handleNotify } from '../_shared/ecpay.js';
+
+const env = (k: string, d = '') => Deno.env.get(k) ?? d;
+
+Deno.serve(async (req) => {
+  if (req.method !== 'POST') return new Response('0|method', { status: 405 });
+  const mode = env('ECPAY_ENV');
+  // 正式環境若誤用公開測試商店金鑰，任何人都能偽造通知：直接拒絕
+  if ((mode !== 'stage' && mode !== 'prod') || (mode === 'prod' && env('ECPAY_MERCHANT_ID') === '3002607'))
+    return new Response('0|not configured', { status: 503 });
+  const form = new URLSearchParams(await req.text());
+  const params: Record<string, string> = {};
+  for (const [k, v] of form) params[k] = v;
+
+  const admin = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
+  const db = {
+    async getOrder(no: string) {
+      const { data } = await admin.from('orders').select('trade_no,email,amount,status').eq('trade_no', no).maybeSingle();
+      return data;
+    },
+    async recordNotify(no: string, p: Record<string, string>) {
+      await admin.rpc('orders_record_notify', { p_trade_no: no, p_payload: p });
+    },
+    async setStatus(no: string, from: string, patch: Record<string, unknown>) {
+      const { data } = await admin.from('orders').update({ ...patch, updated_at: new Date().toISOString() })
+        .eq('trade_no', no).eq('status', from).select('trade_no');
+      return !!(data && data.length);
+    },
+    async grant(email: string, no: string) {
+      await admin.from('paid_users').upsert({ email, note: `ecpay:${no}` }, { onConflict: 'email', ignoreDuplicates: true });
+    },
+  };
+  const r = await handleNotify(params, {
+    merchantId: env('ECPAY_MERCHANT_ID'), hashKey: env('ECPAY_HASH_KEY'), hashIV: env('ECPAY_HASH_IV'),
+    allowSimulate: mode === 'stage', // 只有測試環境接受綠界後台的「模擬付款」
+  }, db);
+  console.log(JSON.stringify({ ecpay_notify: r.outcome, trade_no: params.MerchantTradeNo || null }));
+  return new Response(r.body, { status: r.status, headers: { 'Content-Type': 'text/plain' } });
+});
