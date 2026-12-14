@@ -24,16 +24,17 @@ test('付款通知檢查碼：綠界官方範例（含中文 RtnMsg）', async (
   assert.equal(await verifyMac({ ...NOTIFY, TradeAmt: '3000' }, KEY, IV), false, '改金額後檢查碼不符');
 });
 
-function fakeDb(order) {
-  const s = { order: order && { ...order }, notifies: 0, grants: [] };
+function fakeDb(order, opts = {}) {
+  const s = { order: order && { granted_at: null, ...order }, notifies: 0, grants: [], failGrant: opts.failGrant || 0 };
   return { s, db: {
     async getOrder(no) { return s.order && s.order.trade_no === no ? { ...s.order } : null; },
     async recordNotify() { s.notifies++; },
     async setStatus(no, from, patch) { if (s.order.status !== from) return false; Object.assign(s.order, patch); return true; },
-    async grant(email, no) { if (!s.grants.includes(email)) s.grants.push(email); },
+    async grant(email, no) { if (s.failGrant > 0) { s.failGrant--; throw new Error('paid_users write failed'); } if (!s.grants.includes(email)) s.grants.push(email); },
+    async markGranted() { if (!s.order.granted_at) s.order.granted_at = 'now'; },
   } };
 }
-const CFG = { merchantId: MID, hashKey: KEY, hashIV: IV, allowSimulate: false };
+const CFG = { merchantId: MID, hashKey: KEY, hashIV: IV };
 async function signed(over) { const p = { ...NOTIFY, ...over }; delete p.CheckMacValue; p.CheckMacValue = await checkMac(p, KEY, IV); return p; }
 const ORDER = { trade_no: 'ECPay1738978034', email: 'buyer@example.com', amount: 30, status: 'pending' };
 
@@ -75,12 +76,32 @@ test('失敗後同一訂單改付成功：可開通', async () => {
   assert.equal(r.outcome, 'paid'); assert.equal(s.grants.length, 1);
 });
 
-test('模擬付款（SimulatePaid=1）：正式設定不開通；測試設定可開通', async () => {
-  const sim = await signed({ SimulatePaid: '1' });
-  let f = fakeDb(ORDER); let r = await handleNotify(sim, CFG, f.db);
-  assert.equal(r.outcome, 'simulate_ignored'); assert.equal(f.s.grants.length, 0);
-  f = fakeDb(ORDER); r = await handleNotify(sim, { ...CFG, allowSimulate: true }, f.db);
-  assert.equal(r.outcome, 'paid'); assert.equal(f.s.grants.length, 1);
+test('模擬付款（SimulatePaid=1）：依綠界文件不變更訂單、不開通，只記錄', async () => {
+  const f = fakeDb(ORDER);
+  const r = await handleNotify(await signed({ SimulatePaid: '1' }), CFG, f.db);
+  assert.equal(r.outcome, 'simulate_recorded'); assert.equal(f.s.order.status, 'pending'); assert.equal(f.s.grants.length, 0); assert.equal(f.s.notifies, 1);
+});
+
+test('訂單已改 paid 但付費名單寫入失敗：回 500 讓綠界重送，重送時補開通一次', async () => {
+  const f = fakeDb(ORDER, { failGrant: 1 });
+  let r = await handleNotify(NOTIFY, CFG, f.db);
+  assert.equal(r.status, 500); assert.equal(r.body.startsWith('0|'), true); assert.equal(f.s.order.status, 'paid'); assert.equal(f.s.grants.length, 0);
+  r = await handleNotify(NOTIFY, CFG, f.db);
+  assert.equal(r.outcome, 'grant_recovered'); assert.equal(r.body, '1|OK'); assert.deepEqual(f.s.grants, ['buyer@example.com']);
+});
+
+test('已開通後被撤銷：重複通知不會恢復付費資格', async () => {
+  const f = fakeDb(ORDER);
+  await handleNotify(NOTIFY, CFG, f.db);
+  f.s.grants = [];                      // 老師撤銷資格
+  const r = await handleNotify(NOTIFY, CFG, f.db);
+  assert.equal(r.outcome, 'duplicate'); assert.equal(f.s.grants.length, 0);
+});
+
+test('資料庫讀取失敗：回 500，不回 1|OK', async () => {
+  const f = fakeDb(ORDER); f.db.getOrder = async () => { throw new Error('db down'); };
+  const r = await handleNotify(NOTIFY, CFG, f.db);
+  assert.equal(r.status, 500); assert.equal(r.outcome, 'db_error');
 });
 
 test('不明訂單、錯誤商店代號：拒絕', async () => {

@@ -84,43 +84,54 @@ export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, a
 
 /**
  * 處理綠界付款結果通知（ReturnURL）。資料存取透過 db 介面注入，方便測試。
- * db.getOrder(tradeNo) → {trade_no,email,amount,status} | null
+ * db.getOrder(tradeNo) → {trade_no,email,amount,status,granted_at} | null
  * db.recordNotify(tradeNo, params)          紀錄通知次數與內容
  * db.setStatus(tradeNo, fromStatus, patch)  只在目前狀態為 fromStatus 時更新，回傳是否更新
  * db.grant(email, tradeNo)                  加入付費名單（已存在則略過）
+ * db.markGranted(tradeNo)                   記錄這筆訂單已開通（之後重複通知不再開通）
+ * 任何資料庫操作失敗都必須丟出錯誤：此時回 500「0|…」，綠界會重送，下次通知可補完未完成的步驟。
  * 回傳 {status: HTTP 狀態, body: 給綠界的回應, outcome: 內部結果代碼}
- * 綠界收到 "1|OK" 才停止重送；驗證失敗回 "0|..."。
+ * 綠界收到 "1|OK" 才停止重送。
  */
 export async function handleNotify(params, cfg, db) {
   if (!(await verifyMac(params, cfg.hashKey, cfg.hashIV))) return { status: 400, body: '0|CheckMacValue error', outcome: 'bad_mac' };
   if (params.MerchantID !== cfg.merchantId) return { status: 400, body: '0|MerchantID error', outcome: 'bad_merchant' };
-  const order = await db.getOrder(params.MerchantTradeNo);
-  if (!order) return { status: 404, body: '0|order not found', outcome: 'no_order' };
-  await db.recordNotify(order.trade_no, params);
+  try {
+    const order = await db.getOrder(params.MerchantTradeNo);
+    if (!order) return { status: 404, body: '0|order not found', outcome: 'no_order' };
+    await db.recordNotify(order.trade_no, params);
 
-  const base = { ecpay_trade_no: params.TradeNo || null, rtn_code: Number(params.RtnCode), rtn_msg: params.RtnMsg || null,
-                 payment_type: params.PaymentType || null, simulate_paid: params.SimulatePaid === '1' };
+    const base = { ecpay_trade_no: params.TradeNo || null, rtn_code: Number(params.RtnCode), rtn_msg: params.RtnMsg || null,
+                   payment_type: params.PaymentType || null, simulate_paid: params.SimulatePaid === '1' };
 
-  if (params.RtnCode !== '1') {
-    if (order.status === 'pending') await db.setStatus(order.trade_no, 'pending', { ...base, status: 'failed' });
-    return { status: 200, body: '1|OK', outcome: 'failed' };
+    // 綠界文件：SimulatePaid=1 是廠商後台「模擬付款」，不是實際付款，不可變更訂單狀態。只記錄、不開通。
+    if (params.SimulatePaid === '1') return { status: 200, body: '1|OK', outcome: 'simulate_recorded' };
+
+    if (params.RtnCode !== '1') {
+      if (order.status === 'pending') await db.setStatus(order.trade_no, 'pending', { ...base, status: 'failed' });
+      return { status: 200, body: '1|OK', outcome: 'failed' };
+    }
+    if (Number(params.TradeAmt) !== Number(order.amount)) {
+      if (order.status === 'pending' || order.status === 'failed')
+        await db.setStatus(order.trade_no, order.status, { ...base, status: 'amount_mismatch' });
+      return { status: 200, body: '1|OK', outcome: 'amount_mismatch' };
+    }
+    if (order.status === 'paid') {
+      // 重複通知：已開通過就不再碰付費名單（老師撤銷的資格不會被恢復）；只有上次開通失敗才補開通。
+      if (order.granted_at) return { status: 200, body: '1|OK', outcome: 'duplicate' };
+      await db.grant(order.email, order.trade_no);
+      await db.markGranted(order.trade_no);
+      return { status: 200, body: '1|OK', outcome: 'grant_recovered' };
+    }
+    if (order.status !== 'pending' && order.status !== 'failed') {
+      return { status: 200, body: '1|OK', outcome: 'ignored_' + order.status };
+    }
+    const moved = await db.setStatus(order.trade_no, order.status, { ...base, status: 'paid', paid_at: new Date().toISOString() });
+    if (!moved) return { status: 500, body: '0|state changed, retry', outcome: 'race' };
+    await db.grant(order.email, order.trade_no);
+    await db.markGranted(order.trade_no);
+    return { status: 200, body: '1|OK', outcome: 'paid' };
+  } catch (e) {
+    return { status: 500, body: '0|server error', outcome: 'db_error', error: String(e && e.message || e) };
   }
-  if (Number(params.TradeAmt) !== Number(order.amount)) {
-    if (order.status === 'pending') await db.setStatus(order.trade_no, 'pending', { ...base, status: 'amount_mismatch' });
-    return { status: 200, body: '1|OK', outcome: 'amount_mismatch' };
-  }
-  if (params.SimulatePaid === '1' && !cfg.allowSimulate) {
-    return { status: 200, body: '1|OK', outcome: 'simulate_ignored' };
-  }
-  if (order.status === 'paid') {
-    await db.grant(order.email, order.trade_no); // 重複通知：不重複開通，只確保名單存在
-    return { status: 200, body: '1|OK', outcome: 'duplicate' };
-  }
-  if (order.status !== 'pending' && order.status !== 'failed') {
-    return { status: 200, body: '1|OK', outcome: 'ignored_' + order.status };
-  }
-  const moved = await db.setStatus(order.trade_no, order.status, { ...base, status: 'paid', paid_at: new Date().toISOString() });
-  if (!moved) return { status: 200, body: '1|OK', outcome: 'race' };
-  await db.grant(order.email, order.trade_no);
-  return { status: 200, body: '1|OK', outcome: 'paid' };
 }

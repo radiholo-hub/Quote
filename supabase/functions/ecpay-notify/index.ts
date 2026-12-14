@@ -21,27 +21,32 @@ Deno.serve(async (req) => {
   }
 
   const admin = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
+  // 每個資料庫操作都檢查 error，失敗就丟出錯誤，讓 handleNotify 回 500、綠界重送
+  const must = (r: { error: unknown }, what: string) => { if (r.error) throw new Error(`${what}: ${JSON.stringify(r.error)}`); return r; };
   const db = {
     async getOrder(no: string) {
-      const { data } = await admin.from('orders').select('trade_no,email,amount,status').eq('trade_no', no).maybeSingle();
-      return data;
+      const r = must(await admin.from('orders').select('trade_no,email,amount,status,granted_at').eq('trade_no', no).maybeSingle(), 'getOrder');
+      return r.data;
     },
     async recordNotify(no: string, p: Record<string, string>) {
-      await admin.rpc('orders_record_notify', { p_trade_no: no, p_payload: p });
+      must(await admin.rpc('orders_record_notify', { p_trade_no: no, p_payload: p }), 'recordNotify');
     },
     async setStatus(no: string, from: string, patch: Record<string, unknown>) {
-      const { data } = await admin.from('orders').update({ ...patch, updated_at: new Date().toISOString() })
-        .eq('trade_no', no).eq('status', from).select('trade_no');
-      return !!(data && data.length);
+      const r = must(await admin.from('orders').update({ ...patch, updated_at: new Date().toISOString() })
+        .eq('trade_no', no).eq('status', from).select('trade_no'), 'setStatus');
+      return !!(r.data && r.data.length);
     },
     async grant(email: string, no: string) {
-      await admin.from('paid_users').upsert({ email, note: `ecpay:${no}` }, { onConflict: 'email', ignoreDuplicates: true });
+      must(await admin.from('paid_users').upsert({ email, note: `ecpay:${no}` }, { onConflict: 'email', ignoreDuplicates: true }), 'grant');
+    },
+    async markGranted(no: string) {
+      must(await admin.from('orders').update({ granted_at: new Date().toISOString(), updated_at: new Date().toISOString() })
+        .eq('trade_no', no).is('granted_at', null), 'markGranted');
     },
   };
   const r = await handleNotify(params, {
     merchantId: env('ECPAY_MERCHANT_ID'), hashKey: env('ECPAY_HASH_KEY'), hashIV: env('ECPAY_HASH_IV'),
-    allowSimulate: mode === 'stage', // 只有測試環境接受綠界後台的「模擬付款」
   }, db);
-  console.log(JSON.stringify({ ecpay_notify: r.outcome, trade_no: params.MerchantTradeNo || null }));
+  console.log(JSON.stringify({ ecpay_notify: r.outcome, trade_no: params.MerchantTradeNo || null, rtn: params.RtnCode || null, simulate: params.SimulatePaid || null, error: (r as { error?: string }).error || null }));
   return new Response(r.body, { status: r.status, headers: { 'Content-Type': 'text/plain' } });
 });

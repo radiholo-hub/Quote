@@ -14,6 +14,7 @@ create table if not exists public.orders (
   notify_count   integer not null default 0,
   last_notify    jsonb,
   paid_at        timestamptz,
+  granted_at     timestamptz,
   created_at     timestamptz not null default now(),
   updated_at     timestamptz not null default now()
 );
