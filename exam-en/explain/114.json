@@ -239,7 +239,7 @@
    "A": "had spread 過去完成,語意為已傳播,與 were about to create 時序不符",
    "B": "would spread 過去未來式,正確",
    "C": "had been spreading 完成進行,不合",
-   "D": "would have spread 為與事實相反的句型,不合"
+   "D": "「would have + 過去分詞」通常用來說「本來會……（但實際上沒有）」。放進來會變成這項創新「本來會傳遍世界」，好像後來沒有傳開；但第三段說 World Café 的做法後來被世界各地的企業、產業和教育機構採用，是真的傳開了。這裡只是從 1995 年往後看，說它「之後會」傳開，所以用 would spread。"
   },
   "vocab": [
    [
@@ -279,7 +279,7 @@
   "key": "換桌使想法得以「流通」並深化。",
   "opts": {
    "A": "circulate 流通、傳播,符合",
-   "B": "emphasize 強調,不合",
+   "B": "emphasize 是「強調」，後面通常要接受詞，說明強調的是什麼。這裡的主詞是 the insights and ideas（見解和想法），空格後面直接接 and deepen，沒有受詞，「讓見解和想法可以強調」意思不完整。他們換桌，是為了讓想法在各桌之間流通（circulate）並且更深入。",
    "C": "recover 恢復,不合",
    "D": "preserve 保存,與換桌交流相反"
   },
@@ -320,7 +320,7 @@
  "15": {
   "key": "前文描述過程,後句「因此」World Café 誕生,thus 表結果。",
   "opts": {
-   "A": "still 仍然,不合",
+   "A": "still 是「仍然」。The World Café was still created 可以讀成「（雖然下雨、計畫被打亂）World Café 仍然誕生了」，文法上說得通，這樣理解也不是完全不能成立。不過，在這裡 still 會帶出「儘管遇到阻礙，結果照樣發生」的意味，好像他們本來就打算創造它，只是克服了下雨才完成。但第一段說，當時沒有人知道自己即將創造出這項創新（None of them had any idea they were about to create a social innovation）；第二段也描述，他們因為下雨擠進客廳，分成小桌討論、不時換桌，才在那個早上發展出新的合作形式。從這段經過來看，下雨不像是被克服的阻礙，反而是促成這個新做法的起點。這一句是在總結前面這段經過帶來的結果，所以用 thus（就這樣、因此）最能承接前文。",
    "B": "also 也,無因果",
    "C": "further 進一步,不合",
    "D": "thus 因此,承接前述經過"
@@ -378,7 +378,7 @@
   "key": "省略前面 detects 的內容,前句主動詞為 detects(現在式),故用助動詞 don't(其他部分並未偵測到移動)。",
   "opts": {
    "A": "aren't 為 be 動詞否定,但此處省略的是一般動詞 detect,須用 don't 代替,不合",
-   "B": "won't 未來式,不合",
+   "B": "won’t 是 will not，通常用來講未來的事，或表示「不肯、不願意」。放進來，文法上說得通，後半句會變成「其他部位將不會（或不肯）偵測到」。但前半句用現在式 detects，說的是暈動症發生時的一般情況：一個部位偵測到身體在動，其他部位卻沒有。兩邊是同一個時間的對比，用現在式最自然，也最符合「訊號互相衝突」這個說明。省略的是一般動詞 detect，主詞 the other parts 是複數，所以用 don’t（= don’t detect that your body is moving）。",
    "C": "don't 代替 don't detect,正確",
    "D": "haven't 完成式,不合"
   },
@@ -416,7 +416,7 @@
   "key": "遠眺「也」有幫助,as well 表示補充另一個方法。",
   "opts": {
    "A": "as well 也,符合",
-   "B": "by far 遠遠地,不合",
+   "B": "by far 是「遠遠地、顯然」，通常用來加強比較級或最高級（例如 by far the best）。這一句沒有在比較。前一句已經提出一個方法（選晃動最小的座位），這一句再補一個方法：看遠方「也」有幫助，所以用 as well。",
    "C": "at least 至少,不合",
    "D": "after all 畢竟,不合"
   },
@@ -435,7 +435,8 @@
   "key": "be noted for 以…聞名,與 famous 相近。",
   "opts": {
    "I": "noted 著名的,be noted for 正確",
-   "C": "familiar 熟悉的,常用 be familiar with/to,不表示「以…聞名」,語意不合"
+   "C": "familiar 熟悉的,常用 be familiar with/to,不表示「以…聞名」,語意不合",
+   "B": "bearing 是 bear（帶有、承受）的現在分詞。is bearing for its intricate architecture 會變成「正帶著……」，卻沒有說帶著什麼，句子的意思不完整，也不是在說它出名。空格後面的 for 接的是它出名的原因，be noted for（以……聞名）正好承接前一句的 famous。（B 是第 23 題的正解。）"
   },
   "vocab": [
    [
@@ -452,7 +453,8 @@
   "key": "documented reference to 為「有文獻提及」,reference 名詞。",
   "opts": {
    "A": "reference to 提及,符合",
-   "B": "bearing 為 have bearing on,不接 to"
+   "B": "bearing 為 have bearing on,不接 to",
+   "G": "celebration 是名詞「慶祝」，放在 documented 後面，文法位置上可以；但 celebration 後面通常接 of（慶祝某事），不太接 to。更重要的是上下文：前一句說這些鐘已經響了八百多年，這句用 In fact 補充證據，說早在 12 世紀、教堂還沒完工時，就已經有文獻記載鳴鐘這件事。這裡需要的是「提到、記載」的意思，不是「慶祝」。reference to 是「提到……」，there is documented reference to the ringing of bells 就是「有文獻提到鳴鐘」。（G 是第 28 題的正解。）"
   },
   "vocab": [
    [
@@ -528,7 +530,9 @@
   "key": "成為巴黎生活中「熟悉的」一部分,familiar part of life。",
   "opts": {
    "C": "familiar 熟悉的,符合",
-   "E": "faithful 忠實的,修飾 part 語意不佳"
+   "E": "faithful 忠實的,修飾 part 語意不佳",
+   "I": "noted 是形容詞「著名的」，a noted part of life in Paris 文法上說得通；但後面說這些鐘在巴黎被稱為「大教堂的聲音」，並用來報時、召喚人禱告、示警，重點在它們融入日常生活、大家都很熟悉，不是在強調它們有名，所以用 familiar（熟悉的）比較貼切。（I 是第 21 題的正解。）",
+   "F": "survived 是 survive 的過去分詞。要表示「倖存的」而放在名詞前面，一般用 surviving，不說 a survived part；意思上，這一段講的也是這些鐘在日常生活中的角色，不是在談倖存。空格要放能修飾 part 的字；後面說這些鐘在巴黎被稱為「大教堂的聲音」，還用來報時、召喚人禱告，可見它們是大家生活中很「熟悉」的一部分，所以用 familiar。（F 是第 24 題的正解。）"
   },
   "vocab": [
    [
@@ -545,7 +549,8 @@
   "key": "call the faithful to prayer 召喚信徒去祈禱,the faithful 指信徒。",
   "opts": {
    "E": "faithful 加 the 為名詞,指信徒",
-   "C": "familiar 熟悉的,the familiar 不指一群人,被召喚去禱告的應是信徒,語意不合"
+   "C": "familiar 熟悉的,the familiar 不指一群人,被召喚去禱告的應是信徒,語意不合",
+   "F": "survived 是 survive 的過去式或過去分詞。要說「倖存者」，一般用 the survivors，很少說 the survived；而且這句列舉的是鐘聲平常的用途（報時、召喚人禱告、示警），沒有提到哪一場災難的倖存者，「召喚倖存者來禱告」放在這裡說不通。call … to prayer 是「召喚……來禱告」，空格要填被召喚的人；「the + 形容詞」可以表示一群人，the faithful 就是「虔誠的信徒」，正是被鐘聲召喚去禱告的人。（F 是第 24 題的正解。）"
   },
   "vocab": [
    [
@@ -583,7 +588,8 @@
   "key": "2019 大火後鐘聲「沉寂」,fall silent 為固定用法。",
   "opts": {
    "J": "silent 沉默,fall silent 正確",
-   "C": "familiar 語法上可作 fell 的補語,但「變得熟悉」與大火後鐘聲停擺的語意不合"
+   "C": "familiar 語法上可作 fell 的補語,但「變得熟悉」與大火後鐘聲停擺的語意不合",
+   "E": "faithful 當形容詞是「忠實的」。fall 後面接形容詞可以表示「變得……」，但多半是固定搭配（常見的有 fall silent、fall asleep、fall ill），一般不說 fall faithful；「大火之後鐘變得忠實」意思也不通。前面說 2019 年的大火毀損了教堂，後面說教堂在 2024 年 12 月 8 日終於重新開放，鐘聲「再次」（once again）響徹巴黎，可見中間有一段時間鐘聲停了，所以用 fell silent（沉寂下來）。（E 是第 27 題的正解。）"
   },
   "vocab": [
    [

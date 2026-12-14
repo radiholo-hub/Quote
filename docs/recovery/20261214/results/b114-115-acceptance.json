@@ -1,0 +1,404 @@
+{
+ "sweep": {
+  "desktop": {
+   "cards": 2134,
+   "changedCards": [
+    "115-31A",
+    "115-32A",
+    "115-33B",
+    "115-33C",
+    "115-33D",
+    "115-33E"
+   ],
+   "visibleByYear": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 88,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "multiMine": 0
+  },
+  "phone": {
+   "cards": 2134,
+   "changedCards": [
+    "115-31A",
+    "115-32A",
+    "115-33B",
+    "115-33C",
+    "115-33D",
+    "115-33E"
+   ],
+   "visibleByYear": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 88,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "multiMine": 0
+  }
+ },
+ "regression": {
+  "desktop": {
+   "pass": 51,
+   "fail": [],
+   "textsChangedVsBefore": [
+    "review-all-115",
+    "review-wrong-115"
+   ]
+  },
+  "phone": {
+   "pass": 51,
+   "fail": [],
+   "textsChangedVsBefore": [
+    "review-all-115",
+    "review-wrong-115"
+   ]
+  }
+ },
+ "view": {
+  "desktop": {
+   "errors": [],
+   "hscroll": false,
+   "checks": [
+    {
+     "k": "114-11D",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-13B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-15A",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-18B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-20B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-21B",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-22G",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-26F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-27F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-29E",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-11D",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-13B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-15A",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-18B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-20B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-21B",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-22G",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-26I",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-27F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-29E",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "115-translate/115.json /passage/21[1]",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-detail/115.json /questions/33/why",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-detail/115.json /questions/33/clues/1/say",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /33/key",
+     "newInDom": false,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /33/opts/A",
+     "newInDom": false,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /31/opts/A",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /32/opts/A",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-translate/115.json /passage/31[3]",
+     "newInDom": true,
+     "oldInDom": false
+    }
+   ]
+  },
+  "phone": {
+   "errors": [],
+   "hscroll": false,
+   "checks": [
+    {
+     "k": "114-11D",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-13B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-15A",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-18B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-20B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-21B",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-22G",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-26F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-27F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-29E",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-11D",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-13B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-15A",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-18B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-20B",
+     "newInDom": false,
+     "oldInDom": false,
+     "mineLines": []
+    },
+    {
+     "k": "114-21B",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-22G",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-26I",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-27F",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "114-29E",
+     "newInDom": false,
+     "oldInDom": null,
+     "mineLines": []
+    },
+    {
+     "k": "115-translate/115.json /passage/21[1]",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-detail/115.json /questions/33/why",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-detail/115.json /questions/33/clues/1/say",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /33/key",
+     "newInDom": false,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /33/opts/A",
+     "newInDom": false,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /31/opts/A",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-explain/115.json /32/opts/A",
+     "newInDom": true,
+     "oldInDom": false
+    },
+    {
+     "k": "115-translate/115.json /passage/31[3]",
+     "newInDom": true,
+     "oldInDom": false
+    }
+   ]
+  }
+ }
+}

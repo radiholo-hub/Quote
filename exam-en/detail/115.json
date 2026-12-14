@@ -66,7 +66,7 @@
   },
   "33": {
    "ans": "A",
-   "why": "前文提出影響微笑多寡的因素(個人主義、人口少),A 用 Another crucial factor 再加一個因素「移民多元」;後一句 Newcomers from different parts of the world 說的正是移民。",
+   "why": "前文提出影響人們多常笑的因素（個人主義、人口少），A 用 Another crucial factor 再加一個因素：移民背景的多樣性。後一句 Newcomers from different parts of the world 說的正是移民。",
    "clues": [
     {
      "at": "p4",
@@ -76,7 +76,7 @@
     {
      "at": "opt:A",
      "text": "immigration diversity",
-     "say": "選項:另一個因素,移民多元。",
+     "say": "選項：另一個因素，移民背景的多樣性。",
      "hi": true
     },
     {
