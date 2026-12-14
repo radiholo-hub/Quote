@@ -462,7 +462,7 @@ function viewDemoJump(q){
 
 /* ---------- 完整方案：登入＋確認付費後，才從私有儲存空間載入課程內容 ----------
    沿用主站的 Email 登入（同一個網域，登入狀態共用）與 paid_users 付費名單。
-   題目、解析和影片放在 Supabase Storage 的 lessons 儲存桶（不公開）；儲存桶規則只讓付費名單裡的帳號讀取，
+   題目、解析和影片放在 Supabase 私有儲存桶，只能經由 Edge Function paid-content 取得（每次即時驗證登入＋付費名單），
    所以就算直接打開這個網址或看原始碼，沒有付費也拿不到內容。 */
 var LESSON_NO=5,STORE='lessons',VIDEO='',authSb=null,gated=false;
 var DEMOS=[],PR=[],CHK=[],viewLesson,viewDone;
@@ -520,14 +520,25 @@ function viewNotPaid(email){
     planHTML()+'</div>');
   h('swap').addEventListener('click',function(){authSb.auth.signOut().then(viewLogin,viewLogin)});
 }
-function loadContent(){
+/* 付費內容一律經由 Edge Function paid-content：每次即時驗證登入＋付費名單，回應不快取（撤銷後重新整理立即鎖住）。
+   影片先取得播放網址（綁定這次登入），播放時每個分段請求也都重新驗證。 */
+function paidFetch(f,extra){
+  return authSb.auth.getSession().then(function(r){
+    var s=r&&r.data&&r.data.session;if(!s){var e=new Error('login');e.status=401;throw e}
+    return fetch(SB_URL+'/functions/v1/paid-content?f='+encodeURIComponent(f)+(extra||''),{headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY},cache:'no-store'});
+  }).then(function(x){if(!x.ok){var e=new Error('http '+x.status);e.status=x.status;throw e}return x});
+}
+function loadContent(user){
   gateMsg('載入課程中…');
-  var b=authSb.storage.from(STORE);
-  return Promise.all([b.download('l'+LESSON_NO+'.js'),b.createSignedUrl('lesson'+LESSON_NO+'.mp4',6*3600)]).then(function(r){
-    if(r[0].error||!r[0].data)throw r[0].error||new Error('no content');
-    VIDEO=(r[1]&&r[1].data&&r[1].data.signedUrl)||'';
-    return r[0].data.text();
+  return Promise.all([paidFetch('l'+LESSON_NO+'.js'),paidFetch('lesson'+LESSON_NO+'.mp4','&mode=ticket').then(function(x){return x.json()},function(){return {}})]).then(function(r){
+    VIDEO=(r[1]&&r[1].url)||'';
+    return r[0].text();
+  },function(e){
+    if(e&&e.status===403){viewNotPaid(user&&user.email);return null}   // 伺服器即時判定：沒有（或已撤銷）付費資格
+    if(e&&e.status===401){viewLogin();return null}                      // 登入已失效
+    throw e;
   }).then(function(code){
+    if(code==null)return;
     eval(code);   // 只會設定 DEMOS、PR、CHK、viewLesson、viewDone（見 tools/split_paid.py）
     if(!PR.length||typeof viewLesson!=='function')throw new Error('bad content');
     expose();viewLesson();
@@ -538,7 +549,7 @@ function checkPaid(user){
   return authSb.from('paid_users').select('email').then(function(r){
     if(r.error)throw r.error;
     if(!(r.data||[]).length)return viewNotPaid(user&&user.email);
-    return loadContent();
+    return loadContent(user);
   });
 }
 function gate(){

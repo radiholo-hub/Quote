@@ -72,7 +72,7 @@ def answer_all(p, wrong=(1, 4)):
 
 def test_public_page_has_no_items():
     s = (ROOT / 'pos' / 'final.html').read_text(encoding='utf-8')
-    assert 'FINAL-0' not in s and 'download(\'final.js\')' in s
+    assert 'FINAL-0' not in s and "paidFetch('final.js')" in s and 'storage.from' not in s
     if (PRIVATE / 'final.js').exists():
         code = (PRIVATE / 'final.js').read_text(encoding='utf-8')
         items = json.loads(code[code.index('FINAL=') + 6:code.rindex(';')])
