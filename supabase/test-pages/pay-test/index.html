@@ -65,8 +65,9 @@ async function refresh(){
   $('#buy').hidden=false;
   var o=await sb.from('orders').select('trade_no,amount,status,notify_count,created_at').order('created_at',{ascending:false});
   $('#orders').innerHTML=(o.data||[]).map(function(r){return '<tr><td>'+esc(r.trade_no)+'</td><td>'+esc(r.amount)+'</td><td>'+esc(ST[r.status]||r.status)+'</td><td>'+esc(r.notify_count)+'</td></tr>'}).join('')||'<tr><td colspan="4" class="muted">尚無訂單</td></tr>';
-  var f=await sb.storage.from('lessons').download('listening-paid.json',{},{cache:'no-store'}).catch(function(e){return {error:e}});
-  $('#paid').textContent=f&&f.data?'有（可以下載付費詳解）':'沒有';
+  // 付費資格：向 Edge Function 即時確認（每次查資料庫，回應不快取；撤銷後重新整理立即變「沒有」）
+  var f=await fetch(SB_URL+'/functions/v1/paid-content?f=listening-paid.json',{headers:{'Authorization':'Bearer '+s.access_token,'apikey':SB_KEY},cache:'no-store'}).catch(function(){return null});
+  $('#paid').textContent=!f?'無法確認（網路問題）':f.status===200?'有（可以下載付費詳解）':f.status===403?'沒有':f.status===401?'登入已失效，請重新登入':'無法確認（'+f.status+'）';
 }
 $('#ref').onclick=refresh;
 $('#go').onclick=async function(){
