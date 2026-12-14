@@ -36,6 +36,13 @@ Deno.serve(async (req) => {
   const { data: paid } = await admin.from('paid_users').select('email').eq('email', email).maybeSingle();
   if (paid) return json({ already: true }, 200, h);
 
+  // 付款完成後「返回商店」的網址：只接受允許的網站來源，其他一律不帶
+  let clientBackURL: string | undefined;
+  try {
+    const back = String((await req.clone().json())?.back || '');
+    if (back && back.length <= 300 && ALLOWED.includes(new URL(back).origin)) clientBackURL = back;
+  } catch { /* 沒有或不是 JSON：不帶返回網址 */ }
+
   const now = new Date();
   const amount = priceFor(now);               // 前端傳來的金額一律不採用
   const tradeNo = newTradeNo(now);
@@ -46,6 +53,7 @@ Deno.serve(async (req) => {
     merchantId: env('ECPAY_MERCHANT_ID'), hashKey: env('ECPAY_HASH_KEY'), hashIV: env('ECPAY_HASH_IV'),
     tradeNo, amount, now,
     returnURL: `${url}/functions/v1/ecpay-notify`,
+    clientBackURL,
   });
   return json({ action: mode === 'prod' ? AIO_URL.prod : AIO_URL.stage, fields, tradeNo, amount }, 200, h);
 });
