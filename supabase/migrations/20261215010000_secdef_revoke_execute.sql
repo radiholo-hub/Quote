@@ -7,3 +7,7 @@
 -- 已在測試專案以相同結構驗證：撤銷後匿名寫入 events 仍成功、觸發器照常運作；直接呼叫被拒（permission denied）。
 revoke execute on function public.events_throttle() from public, anon, authenticated;
 revoke execute on function public.rls_auto_enable() from public, anon, authenticated;
+
+-- 資料庫安全檢查（Supabase Advisor）另一項：paid_users_normalize 沒有固定 search_path。
+-- 函式只用 lower()／trim()（pg_catalog 內建），固定為空不影響行為；測試專案已驗證大小寫與空白仍正確正規化。
+alter function public.paid_users_normalize() set search_path = '';
