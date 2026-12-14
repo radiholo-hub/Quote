@@ -29,9 +29,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
     <li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li>
     <li>依診斷結果排出的 30 天個人化路線</li>
     <li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li>
+    <li>聽力模考 33 題（Part 2、3）的完整詳解：逐題中譯、聽力原文與答題技巧</li>
     <li>一次買斷、永久使用、不用月費，不自動續訂</li>
   </ul>
-  <p class="warn" style="margin:10px 0 0">待老師確認：聽力模考的完整詳解是否列入完整方案，以及正式網站方案區要怎麼寫（目前正式網站寫「聽力製作中」）。</p>
+  <p class="muted" style="margin:10px 0 0">線上付款：信用卡、ATM（測試環境不開放超商）。也可以轉帳後加官方 LINE 回報。</p>
   <p style="margin:10px 0 0"><a href="/score-rescue/listening/">← 回到聽力模考</a>（作答紀錄存在這個瀏覽器，回去按「看上次的結果」即可）</p>
 </div>
 <div class="card" id="who">檢查登入狀態中…</div>
@@ -55,7 +56,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 <script>
 var SB_URL='https://qxjrhqylsfuvdayazcfy.supabase.co',SB_KEY='sb_publishable_XwyBGigxg4Dngz_Jtlho9Q_YIhu8b2r';
 var sb=window.supabase.createClient(SB_URL,SB_KEY), $=function(s){return document.querySelector(s)};
-var ST={pending:'待付款',paid:'paid（已開通）',failed:'付款失敗',amount_mismatch:'金額不符（未開通）'};
+var ST={pending:'待付款',paid:'paid（已開通）',failed:'付款失敗',amount_mismatch:'金額不符（未開通）',refunded:'已退款'};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 async function refresh(){
   var s=(await sb.auth.getSession()).data.session;
