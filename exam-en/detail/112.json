@@ -643,8 +643,8 @@
    "traps": [
     {
      "opt": "B",
-     "kind": "與上下文相反",
-     "say": "brought about 是「被引起」;the effect is brought about space motion sickness 文法不通,而且原文說的是這些症狀和效應一起出現,不是效應被它們造成。"
+     "kind": "文法不合",
+     "say": "brought about 是 bring about（引起、造成）的過去分詞。在本句中，is brought about 是被動式：bring about 原本的受詞已經變成主詞 the effect，後面不能再直接接 space motion sickness 這些名詞，要說出原因必須加 by（is brought about by …），所以填入後句子不成立。就算補上 by，意思也會變成「這個效應是由暈太空、頭痛和噁心引起的」；但下一句用 Such a syndrome（這樣的症候群）把它們合稱為一組同時出現的症狀，說的是一起出現，不是誰引起誰。"
     }
    ]
   },

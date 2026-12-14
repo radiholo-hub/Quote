@@ -1,0 +1,134 @@
+{
+ "sweep": {
+  "desktop": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 117,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "multi": 0,
+   "okNew": 29,
+   "bad": [],
+   "changedByYear": {
+    "111": 29,
+    "112": 3
+   },
+   "unexpected": []
+  },
+  "phone": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 117,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "multi": 0,
+   "okNew": 29,
+   "bad": [],
+   "changedByYear": {
+    "111": 29,
+    "112": 1
+   },
+   "unexpected": []
+  }
+ },
+ "regression": {
+  "desktop": {
+   "diff": [
+    "review-all-111",
+    "review-wrong-111"
+   ],
+   "pass": 51
+  },
+  "phone": {
+   "diff": [
+    "review-all-111",
+    "review-wrong-111"
+   ],
+   "pass": 51
+  }
+ },
+ "view": {
+  "desktop": {
+   "vp": "desktop",
+   "errs": [],
+   "checks": [
+    {
+     "k": "111-16B",
+     "ok": true
+    },
+    {
+     "k": "111-31A",
+     "ok": true
+    },
+    {
+     "k": "111-34C",
+     "ok": true
+    },
+    {
+     "k": "111-40B",
+     "ok": true
+    },
+    {
+     "k": "112-20B",
+     "ok": true,
+     "tagNew": false
+    }
+   ],
+   "u3": [
+    "(A) 100% Fish 的使命。",
+    "(B) Oddsson 接受的皮膚(魚皮)移植。",
+    "(C) 海產業的根本改變。",
+    "(D) 保護環境的新方法。"
+   ],
+   "hscroll": false
+  },
+  "phone": {
+   "vp": "phone",
+   "errs": [],
+   "checks": [
+    {
+     "k": "111-16B",
+     "ok": true
+    },
+    {
+     "k": "111-31A",
+     "ok": true
+    },
+    {
+     "k": "111-34C",
+     "ok": true
+    },
+    {
+     "k": "111-40B",
+     "ok": true
+    },
+    {
+     "k": "112-20B",
+     "ok": true,
+     "tagNew": false
+    }
+   ],
+   "u3": [
+    "(A) 100% Fish 的使命。",
+    "(B) Oddsson 接受的皮膚(魚皮)移植。",
+    "(C) 海產業的根本改變。",
+    "(D) 保護環境的新方法。"
+   ],
+   "hscroll": false
+  }
+ }
+}

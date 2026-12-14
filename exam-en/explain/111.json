@@ -229,9 +229,9 @@
   "key": "Booth 開了第一家二手書店,是這個概念的「發起」者。",
   "opts": {
    "A": "initiated 發起,正確",
-   "B": "represented 代表,不合",
+   "B": "represented 是「代表、象徵」。The concept was represented by Richard Booth 會變成「這個概念由 Booth 來代表」，好像他是這個概念的代言人。但後文說他在 1961 年開了第一家二手書店，當地人 Following him（跟著他）也開起書店，重點是他「開始」了這件事，所以用 initiated（發起、創始）。",
    "C": "acknowledged 承認,不合",
-   "D": "manipulated 操縱,不合"
+   "D": "manipulated 是「操縱、（用手段）控制」，通常帶負面意味。「書鎮這個概念被 Booth 操縱」說不通；後文說他開了第一家二手書店，當地人跟著開店，是在說他首創這個概念，所以用 initiated。"
   },
   "vocab": [
    [
@@ -247,9 +247,9 @@
  "12": {
   "key": "Since the 1970s 搭配現在完成進行式,表示自那時起持續冒出。",
   "opts": {
-   "A": "spring 現在式,時態不合",
+   "A": "spring 是現在簡單式。句首 Since the 1970s（自 1970 年代以來）表示從過去一直延續到現在；像這樣用 since + 過去的時間點，描述一直持續到現在的事，主要動詞要用現在完成式（have sprung up）或現在完成進行式（have been springing up）。book towns spring up 只描述一般的情況，說不出「從 1970 年代到現在一直在各地冒出來」，所以本句不能用 spring，要用 have been springing。",
    "B": "sprang 過去式,與 since 不搭",
-   "C": "had sprung 過去完成,不合",
+   "C": "had sprung 是過去完成式，用來表示在另一個「過去時間點」之前已經發生的事，例如 By 1990, many book towns had sprung up.（到 1990 年時，已經有許多書鎮出現）。本句的時間是 Since the 1970s，從過去延續到現在，句中沒有可以當基準的過去時間點，所以本句不用過去完成式，要用現在完成進行式 have been springing。",
    "D": "have been springing 現在完成進行,正確"
   },
   "vocab": [
@@ -267,9 +267,9 @@
   "key": "that's where the similarities end:相似處到此為止,下文各自有特色。",
   "opts": {
    "A": "form 形成,不合",
-   "B": "count 重要,不合",
+   "B": "count 當不及物動詞可以表示「重要、有份量」。如果填入 count，that’s where the similarities count 就是在說「相似之處在這裡很重要」，並沒有表達相似之處到哪裡為止。下一句強調每個書鎮各有不同特色，因此本句真正要說的是「共同點就到這裡為止」，應選 end。",
    "C": "end 結束,正確",
-   "D": "matter 要緊,不合"
+   "D": "matter 當動詞是「要緊、有關係」，常見於 It doesn’t matter.（沒關係）。that’s where the similarities matter 是在評論相似之處「要不要緊」。但這兩句要說的是相似之處「到哪裡為止」：前半句用 Although 先承認所有書鎮都有很多書店，後半句要把共同點限定在這一項，下一句再說各自的特色，所以要用表示「結束、止於」的 end。"
   },
   "vocab": [
    [
@@ -285,9 +285,9 @@
  "14": {
   "key": "作者談論「最新作品」,release 指新發行的書。",
   "opts": {
-   "A": "trends 趨勢,不合",
+   "A": "trends 是「趨勢、潮流」，指整體的走向，不是作者自己推出的東西。這是每月一次的書籍講座（book talk），邀請作者來談 their latest ___（他們最新的……），要接的是作者自己最新出版的作品，所以用 releases（新發行的作品）。",
    "B": "releases 新發行品,正確",
-   "C": "agendas 議程,不合",
+   "C": "agendas 是「議程、待辦事項」，也可以指某人心裡的打算。書籍講座請作者來談「他們最新的議程」說不通；book talk 談的是書，作者最新的東西就是剛出版的作品，所以用 releases。",
    "D": "announcements 公告,不合"
   },
   "vocab": [
@@ -304,9 +304,9 @@
  "15": {
   "key": "末段強調實體書的觸感與氣味,故書鎮對「讓印刷文字延續」重要。",
   "opts": {
-   "A": "獲得世界聲名,文中未提",
+   "A": "get their worldwide fame 是「獲得世界聲譽」。這段先說數位閱讀正在改變傳統閱讀方式，下一句再說書本的觸感、氣味、重量，強調 preserving the physical book（保存實體書）的重要，談的是書鎮對實體書的意義，不是書鎮的名氣，所以用 keep the printed word alive（讓印刷文字延續下去）。",
    "B": "順應新模式,與強調傳統相反",
-   "C": "讓遊客滿意,偏離主旨",
+   "C": "make their visitors satisfied 是「讓遊客滿意」。這段沒有談遊客的感受：前面說數位閱讀改變了傳統閱讀，後面說書本的觸感、氣味、重量，以及保存實體書的重要。書鎮重要的地方在於保存實體書，所以用 keep the printed word alive。",
    "D": "keep the printed word alive,正確"
   },
   "vocab": [
@@ -324,8 +324,8 @@
   "key": "reasons other than aesthetics:設計理由不只是美觀。",
   "opts": {
    "A": "contrary to 與…相反,語意不合",
-   "B": "except for 除…之外(表排除),通常修飾整句;要表「美觀以外的其他理由」應用 other than,故不選",
-   "C": "more of 雖有 more of a … than 等用法,但 reasons more of aesthetics 語法語意皆不通",
+   "B": "except for 是「除了……以外」，常用來指出某個情況中的例外，例如 Everyone came except for Tom.（除了 Tom，其他人都來了）。但本句不是要從一組已列出的理由中排除美觀，而是說圓窗除了美觀，還有其他設計理由，尤其是後文提到的安全考量。reasons other than aesthetics（美觀以外的其他理由）在這裡更自然、更符合句意，所以選 other than。",
+   "C": "more of 接名詞時，常見的有兩種：more of a + 名詞（例如 more of a hobby than a job「與其說是工作，不如說更像嗜好」），以及「更多的……」（例如 more of the cake）。本句填入後是 reasons more of aesthetics，名詞 reasons 後面直接接 more of aesthetics，兩種用法都套不上，在這一句裡不成立。意思上，前面用 but … actually 表示真正的理由不是美觀，要說的是「美觀以外的理由」，所以用 other than。",
    "D": "other than 除了,正確"
   },
   "vocab": [
@@ -343,8 +343,8 @@
   "key": "早期窗戶「過去是」方形,與現在對比,用 used to be。",
   "opts": {
    "A": "used to be 過去曾是,正確",
-   "B": "were to be 未來/假設,不合",
-   "C": "would have been 虛擬,不合",
+   "B": "were to be 是 be to + 原形動詞的過去式，表示當時「預定要……」或「注定會……」。plane windows were to be square 會變成「早期飛機窗戶預定要做成方形」。但原文要說的是早期窗戶本來就是方形，現在已經改成圓角，和第 1 段 all plane windows have rounded edges 對照，所以用 used to be（以前是）。",
+   "C": "would have been 可以表示和過去事實相反的假設（要是……，本來會是），也可以表示對過去的推測（當時大概是）。兩種用法都不符合本句：原文沒有任何假設條件；早期窗戶是方形也不是推測，後文直接說三架飛機解體的原因就是 Square windows。要描述過去的實際狀態、而且現在已經不同（第 1 段 all plane windows have rounded edges），用 used to be。",
    "D": "must have been 推測,但為史實故不宜"
   },
   "vocab": [
@@ -361,9 +361,9 @@
  "18": {
   "key": "飛更高、壓差更大使應力增加,問題因而「加劇」。",
   "opts": {
-   "A": "disguised 偽裝,不合",
+   "A": "disguised 是「被偽裝、被掩飾」。The problem is disguised 會變成「飛得更高時，問題被掩蓋起來」。但後半句說高空的內外壓差變大、causing added stress（造成額外的應力），是問題變得更嚴重，不是被藏起來，所以用 intensified（加劇）。",
    "B": "understood 被理解,不合",
-   "C": "confronted 被面對,不合",
+   "C": "confronted 是「被面對、被正視」。The problem is confronted 會變成「飛得更高時，人們才正視這個問題」。但後半句講的是高空壓差變大、應力增加，說的是問題本身變得更嚴重，所以用 intensified。",
    "D": "intensified 加劇,正確"
   },
   "vocab": [
@@ -384,8 +384,8 @@
  "19": {
   "key": "方窗四角反覆受壓,可能「釀成災難」,呼應三架飛機空中解體。",
   "opts": {
-   "A": "cause conflict 引發衝突,不合",
-   "B": "rebuild strength 重建強度,不合",
+   "A": "cause conflict 是「引起衝突、矛盾」，可以用來描述人、意見或其他事物之間的衝突。但這篇文章討論的是飛機方窗的結構弱點：尖角容易集中應力，先前甚至有飛機因此在空中解體。這裡要表達的是可能造成嚴重災難，不是引發衝突，所以應選 spell disaster。",
+   "B": "rebuild strength 是「重建強度、恢復力量」。但原文指出方窗的尖角是應力集中的弱點，高空反覆加壓並不會讓這些弱點恢復強度，反而可能造成結構損壞。前文三架飛機在空中解體的例子，也支持 spell disaster（招致災難）。",
    "C": "spell disaster 預示災難,正確",
    "D": "endure shock 承受衝擊,與弱點相反"
   },
@@ -405,8 +405,8 @@
   "opts": {
    "A": "tolerate 容忍/承受,正確",
    "B": "improve 改善,不合",
-   "C": "justify 證明合理,不合",
-   "D": "obtain 獲得,不合"
+   "C": "justify 是「證明……是正當、合理的」。can justify extreme differences in pressure 會變成「能證明極大的壓差是合理的」，說不通。前面說圓形 stronger and resist deformation（更堅固、能抵抗變形），therefore 接著要說的結果是圓窗撐得住極端的壓差，所以用 tolerate（承受）。",
+   "D": "obtain 是「取得、獲得」。can obtain extreme differences in pressure 會變成「能取得極大的壓差」，好像壓差是想要得到的東西。但前一句說圓形更堅固、能抵抗變形，therefore 帶出的結果是它們能承受壓差，所以用 tolerate。"
   },
   "vocab": [
    [
@@ -581,8 +581,9 @@
   "key": "首段談節慶由來,承接 Obon 簡介,D 說明源於中元節並成為家人團聚時刻,接下去談「家人團聚」。",
   "opts": {
    "D": "說明來源與性質,正確",
-   "A": "掃墓屬儀式細節,應在中段",
-   "C": "結束篝火應在最後"
+   "A": "A 說有些人也會去掃墓、為祖先祈禱。also 是補充同類事項的用語，但第 31 題前面才剛介紹 Obon 是紀念亡者靈魂的節日，尚未開始列舉具體的祭祀習俗；空格後則要介紹節日的日期和返鄉團聚。此處更適合用 D 說明節日的由來與團聚意義，承接整段的介紹。A 應放在第 32 題的祭祀活動段落。",
+   "C": "結束篝火應在最後",
+   "B": "B 的 Such festive activities（這類節慶活動）要回指前文已經描述過的活動。但第 31 題前面只有一句說明 Obon 是紀念亡者靈魂的節日，還沒提到任何活動，such 找不到可以指的內容。（B 是第 34 題的正解。）"
   },
   "vocab": [
    [
@@ -599,7 +600,8 @@
   "key": "前句講迎火,後句講供品與祭壇;A 掃墓祭祖屬同一階段祭祖活動。",
   "opts": {
    "A": "掃墓祈福,銜接迎魂活動,正確",
-   "C": "送火是結尾,不應在此"
+   "C": "送火是結尾,不應在此",
+   "D": "D 說 this annual event 源自中國的中元節，現在成了家人團聚的時節，是在介紹節日的由來和性質，適合放在剛介紹 Obon 的開頭段。第 32 題前後都在描述節慶一開始怎麼迎接祖先：前一句是迎火，後一句是供品，中間插入節日的由來，會打斷這串祭祀的說明。（D 是第 31 題的正解。）"
   },
   "vocab": [
    [
@@ -616,7 +618,9 @@
   "key": "後句紙燈籠沿河漂送、祖先回歸,對應結束的送火 okuribi。",
   "opts": {
    "C": "Obon concludes with okuribi,點出結尾,正確",
-   "B": "Such festive activities 雖可回指前文活動,但本段開頭需引出節慶結尾的送火、送靈,B 說明舉辦地點,應接在舞蹈描述之後"
+   "B": "Such festive activities 雖可回指前文活動,但本段開頭需引出節慶結尾的送火、送靈,B 說明舉辦地點,應接在舞蹈描述之後",
+   "A": "A 談的是掃墓及為祖先祈禱，屬於祭祀活動。但第 33 題位於第三段開頭，後一句立即說明紙燈籠和供品順流而下，陪伴祖靈回到安息之處。這裡需要先帶出節日尾聲及送別祖靈的主題，而不是繼續列舉祭拜習俗，所以應選 C。A 是第 32 題的正解。",
+   "D": "D 介紹 Obon 的由來（源自中國的中元節），是全文開頭的背景說明。第 33 題在第三段段首，後一句講紙燈籠順流送祖先回去，需要一句帶出節慶尾聲的話；這時才講節日由來，和前後文都接不上。（D 是第 31 題的正解。）"
   },
   "vocab": [
    [
@@ -633,7 +637,8 @@
   "key": "前文介紹 bon-odori 舞蹈,B 的 Such festive activities 指舞蹈等活動並說明舉辦地點。",
   "opts": {
    "B": "Such 回指舞蹈,正確",
-   "D": "談起源,不接舞蹈細節"
+   "D": "D 是介紹 Obon 由來的背景句（源自中國的中元節、演變成家人團聚的時節）。第 34 題前後都在描述盆舞：前一句是繞著舞臺跳舞，後一句說舞蹈已成為夏日祭典的象徵。D 的 this annual event 雖然也能指 Obon，但放在這裡會把話題從舞蹈突然拉回節日的起源。（D 是第 31 題的正解。）",
+   "C": "C 說 Obon 以另一場火堆（送火）作結、送走祖靈。但第 34 題前後都在講盆舞：前一句是大家繞著舞臺隨音樂跳舞，後一句說這些舞蹈已成為夏日祭典本身的象徵；中間插入送火，會打斷舞蹈的話題。C 講的是節慶的結束，應該放在第三段開頭，帶出後面送祖靈回去的內容。（C 是第 33 題的正解。）"
   },
   "vocab": [
    [
@@ -746,7 +751,9 @@
  "40": {
   "key": "先以煤焦油塗帽(d),再帆布皮革(c),後玻璃纖維(a),最後有透明面罩的帽(b)。",
   "opts": {
-   "A": "d→c→a→b,正確"
+   "A": "d→c→a→b,正確",
+   "B": "B 把 c（帆布和皮革帽）放在 d（塗焦油的帽子）前面。但第 2 段說 Before the war, workers used to smear their hats with coal tar（戰前工人在帽子上塗煤焦油），帆布皮革帽則是 Bullard 在 1919 年、大戰之後才做出來的，所以 d 應該在 c 前面。B 還把 a（玻璃纖維帽）放在最後，但第 3 段先說材質演進到 fiberglass，接著才說 Recently（近來）加上透明面罩，b 應該在 a 之後。",
+   "C": "C 把 d（塗焦油的帽子）放在最後，但塗焦油是戰前的做法，是四種帽子裡最早的（第 2 段 Before the war, workers used to smear their hats with coal tar）。C 也把 b（透明面罩）放在 a（玻璃纖維）前面，但第 3 段先說材質演進到 fiberglass，又說 Recently 才加上透明面罩。"
   },
   "vocab": [
    [
