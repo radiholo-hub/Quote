@@ -50,6 +50,16 @@ PASSAGE_FIXES = [  # (年, 原文, 改為)  需恰好一處
     ("110", "Finally, on 【25】 June 1977", "Finally, on 25 June 1977"),
     ("110", "the first bolt 25 enough", "the first bolt 【25】 enough"),
 ]
+# 段落誤斷合併(2026-11-30 版已修正,2026-12-14 依 11/30 Artifact 的 data.js 恢復):
+# 原始解析在換頁、換行處把一段切成兩、三段。(年, 題組第一題, 起始段序, 合併段數, 合併前段數)
+# 以一個空格接回;每項都檢查合併前段數與「前一段結尾不是句末」,不符就停止建置。
+PARA_JOINS = [
+    ("110", 16, 2, 2, 4),   # "…placed in 40 bird feeders" + "【20】 throughout the city…"
+    ("110", 21, 1, 2, 3),   # "…after strike four, Sullivan became" + "【23】 death and…"
+    ("112", 16, 1, 2, 3),   # "…in outer space, our body fluids" + "【18】 , shifting toward…"
+    ("112", 35, 0, 2, 5),   # "…did not emerge until the" + "18th century, toy hoops…"
+    ("115", 21, 2, 3, 6),   # "…while others" + "【26】 shorter naps…surprisingly" + "【28】 benefits."
+]
 import re as _re
 def _arrows(t): return _re.sub(r"\s*(?:\u2192\s*)+", " \u2192 ", t).strip()
 
@@ -76,6 +86,13 @@ def apply_fixes(data):
             for k, para in enumerate(g.get("passage", [])):
                 if old in para: g["passage"][k] = para.replace(old, new); hit += 1
         assert hit == 1, ("passage", y, old, hit)
+    for y, n, k, cnt, before in PARA_JOINS:
+        g = [g for sec, g in qs(y) if g["questions"] and g["questions"][0]["n"] == n]
+        assert len(g) == 1, ("join", y, n); ps = g[0]["passage"]
+        assert len(ps) == before, ("join count", y, n, len(ps))
+        for j in range(k, k + cnt - 1):
+            assert not _re.search(r"[.!?\u201d\"]\s*$", ps[j]), ("join end", y, n, j)
+        g[0]["passage"] = ps[:k] + [" ".join(ps[k:k + cnt])] + ps[k + cnt:]
     for d in data:       # 重複箭頭:每兩項之間只留一個 →
         for sec in d["sections"]:
             for g in sec["groups"]:
@@ -146,6 +163,29 @@ for f in sorted((out / "explain").glob("*.json")):
 missing = [f"{d['year']}-{q['n']}" for d in data for s in d['sections'] for g in s['groups'] for q in g['questions']
            if str(q['n']) not in ex.get(d['year'], {})]
 print(f"詳解 {sum(len(v) for v in ex.values())} 題,缺 {len(missing)} 題", missing[:10])
+
+# 分步驟詳解與閱讀出處:exam-en/detail/<年>.json → detail.js;exam-en/evidence/<年>.json → evidence.js
+# 各年 JSON 為建置結構(detail: q/g/tr/mx/m9/kv;evidence: 題號 → 出處);以底線開頭的鍵(_note…)是維護註記,不輸出。
+def _strip_notes(o):
+    if isinstance(o, dict): return {k: _strip_notes(v) for k, v in o.items() if not k.startswith("_")}
+    if isinstance(o, list): return [_strip_notes(v) for v in o]
+    return o
+ans_of = {(d["year"], q["n"]): q["ans"] for d in data for s in d["sections"] for g in s["groups"] for q in g["questions"]}
+dt = {f.stem: _strip_notes(json.loads(f.read_text(encoding="utf-8"))) for f in sorted((out / "detail").glob("*.json"))}
+for y, v in dt.items():
+    for n, q in v["q"].items():
+        assert ans_of.get((y, int(n))) == q["ans"], ("detail ans", y, n)
+        for t in q.get("traps", []): assert t["opt"] != q["ans"], ("trap = ans", y, n)
+(out / "detail.js").write_text(
+    "// 由 tools/build_exam_en.py 合併 exam-en/detail/*.json 產生。分步驟詳解(試作),草稿,待老師審核。\nwindow.DETAIL = " +
+    json.dumps(dt, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+ev = {f.stem: _strip_notes(json.loads(f.read_text(encoding="utf-8"))) for f in sorted((out / "evidence").glob("*.json"))}
+for y, v in ev.items():
+    for n in v: assert (y, int(n)) in ans_of, ("evidence q", y, n)
+(out / "evidence.js").write_text(
+    "// 由 tools/build_exam_en.py 合併 exam-en/evidence/*.json 產生。閱讀測驗答案出處(段落序, 原文片段),草稿,待老師審核。\nwindow.EVIDENCE = " +
+    json.dumps(ev, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+print(f"分步驟詳解 {sum(len(v['q']) for v in dt.values())} 題,閱讀出處 {sum(len(v) for v in ev.values())} 題")
 
 # 非選擇題(中譯英、英文作文)題目:exam-en/src-data/writing.json → exam-en/writing.js;作文附圖從原卷頁裁切
 from PIL import Image, ImageChops
