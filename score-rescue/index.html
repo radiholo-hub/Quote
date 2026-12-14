@@ -952,8 +952,8 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
     <p class="plan-line" id="mPlan"></p>
 
     <div class="pay-online" id="payOnline" hidden>
-      <button class="btn fire lg" type="button" id="payOnlineBtn">信用卡／ATM／超商 線上付款</button>
-      <p class="fine" id="payOnlineMsg">由綠界科技處理付款。付款成功後，你目前登入的帳號會自動開通。</p>
+      <button class="btn fire lg" type="button" id="payOnlineBtn">信用卡／ATM 線上付款</button>
+      <p class="fine" id="payOnlineMsg">由綠界科技處理付款。信用卡付款成功後，你目前登入的帳號會自動開通；選 ATM 會取得轉帳帳號，完成轉帳後自動開通。</p>
       <p class="pay-h" style="margin-top:14px">或用轉帳付款</p>
     </div>
 
@@ -2967,13 +2967,13 @@ async function startOnlinePay(){
 $('#payOnlineBtn').addEventListener('click',startOnlinePay);
 if(ECPAY_ON){
   $('#planBuyBtn').textContent='購買完整方案';
-  $('#planNote').textContent='可用信用卡、ATM 或超商線上付款，付款成功後，登入的帳號會自動開通；也可以轉帳後加官方 LINE 回報。';
+  $('#planNote').textContent='可用信用卡或 ATM 線上付款，付款完成後，登入的帳號會自動開通；也可以轉帳後加官方 LINE 回報。';
 }
 /* 從綠界「返回商店」回來：只提示並重新向伺服器確認付費資格（是否開通以伺服器為準） */
 if(new URLSearchParams(location.search).get('pay')==='back'){
   try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
   logEvent('ecpay_back');
-  setTimeout(()=>toast('已回到網站。付款成功的話，登入的帳號通常幾秒內就會開通；還沒開通請稍等一下再重新整理。'),400);
+  setTimeout(()=>toast('已回到網站。信用卡付款成功通常幾秒內就會開通；選 ATM 的話，完成轉帳後才會開通。還沒開通請稍等一下再重新整理。'),400);
 }
 
 /* ---------- 全域點擊 ---------- */
