@@ -1,7 +1,7 @@
 // node --test supabase/tests/ecpay.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkMac, verifyMac, handleNotify, buildOrderFields, priceFor, newTradeNo, tradeDate } from '../functions/_shared/ecpay.js';
+import { checkMac, verifyMac, handleNotify, handleCreate, buildOrderFields, priceFor, newTradeNo, tradeDate, IGNORE_PAYMENT } from '../functions/_shared/ecpay.js';
 
 // 綠界公開的測試環境金鑰（官方文件公開值，只能用於 payment-stage）
 const KEY = 'pwFHCqoQZGmho4w6', IV = 'EkRm7iFT261dpevs', MID = '3002607';
@@ -25,13 +25,14 @@ test('付款通知檢查碼：綠界官方範例（含中文 RtnMsg）', async (
 });
 
 function fakeDb(order, opts = {}) {
-  const s = { order: order && { granted_at: null, ...order }, notifies: 0, grants: [], failGrant: opts.failGrant || 0 };
+  const s = { order: order && { granted_at: null, ...order }, notifies: 0, grants: [...(opts.members || [])], failGrant: opts.failGrant || 0 };
   return { s, db: {
     async getOrder(no) { return s.order && s.order.trade_no === no ? { ...s.order } : null; },
     async recordNotify() { s.notifies++; },
     async setStatus(no, from, patch) { if (s.order.status !== from) return false; Object.assign(s.order, patch); return true; },
     async grant(email, no) { if (s.failGrant > 0) { s.failGrant--; throw new Error('paid_users write failed'); } if (!s.grants.includes(email)) s.grants.push(email); },
     async markGranted() { if (!s.order.granted_at) s.order.granted_at = 'now'; },
+    async isMember(email) { return s.grants.includes(email); },
   } };
 }
 const CFG = { merchantId: MID, hashKey: KEY, hashIV: IV };
@@ -116,6 +117,7 @@ test('建單參數：金額由後端決定且檢查碼正確', async () => {
   const f = await buildOrderFields({ merchantId: MID, hashKey: KEY, hashIV: IV, tradeNo: 'SR2612130900ABCD', amount: priceFor(now), now,
     returnURL: 'https://example.supabase.co/functions/v1/ecpay-notify', clientBackURL: 'https://example.com/back' });
   assert.equal(f.TotalAmount, '499'); assert.equal(f.MerchantTradeDate, '2026/12/13 09:00:00');
+  assert.equal(f.ChoosePayment, 'ALL'); assert.equal(f.IgnorePayment, 'CVS#BARCODE'); assert.equal(IGNORE_PAYMENT, 'CVS#BARCODE');   // 只開信用卡、ATM
   assert.equal(await verifyMac(f, KEY, IV), true);
 });
 
@@ -128,4 +130,93 @@ test('訂單編號：18 碼英數、可重複產生不同值', () => {
   const a = newTradeNo(), b = newTradeNo();
   assert.match(a, /^SR\d{12}[0-9A-Z]{4}$/); assert.equal(a.length, 18); assert.notEqual(a, b);
   assert.equal(tradeDate(new Date('2026-01-02T03:04:05Z')), '2026/01/02 11:04:05');
+});
+
+
+// ---- 12/15：付款方式、重複付款、退款、建單錯誤處理 ----
+test('ATM／超商取號成功（等待繳費）：不是失敗，維持待付款、不開通', async () => {
+  for (const code of ['2', '10100073']) {
+    const { s, db } = fakeDb(ORDER);
+    const r = await handleNotify(await signed({ RtnCode: code, RtnMsg: 'Get VirtualAccount Succeeded' }), CFG, db);
+    assert.deepEqual([r.body, r.outcome, s.order.status, s.grants.length], ['1|OK', 'awaiting_payment', 'pending', 0]);
+    const ok = await handleNotify(NOTIFY, CFG, db);                       // 之後真的繳費
+    assert.equal(ok.outcome, 'paid'); assert.equal(s.grants.length, 1);
+  }
+});
+
+test('重複付款：付款前已是付費會員 → 照常記錄已付款，但標記待退款', async () => {
+  const { s, db } = fakeDb(ORDER, { members: ['buyer@example.com'] });
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.equal(r.outcome, 'paid_duplicate'); assert.equal(s.order.status, 'paid'); assert.equal(s.order.review, 'duplicate_payment');
+  assert.equal(s.grants.length, 1);
+});
+
+test('同一帳號兩筆訂單都付款：第二筆標記待退款', async () => {
+  const a = fakeDb(ORDER);
+  await handleNotify(NOTIFY, CFG, a.db);
+  const b = fakeDb({ ...ORDER }, { members: a.s.grants });
+  const r = await handleNotify(NOTIFY, CFG, b.db);
+  assert.equal(r.outcome, 'paid_duplicate'); assert.equal(b.s.order.review, 'duplicate_payment');
+});
+
+test('已退款訂單：綠界重送付款通知也不會再開通', async () => {
+  const { s, db } = fakeDb({ ...ORDER, status: 'refunded', granted_at: 'then' });
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.deepEqual([r.body, r.outcome, s.order.status, s.grants.length], ['1|OK', 'ignored_refunded', 'refunded', 0]);
+});
+
+// handleCreate
+const CCFG = { mode: 'stage', merchantId: MID, hashKey: KEY, hashIV: IV, allowed: ['https://radiholo-hub.github.io'], returnURL: 'https://x.supabase.co/functions/v1/ecpay-notify' };
+function cdeps(o = {}) {
+  const s = { inserted: [] };
+  return { s, deps: {
+    getUser: async (j) => (j === 'good' ? { id: 'u1', email: 'Buyer@Example.com ' } : null),
+    isPaid: o.isPaid || (async () => false),
+    insertOrder: o.insertOrder || (async (row) => { s.inserted.push(row); }),
+  } };
+}
+
+test('建單：付費名單查詢失敗 → 停止建單（503），不建立訂單', async () => {
+  const { s, deps } = cdeps({ isPaid: async () => { throw new Error('db down'); } });
+  const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
+  assert.equal(r.status, 503); assert.equal(r.body.error, 'paid_check_failed'); assert.equal(s.inserted.length, 0);
+  assert.equal(r.body.fields, undefined);
+});
+
+test('建單：已付費 → 不建單', async () => {
+  const { s, deps } = cdeps({ isPaid: async () => true });
+  const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
+  assert.deepEqual(r.body, { already: true }); assert.equal(s.inserted.length, 0);
+});
+
+test('建單：未登入或憑證無效 → 401', async () => {
+  for (const jwt of ['', 'bad']) {
+    const { s, deps } = cdeps();
+    const r = await handleCreate({ jwt, body: {} }, CCFG, deps);
+    assert.equal(r.status, 401); assert.equal(s.inserted.length, 0);
+  }
+});
+
+test('建單：金額由伺服器決定、Email 小寫、只開信用卡＋ATM、返回網址限允許網站', async () => {
+  const now = new Date('2026-12-15T01:00:00Z');
+  const { s, deps } = cdeps();
+  const r = await handleCreate({ jwt: 'good', body: { amount: 1, back: 'https://radiholo-hub.github.io/Quote/score-rescue/?pay=back#pricing' }, now }, CCFG, deps);
+  assert.equal(r.status, 200); assert.equal(r.body.amount, 499); assert.equal(s.inserted[0].amount, 499);
+  assert.equal(s.inserted[0].email, 'buyer@example.com'); assert.equal(r.body.fields.IgnorePayment, 'CVS#BARCODE');
+  assert.match(r.body.fields.ClientBackURL, /^https:[/][/]radiholo-hub.github.io[/]/);
+  assert.equal(await verifyMac(r.body.fields, KEY, IV), true);
+  const evil = await handleCreate({ jwt: 'good', body: { back: 'https://evil.example/x' }, now }, CCFG, cdeps().deps);
+  assert.equal(evil.body.fields.ClientBackURL, undefined);
+});
+
+test('建單：訂單寫入失敗 → 500，不回傳付款欄位', async () => {
+  const { deps } = cdeps({ insertOrder: async () => { throw new Error('insert failed'); } });
+  const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
+  assert.equal(r.status, 500); assert.equal(r.body.fields, undefined);
+});
+
+test('建單：正式環境誤用測試商店代號 → 拒絕', async () => {
+  const { s, deps } = cdeps();
+  const r = await handleCreate({ jwt: 'good', body: {} }, { ...CCFG, mode: 'prod' }, deps);
+  assert.equal(r.status, 503); assert.equal(s.inserted.length, 0);
 });

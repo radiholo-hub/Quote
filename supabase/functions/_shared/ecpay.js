@@ -8,7 +8,7 @@ export const AIO_URL = {
 };
 
 // 一次買斷方案。金額只在後端決定，前端傳來的任何金額都不採用。
-export const PLAN = { id: 'full', item: '英文助攻隊 多益詞性課程 完整方案' };
+export const PLAN = { id: 'full', item: '英文助攻隊 多益完整方案' };
 const PRICE = { launch: 399, regular: 499, promoEnd: '2026-11-30' }; // 與網站 PRICE 相同
 
 /** 依台灣日期決定售價（開賣優惠至 promoEnd 當天 23:59:59，之後原價）。 */
@@ -63,6 +63,44 @@ export async function verifyMac(params, hashKey, hashIV) {
   return safeEqual(mine, String(params.CheckMacValue || '').toUpperCase());
 }
 
+// 不開放的付款方式（老師 12/14 決定：先開信用卡、ATM，保留人工轉帳，暫不開放超商）
+export const IGNORE_PAYMENT = 'CVS#BARCODE';
+// 綠界「取號成功、等待繳費」的代碼（ATM 2、超商 10100073、條碼 10100073）：不是付款失敗，訂單維持待付款
+const AWAITING_CODES = new Set(['2', '10100073']);
+
+/**
+ * 建立訂單（Edge Function ecpay-create 的核心邏輯，資料存取由 deps 注入，方便測試）。
+ * deps.getUser(jwt) → {id,email}|null；deps.isPaid(email) → boolean（失敗必須丟出錯誤）；
+ * deps.insertOrder(row)（失敗丟出錯誤）。
+ * 付費名單查詢失敗時停止建單（不確定是否已購買，就不讓使用者付款，避免重複購買）。
+ */
+export async function handleCreate({ jwt, body, now = new Date() }, cfg, deps) {
+  if (cfg.mode !== 'stage' && cfg.mode !== 'prod') return { status: 503, body: { error: 'not_configured' } };
+  if (cfg.mode === 'prod' && cfg.merchantId === STAGE_MERCHANT_ID) return { status: 503, body: { error: 'not_configured' } };
+  let user = null;
+  try { user = jwt ? await deps.getUser(jwt) : null; } catch { user = null; }
+  const email = user && user.email ? String(user.email).toLowerCase().trim() : '';
+  if (!user || !user.id || !email) return { status: 401, body: { error: 'login_required' } };
+  let paid;
+  try { paid = await deps.isPaid(email); }
+  catch (e) { return { status: 503, body: { error: 'paid_check_failed' }, outcome: 'paid_check_failed', error: String(e && e.message || e) }; }
+  if (paid) return { status: 200, body: { already: true }, outcome: 'already' };
+
+  // 付款完成後「返回商店」的網址：只接受允許的網站來源
+  let clientBackURL;
+  const back = body && typeof body.back === 'string' ? body.back : '';
+  try { if (back && back.length <= 300 && cfg.allowed.includes(new URL(back).origin)) clientBackURL = back; } catch { /* 不帶 */ }
+
+  const amount = priceFor(now);               // 前端傳來的金額一律不採用
+  const tradeNo = newTradeNo(now);
+  try { await deps.insertOrder({ trade_no: tradeNo, user_id: user.id, email, plan: PLAN.id, amount }); }
+  catch (e) { return { status: 500, body: { error: 'order_failed' }, outcome: 'order_failed', error: String(e && e.message || e) }; }
+  const fields = await buildOrderFields({ merchantId: cfg.merchantId, hashKey: cfg.hashKey, hashIV: cfg.hashIV,
+    tradeNo, amount, now, returnURL: cfg.returnURL, clientBackURL });
+  return { status: 200, body: { action: cfg.mode === 'prod' ? AIO_URL.prod : AIO_URL.stage, fields, tradeNo, amount }, outcome: 'created' };
+}
+export const STAGE_MERCHANT_ID = '3002607';   // 綠界公開測試商店，正式環境禁止使用
+
 /** 建單參數（含 CheckMacValue）。金額、品名、通知網址都由後端決定。 */
 export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, amount, now, returnURL, clientBackURL }) {
   const f = {
@@ -75,6 +113,7 @@ export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, a
     ItemName: PLAN.item,
     ReturnURL: returnURL,
     ChoosePayment: 'ALL',
+    IgnorePayment: IGNORE_PAYMENT,   // 只開放信用卡與 ATM（含網路 ATM）；不開放超商代碼、超商條碼
     EncryptType: '1',
   };
   if (clientBackURL) f.ClientBackURL = clientBackURL;
@@ -89,6 +128,7 @@ export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, a
  * db.setStatus(tradeNo, fromStatus, patch)  只在目前狀態為 fromStatus 時更新，回傳是否更新
  * db.grant(email, tradeNo)                  加入付費名單（已存在則略過）
  * db.markGranted(tradeNo)                   記錄這筆訂單已開通（之後重複通知不再開通）
+ * db.isMember(email)                        付款成功前，這個 Email 是否已在付費名單（重複付款偵測）
  * 任何資料庫操作失敗都必須丟出錯誤：此時回 500「0|…」，綠界會重送，下次通知可補完未完成的步驟。
  * 回傳 {status: HTTP 狀態, body: 給綠界的回應, outcome: 內部結果代碼}
  * 綠界收到 "1|OK" 才停止重送。
@@ -107,6 +147,8 @@ export async function handleNotify(params, cfg, db) {
     // 綠界文件：SimulatePaid=1 是廠商後台「模擬付款」，不是實際付款，不可變更訂單狀態。只記錄、不開通。
     if (params.SimulatePaid === '1') return { status: 200, body: '1|OK', outcome: 'simulate_recorded' };
 
+    // 取號成功、等待繳費（ATM／超商）：不是失敗，維持待付款
+    if (AWAITING_CODES.has(String(params.RtnCode))) return { status: 200, body: '1|OK', outcome: 'awaiting_payment' };
     if (params.RtnCode !== '1') {
       if (order.status === 'pending') await db.setStatus(order.trade_no, 'pending', { ...base, status: 'failed' });
       return { status: 200, body: '1|OK', outcome: 'failed' };
@@ -126,11 +168,15 @@ export async function handleNotify(params, cfg, db) {
     if (order.status !== 'pending' && order.status !== 'failed') {
       return { status: 200, body: '1|OK', outcome: 'ignored_' + order.status };
     }
-    const moved = await db.setStatus(order.trade_no, order.status, { ...base, status: 'paid', paid_at: new Date().toISOString() });
+    // 重複付款：付款前這個 Email 已有完整方案（另一筆線上付款、轉帳開通…）→ 照常記為已付款，但標記待退款，交由老師在綠界後台退款
+    const dup = await db.isMember(order.email);
+    const patch = { ...base, status: 'paid', paid_at: new Date().toISOString() };
+    if (dup) patch.review = 'duplicate_payment';
+    const moved = await db.setStatus(order.trade_no, order.status, patch);
     if (!moved) return { status: 500, body: '0|state changed, retry', outcome: 'race' };
     await db.grant(order.email, order.trade_no);
     await db.markGranted(order.trade_no);
-    return { status: 200, body: '1|OK', outcome: 'paid' };
+    return { status: 200, body: '1|OK', outcome: dup ? 'paid_duplicate' : 'paid' };
   } catch (e) {
     return { status: 500, body: '0|server error', outcome: 'db_error', error: String(e && e.message || e) };
   }
