@@ -756,7 +756,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
         <article class="plan">
           <h3>免費體驗</h3>
           <p class="price">NT$0</p>
-          <ul><li>15 題詞性前測＋詞性小課第 1～3 課</li><li>30 題閱讀診斷＋八大能力分析</li><li>所有錯題的完整解析＋ Day 1–7 每日練習</li><li>Day 1 可免費加練一次（需有足夠新題）</li><li>第 1 回閱讀模考 100 題：預估分數、各 Part 表現、每題正解＋ 5 題示範詳解</li></ul>
+          <ul><li>15 題詞性前測＋詞性小課第 1～3 課</li><li>30 題閱讀診斷＋八大能力分析</li><li>所有錯題的完整解析＋ Day 1–7 每日練習</li><li>Day 1 可免費加練一次（需有足夠新題）</li><li>第 1 回閱讀模考 100 題：預估分數、各 Part 表現、每題正解＋ 5 題示範詳解</li><li>聽力模考 33 題（Part 2、3）免費作答＋ 3 題示範詳解</li></ul>
           <a class="btn line" href="./pos/">開始免費詞性前測</a>
         </article>
         <article class="plan hot">
@@ -764,7 +764,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
           <h3>完整方案</h3>
           <p class="price" data-price>NT$399</p>
           <p class="desc" id="promoDesc">開賣優惠價，至 11/30 止；12/1 起恢復 NT$499。</p>
-          <ul><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li>一次買斷、永久使用、不用月費，不自動續訂</li></ul>
+          <ul><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li>聽力模考 33 題（Part 2、3）的完整詳解：逐題中譯、聽力原文與答題技巧</li><li>一次買斷、永久使用、不用月費，不自動續訂</li></ul>
           <details class="more plan-more"><summary>看方案完整內容</summary><ul><li>八大弱點全部輪一遍；一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。</li><li>錯題回顧、閱讀理解、限時混合、期中與總檢測</li><li>新題足夠時可繼續同類加練；符合條件時，可挑戰高一級題目</li><li>每題詳解＋中文翻譯＋發音</li><li>詞性小課結業測驗（製作中）</li></ul></details>
           <button class="btn fire" data-modal="30">轉帳購買完整方案</button>
         </article>
@@ -774,7 +774,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 
     <section class="wrap sec" id="exams">
       <h2>模擬試題，練習實戰節奏</h2>
-      <p class="lead">跟正式多益一樣的題型與配分，閱讀 100 題（聽力製作中）。第 1 回免費作答，交卷看預估分數、各 Part 表現和每題正解；完整逐題詳解與第 2、3 回在完整方案。</p>
+      <p class="lead">跟正式多益一樣的題型與配分，閱讀 100 題；聽力請做<a href="./listening/">聽力模考</a>（Part 2、3，33 題）。第 1 回免費作答，交卷看預估分數、各 Part 表現和每題正解；完整逐題詳解與第 2、3 回在完整方案。</p>
       <div class="exam-cards" id="examCards"></div>
     </section>
 
@@ -2343,7 +2343,7 @@ function examCardsHTML(){
   return EXAMS.map(e=>{
     const score=S.examScores[e.id];
     if(e.locked){
-      return '<div class="exam-card locked"><div><h3>'+e.title+'</h3><p class="ec-meta">閱讀 100 題 · 聽力製作中</p></div><div class="ec-right"><span class="soon-tag">即將推出</span></div></div>';
+      return '<div class="exam-card locked"><div><h3>'+e.title+'</h3><p class="ec-meta">閱讀 100 題</p></div><div class="ec-right"><span class="soon-tag">即將推出</span></div></div>';
     }
     if(!examAllowed(e.id)){
       const st=S.paid?(paidExams==='fail'?'<span class="soon-tag">載入失敗，請重新整理</span>':'<span class="soon-tag">載入中…</span>'):'<span class="soon-tag">🔒 需解鎖</span><a class="btn line sm" href="#pricing">看方案</a>';
@@ -2367,10 +2367,10 @@ function examStartScreen(examId){
   const e=EXAMS.find(x=>x.id===examId);
   $('#examStartBody').innerHTML=
    '<h1>'+e.title+'</h1>'+
-   '<ul class="exam-keys"><li><b>閱讀 100 題</b>（Part 5、6、7；聽力製作中）</li><li><b>75 分鐘</b>倒數計時，<b>時間到自動交卷</b>，沒作答的題目算錯</li><li>中途離開<b>不保留進度</b>，建議一次做完</li></ul>'+
+   '<ul class="exam-keys"><li><b>閱讀 100 題</b>（Part 5、6、7；聽力請另做聽力模考）</li><li><b>75 分鐘</b>倒數計時，<b>時間到自動交卷</b>，沒作答的題目算錯</li><li>中途離開<b>不保留進度</b>，建議一次做完</li></ul>'+
    '<div class="cta-row" style="margin-top:18px"><button class="btn pri lg" type="button" data-act="examBegin" data-exam="'+examId+'">開始作答</button></div>'+
    '<details class="more exam-rules" style="margin-top:22px"><summary>測驗說明</summary><div style="margin-top:10px">'+
-   '<p class="lead">這裡只有<b>閱讀測驗</b>（Reading，共 100 題，分三個部分），目前還沒有聽力測驗（Listening）。作答時可以在題目間自由切換，全部完成後一次交卷看結果。</p>'+
+   '<p class="lead">這裡只有<b>閱讀測驗</b>（Reading，共 100 題，分三個部分），聽力測驗（Listening）請另做聽力模考。作答時可以在題目間自由切換，全部完成後一次交卷看結果。</p>'+
    '<section class="sheet" style="margin-top:24px"><h3>測驗結構</h3><ul style="margin-top:12px;display:grid;gap:8px;font-size:.98rem">'+
    '<li><b>Part 5</b>　單句選填空，30 題</li>'+
    '<li><b>Part 6</b>　短文填空，4 篇文章、每篇 4 題，共 16 題</li>'+

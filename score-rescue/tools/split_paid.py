@@ -40,7 +40,7 @@ function lessonTitle(){return document.title.split('｜')[0]}
 function gateHead(){return '<div class="qid">詞性小課 第 '+LESSON_NO+' 課（完整方案）</div><h1>'+esc(lessonTitle().replace(/^詞性小課 第\d課：/,''))+'</h1>'}
 function planHTML(){
   return '<div class="sheet stack"><h3>還沒購買完整方案？</h3>'+
-    '<p>完整方案包含詞性小課第 4～7 課、30 天個人化路線和 3 份模擬試題。第 1～3 課可以免費試學。</p>'+
+    '<p>完整方案包含詞性小課第 4～7 課、30 天個人化路線、3 回閱讀模考完整詳解和聽力模考完整詳解。第 1～3 課可以免費試學。</p>'+
     '<a class="btn line" id="toPlan" href="../#pricing">看完整方案</a>'+
     '<p style="text-align:center"><a class="link" href="l3.html">回到免費的第 3 課</a></p></div>';
 }
