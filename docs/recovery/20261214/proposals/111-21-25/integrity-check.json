@@ -1,0 +1,84 @@
+{
+ "checked_against": "recovery branch bfffa9d 的 exam-en/data.js、detail.js、explain.js",
+ "entries": 40,
+ "per_question": {
+  "21": 8,
+  "22": 8,
+  "23": 8,
+  "24": 8,
+  "25": 8
+ },
+ "checks": {
+  "duplicates": [],
+  "writes_answer_option": [],
+  "writes_existing_trap": [],
+  "tail_label_mismatch": [],
+  "english_quotes": "其餘多字英文都逐字出自原文（含填入正解後的原文）；下列為「把選項放回原句」的寫法，或已在疑義欄註明的自編例句",
+  "put_back_or_marked": [
+   "21G：too called for",
+   "21H：too tried out",
+   "22A：out of possible",
+   "22C：out of risky",
+   "22E：out of witnessed",
+   "22F：out of professional",
+   "22G：out of called for",
+   "22H：out of tried out",
+   "22J：out of career",
+   "23A：no possible crew members",
+   "23B：sensation crew members",
+   "23D：cost crew members",
+   "23E：witnessed crew members",
+   "23G：no called for crew members",
+   "23H：no tried out crew members",
+   "23I：no necessity crew members",
+   "24A：they often possible things",
+   "24C：they often risky things",
+   "24D：they often cost things",
+   "24E：they often witnessed things for the first time",
+   "25G：which called for some their lives",
+   "25H：which tried out some their lives"
+  ]
+ },
+ "existing_traps_unchanged_reference": {
+  "21": [
+   {
+    "opt": "A",
+    "kind": "語意不合",
+    "say": "possible 也是形容詞,但「太有可能讓一般演員做」說不通;後面舉的跳樓、撞車都是危險動作。possible 要留給第 29 題。"
+   }
+  ],
+  "22": [
+   {
+    "opt": "D",
+    "kind": "語意不合",
+    "say": "cost 當名詞是「成本」,文法上可以接在 out of 後,但「特技工作從成本中出現」說不通。"
+   }
+  ],
+  "23": [
+   {
+    "opt": "J",
+    "kind": "語意不合",
+    "say": "career 是名詞,可以放在名詞前,但 career crew members 不能表達「專業的特技人員」,和後文「沒受過訓練」對照的是 professional。"
+   }
+  ],
+  "24": [
+   {
+    "opt": "G",
+    "kind": "語意不合",
+    "say": "called for 是「需要、要求」;「他們常在拍攝時第一次需要那些東西」說不通。"
+   }
+  ],
+  "25": [
+   {
+    "opt": "E",
+    "kind": "文法不合",
+    "say": "witnessed 是「目睹」,不能接兩個受詞;witnessed some their lives 不合文法。"
+   }
+  ]
+ },
+ "kinds": {
+  "詞性不合": 29,
+  "語意不合": 9,
+  "文法不合": 2
+ }
+}
