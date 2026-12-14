@@ -1,237 +1,382 @@
 {
  "1": {
-  "key": "such a ___ schedule that it takes weeks to arrange an interview,表示行程排得滿,tight schedule 為慣用搭配。",
+  "key": "先觀察句型：such a + 形容詞 + 單數可數名詞 + that + 子句，表示「如此……以致於……」。空格需要一個形容詞修飾 schedule，而 that 後面的子句提供判斷答案的重要線索。\n後半句指出，安排市長的採訪需要花費數週時間，表示她的行程非常忙碌，可供安排訪談的時間有限。\ntight schedule 是常見搭配，表示「行程緊湊、時間安排缺乏餘裕」，符合前後句的因果關係，因此選 (B)。其餘選項無法合理解釋為何安排訪談需要數週。",
   "opts": {
-   "A": "hasty 匆忙的,不修飾行程",
-   "B": "tight 緊湊的,符合排不出訪談",
-   "C": "diligent 勤勉的,用來形容人或人的努力;「勤勉的行程」語意不通,也無法說明為何要等數週",
-   "D": "routine 例行的,無法導出「要等數週」"
+   "A": "hasty 表示「倉促的、草率的」，強調做事過於匆忙，可能缺乏充分考慮，例如 a hasty decision。它不表示行程安排很滿或缺乏空檔，因此無法合理解釋為何市長的採訪需要數週才能安排。",
+   "B": "tight schedule＝行程緊湊,正好對應「要等好幾週才排得到訪談」。",
+   "C": "diligent 表示「勤勉的、用功的」，通常形容人或其工作、學習態度，例如 a diligent student。此處需要描述市長的行程是否緊湊，因此 diligent 不符合語意。",
+   "D": "routine 表示「例行的、日常的」，強調行程屬於常態安排，並不表示時間已排滿。因此，無法解釋為何安排市長的採訪需要數週。"
   },
   "vocab": [
    [
     "tight",
-    "形 緊湊的;緊的"
-   ],
-   [
-    "diligent",
-    "形 勤勉的"
+    "adj. 緊的;(行程)緊湊的;(時間、預算)吃緊的"
    ],
    [
     "hasty",
-    "形 倉促的"
+    "adj. 倉促的;草率的"
+   ],
+   [
+    "diligent",
+    "adj. 勤勉的;用功的"
+   ],
+   [
+    "routine",
+    "adj. 例行的;日常的"
+   ],
+   [
+    "arrange an interview",
+    "安排採訪／訪談"
+   ],
+   [
+    "such a tight schedule that",
+    "如此緊湊的行程,以致於…"
    ]
-  ]
+  ],
+  "patterns": [
+   "such + a/an + 形容詞 + 單數可數名詞 + that + 子句\n意思：如此……以致於……\n例如：She has such a busy schedule that she rarely has time to relax.\n她的行程如此忙碌，以致於很少有時間放鬆。\n注意：名詞為複數或不可數時，句型結構需要相應調整。",
+   "It takes + (人) + 時間 + to + 原形動詞\n意思：某人花費多少時間做某事。\n例如：It takes me two hours to finish my homework.\n我需要花兩個小時完成作業。\n注意：人稱受詞可以省略。"
+  ],
+  "grammar": "1. It takes weeks to arrange an interview with her.\n此句中的 it 是虛主詞，後面的 to arrange an interview with her 為真正的主詞，表示「安排與她的訪談需要花費好幾週」。\n2. such…that 表示「如此……以致於……」。\n本題使用 such a tight schedule that…，因為 tight 修飾單數可數名詞 schedule。\n3. 比較：\n・such a tight schedule that…（正確，常見）\n・so tight a schedule that…（文法上正確，但較正式、不常見）\n・so a tight schedule that…（錯誤）",
+  "zh": "這位市長的行程安排非常緊湊，以致於要花好幾個星期才能安排一次對她的採訪。",
+  "src": "文字沿用 gsat/exam/explain.js 115-1(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "2": {
-  "key": "but now she has a professional studio 暗示先前非專業,故用 amateur(業餘的)對比 professional。",
+  "key": "but 表示轉折:現在擁有「專業」(professional)的工作室,代表先前的身分與「專業」相反。\nstarted as… 說明剛起步時的身分;從業餘到專業,是常見的成長過程。\n所以應選 amateur『業餘的』，與後面的 professional 形成最直接的語意對比。注意：四個選項都以母音音素開頭，因此前面的 an 不能作為判斷答案的依據。",
   "opts": {
-   "A": "official 官方的",
-   "B": "instant 立即的",
-   "C": "amateur 業餘的,與 professional 對比",
-   "D": "elementary 初級的,不用來形容設計師身分"
+   "A": "official 是「官方的、正式的」,和 professional 不構成「業餘 vs. 專業」的對比。",
+   "B": "instant 是「立即的、即溶的」,與職業身分無關。",
+   "C": "amateur 是「業餘的」,與後面的 professional 形成對比。",
+   "D": "elementary 可表示『初級的、基本的』，通常修飾程度、知識或教育階段，如 elementary level、elementary school；但 an elementary art designer 並不是自然的搭配，也不能表達『業餘設計師』的意思。"
   },
   "vocab": [
    [
     "amateur",
-    "形 業餘的 名 業餘者"
+    "adj. 業餘的"
    ],
    [
-    "professional",
-    "形 專業的"
+    "official",
+    "adj. 官方的;正式的"
+   ],
+   [
+    "instant",
+    "adj. 立即的;即溶的"
    ],
    [
     "elementary",
-    "形 基礎的"
+    "adj. 初級的;基本的"
+   ],
+   [
+    "a studio of her own",
+    "她自己的工作室"
    ]
-  ]
+  ],
+  "patterns": [
+   "start as + 身分(起初是…)",
+   "but 前後對比:professional ↔ amateur"
+  ],
+  "grammar": "a studio of her own:「a + 名詞 + of + 所有格 + own」＝她自己的工作室(等於 her own studio)。這個形式前面要用 a / an,不能寫成 a her own studio。",
+  "zh": "珍一開始是個業餘的藝術設計師,但現在她擁有自己的專業工作室。",
+  "src": "文字沿用 gsat/exam/explain.js 115-2(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "3": {
-  "key": "teaching ___ 吸引了十幾位合格應徵者,表示有職缺,teaching vacancy 即教職空缺。",
+  "key": "看後半句:這件事「吸引了超過十二位資格優良的 applicants(應徵者)」。\n學校釋出「教職缺額」才會有人來應徵,所以主詞要是「職缺」:teaching vacancy。\n其他三個名詞無法跟「吸引應徵者」形成因果,可以用這個因果關係檢查答案。",
   "opts": {
-   "A": "career 職涯,不是被應徵的對象",
-   "B": "vacancy 職缺,正確",
-   "C": "expectation 期望",
-   "D": "inspiration 靈感"
+   "A": "career 是「職業生涯」,teaching career 是個人的教學生涯,不是「學校提供的缺額」,也不會吸引應徵者。",
+   "B": "teaching vacancy＝教職缺額,學校有缺額才會吸引應徵者。",
+   "C": "expectation 是『期待、預期』；teaching expectation 在本句不能表示學校釋出的職缺，因此無法與 applicants 的應徵語境銜接。",
+   "D": "inspiration 是『靈感、啟發』；teaching inspiration 不能表示學校的職缺，因此不符合後面吸引 applicants 的語境。"
   },
   "vocab": [
    [
     "vacancy",
-    "名 職缺;空房"
+    "n. (職務的)空缺;空房"
    ],
    [
-    "applicant",
-    "名 應徵者"
+    "career",
+    "n. 職業生涯;事業"
    ],
    [
-    "well-qualified",
-    "形 資格優良的"
+    "expectation",
+    "n. 期待;預期"
+   ],
+   [
+    "inspiration",
+    "n. 靈感;啟發"
+   ],
+   [
+    "more than a dozen",
+    "超過十二個"
+   ],
+   [
+    "well-qualified applicants",
+    "資格優良的應徵者"
    ]
-  ]
+  ],
+  "patterns": [
+   "more than a dozen + 複數名詞（超過十二個……）"
+  ],
+  "grammar": "a dozen + 複數名詞＝十二個……；數字 + dozen + 複數名詞時，dozen 不加 -s，如 two dozen eggs。dozens of + 複數名詞則表示『數十個／好幾十個……』。本句 soon 是副詞，置於主要動詞 attracted 前：soon attracted。",
+  "zh": "這所知名高中的教職缺額很快就吸引了超過十二位資格優良的應徵者。",
+  "src": "文字沿用 gsat/exam/explain.js 115-3(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "4": {
-  "key": "產品獲利遠超過「最初」預期,initially expected 語意通順。",
+  "key": "先看 than ___ expected。四個選項都是副詞，因此不能只靠詞性排除，必須根據語意判斷。\n實際創造的利潤比『最初預期』的還高；空格修飾 expected，要表達『最初／起初預期』，因此需要 initially。\ninitially 是『起初、最初』，initially expected＝『最初預期』，最符合本句；其他三個副詞的語意都不符合這個上下文。",
   "opts": {
-   "A": "initially 最初地,正確",
-   "B": "genuinely 真正地",
-   "C": "alternatively 或者",
-   "D": "fundamentally 根本地"
+   "A": "initially 是『起初、最初』；initially expected 表示『最初預期』，正好符合實際利潤與原先預期相比的語意。",
+   "B": "genuinely 是『真誠地、確實地』。genuinely expected 在其他語境中可以表示『確實預期』，但本句要比較實際利潤與『最初的預期』，因此語意不符。",
+   "C": "alternatively 是『或者、作為另一個選擇』，通常用來提出另一種方案或可能性；本句沒有『另一種預期』的語境，因此不符合。",
+   "D": "fundamentally 是『根本上、基本上』，不能表達『最初預期』的時間概念，因此不符合本句語意。"
   },
   "vocab": [
    [
     "initially",
-    "副 最初"
+    "adv. 起初;最初"
+   ],
+   [
+    "genuinely",
+    "adv. 真誠地;確實地"
    ],
    [
     "alternatively",
-    "副 或者"
+    "adv. 或者;另一個選擇是"
    ],
    [
     "fundamentally",
-    "副 根本上"
+    "adv. 根本上;基本上"
    ]
-  ]
+  ],
+  "patterns": [
+   "far + 比較級 + than(遠比…)",
+   "than (initially) expected＝比（最初）預期的……；這是比較結構中的常見省略形式"
+  ],
+  "grammar": "far 可加強比較級 more：far more profit＝多得多的利潤。than initially expected 是比較結構中的省略形式，表示『比最初預期的……』，可理解為 than was initially expected；initially 修飾 expected。Designed by a young engineer 是過去分詞片語，補充說明 the new product 是由一位年輕工程師設計的。profit 在本句作不可數名詞使用，因此用 more profit。",
+  "zh": "這項由一位年輕工程師設計的新產品，所創造的利潤遠高於最初的預期。",
+  "src": "文字沿用 gsat/exam/explain.js 115-4(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "5": {
-  "key": "a balanced ___ of fruit and vegetables 指均衡的攝取量,consumption 最適合。",
+  "key": "先看 a balanced ___ of fruit and vegetables。四個選項都是名詞，因此要根據名詞的意思以及和 fruit and vegetables 的搭配來判斷。\n句子談的是水果和蔬菜與健康的關係；consumption 可表示『食用、攝取』或『攝取量』，consumption of fruit and vegetables 符合這個語境。\ndimension 是『層面、尺寸』，integration 是『整合、融合』，provision 是『提供、供給』；三者雖都是名詞，但在本句『攝取蔬果有益健康』的語意下，都不如 consumption 合適。",
   "opts": {
-   "A": "dimension 面向",
-   "B": "integration 整合",
-   "C": "provision 供應、規定",
-   "D": "consumption 消費、攝取,正確"
+   "A": "dimension 可表示『層面、面向、尺寸』。a dimension of something 在其他語境可以成立，但 balanced dimension of fruit and vegetables 無法表達『攝取蔬果』的意思，因此不符合本句健康語境。",
+   "B": "integration 是『整合、融合』，通常指把不同部分結合在一起。integration of fruit and vegetables 在適當上下文中並非文法錯誤，但本句重點是實際食用蔬果與健康的關係，因此 consumption 最合適。",
+   "C": "provision 是『提供、供給』，指提供某物的行為或安排。balanced provision of fruit and vegetables 在某些供應或政策語境中可以成立，但本句談的是食用蔬果與健康的關係，因此不選 provision。",
+   "D": "consumption 可表示『食用、攝取』或『攝取量』；consumption of fruit and vegetables 表示食用／攝取水果與蔬菜，最符合本句語意。"
   },
   "vocab": [
    [
     "consumption",
-    "名 消耗;攝取"
+    "n. 攝取(量);消耗(量);消費"
    ],
    [
-    "provision",
-    "名 供應;規定"
+    "dimension",
+    "n. 層面;面向;尺寸"
    ],
    [
     "integration",
-    "名 整合"
+    "n. 整合;融合"
+   ],
+   [
+    "provision",
+    "n. 供應;提供;規定"
    ]
-  ]
+  ],
+  "patterns": [
+   "It has been confirmed that…(已證實…)",
+   "a balanced diet＝均衡飲食",
+   "consumption of + 名詞＝……的食用／消耗(例:consumption of fruit and vegetables、energy consumption)"
+  ],
+  "grammar": "It has been confirmed that… 中，It 是形式主詞，that 子句承載主要內容；has been confirmed 是現在完成式被動。a balanced consumption of fruit and vegetables 是名詞片語，中心名詞是 consumption，of fruit and vegetables 補充說明攝取的對象。a key element to good health 中的 to 是介系詞。",
+  "zh": "已經證實,均衡攝取水果與蔬菜是維持健康的關鍵要素。",
+  "src": "文字沿用 gsat/exam/explain.js 115-5(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "6": {
-  "key": "shy 且害怕公開露面,所以對大批聽眾演講的想法感到「畏懼」,dread 接名詞或動名詞。",
+  "key": "句首先說 Timmy 生性害羞,又害怕公開露面,因此空格應表達他對『在眾多聽眾面前演講』感到害怕或畏懼。\nthe thought of speaking before large audiences 是空格後面的受詞內容,意思是『在眾多聽眾面前演講這件事／這個念頭』。四個選項中,dread 能表達對這件未來可能發生的事感到強烈害怕,因此語意最符合。\n主詞 Timmy 是第三人稱單數,而且句子描述一般狀態,使用現在式,因此 dread 要變成 dreads。",
   "opts": {
-   "A": "dreads 懼怕,正確",
-   "B": "stresses 強調(及物時語意不合)",
-   "C": "wanders 漫遊、閒逛;雖可接地點當受詞(wander the streets),但不能接 the thought,語意不合",
-   "D": "escapes 逃避;語法上可接 the thought,但本句要表達的是害羞男孩對上台演講感到「恐懼」,「逃避這個念頭」不合句意"
+   "A": "dread 表示對可能發生、令人不安或不愉快的事情感到強烈害怕或憂慮。dreads the thought of speaking 在本句表示『一想到要演講就感到畏懼』,最符合前文 shy、afraid 的語境。",
+   "B": "stress 作動詞可表示『強調』,也有『使承受壓力』等用法;但 stresses the thought 在本句無法表達 Timmy『害怕演講』的心理,因此語意不合。",
+   "C": "wander 可表示『漫步、閒逛』,也可表示思緒飄移;某些用法中也能直接接受詞,例如 wander the streets。因此本題不選 wander 的理由不是文法限制,而是 wander the thought 無法表達『對這個念頭感到害怕』的意思。",
+   "D": "escape 可表示『逃離、逃脫、躲過』,而且可作及物動詞,例如 escape danger、escape notice。在本句若使用 escapes,無法表達 Timmy『對演講感到畏懼』的心理,因此語意不合。"
   },
   "vocab": [
    [
     "dread",
-    "動 懼怕 名 恐懼"
+    "v. 害怕;畏懼(對即將發生的事)"
    ],
    [
     "stress",
-    "動 強調 名 壓力"
+    "v. 強調;(使)有壓力"
    ],
    [
     "wander",
-    "動 閒逛"
+    "v. 漫步;閒逛;(思緒)飄移"
+   ],
+   [
+    "escape",
+    "v. 逃脫;逃離"
+   ],
+   [
+    "make a public appearance",
+    "公開露面;在公開場合露面。可用單數(make a public appearance:一次公開露面)或複數(make public appearances:多次／泛指公開露面),原題用的是 making public appearances。"
    ]
-  ]
+  ],
+  "patterns": [
+   "dread the thought of + N / V-ing(一想到…就害怕)",
+   "dread + N / dread + V-ing(害怕／很不想面對某事,例:dread the exam、dread speaking in public)"
+  ],
+  "grammar": "the thought of + V-ing 中,of 是介系詞,因此後面可接動名詞,例如 the thought of speaking。句首 As a shy boy afraid of making public appearances 中,as + 名詞片語可理解為『身為……』;在本句語境中也提供後面行為的原因背景,但不要簡化成所有 as + 名詞都等於 because。afraid of making public appearances 是形容詞片語,用來補充描述 boy;其中 of 是介系詞,後接 making。",
+  "zh": "提米生性害羞,也害怕公開露面,因此一想到要在眾多聽眾面前演講就感到畏懼。",
+  "src": "文字沿用 gsat/exam/explain.js 115-6(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "7": {
-  "key": "music is his life's ___, which he has devoted himself to whole-heartedly,表示熱情所在。",
+  "key": "看 which 子句:which he has devoted himself to whole-heartedly(他全心投入的…)。\n空格是 his life’s ___(他一生的…),又是「全心投入的對象」,所以是他熱愛的事物。\n答案是 passion(熱情、熱愛的事物);life’s passion＝畢生的熱愛。",
   "opts": {
-   "A": "resource 資源",
-   "B": "impact 衝擊",
-   "C": "passion 熱忱,正確",
-   "D": "emphasis 強調"
+   "A": "resource 是「資源」,「音樂是他一生的資源」不能解釋「全心投入」。",
+   "B": "impact 是「衝擊、影響」,不是可以被「全心投入」的對象。",
+   "C": "passion＝熱愛的事物,his life’s passion＝他畢生的熱愛。",
+   "D": "emphasis 是「強調、重點」,無法表達「全心投入的對象」。"
   },
   "vocab": [
    [
     "passion",
-    "名 熱情;熱愛之事"
+    "n. 熱情;熱愛的事物"
    ],
    [
-    "devote oneself to",
-    "片語 全心投入"
+    "resource",
+    "n. 資源"
+   ],
+   [
+    "impact",
+    "n. 衝擊;影響"
    ],
    [
     "emphasis",
-    "名 強調"
+    "n. 強調;重點"
+   ],
+   [
+    "devote oneself to",
+    "全心投入…"
    ]
-  ]
+  ],
+  "patterns": [
+   "devote oneself to + 名詞/V-ing(全心投入…)"
+  ],
+  "grammar": "非限定關係子句 which he has devoted himself to…:先行詞是前面的 his life’s ___,devote oneself to 的 to 留在子句最後;whole-heartedly 是副詞,修飾 devoted。",
+  "zh": "對這位剛加冕的鋼琴比賽冠軍來說,音樂是他生命中的熱情所在,他一直全心全意投入其中。",
+  "src": "文字沿用 gsat/exam/explain.js 115-7(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "8": {
-  "key": "shouted at passers-by and ___ them with glass bottles,被逮捕,表示攻擊行為,assault 為「襲擊」。",
+  "key": "空格和 shouted at passers-by 用 and 並列,都是 who(酒駕者)對路人做的事,後面還有 with glass bottles。\n他因此「被警察逮捕」,所以這個動作是「攻擊」:assault sb. with sth.(用…攻擊某人)。\n用受詞檢查:them 是「人」,能接人又搭配 with 工具的只有 assault。",
   "opts": {
-   "A": "shattered 是「打碎」;本題描述酒駕者拿玻璃瓶攻擊路人,要表達的是「襲擊」,應用 assaulted",
-   "B": "assaulted 襲擊,正確",
-   "C": "overturned 翻覆",
-   "D": "condemned 譴責,不是用瓶子"
+   "A": "shatter 是「打碎」,受詞通常是物品(shatter a window);不能 shatter 路人。",
+   "B": "assault＝攻擊,assaulted them with glass bottles＝用玻璃瓶攻擊他們。",
+   "C": "overturn 是「翻轉、推翻」,受詞是物品或判決,不能接人。",
+   "D": "condemn 是「譴責」,是言語上的行為,不搭配 with glass bottles。"
   },
   "vocab": [
    [
     "assault",
-    "動 名 襲擊"
+    "v. 攻擊;襲擊"
    ],
    [
     "shatter",
-    "動 粉碎"
+    "v. 打碎;粉碎"
+   ],
+   [
+    "overturn",
+    "v. 翻轉;推翻"
    ],
    [
     "condemn",
-    "動 譴責"
+    "v. 譴責;宣判"
+   ],
+   [
+    "a drunk driver",
+    "酒駕者"
    ]
-  ]
+  ],
+  "patterns": [
+   "assault + 人 + with + 工具(用…攻擊某人)",
+   "shout at sb.(對著某人大吼)"
+  ],
+  "grammar": "who shouted at passers-by and ___ them…:who 子句裡兩個過去式動詞用 and 並列,共用同一個主詞 who;主要子句 was quickly arrested 是被動語態。shout at sb. 是「對著某人大吼」(帶怒意),shout to sb. 才是「向某人喊話」。passer-by 的複數是 passers-by。",
+  "zh": "那名酒駕的駕駛對路人大吼,還拿玻璃瓶攻擊他們,很快就被警方逮捕了。",
+  "src": "文字沿用 gsat/exam/explain.js 115-8(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "9": {
-  "key": "人太多,必須「用手肘擠」穿過人群,elbow one's way through 為慣用語。",
+  "key": "先看句型：動詞 + one’s way + through…，意思是「用某種方式一路穿過去」。這句的情境是公車站人太多，而且要及時上車（in time），所以需要一個能表現「在人群中推擠、開出一條路」的動詞。elbow 當動詞是「用手肘推擠」，elbow one’s way through the crowd 就是「用手肘擠開人群往前走」，因此選 (C)。",
   "opts": {
-   "A": "crash 撞毀",
-   "B": "tumble 跌倒",
-   "C": "elbow 用手肘推擠,正確",
-   "D": "struggle one’s way through 可以用,表示費力穿過;但 elbow one’s way through 明確表示用手肘擠開人群,更符合趕公車的情境。依大考中心對本題的正式回覆,答案維持 C"
+   "A": "crash 是「猛烈撞擊、撞毀」，強調破壞力。這句說的是從人群中擠過去上車，不是撞上去。",
+   "B": "tumble 是「跌倒、滾落」；就算說 tumble one’s way，也只表示一路跌跌撞撞，不是本題「擠過人群、趕上公車」的意思。",
+   "C": "elbow one’s way through the crowd 是「用手肘擠開人群往前走」，直接說出在人群中推擠開路的動作，正確。",
+   "D": "struggle my way through the crowd 這個說法可以成立，意思是「費力地穿過人群」，強調的是克服困難的過程。但這句的重點是人太多、又急著趕上公車，需要的是在人群中用身體推擠、開出一條路的動作。elbow 正好說出這個動作，比 struggle 更符合這個情境，所以答案是 (C)。"
   },
   "vocab": [
    [
-    "elbow one's way",
-    "片語 用手肘擠出路"
+    "elbow",
+    "v. 用手肘推擠;擠"
+   ],
+   [
+    "crash",
+    "v. 撞毀;猛撞;(電腦)當機"
    ],
    [
     "tumble",
-    "動 跌倒"
+    "v. 跌倒;滾落"
    ],
    [
     "struggle",
-    "動 奮力"
+    "v. 掙扎;奮鬥"
+   ],
+   [
+    "board the bus",
+    "上公車"
    ]
-  ]
+  ],
+  "patterns": [
+   "elbow / push / force + one’s way + through…(擠過、闖過…)",
+   "so + 形容詞 + that 子句(如此…以致於…)"
+  ],
+  "grammar": "so many people at the bus station that…:so + many + 名詞 + that 子句表示結果;in time 是「及時」,on time 才是「準時」。",
+  "zh": "公車站的人太多了,我得用手肘推擠著穿過人群,才趕得上公車。",
+  "src": "文字沿用 gsat/exam/explain.js 115-9(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "10": {
-  "key": "校園槍擊事件引起嚴重的擔憂,grave concerns 為常見搭配,意為嚴重的疑慮。",
+  "key": "看 raised ___ concerns:要找最常修飾 concerns(憂慮)的形容詞。\n前面 deadly shootings、後面 tragic incidents 語氣都很嚴肅沉重,所以是「嚴重的、深切的憂慮」。\ngrave concerns 是固定搭配;其餘三個形容詞各有自己常搭配的名詞(swift response、brutal attack、harsh criticism)。",
   "opts": {
-   "A": "swift 迅速的",
-   "B": "brutal 殘暴的,通常形容行為或事件本身(brutal attack);用來形容「憂慮」不自然,語意不合",
-   "C": "harsh 嚴厲的",
-   "D": "grave 嚴重的,正確"
+   "A": "swift 是「迅速的」,常見搭配是 swift response,不修飾 concerns。",
+   "B": "brutal 是「殘暴的」,形容暴行本身,不用來形容「憂慮」。",
+   "C": "harsh 是「嚴厲的、嚴酷的」,常搭配 criticism、weather,不搭配 concerns。",
+   "D": "grave concerns＝嚴重的憂慮,是 concerns 最常見的形容詞搭配之一。"
   },
   "vocab": [
    [
     "grave",
-    "adj. 嚴重的"
+    "adj. 嚴重的;嚴肅的"
    ],
    [
-    "grave",
-    "n. 墳墓"
+    "swift",
+    "adj. 迅速的"
    ],
    [
     "brutal",
-    "adj. 殘忍的"
+    "adj. 殘暴的;嚴酷的"
    ],
    [
-    "concern",
-    "n. 憂慮"
+    "harsh",
+    "adj. 嚴厲的;嚴酷的"
+   ],
+   [
+    "raise concerns about",
+    "引發對…的憂慮"
    ]
-  ]
+  ],
+  "patterns": [
+   "raise concerns about…(引發對…的憂慮)",
+   "prevent + 受詞 + from + V-ing(防止…發生)"
+  ],
+  "grammar": "prevent such tragic incidents from happening again:prevent + 受詞 + from + V-ing。how to prevent… 是「疑問詞 + to V」,作 about 的受詞。",
+  "zh": "美國校園接連發生致命槍擊案,引發了人們對於如何防止這類悲劇再度發生的嚴重關切。",
+  "src": "文字沿用 gsat/exam/explain.js 115-10(題目、選項已對照官方試題本;正解已依 ChatGPT 對照大考中心正式公告核對,一致);本站版本仍為草稿,待老師審核,未搬簽核標記與音檔。"
  },
  "11": {
   "key": "前句講人類聚集分享消息,此句引出白犀牛也如此,「事實證明」的 it turns out 引出出人意料的事實。",
@@ -260,9 +405,9 @@
   "key": "犀牛在糞便中留下訊息,故是用糞便「溝通」。",
   "opts": {
    "A": "demonstrate 示範",
-   "B": "immigrate 移入",
+   "B": "immigrate 是「移入他國定居」;後文說犀牛把訊息留在糞便裡讓同伴聞,就像人在社群媒體留言,講的是傳遞訊息,不是遷移。",
    "C": "communicate 溝通,正確",
-   "D": "manipulate 操縱"
+   "D": "manipulate 是「操縱、操控」;文中犀牛只是留下訊息,讓同伴知道彼此的狀況,沒有提到操控誰。"
   },
   "vocab": [
    [
@@ -283,8 +428,8 @@
   "key": "化學物質提供關於年齡、性別、健康的「線索」,clues about 通順。",
   "opts": {
    "A": "doubts 疑慮",
-   "B": "icons 圖示",
-   "C": "matches 比賽",
+   "B": "icons 是「圖示、偶像」;空格後面是 about the age, sex, general health…,化學物質提供的是關於這些狀況的資訊,「提供圖示」說不通。",
+   "C": "matches 是「比賽、火柴、相配的人或物」;化學物質提供的是關於年齡、性別、健康等的資訊,放 matches 語意不通。",
    "D": "clues 線索,正確"
   },
   "vocab": [
@@ -306,7 +451,7 @@
   "key": "成員互相了解狀況,因此打架的可能性「較低」,less likely 符合和平的論述。",
   "opts": {
    "A": "hardly surprising 不足為奇,語意反了",
-   "B": "more acceptable 更可接受",
+   "B": "more acceptable 是「更可以接受」;句子會變成「成員互相了解,打架就更可以接受」,和前一句說的 peace and harmony 相反。",
    "C": "It is truly important that ... 是合法句型;C 錯在文意:成員互相了解會讓打架比較不可能,而不是讓打架變得重要",
    "D": "less likely 較不可能,正確"
   },
@@ -326,12 +471,12 @@
   ]
  },
  "15": {
-  "key": "雄性對含雌性化學訊息的假糞便聞較久、常回來,表示反應強烈,responsive to。",
+  "key": "雄犀牛聞這種假糞便聞得比較久，也更常回來，表示牠們對它很有反應，所以用 responsive to（對……有反應）。",
   "opts": {
-   "A": "responsive to 對…有反應,正確",
-   "B": "annoyed at 對…惱怒,與反覆嗅聞矛盾",
-   "C": "considerate of 體貼",
-   "D": "tolerant with 容忍"
+   "A": "responsive to 是「對……有反應」，正確",
+   "B": "annoyed at 是「對……感到惱怒」。文章強調雄犀牛聞得比較久，也更常回到同一個地點，藉此蒐集交配資訊；並沒有描述牠們感到惱怒，因此不能選 B。",
+   "C": "considerate of 是「體貼、為……著想」；後一句說雄犀牛聞得更久、更常回到同一個地方，是對氣味有反應、在蒐集資訊，不是體貼假糞便。",
+   "D": "tolerant 是「能容忍的、寬容的」，較常見的搭配是 tolerant of / towards。本題主要從語意排除：後一句說雄犀牛主動聞得更久、更常回到同一個地方，不只是忍受而已。"
   },
   "vocab": [
    [
@@ -353,8 +498,8 @@
   "opts": {
    "A": "accommodate 容納,正確",
    "B": "compensate 補償",
-   "C": "anticipate 預期",
-   "D": "reinforce 加強"
+   "C": "anticipate 是「預期、預料」;前一句說旅人需要休息的地方,茶館興起是為了接待他們、提供茶,「預期疲憊的旅人」說不出提供休息的意思。",
+   "D": "reinforce 是「加強、強化」;「加強疲憊的旅人」說不通,茶館做的是給旅人地方休息、提供茶讓他們恢復體力。"
   },
   "vocab": [
    [
@@ -374,7 +519,7 @@
  "17": {
   "key": "當時認為茶配食物不妥,因此點心藝術「尚未發展」,had yet to develop 為過去尚未發生。",
   "opts": {
-   "A": "would hardly develop 語氣不合時間脈絡",
+   "A": "would hardly develop 是「幾乎不會發展」,像是斷定它不可能出現;但下一句 Centuries later 說幾百年後點心傳統才誕生,所以本句要說的是「當時尚未發展」(had yet to develop)",
    "B": "had yet to develop 尚未發展,正確",
    "C": "was fast developing 與 but 轉折矛盾",
    "D": "had almost developed 差不多已發展,矛盾"
@@ -395,11 +540,11 @@
   ]
  },
  "18": {
-  "key": "點心不只是菜餚,更是「本來就是」一種可持續數小時的用餐體驗,be meant to be 為「本意是」。",
+  "key": "點心不只是菜餚,它的本意(原先的目的)就是成為一種可持續數小時的用餐體驗,be meant to be 為「本意是、原本就是要成為」。",
   "opts": {
-   "A": "passed on to 傳給",
-   "B": "brought up as 被養育成",
-   "C": "後面的 an enjoyable dining experience 可以作 have 的受詞;但 thought to have 變成「被認為擁有一種用餐體驗」,不符文意。D 的 meant to be 才能說明點心本來就是怎樣的一種用餐體驗",
+   "A": "be passed on to 是「被傳給…」,to 後面接的是接受的對象;但空格後是 an enjoyable dining experience,「點心被傳給一種用餐體驗」說不通。",
+   "B": "be brought up as 是「被當作…撫養長大」,說的是人的成長;主詞 It 指點心,不是被撫養的對象。",
+   "C": "後面的 an enjoyable dining experience 可以作 have 的受詞;但 thought to have 變成「被認為擁有一種用餐體驗」,不符文意。D 的 meant to be 才能說明點心的本意是成為怎樣的一種用餐體驗",
    "D": "meant to be 本意是,正確"
   },
   "vocab": [
@@ -418,17 +563,17 @@
   ]
  },
  "19": {
-  "key": "前文說小份量只是為了「點到心」,空格後說最初被當作小吃享用;as such 意為「因此、以這樣的性質」,承接前述小份量的性質,引出結果。",
+  "key": "前文說這些點心原本設計成小份量，後文說它們最初是作為小吃供人享用。as such 承接前面「小份量點心」的特點，在這裡可以順譯為「因此、也就」。",
   "opts": {
-   "A": "if so 如果是這樣,語意不合",
-   "B": "as such 因此、就其本身而言,正確",
-   "C": "by then 到那時",
-   "D": "in that 因為,需接子句"
+   "A": "if so 如果是這樣的話，用來承接條件或假設；本句是在陳述特性與食用方式，不是假設",
+   "B": "as such 以這樣的身分或特性；本句可順譯為「因此、也就」，正確",
+   "C": "by then 到那個時候；這裡要承接的是小份量點心的特性，不是強調到某個時間點為止",
+   "D": "in that 在於、因為，後面要接完整子句；空格後沒有獨立的主詞"
   },
   "vocab": [
    [
     "as such",
-    "片語 就此性質而言"
+    "片語 以這樣的身分或特性；這裡可譯為「因此、也就」"
    ],
    [
     "portion",
@@ -446,7 +591,7 @@
    "A": "a widely known delicacy 知名佳餚",
    "B": "an intimate romantic dinner 浪漫晚餐,與大團體不符",
    "C": "a joyful social activity 歡樂社交活動,正確",
-   "D": "an amazing local cuisine 當地美食"
+   "D": "an amazing local cuisine 是「很棒的在地料理」,講的是食物本身;但這句說的是一大群人一起吃簡單菜餚這件事,下一句也說食物只是點心體驗的一小部分。"
   },
   "vocab": [
    [
@@ -467,7 +612,14 @@
   "key": "in fact 後說明午睡是讓身心充電,因此午睡絕非「無生產力」的,選 unproductive。",
   "opts": {
    "E": "unproductive 無生產力的,與 recharge 對比",
-   "D": "delay 是動詞,而空格需要形容詞作連綴動詞 is 的補語;by no means 整組是副詞片語「絕非」,空格不是 means 的補語"
+   "D": "delay 當動詞不能直接放在 is 後面;當名詞,「午睡絕不是延誤」也接不上上下文:下一句 In fact 說的是午睡能讓身心充電,空格要的是評價午睡的形容詞。by no means 整組是副詞片語「絕非」,空格不是 means 的補語。(D 是第 24 題的正解。)",
+   "A": "retain 是動詞;is by no means 後面要接補語(這裡是評價午睡的形容詞),be 動詞後面不能直接放原形動詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語,不能直接放在 is by no means 後面當補語;而且 depend on 後面還要有受詞,這裡後面已經是句點。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞;「午睡絕不是氣氛」說不通。前文問的是對午睡有沒有罪惡感,下一句 In fact 回答午睡能讓身心充電,空格要的是評價午睡的形容詞。(C 是第 30 題的正解。)",
+   "F": "risk 當動詞不能直接放在 is 後面;當名詞,「午睡絕不是風險」也接不上上下文:前文說的是對午睡有罪惡感,下一句 In fact 回答的是午睡能讓身心充電,不是在談危不危險。(F 是第 23 題的正解。)",
+   "G": "function 當動詞不能直接放在 is 後面;當名詞,「午睡絕不是功能」說不通。空格要的是評價午睡的形容詞。(G 是第 22 題的正解。)",
+   "H": "minimal 是形容詞,文法上可以;但它是「極少的、最低限度的」,形容數量或程度,「午睡絕不是極少的」說不通。下一句說午睡能讓身心充電,要的是「沒有生產力的」這類評價。(H 是第 29 題的正解。)",
+   "J": "point to 是動詞片語,不能直接放在 is by no means 後面當補語;而且 point to 後面還要有受詞,這裡後面已經是句點。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -488,7 +640,15 @@
   "key": "napping is linked with brain size and function,指腦部大小與功能,後文談認知與記憶。",
   "opts": {
    "G": "function 功能,與 brain size 並列,後文談認知與記憶,正確",
-   "F": "risk 風險,語意不合"
+   "F": "risk 風險,語意不合",
+   "A": "retain 是動詞;and 前面是名詞 brain size,空格要放能和它並列的名詞,一起當 with 的受詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語;and 前面是名詞 brain size,空格要放能和它並列的名詞。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞,文法上可以和 brain size 並列;但分號後 specifically 說明的是「提升認知和記憶」,那是大腦的功能,和氣氛無關。(C 是第 30 題的正解。)",
+   "D": "delay 可以當名詞(延誤),文法上能和 brain size 並列;但分號後 specifically 說明的是「提升認知和記憶」,和延誤無關。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞;and 前面是名詞 brain size,空格要放能和它並列的名詞。(E 是第 21 題的正解。)",
+   "H": "minimal 是形容詞;and 前面是名詞 brain size,空格要放能和它並列的名詞。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;and 前面是名詞 brain size,空格要放能和它並列的名詞。(I 是第 28 題的正解。)",
+   "J": "point to 是動詞片語;and 前面是名詞 brain size,空格要放能和它並列的名詞。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -509,7 +669,15 @@
   "key": "increases 的受詞是整個名詞片語 dementia risk,其中 risk 是中心名詞。這裡是指增加晚年罹患失智症的風險。",
   "opts": {
    "F": "risk 風險,正確",
-   "G": "function 功能;increases dementia function(增加失智症的功能)語意不通;且 function 是 22 的答案"
+   "G": "function 功能;increases dementia function(增加失智症的功能)語意不通;且 function 是 22 的答案",
+   "A": "retain 是動詞;increases 已經是這裡的動詞,空格要放名詞,和 dementia 合成 increases 的受詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語;increases 已經是這裡的動詞,空格要放名詞,和 dementia 合成 increases 的受詞。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞,但「增加失智症的氣氛」說不通;前面說大腦萎縮讓認知變慢,增加的應該是罹患失智症的可能。(C 是第 30 題的正解。)",
+   "D": "delay 可以當名詞(延遲、延誤),但 dementia delay 不是自然的英文說法;要表達「延緩失智症發生」,英文通常用動詞,例如 delay the onset of dementia(這是補充例子,不是原題文字)。就算照字面理解成「增加失智症的延遲」,也和前面「大腦萎縮、認知變慢」的負面影響接不上。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞;空格要放名詞,和 dementia 合成 increases 的受詞。(E 是第 21 題的正解。)",
+   "H": "minimal 是形容詞;空格要放名詞,和 dementia 合成 increases 的受詞。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;空格要放名詞,和 dementia 合成 increases 的受詞。(I 是第 28 題的正解。)",
+   "J": "point to 是動詞片語;increases 已經是這裡的動詞,空格要放名詞。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -530,7 +698,15 @@
   "key": "午睡能顯著「延緩」與年齡相關的腦萎縮,delay 為動詞,接 shrinkage。",
   "opts": {
    "D": "delay 延緩,正確,後接 shrinkage",
-   "A": "retain 保留,語意不合"
+   "A": "retain 保留,語意不合",
+   "B": "depend on 文法上可以接名詞,但「午睡取決於腦萎縮」說不通:前一句說習慣午睡的人大腦保存得比較好,是午睡影響腦萎縮;後面 thus lower the possibility 也需要一個減緩的動作。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞;may significantly 後面要接原形動詞,再帶受詞 age-related brain shrinkage。(C 是第 30 題的正解。)",
+   "E": "unproductive 是形容詞;may significantly 後面要接原形動詞,再帶受詞 age-related brain shrinkage。(E 是第 21 題的正解。)",
+   "F": "risk 可以當動詞(冒…的風險),但 risk brain shrinkage 會變成「午睡可能招來腦萎縮」,和前一句「大腦保存得比較好」、後面「降低失智的可能」都相反。(F 是第 23 題的正解。)",
+   "G": "function 當動詞是「運作」,後面不直接接受詞;這裡空格後有受詞 age-related brain shrinkage,語意也不通。(G 是第 22 題的正解。)",
+   "H": "minimal 是形容詞;may significantly 後面要接原形動詞,再帶受詞 age-related brain shrinkage。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;may significantly 後面要接原形動詞,再帶受詞 age-related brain shrinkage。(I 是第 28 題的正解。)",
+   "J": "point to 是「指出、顯示」,文法上可以接名詞;但「午睡指出腦萎縮」說不通,後面 and thus lower the possibility of developing dementia 需要的是減緩腦萎縮的動作。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -551,7 +727,15 @@
   "key": "幫助學生「保留」所學知識與技能,retain 為動詞,與 acquired knowledge 搭配。",
   "opts": {
    "A": "retain 保留,正確",
-   "D": "delay 延緩,語意不合"
+   "D": "delay 延緩,語意不合",
+   "B": "depend on 是「依賴、取決於」;「幫助依賴已學會的知識」說不通。前一句說午睡能增強記憶和學習,這裡要的是「留住」學到的東西。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞;這裡 help 後面要接原形動詞,帶出受詞 acquired knowledge and learned skills。(C 是第 30 題的正解。)",
+   "E": "unproductive 是形容詞;這裡 help 後面要接原形動詞,帶出受詞 acquired knowledge and learned skills。(E 是第 21 題的正解。)",
+   "F": "risk 當動詞是「冒…的風險、拿…去冒險」;「幫助拿已學會的知識去冒險」說不通,也和前一句「增強記憶和學習」相反。(F 是第 23 題的正解。)",
+   "G": "function 當動詞是「運作」,後面不直接接受詞;這裡空格後有受詞 acquired knowledge and learned skills。(G 是第 22 題的正解。)",
+   "H": "minimal 是形容詞;這裡 help 後面要接原形動詞,帶出受詞 acquired knowledge and learned skills。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;這裡 help 後面要接原形動詞,帶出受詞 acquired knowledge and learned skills。(I 是第 28 題的正解。)",
+   "J": "point to 是「指出、指向」;「幫助指向已學會的知識」說不通。前一句說午睡能增強記憶和學習,這裡要的是「留住」學到的東西。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -569,15 +753,23 @@
   ]
  },
  "26": {
-  "key": "others 後需動詞,且與 shorter naps 搭配,point to 表示指向、建議短時間午睡;其餘動詞如 delay、retain 語意不符。",
+  "key": "others 後面需要動詞，而且要能接 shorter naps。point to 在這裡表示「研究結果顯示較短的午睡比較好」，和前半的 recommend 意思相近。delay（延後）和 retain（保留）雖然也是動詞，放進去卻說不通。",
   "opts": {
-   "J": "point to 指出、顯示,正確",
-   "B": "depend on 依賴,語意不合,留給 27"
+   "J": "point to 指出、顯示，正確",
+   "B": "depend on 也能接名詞，但「其他研究取決於更短的午睡」說不通。depend on 用在第 27 題：最佳的午睡長度取決於個人的身體狀況。",
+   "A": "retain 是動詞，文法上可以；但「其他研究保留較短的午睡」說不通。這句和前半 Some studies recommend… 對照，空格要的是「建議、認為……比較好」這類意思。（A 是第 25 題的正解。）",
+   "C": "atmosphere 是名詞；while 子句的主詞 others（其他研究）後面要有動詞，放名詞就沒有動詞了。（C 是第 30 題的正解。）",
+   "D": "delay 是動詞，文法上可以；但「其他研究延後較短的午睡」說不通。這句和前半 Some studies recommend… 對照，空格要的是「建議、認為……比較好」這類意思。（D 是第 24 題的正解。）",
+   "E": "unproductive 是形容詞；while 子句的主詞 others（其他研究）後面要有動詞。（E 是第 21 題的正解。）",
+   "F": "risk 可以當動詞，但「其他研究冒著較短午睡的風險」說不通。這句和前半 Some studies recommend… 對照，空格要的是「建議、認為……比較好」這類意思。（F 是第 23 題的正解。）",
+   "G": "function 當動詞是「運作」，後面不直接接受詞；這裡空格後有受詞 shorter naps。（G 是第 22 題的正解。）",
+   "H": "minimal 是形容詞；while 子句的主詞 others（其他研究）後面要有動詞。（H 是第 29 題的正解。）",
+   "I": "dramatic 是形容詞；while 子句的主詞 others（其他研究）後面要有動詞。（I 是第 28 題的正解。）"
   },
   "vocab": [
    [
     "point to",
-    "片語 指向;表明"
+    "片語 指向；（研究）顯示"
    ],
    [
     "recommend",
@@ -593,7 +785,15 @@
   "key": "最佳午睡時間「取決於」個人身體狀況,depend on 恰當,助動詞 may 後接原形。",
   "opts": {
    "B": "depend on 取決於,正確",
-   "J": "point to 意義不符"
+   "J": "point to 意義不符",
+   "A": "retain 是動詞,文法上可以;但「最佳午睡長度保留一個人的身體狀況」說不通。however 之後要說的是:最佳長度因人的身體狀況和疲勞程度而不同。(A 是第 25 題的正解。)",
+   "C": "atmosphere 是名詞;may 後面要接原形動詞。(C 是第 30 題的正解。)",
+   "D": "delay 是動詞,文法上可以;但「最佳午睡長度延後一個人的身體狀況」說不通。however 之後要說的是:最佳長度因人的身體狀況和疲勞程度而不同。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞;may 後面要接原形動詞,形容詞前面至少要有 be。(E 是第 21 題的正解。)",
+   "F": "risk 當動詞是「冒…的風險、危及」;「最佳午睡長度危及一個人的身體狀況」說不通,既然是最佳長度就不會危及身體。(F 是第 23 題的正解。)",
+   "G": "function 當動詞是「運作」,後面不直接接受詞;這裡空格後有受詞 a person’s physical condition and fatigue level。(G 是第 22 題的正解。)",
+   "H": "minimal 是形容詞;may 後面要接原形動詞,形容詞前面至少要有 be。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;may 後面要接原形動詞,形容詞前面至少要有 be。(I 是第 28 題的正解。)"
   },
   "vocab": [
    [
@@ -614,7 +814,15 @@
   "key": "surprisingly ___ benefits,形容詞修飾 benefits,「驚人地顯著的」,dramatic。",
   "opts": {
    "I": "dramatic 劇烈的、顯著的,正確",
-   "H": "minimal 極少的;surprisingly minimal benefits 語法可以,但 even a five-minute nap can bring about 表示短短小睡也有大效果,用「極少的好處」語意矛盾;且 minimal 是 29 的答案"
+   "H": "minimal 極少的;surprisingly minimal benefits 語法可以,但 even a five-minute nap can bring about 表示短短小睡也有大效果,用「極少的好處」語意矛盾;且 minimal 是 29 的答案",
+   "A": "retain 是動詞;空格夾在副詞 surprisingly 和名詞 benefits 之間,要放修飾 benefits 的形容詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語;空格夾在副詞 surprisingly 和名詞 benefits 之間,要放修飾 benefits 的形容詞。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞;副詞 surprisingly 不能修飾名詞,空格要放修飾 benefits 的形容詞。(C 是第 30 題的正解。)",
+   "D": "delay 不論當名詞或動詞,都不能放在副詞 surprisingly 和名詞 benefits 之間;空格要放形容詞。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞,文法上可以;但 unproductive benefits(沒有成效的好處)自相矛盾。even 強調連五分鐘的小睡都有效,要接很大的好處。(E 是第 21 題的正解。)",
+   "F": "risk 不論當名詞或動詞,都不能放在副詞 surprisingly 和名詞 benefits 之間;空格要放形容詞。(F 是第 23 題的正解。)",
+   "G": "function 不論當名詞或動詞,都不能放在副詞 surprisingly 和名詞 benefits 之間;空格要放形容詞。(G 是第 22 題的正解。)",
+   "J": "point to 是動詞片語;空格夾在副詞 surprisingly 和名詞 benefits 之間,要放修飾 benefits 的形容詞。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -635,7 +843,15 @@
   "key": "找安靜的地方,光線「極少」或用遮光窗簾,minimal light 與 dark space 呼應。",
   "opts": {
    "H": "minimal 極少的,正確",
-   "I": "dramatic 可修飾 light;但文中線索是適合小睡的暗處和遮光窗簾,所以要選 minimal light(極少的光)"
+   "I": "dramatic 可修飾 light;但文中線索是適合小睡的暗處和遮光窗簾,所以要選 minimal light(極少的光)",
+   "A": "retain 是動詞;介系詞 with 後面是名詞片語,空格要放修飾 light 的形容詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語;介系詞 with 後面是名詞片語,空格要放修飾 light 的形容詞。(B 是第 27 題的正解。)",
+   "C": "atmosphere 是名詞;放在 light 前面也看不出光線是多是少。前一句說適合午睡的是暗的空間,空格要表示光線很少。(C 是第 30 題的正解。)",
+   "D": "delay 當動詞時,介系詞 with 後面不能接原形動詞;當名詞放在 light 前面,也表達不出光線是多是少。前一句說適合午睡的是暗的空間,後面又提到遮光窗簾,空格要放表示「光線很少」的形容詞。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞,文法上可以;但「沒有成效的光線」說不通。前一句說適合午睡的是暗的空間,空格要表示光線很少。(E 是第 21 題的正解。)",
+   "F": "risk 當動詞時,介系詞 with 後面不能接原形動詞;當名詞放在 light 前面,也表達不出光線是多是少。前一句說適合午睡的是暗的空間,後面又提到遮光窗簾,空格要放表示「光線很少」的形容詞。(F 是第 23 題的正解。)",
+   "G": "function 當動詞時,介系詞 with 後面不能接原形動詞;當名詞放在 light 前面,也表達不出光線是多是少。前一句說適合午睡的是暗的空間,後面又提到遮光窗簾,空格要放表示「光線很少」的形容詞。(G 是第 22 題的正解。)",
+   "J": "point to 是動詞片語;介系詞 with 後面是名詞片語,空格要放修飾 light 的形容詞。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -656,7 +872,15 @@
   "key": "加入自然聲音以營造放鬆的「氛圍」,relaxing atmosphere 為搭配。",
   "opts": {
    "C": "atmosphere 氛圍,正確",
-   "G": "function 功能;create a relaxing function 語意不通,後文說能讓午睡更有效,應是營造放鬆的「氛圍」;且 function 是 22 的答案"
+   "G": "function 功能;create a relaxing function 語意不通,後文說能讓午睡更有效,應是營造放鬆的「氛圍」;且 function 是 22 的答案",
+   "A": "retain 是動詞;a relaxing 後面要接單數名詞。(A 是第 25 題的正解。)",
+   "B": "depend on 是動詞片語;a relaxing 後面要接單數名詞。(B 是第 27 題的正解。)",
+   "D": "delay 可以當名詞(延誤),但「營造一個令人放鬆的延誤」說不通;大自然的聲音營造的是氣氛。(D 是第 24 題的正解。)",
+   "E": "unproductive 是形容詞;a relaxing 後面要接單數名詞。(E 是第 21 題的正解。)",
+   "F": "risk 可以當名詞,但「營造一個令人放鬆的風險」自相矛盾;大自然的聲音營造的是氣氛。(F 是第 23 題的正解。)",
+   "H": "minimal 是形容詞;a relaxing 後面要接單數名詞。(H 是第 29 題的正解。)",
+   "I": "dramatic 是形容詞;a relaxing 後面要接單數名詞。(I 是第 28 題的正解。)",
+   "J": "point to 是動詞片語;a relaxing 後面要接單數名詞。(J 是第 26 題的正解。)"
   },
   "vocab": [
    [
@@ -674,10 +898,12 @@
   ]
  },
  "31": {
-  "key": "此空後舉出 1700 年前西方肖像不笑,說明過去人類歷史多數時期笑容並不時興,為段落主旨句。",
+  "key": "空格後面舉了 1700 年代以前西方肖像不笑的例子，用來說明在過去大部分的歷史中，露齒而笑並不流行。空格這一句就是第二段的主旨句。",
   "opts": {
-   "C": "open smile 長期不受歡迎,領出後面例子,正確",
-   "E": "俄國諺語與西方肖像無直接銜接"
+   "C": "C 說露齒而笑長期不流行，後一句的肖像例子正好用來說明這一點，正確。",
+   "E": "E 的俄國諺語說的是「無緣無故地笑是愚蠢的表現」；但這一格後面舉的例子是西方早期肖像不笑，和諺語無關。（E 是第 32 題的正解。）",
+   "A": "A 的 Another crucial factor（另一個重要因素）要接在已經談過其他因素之後；第二段開頭前面只有第一段的提問，還沒談任何因素。後一句 for example 舉的早期肖像，也不是移民多元的例子。（A 是第 33 題的正解。）",
+   "B": "B 的 thus 是總結語氣，要放在各種因素都談完之後；第二段才剛開始。後一句 for example 舉的早期肖像說明的是「以前不流行露齒笑」，不是在替「各種因素」舉例。（B 是第 34 題的正解。）"
   },
   "vocab": [
    [
@@ -698,7 +924,10 @@
   "key": "前句說某些文化中微笑者被判斷較不聰明,E 以俄國諺語佐證「無故微笑是愚蠢」。",
   "opts": {
    "E": "Russian proverb 例證,正確",
-   "D": "真誠與勉強的微笑,與文化差異無關"
+   "D": "真誠與勉強的微笑,與文化差異無關",
+   "A": "A 的 Another crucial factor 要接在已經談過其他因素之後,而且後面需要關於移民的說明;第三段談的是各文化對微笑的解讀,前一句是 less intelligent,和移民多元接不上。(A 是第 33 題的正解。)",
+   "B": "B 用 thus 總結 Various factors;但下一段開頭 The amount people smile is culturally influenced as well 還在加新的論點,這裡還不到總結的位置。(B 是第 34 題的正解。)",
+   "C": "C 談的是歷史上露齒笑不時興,屬於第二段「時代」的話題;第三段談的是不同文化的看法,前一句是 less intelligent,放 C 等於倒回上一段的話題,後面也沒有例子承接。(C 是第 31 題的正解。)"
   },
   "vocab": [
    [
@@ -719,7 +948,10 @@
   "key": "此空後說新移民笑得更多,故前面應提出另一關鍵因素為移民多樣性。",
   "opts": {
    "A": "immigration diversity 引出後文 Newcomers,正確",
-   "B": "為總結句,應放最後"
+   "B": "為總結句,應放最後",
+   "C": "C 談的是歷史上露齒笑不時興,屬於第二段「時代」的話題;第四段談的是微笑多寡受文化影響,後一句 Newcomers from different parts of the world 也需要前面先提到移民。(C 是第 31 題的正解。)",
+   "D": "D 講的是真笑和假笑的心理差別;前一句談個人需求優先的國家,後一句談新移民更常微笑,D 和這兩句都接不上。(D 是本題組多出的選項。)",
+   "E": "E 用 In fact 引俄國諺語,佐證的是「無故微笑被視為愚蠢」;但這格前一句談的是個人需求優先於群體的國家,諺語不是它的佐證,後一句 Newcomers 也接不上。(E 是第 32 題的正解。)"
   },
   "vocab": [
    [
@@ -740,7 +972,9 @@
   "key": "最後一段總結:各種因素共同造成微笑現象,而後接心理學家指其比看起來複雜。",
   "opts": {
    "B": "thus 總結全文,正確",
-   "A": "A 引入「另一個因素」,但最後一段是總結全文(後接心理學家指出微笑比看起來複雜),不再提出新因素;且 A 是 33 的答案"
+   "A": "A 引入「另一個因素」,但最後一段是總結全文(後接心理學家指出微笑比看起來複雜),不再提出新因素;且 A 是 33 的答案",
+   "C": "C 談的是歷史上露齒笑不時興,是需要例子支持的論點;最後一段空格之後只剩一句 this simple gesture is in fact far more complicated…,是在總結全文,不是再談歷史。(C 是第 31 題的正解。)",
+   "E": "E 的 In fact 要承接前一句的說法並加以佐證;但前一段結尾說的是新移民用微笑表示自己可靠,和「無故微笑是愚蠢」接不上。最後一段要的是總結全文的句子。(E 是第 32 題的正解。)"
   },
   "vocab": [
    [
@@ -919,12 +1153,12 @@
   ]
  },
  "42": {
-  "key": "樓梯順時針轉上,攻者右手靠中柱不便揮劍,守者(右手慣用)位置較有利,故 B。",
+  "key": "樓梯順時針往上轉，往上爬的攻擊者右手緊貼最窄、靠近中柱的那一側，沒辦法有效用劍。這種設計對攻擊者不利，也就是對防守者有利；原文談的是右手用劍的情況，所以選 (B)。",
   "opts": {
-   "A": "階梯窄,但守者仍能迅速撤退",
-   "B": "順時針設計讓攻者右手受限,對慣用右手的守者有利,正確",
-   "C": "文中說攻者上樓更易跌倒,並未比較上下",
-   "D": "文中提到光線暗,但未說守者躲藏"
+   "A": "樓梯雖然窄，但原文說防守者能很快地沿著樓梯往上撤退。",
+   "B": "順時針的設計讓往上攻的人右手受限、用不好劍，因此可以推論這種設計對慣用右手的防守者有利，正確。",
+   "C": "原文只說攻擊者比較容易絆倒，沒有比較上樓和下樓哪一個容易。",
+   "D": "原文提到樓梯間光線昏暗，但沒有說防守者藉此躲藏。"
   },
   "vocab": [
    [
@@ -937,7 +1171,7 @@
    ],
    [
     "confines",
-    "名 範圍"
+    "名 界限、受限的空間;此處指樓梯間狹窄的空間"
    ]
   ]
  },
@@ -945,14 +1179,14 @@
   "key": "文章依序談東、南、北朝上的地圖與如今 GPS,主旨為地圖方向如何隨時間演變。",
   "opts": {
    "A": "Orient 只是細節",
-   "B": "GPS 僅在末段",
+   "B": "GPS 只在第 5 段提到(全文共 6 段),文章也沒有比較地圖和 GPS 的功能",
    "C": "orientation evolved 涵蓋全文,正確",
    "D": "探險時代只占一段"
   },
   "vocab": [
    [
     "orientation",
-    "名 方位、朝向"
+    "名 （地圖的）朝向"
    ],
    [
     "Eurocentric",
@@ -1011,12 +1245,12 @@
   ]
  },
  "46": {
-  "key": "第 3 段:阿拉伯地圖將南置於上,是為了讓穆斯林朝聖城麥加仰望,具宗教因素。",
+  "key": "第 3 段說，阿拉伯的地圖把南方畫在上面，信徒看地圖時就像在仰望聖城麥加，這是宗教上的理由。",
   "opts": {
-   "A": "北極星是導航參考,不是目的地",
-   "B": "GPS 版面隨行進方向,不固定",
-   "C": "文中說聖經前時期的地圖以東方為上方,不是南方",
-   "D": "Old Islamic maps 南在上為宗教理由,正確"
+   "A": "第 4 段說水手靠北極星辨別方向，北極星是導航的依據，不是目的地。",
+   "B": "第 5 段說 GPS 的畫面會跟著行進方向調整，朝向並不固定。",
+   "C": "第 2 段說聖經時代之前的地圖以東方為上方，不是南方。",
+   "D": "第 3 段說，把南方畫在上面，信徒看地圖時就像在仰望聖城麥加，這是宗教上的理由，正確。"
   },
   "vocab": [
    [

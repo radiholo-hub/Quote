@@ -1,11 +1,11 @@
 {
  "1": {
-  "key": "後句說鬧鐘在沒設定時也會響,表示它運作不「正常」,function properly 為固定搭配。",
+  "key": "後一句說鬧鐘就算沒設定也會響(The alarm rings even when it’s not set to go off)。\n沒設定卻亂響,表示時鐘沒有「正常」運作;空格是副詞,修飾 functioning。\nproperly 是「正常地、適當地」,所以選 (B)。",
   "opts": {
-   "A": "tenderly 溫柔地,不合鬧鐘運作",
-   "B": "properly 正常地,符合語意",
-   "C": "solidly 堅固地,與運作無關",
-   "D": "favorably 有利地,語意不通"
+   "A": "tenderly 是「溫柔地」,用來形容人的態度,不能形容時鐘怎麼運作。",
+   "B": "properly 是「正常地」,not functioning properly 就是「運作不正常」,和鬧鐘亂響吻合。",
+   "C": "solidly 是「堅固地、紮實地」,和鬧鐘會不會亂響無關。",
+   "D": "favorably 是「有利地、贊同地」,「運作得不有利」說不出鬧鐘故障的意思。"
   },
   "vocab": [
    [
@@ -16,15 +16,17 @@
     "properly",
     "adv. 正常地、適當地"
    ]
-  ]
+  ],
+  "zh": "John 的時鐘運作不正常。就算沒有設定,鬧鐘也會響。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "2": {
-  "key": "後句 set his mind on becoming a professor,表示決定「從事」物理學的職涯,pursue a career 為常見搭配。",
+  "key": "後半句說他已下定決心要當教授(has set his mind on becoming a professor)。\n要當物理教授,就是決定「從事、追求」物理方面的職業;pursue a career 是常見搭配。\npursue 是「追求、從事」,所以選 (A)。",
   "opts": {
-   "A": "pursue 追求、從事,正確",
-   "B": "swear 發誓,不接 career",
-   "C": "reserve 預訂、保留,語意不合",
-   "D": "draft 起草,不合"
+   "A": "pursue 是「追求、從事」,pursue a career in physics 就是走物理這條職涯路。",
+   "B": "swear 是「發誓」,不說 swear a career,也和決定職業方向無關。",
+   "C": "reserve 是「預訂、保留」,「預訂一份物理職業」說不通。",
+   "D": "draft 是「起草、草擬」,通常接計畫、文件,不接 a career。"
   },
   "vocab": [
    [
@@ -35,15 +37,17 @@
     "reserve",
     "v. 預訂"
    ]
-  ]
+  ],
+  "zh": "Michael 已經決定要從事物理方面的職業,並且下定決心要成為一名教授。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "3": {
-  "key": "不會遇到任何人好幾天,表示是「偏遠的」地區,remote。",
+  "key": "關係子句說在那裡他可能好幾天都遇不到另一個人(might not meet another human being for days)。\n好幾天都遇不到人,表示那個地區人煙稀少、很「偏遠」。\nremote 是「偏遠的」,所以選 (C)。",
   "opts": {
-   "A": "native 本地的,與人煙稀少無關",
-   "B": "tricky 棘手的,語法上可修飾地點,但與「好幾天遇不到人」的人煙稀少語意不合",
-   "C": "remote 偏遠的,正確",
-   "D": "vacant 空著的、無人使用的(房間、職位、土地),語法上可修飾地方,但指「空置」而非「偏遠」,不合語意"
+   "A": "native 是「本地的、土生土長的」,和人煙稀少無關。",
+   "B": "tricky 是「棘手的、難處理的」,可以修飾地點,但說的是難應付,不是好幾天遇不到人的偏遠。",
+   "C": "remote 是「偏遠的」,偏遠地區才可能好幾天遇不到人。",
+   "D": "vacant 是「空著的、沒人使用的」,多指房間、座位、職位或空地;說的是空置,不是距離人群很遠的偏遠地區。"
   },
   "vocab": [
    [
@@ -54,15 +58,17 @@
     "vacant",
     "adj. 空著的"
    ]
-  ]
+  ],
+  "zh": "Peter 打算到非洲一個偏遠的地方健行,在那裡他可能好幾天都遇不到另一個人。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "4": {
-  "key": "identify with 表示「認同」所屬團體,且後文把團體利益放在個人之前。",
+  "key": "空格後接 with the group they belong to(他們所屬的團體),後半句說他們常把團體利益放在個人利益之前。\n把團體利益擺在前面,表示他們「認同」自己的團體;identify with 是「認同」。\nidentify 是「認同(identify with)」,所以選 (D)。",
   "opts": {
-   "A": "appoint 任命,不接 with",
-   "B": "eliminate 消除,語意不合",
-   "C": "occupy 佔據,為及物動詞須接受詞(occupy oneself with 為「忙於」),此處無受詞,語意也不合",
-   "D": "identify 認同(identify with),正確"
+   "A": "appoint 是「任命、指派」,後面要接受詞,不說 appoint with a group。",
+   "B": "eliminate 是「消除、淘汰」,後面要接受詞,而且「消除團體」和重視團體利益相反。",
+   "C": "occupy 是「佔據、佔用」,要接受詞(occupy oneself with 是「忙於」),這裡沒有受詞,意思也不合。",
+   "D": "identify 是「認同」,identify with the group 正好說明他們為何把團體利益放在前面。"
   },
   "vocab": [
    [
@@ -73,15 +79,17 @@
     "eliminate",
     "v. 消除"
    ]
-  ]
+  ],
+  "zh": "這個社區的人往往很認同自己所屬的團體,而且常把團體利益放在個人利益之前。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "5": {
-  "key": "把陌生人誤認為名人而要簽名,事後的感受是「尷尬的」,embarrassing。",
+  "key": "我把那個男人誤認成知名演員(mistook the man for a well-known actor),還跟他要簽名。\n認錯人還當面要簽名,事後的感受是很「尷尬」;空格形容這件事,用 -ing 形容詞。\nembarrassing 是「令人尷尬的」,所以選 (B)。",
   "opts": {
-   "A": "relaxing 令人放鬆的,不合情境",
-   "B": "embarrassing 令人尷尬的,正確",
-   "C": "appealing 吸引人的,不合",
-   "D": "defending 防衛的,不合"
+   "A": "relaxing 是「令人放鬆的」,認錯人要簽名不會讓人放鬆。",
+   "B": "embarrassing 是「令人尷尬的」,認錯人又要簽名,正是很糗的事。",
+   "C": "appealing 是「吸引人的」,不能形容認錯人的糗事。",
+   "D": "defending 是「防守的、衛冕的」(如 defending champion),不能用來形容一件事帶給人的感受。"
   },
   "vocab": [
    [
@@ -92,15 +100,17 @@
     "mistake A for B",
     "片語 把A誤認為B"
    ]
-  ]
+  ],
+  "zh": "我把那個男人誤認成一位知名演員,還跟他要簽名,真的很尷尬。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "6": {
-  "key": "薪水大多花在房租與伙食,所以「幾乎沒有」錢可娛樂,barely 帶否定意味。",
+  "key": "前半句說 Amelia 把大部分薪水花在房租和伙食上(spending most of her salary on rent and food)。\n薪水幾乎花光,剩下能花在娛樂的錢「幾乎沒有」;句中的 any 常和否定意味的字連用。\nbarely 是「幾乎不、勉強」,所以選 (A)。",
   "opts": {
-   "A": "barely 幾乎不,正確",
-   "B": "fairly 相當地,不帶否定意味,不能與 any 搭配,語意不合",
-   "C": "merely 僅僅,不表否定",
-   "D": "readily 欣然地,不合"
+   "A": "barely 是「幾乎沒有」,本身帶否定意味,barely had any money 就是幾乎沒錢剩下。",
+   "B": "fairly 是「相當地」,沒有否定意味,fairly had any money 不通,意思也和錢花光相反。",
+   "C": "merely 是「僅僅、只是」,沒有否定意味,merely had any money 不是正確說法。",
+   "D": "readily 是「欣然地、容易地」,和錢剩多少無關。"
   },
   "vocab": [
    [
@@ -111,15 +121,17 @@
     "merely",
     "adv. 僅僅"
    ]
-  ]
+  ],
+  "zh": "把大部分薪水花在房租和伙食上之後,Amelia 幾乎沒有剩下任何錢可以用在娛樂和其他開銷上。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "7": {
-  "key": "disappear without a trace 為固定用法,意指「不留痕跡地」消失。",
+  "key": "句子說一些飛機和船隻據報神祕地消失了(mysteriously disappeared)。\n神祕消失、找不到任何東西,就是「無影無蹤」;disappear without a trace 是固定說法。\ntrace 是「痕跡、蹤跡」,所以選 (B)。",
   "opts": {
-   "A": "guide 嚮導,不合搭配",
-   "B": "trace 痕跡,正確",
-   "C": "code 密碼,不合",
-   "D": "print 印記,不成固定搭配"
+   "A": "guide 是「嚮導、指南」,without a guide 是「沒有嚮導」,和神祕消失接不上。",
+   "B": "trace 是「痕跡」,disappear without a trace 就是「消失得無影無蹤」。",
+   "C": "code 是「密碼、規則」,without a code 說不出消失的情形。",
+   "D": "print 是「印記、印刷」,不和 disappear without 構成固定說法;說消失不留痕跡要用 trace。"
   },
   "vocab": [
    [
@@ -130,15 +142,17 @@
     "disappear",
     "v. 消失"
    ]
-  ]
+  ],
+  "zh": "在北大西洋西部的百慕達三角,據報有些飛機和船隻神祕地消失得無影無蹤。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "8": {
-  "key": "揮手、喊招呼是為了「催促/力勸」路過的購物者來店,urge sb to V。",
+  "key": "Tony 一邊大聲打招呼、一邊揮著大招牌(Shouting greetings and waving a big sign)。\n他這樣做是要「極力勸說」路過的人來店裡買麵包;urge sb to V 是「力勸某人做某事」,空格後正好是 the passing shoppers to visit。\nurge 是「力勸、催促」,所以選 urged。",
   "opts": {
-   "A": "accessed 存取,不合",
-   "B": "edited 編輯,不合",
-   "C": "imposed 強加,不接 to V 受詞",
-   "D": "urged 力勸,正確"
+   "A": "accessed 是「進入、存取」,不能接 sb to V,也和招攬客人無關。",
+   "B": "edited 是「編輯」,不能「編輯路人」去買麵包。",
+   "C": "imposed 是「強加」,用法是 impose sth on sb,不接 sb to V。",
+   "D": "urged 是「力勸」,urge the shoppers to visit his shop 說明他大聲招呼的目的。"
   },
   "vocab": [
    [
@@ -149,15 +163,17 @@
     "impose",
     "v. 強加"
    ]
-  ]
+  ],
+  "zh": "Tony 大聲喊著招呼、揮舞著大招牌,力勸路過的購物者到他店裡買剛出爐的麵包。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "9": {
-  "key": "藝術家用細沙創作的是「雕塑品」sculptures。",
+  "key": "藝術家是用這片海灘細軟的沙(with its fine soft sand)來創作(create)。\n用沙子創作出來令人驚嘆的作品,就是「沙雕」;空格要可數名詞複數。\nsculpture 是「雕塑品」,所以選 sculptures。",
   "opts": {
-   "A": "constitutions 憲法",
-   "B": "objections 反對",
-   "C": "sculptures 雕塑,正確",
-   "D": "adventures 冒險,無法用沙創作"
+   "A": "constitutions 是「憲法;體質」,不能用沙子創作。",
+   "B": "objections 是「反對、異議」,不是用沙做出來的東西。",
+   "C": "sculptures 是「雕塑品」,藝術家用細沙創作的正是沙雕。",
+   "D": "adventures 是「冒險」,冒險不能用沙子「創作」出來。"
   },
   "vocab": [
    [
@@ -168,15 +184,17 @@
     "objection",
     "n. 反對"
    ]
-  ]
+  ],
+  "zh": "這片海灘有連綿三公里的金色沙灘,每年夏天都吸引世界各地的藝術家,用它細軟的沙子創作出令人驚嘆的雕塑。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "10": {
-  "key": "雲散開後一「道」光穿過窗戶,a beam of light 為固定搭配。",
+  "key": "雲散開了,一 ___ 的光照在教堂上,穿過窗戶落到地板上(fell on the church, through the windows, and onto the floor)。\n從雲縫照下來、穿過窗戶的,是一「道」光;a beam of light 是「一道光束」。\nbeam 是「光束」,所以選 (B)。",
   "opts": {
-   "A": "dip 浸、下降",
-   "B": "beam 光束,正確",
-   "C": "spark 火花、閃光,指瞬間的小亮點,不能形容一道持續照下的光線",
-   "D": "path 小徑、路徑,a path of light 雖可說,但描述一道光照下來,慣用 a beam of light"
+   "A": "dip 是「浸泡;下降」,不能用來數光線。",
+   "B": "beam 是「光束」,a beam of light 正是穿過雲層和窗戶照進來的一道光。",
+   "C": "spark 是「火花」,指一閃即逝的小亮點,不是從雲縫一路照到地板的光線。",
+   "D": "path 是「小路、路徑」,a path of light 偶爾可見,但描述一道光照下來,慣用 a beam of light。"
   },
   "vocab": [
    [
@@ -187,15 +205,17 @@
     "spark",
     "n. 火花"
    ]
-  ]
+  ],
+  "zh": "雲層散開,一道光照在教堂上,穿過窗戶,落到地板上。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "11": {
-  "key": "生日卡片中「附上」錢,enclose 有隨信附入之意。",
+  "key": "Instead of a gift(不送禮物),奶奶總是把一些錢放在給 Tim 的生日卡片裡(in the birthday card)。\n把錢放進卡片或信封裡一起送,就是「附上、隨附」。\nenclose 是「(隨信)附上、裝入」,所以選 enclosed。",
   "opts": {
-   "A": "enclosed 附入,正確",
-   "B": "installed 安裝,不合",
-   "C": "preserved 保存,不合",
-   "D": "rewarded 獎賞,用法為 reward sb with sth,不能說 reward some money,語意也不合"
+   "A": "enclosed 是「附上、裝入」,把錢夾在生日卡片裡送給孫子。",
+   "B": "installed 是「安裝」,用在機器、軟體,不能把錢「安裝」在卡片裡。",
+   "C": "preserved 是「保存、保護」,奶奶不是要把錢保存在卡片裡,而是當禮物送出去。",
+   "D": "rewarded 是「獎賞」,用法是 reward sb (with sth),不說 reward some money,而且生日送錢也不是獎賞。"
   },
   "vocab": [
    [
@@ -206,15 +226,17 @@
     "install",
     "v. 安裝"
    ]
-  ]
+  ],
+  "zh": "Tim 的奶奶總是不送禮物,而是在送他的生日卡片裡附上一些錢。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "12": {
-  "key": "Olympic athlete 夢想贏得的是金「牌」gold medal。",
+  "key": "每位奧運選手(every Olympic athlete)都夢想贏得一面金 ___。\n奧運比賽贏得的是「金牌」;a gold medal 是固定說法。\nmedal 是「獎牌」,所以選 (C)。",
   "opts": {
-   "A": "signal 信號",
-   "B": "glory 榮耀,為不可數名詞,不說 a gold glory,語意不合",
-   "C": "medal 獎牌,正確",
-   "D": "profit 利潤"
+   "A": "signal 是「信號」,a gold signal 說不通。",
+   "B": "glory 是「榮耀」,通常是不可數名詞,不說 a gold glory;奧運選手贏的是金牌。",
+   "C": "medal 是「獎牌」,a gold medal 就是奧運選手夢想的金牌。",
+   "D": "profit 是「利潤」,和奧運比賽無關,也不說 a gold profit。"
   },
   "vocab": [
    [
@@ -225,15 +247,17 @@
     "glory",
     "n. 榮耀"
    ]
-  ]
+  ],
+  "zh": "雖然贏得金牌是每位奧運選手的夢想,但如果是靠作弊得來,就變得毫無意義。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "13": {
-  "key": "小偷偷了東西後「喬裝」成保全離開,disguise oneself as。",
+  "key": "小偷偷了珠寶,然後把自己 ___ as a security guard(…成保全),從大門走出去。\n偷東西後要大搖大擺離開,就得把自己「假扮」成保全;disguise oneself as 是「喬裝成」。\ndisguise 是「喬裝、假扮」,所以選 disguised。",
   "opts": {
-   "A": "balanced 使平衡",
-   "B": "calculated 計算",
-   "C": "disguised 喬裝,正確",
-   "D": "registered 登記"
+   "A": "balanced 是「使平衡」,balance oneself 是讓自己保持平衡,不能接 as a security guard。",
+   "B": "calculated 是「計算」,不能「把自己計算成保全」。",
+   "C": "disguised 是「喬裝」,disguised himself as a security guard 才能不被發現地走出大門。",
+   "D": "registered 是「登記、註冊」,register oneself as 是正式登記身分,小偷不會去登記成保全。"
   },
   "vocab": [
    [
@@ -244,15 +268,17 @@
     "register",
     "v. 登記"
    ]
-  ]
+  ],
+  "zh": "小偷走進那棟公寓大樓,偷了一些珠寶。接著他把自己假扮成保全,從前門走了出去。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "14": {
-  "key": "遊戲引發意外,所以建議玩家要「留意」環境危險,be aware of。",
+  "key": "因為玩 Pokémon GO 時發生了許多意外(numerous accidents)。\n所以玩家被建議要「察覺、注意」環境中可能的危險;be aware of 是「察覺到、意識到」。\naware 是「察覺到的」,所以選 (A)。",
   "opts": {
-   "A": "aware 察覺到,正確",
-   "B": "ashamed 羞愧,不合",
-   "C": "doubtful 懷疑的,不合",
-   "D": "guilty 內疚的,不合"
+   "A": "aware 是「察覺到的」,be aware of possible dangers 就是要注意可能的危險。",
+   "B": "ashamed 是「羞愧的」,be ashamed of 是對某事感到羞恥,不是要注意危險。",
+   "C": "doubtful 是「懷疑的」,要玩家懷疑危險,和避免意外的建議相反。",
+   "D": "guilty 是「有罪的、內疚的」,be guilty of 是犯了某罪,和注意危險無關。"
   },
   "vocab": [
    [
@@ -263,15 +289,17 @@
     "ashamed",
     "adj. 羞愧的"
    ]
-  ]
+  ],
+  "zh": "由於有很多意外是在人們玩 Pokémon GO 時發生的,玩家被建議要注意環境中可能的危險。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "15": {
-  "key": "福爾摩斯以驚人的「觀察」力與對瑣事的知識著稱,powers of observation。",
+  "key": "福爾摩斯是偵探,他驚人的 powers of ___ 和他對瑣碎事實的知識(knowledge of trivial facts)令讀者佩服。\n偵探靠細心看出別人沒注意到的線索,最厲害的是「觀察」力;powers of observation 是「觀察力」。\nobservation 是「觀察」,所以選 (D)。",
   "opts": {
-   "A": "innocence 清白",
-   "B": "estimation 估計,不是其特色",
-   "C": "assurance 保證",
-   "D": "observation 觀察力,正確"
+   "A": "innocence 是「清白、天真」,不是偵探令人佩服的能力。",
+   "B": "estimation 是「估計、評價」,不是福爾摩斯最有名的本領,也不是常見的 powers of 搭配。",
+   "C": "assurance 是「保證、自信」,和偵探破案的能力無關。",
+   "D": "observation 是「觀察」,powers of observation 正是偵探最令人佩服的觀察力。"
   },
   "vocab": [
    [
@@ -282,7 +310,9 @@
     "trivial",
     "adj. 瑣碎的"
    ]
-  ]
+  ],
+  "zh": "福爾摩斯是一部受歡迎小說系列裡的偵探,他以驚人的觀察力和對瑣碎事實的知識令讀者印象深刻。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 108–115 年詞彙題)。題目、選項已對照大考中心 106 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,56 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "16": {
   "key": "到鏡子前「查看」發現紅點,look into the mirror 表示往鏡中看。",
@@ -853,7 +883,7 @@
   "opts": {
    "A": "相反,是它影響了現代舞",
    "B": "最初是為自衛,以舞蹈偽裝",
-   "C": "原為取得新娘而戰的傳說,非保護",
+   "C": "原文說據信(It is believed)與它有關的非洲部落格鬥是為了「取得」新娘;Capoeira 在巴西則是奴隸用來自衛,不是為了保護新娘",
    "D": "透過 Bimba 努力獲官方認可,正確"
   },
   "vocab": [

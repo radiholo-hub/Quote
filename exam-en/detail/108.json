@@ -1,0 +1,974 @@
+{
+ "q": {
+  "16": {
+   "ans": "C",
+   "why": "第一句說愚人節起源不明(unclear origin),空格要說另一派人認為它「起源於」採用新曆法;stem from 是「源自」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "has an unclear origin",
+     "say": "第 1 段:先點出主題是愚人節的起源。"
+    },
+    {
+     "at": "p1",
+     "text": "the adoption of a new calendar",
+     "say": "空格後:採用新曆法是愚人節的來源,不是結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "leads to 是「導致」,會變成愚人節「造成」新曆法被採用,因果顛倒;這裡在談愚人節從何而來。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "D",
+   "why": "主詞 many people 後面插入兩個分詞片語,句子還缺主要動詞;整段在敘述 1582 年以後的往事,用過去式 continued。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "many people, either refusing to accept the new date or not having heard about it,",
+     "say": "空格前:主詞 many people 加插入語,後面要接主要動詞。"
+    },
+    {
+     "at": "p2",
+     "text": "In 1582, Pope Gregory XIII ordered a new calendar",
+     "say": "前一句:用過去式 ordered 敘述過去的事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "時態不合",
+     "say": "continue 雖然能當主要動詞,但這是現在式;前後文 ordered、began 都是過去式,在講 1582 年的事,要用 continued。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "B",
+   "why": "前面講人們開始嘲弄守舊的人、對他們惡作劇,後面說這個習俗傳遍歐洲和全世界,是一段時間後的「最後結果」,用 Eventually。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Other people began to make fun of these traditionalists",
+     "say": "前一句:惡作劇的習俗剛開始。"
+    },
+    {
+     "at": "p2",
+     "text": "the practice spread throughout Europe and the rest of the world",
+     "say": "空格後:後來才傳遍各地,是演變的結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "Additionally 是「此外」,用來補充另一件事;這裡是說惡作劇的習俗後來傳開,是時間演變的結果,不是補充。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "B",
+   "why": "空格後是 to create elaborate hoaxes(製造精心設計的騙局),「精心」表示人們很費工夫;go to great lengths to V 是「不遺餘力去做」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "to create elaborate hoaxes",
+     "say": "空格後:elaborate(精心的)表示花了很大工夫。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "come to an end 是「結束」,「人們結束去製造騙局」說不通;下文說媒體至今還在參與這個傳統,並沒有結束。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "A",
+   "why": "媒體做這些報導是為了騙觀眾,下文 BBC 報導瑞士農民採收「長在樹上的義大利麵」,顯然是編出來的,所以是「虛構的」報導。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "in order to fool their audiences",
+     "say": "空格後:目的是騙觀眾,報導內容是假的。"
+    },
+    {
+     "at": "p3",
+     "text": "harvesting noodles from trees",
+     "say": "下文例子:從樹上採麵條,是虛構的內容。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "subjective 是「主觀的」,指帶有個人意見;但騙觀眾靠的是編造不存在的事,而不是報導帶個人觀點。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "D",
+   "why": "鳳梨葉可以「充當」皮革的替代品;serve as 是「充當、作為」,後面接 a substitute for leather。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a substitute for leather",
+     "say": "空格後:鳳梨葉的角色是皮革替代品。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "turn out 表示「結果是」時要說 turn out to be;表示「生產」時主詞應是工廠或人,鳳梨葉是原料,不會自己生產替代品。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "C",
+   "why": "shirt 和 weave 是被動關係(襯衫是被織出來的),用過去分詞 woven 當後置修飾,等於 which was woven together with the fibers。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "a traditional Filipino shirt",
+     "say": "空格前:被修飾的是襯衫。"
+    },
+    {
+     "at": "p2",
+     "text": "together with the fibers of pineapple leaves",
+     "say": "空格後:用鳳梨葉纖維織成。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語態不合",
+     "say": "weaving 是主動,表示「襯衫在織東西」;襯衫是被人用纖維織成的,要用 woven。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "C",
+   "why": "前面列出包包、鞋子,空格要泛指這些以外的「其他」紡織品;other + 複數名詞 textile products。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "can be used for making bags, shoes, and",
+     "say": "空格前:先列出包包、鞋子,再用 and 帶出其他產品。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "those textile products 指「那些(特定的)紡織品」,但前文沒有提過哪一批紡織品;這裡要泛指「其他」產品。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "A",
+   "why": "後文列出這種皮革需要較少化學物質、碳足跡較小、剩料還能當肥料,都是對環境的好處,所以是明顯的「優點」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "It requires fewer chemicals, making it safer",
+     "say": "後文:化學物質較少、比較安全。"
+    },
+    {
+     "at": "p3",
+     "text": "leaves a smaller carbon footprint",
+     "say": "後文:碳足跡較小,對環境較好。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "opportunities 是「機會」;後面列的是這種材料對環境的好處,不是它帶來什麼機會。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "A",
+   "why": "its low cost(成本低)是這種材料已被許多一流時尚公司採用的「原因」,用 Due to 表示「由於」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "its low cost",
+     "say": "空格後:成本低,是採用的理由。"
+    },
+    {
+     "at": "p4",
+     "text": "already being used by many leading fashion companies",
+     "say": "主要子句:已經被很多大公司採用,是結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "In contrast to 是「和…相反」;成本低和被大公司採用不是對比關係,而是因果關係。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "B",
+   "why": "相機和顯示系統被「裝進」眼鏡裡;be built into 是「內建於」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "A camera and a viewing system are built",
+     "say": "空格前:設備被安裝。"
+    },
+    {
+     "at": "p1",
+     "text": "these glasses",
+     "say": "空格後:安裝的位置是眼鏡裡面。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "be built with 是「用…建造」,會變成相機是用眼鏡做成的;這裡是說相機裝在眼鏡裡。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "B",
+   "why": "前半句說食物的大小被放大,while 後面要比較手的大小;用 that 代替前面的 the size,that of their hand 就是「手的大小」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "The size of the food they are about to eat is magnified",
+     "say": "空格前:被比較的是 the size(大小)。"
+    },
+    {
+     "at": "p1",
+     "text": "of their hand remains normal",
+     "say": "空格後:that of their hand 指手的大小不變。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "代替前面出現過的單數名詞、做比較時,慣用 that of…;this of their hand 不是這種比較句的用法。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "D",
+   "why": "因為眼鏡把食物放大、手卻維持原本大小,大腦「因此」被騙,以為吃得比實際多;前後是因果關係,用 therefore。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "The size of the food they are about to eat is magnified",
+     "say": "前一句:食物被放大,是原因。"
+    },
+    {
+     "at": "p1",
+     "text": "tricked into thinking they are eating more than they really are",
+     "say": "空格後:大腦被騙,是結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "instead 是「反而、取而代之」,表示和前面相反或替換;這裡大腦被騙正是食物被放大的結果,不是相反。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "D",
+   "why": "這個裝置用氣味瓶讓人誤以為普通點心有喜歡的口味,例如以為在吃巧克力點心,所以是讓點心吃起來「更美味」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "uses scent bottles and visual trickery",
+     "say": "空格前:靠氣味和視覺來騙人。"
+    },
+    {
+     "at": "p2",
+     "text": "they were eating a chocolate snack",
+     "say": "後文例子:以為吃的是巧克力點心,騙的是味道。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "把食物看起來變大是第 1 段眼鏡的功能;第 2 段的裝置靠氣味騙人,騙的是口味,不是大小。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "B",
+   "why": "裝置裡有氣味瓶,可以設定成「釋放」出使用者最喜歡的味道;release a flavor(scent)是放出氣味。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "uses scent bottles",
+     "say": "前文:裝置裡有氣味瓶,可以放出氣味。"
+    },
+    {
+     "at": "p2",
+     "text": "were fooled by the smell",
+     "say": "後文:參加者是被氣味騙到的。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "搭配不當",
+     "say": "attract 是「吸引」,受詞通常是人或動物;裝置不是去「吸引」一種口味,而是把氣味放出來。"
+    }
+   ]
+  },
+  "31": {
+   "ans": "G",
+   "why": "爸爸記錯結婚紀念日,玫瑰花束總是晚一個月才到,這常常「毀了」他們的紀念日慶祝;This often ___ 後面要接過去式及物動詞,ruined 符合。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "his rose bouquet always came one month late",
+     "say": "空格後:花晚了一個月才到,慶祝當然被搞砸。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "語意不合",
+     "say": "revealed 是「揭露」,也是過去式動詞,但「記錯日子常常揭露了紀念日慶祝」說不通;它要留給第 39 題。"
+    }
+   ]
+  },
+  "32": {
+   "ans": "E",
+   "why": "媽媽很少叫爸爸去市場,但只要爸爸「堅持」要去,她就確保他帶清單;insist on + V-ing,空格後正好是 on going。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Mom seldom asked Dad to go shopping",
+     "say": "前一句:媽媽很少要他去,表示是爸爸自己要去。"
+    },
+    {
+     "at": "p1",
+     "text": "on going",
+     "say": "空格後:insist on + V-ing。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "搭配不當",
+     "say": "requests 雖然也能當動詞,但 request 後面直接接受詞,不接 on + V-ing;而且 requests 是現在式,和過去的敘事不合。"
+    }
+   ]
+  },
+  "33": {
+   "ans": "F",
+   "why": "have + 受詞 + 形容詞:爸爸出門時清單確實「準備好」了,只是後來忘了帶;ready 當受詞補語。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Dad certainly had the list",
+     "say": "空格前:have the list + 補語。"
+    },
+    {
+     "at": "p1",
+     "text": "when he left for the market",
+     "say": "出門時清單是準備好的,後半句才說他忘了帶。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "obvious 是「明顯的」;「出門時清單很明顯」說不通,這裡要說清單已經準備好了。"
+    }
+   ]
+  },
+  "34": {
+   "ans": "B",
+   "why": "the ___ that he made 指爸爸從市場買回來的東西,下一句的 the items 也是指這些;purchases 是「購買的物品」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "that he made were based mainly on his memory of the list",
+     "say": "空格後:這些東西是爸爸憑記憶買的。"
+    },
+    {
+     "at": "p1",
+     "text": "the items were usually different",
+     "say": "下一句:the items 指的就是他買回來的東西。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "requests 是「要求、要的東西」;憑著對清單的記憶「做出」的是購買,不是要求;要求是媽媽那一方的,留給第 35 題。"
+    }
+   ]
+  },
+  "35": {
+   "ans": "D",
+   "why": "爸爸買回來的東西常和媽媽「要的東西」不一樣;Mom’s requests 是媽媽在清單上要求買的東西。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the items were usually different from Mom’s",
+     "say": "空格前:拿爸爸買的東西和媽媽的東西比較。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "purchases 是「買來的東西」,但去買的人是爸爸,Mom’s purchases 說不通;要和爸爸買回的東西對照的是媽媽要求的東西。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "C",
+   "why": "be trusted with sth 是「被託付某事」;因為記性差,大家放心把家裡和社區的祕密託付給爸爸。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "with many secrets in my family and our community",
+     "say": "空格後:with + 祕密,和 trusted 搭配。"
+    },
+    {
+     "at": "p2",
+     "text": "My father’s poor memory gave him certain advantages",
+     "say": "前一句:記性差反而帶來好處,被信任就是好處之一。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "搭配不當",
+     "say": "revealed 不和 be… with 搭配,而且「被揭露」是壞事,和前一句說記性差帶來好處不合。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "H",
+   "why": "the ___ of hearing 空格要名詞;能聽到每個人的私事,是記性差帶來的好處,也就是一種「特權」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "of hearing everyone’s private matters",
+     "say": "空格後:the privilege of + V-ing。"
+    },
+    {
+     "at": "p2",
+     "text": "My father’s poor memory gave him certain advantages",
+     "say": "第 2 段開頭:這段在講記性差帶來的好處。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "requests 是名詞,文法上放得進,但 requests 指「請求」,不合「因健忘反而有機會聽到私事」的文意;本段講的是記性差帶來的好處,要用 privilege。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "J",
+   "why": "The reason was ___ 空格要形容詞當補語;冒號後的理由(爸爸什麼都記不住)大家都知道,所以理由是「明顯的」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The reason was",
+     "say": "空格前:be 動詞後接形容詞補語。"
+    },
+    {
+     "at": "p2",
+     "text": "Dad would not remember any of it, we thought.",
+     "say": "冒號後:理由很簡單,一看就懂。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "語意不合",
+     "say": "ready 是「準備好的」,「理由準備好了」說不通;這裡要說理由很明顯。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "I",
+   "why": "鄰居相信家裡的祕密永遠不會被「洩露」,因為爸爸記不住;never be revealed 是被動語態,revealed 為過去分詞。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "believed the secrets in their families would never be",
+     "say": "空格前:祕密 would never be + 過去分詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "ruined 是「被毀掉」,文法可以,但鄰居擔心的是祕密被說出去,不是祕密被毀掉。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "A",
+   "why": "鄰居想得沒錯,因為爸爸根本「不太在乎」誰對誰做了什麼;care little about 是「不怎麼在意」,little 當副詞修飾 cared。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "They were quite right, for my father cared",
+     "say": "空格前:for 說明鄰居為什麼放心。"
+    },
+    {
+     "at": "p2",
+     "text": "about who did what to whom",
+     "say": "空格後:care about 的內容是別人的事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "詞性不合",
+     "say": "privilege 是名詞,不能放在 cared 和 about 之間修飾動詞;這裡要副詞 little。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "A",
+   "why": "第 2 段說神仙魚在魚類世界有一份「職業」:大多數擔任其他魚的清潔工,幫牠們啄掉身上的壞死組織。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "they have an occupation in the fish world",
+     "say": "第 2 段:神仙魚有一份「工作」。"
+    },
+    {
+     "at": "p2",
+     "text": "Most of them act as cleaners for other fish",
+     "say": "第 2 段:這份工作就是當其他魚的清潔工。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "第 3 段的「保鑣」是指群體中的雄魚保護、照顧雌魚,不是神仙魚在海中為其他魚做的工作。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "B",
+   "why": "第 1 段說神仙魚晚上不活動時,顏色可能變淡(pale),也就是晚上顏色比較不鮮豔。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "At night, when these fish become inactive, their colors may become pale.",
+     "say": "第 1 段:夜晚顏色可能變淡,等於 less bright。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "與原文相反",
+     "say": "第 3 段說雌魚轉變成雄魚,最後身上出現黑色條紋才算變成雄魚,所以雄魚是有黑條紋的。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "D",
+   "why": "第 3 段說群體裡的雄魚死了,需要新的「保鑣」,這時最大的雌魚才開始轉變,所以觸發性別轉換的是雄魚死亡。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "When the male dies",
+     "say": "第 3 段:轉變的時機是雄魚死後。"
+    },
+    {
+     "at": "p3",
+     "text": "This is when the largest female in the group begins to change in appearance.",
+     "say": "第 3 段:這時最大的雌魚開始改變外觀。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "雄魚的角色是保護群體,但文中說轉變發生在雄魚死後,並沒有說群體遇到危險就會觸發轉變。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "C",
+   "why": "第 3 段依序說:先體型變大,一週後顏色由黃變藍,接著行為慢慢改變,兩週後出現黑色條紋。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "She begins to grow larger in size, and after a week, she starts changing color",
+     "say": "第 3 段:先變大,一週後才變色。"
+    },
+    {
+     "at": "p3",
+     "text": "Slowly, her behavior toward the other fish also changes.",
+     "say": "第 3 段:變色之後,行為也慢慢改變。"
+    },
+    {
+     "at": "p3",
+     "text": "Two weeks later, black stripes appear on her body",
+     "say": "第 3 段:最後才出現黑條紋。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "(A) 把行為放在顏色前面;原文是一週後先變色,接著行為才慢慢改變。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "B",
+   "why": "第 2–4 段依地點和場合介紹迎賓柱、屋柱、紀念柱、墓柱和羞恥柱各自的用途,全文重點是圖騰柱的功能。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "depending on its location and the occasion for which it was carved",
+     "say": "第 2 段:依地點和場合把圖騰柱分類。"
+    },
+    {
+     "at": "p4",
+     "text": "shame poles were carved for a chief to embarrass and ridicule another",
+     "say": "第 4 段:每種柱子都有它的用途,例如羞恥柱用來羞辱犯錯的人。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "範圍太小",
+     "say": "只有最後一段提到圖騰柱雕刻在殖民勢力的威脅下存續下來,不是全文主旨,文章也沒有把圖騰柱說成抵抗的象徵。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "D",
+   "why": "第 2 段開頭就說圖騰柱可以分成幾個類別,接著第 2–4 段一類一類介紹,是分類的寫法。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The totem pole can be grouped into specific categories",
+     "say": "第 2 段:明說要把圖騰柱分類。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "各段介紹的是不同種類的柱子和它們的用途,並沒有按照出現的先後時間來排列。"
+    }
+   ]
+  },
+  "47": {
+   "ans": "D",
+   "why": "第 2 段說迎賓柱傳統上立在村落的海灘前,迎接坐獨木舟來的訪客,也就是在水邊。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "placed on village beachfronts to greet visitors arriving by canoe",
+     "say": "第 2 段:迎賓柱在海灘邊。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "紀念柱立在房屋前面(stood in front of a house),不是水邊;在水邊的是迎賓柱。"
+    }
+   ]
+  },
+  "48": {
+   "ans": "A",
+   "why": "encroachment 前面是 threats(威脅),後面是 of colonial forces(殖民勢力),殖民勢力對文化和政治造成的威脅就是「侵犯、入侵」。",
+   "clues": [
+    {
+     "at": "p5",
+     "text": "Despite the threats posed by cultural and political encroachment of colonial forces",
+     "say": "第 5 段:encroachment 是殖民勢力帶來的威脅。"
+    },
+    {
+     "at": "p5",
+     "text": "the art of totem pole carving has survived",
+     "say": "第 5 段:儘管有這種威脅,雕刻藝術仍存活下來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "Objection 是「反對」;殖民勢力造成的威脅是強行進入、侵占當地文化,不是表達反對意見。"
+    }
+   ]
+  },
+  "49": {
+   "ans": "C",
+   "why": "第 1 段說 earworm 是卡在腦中、一再重播的曲調,即使耳朵沒聽到,大腦還在繼續播放。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a tune intrudes on our thoughts and then plays, and replays, in a never-ending loop",
+     "say": "第 1 段:曲調在腦中不停重播。"
+    },
+    {
+     "at": "p1",
+     "text": "our brain continues to play it",
+     "say": "第 1 段:耳朵沒聽到,大腦仍在播放。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "廣告歌曲只是第 2 段舉的容易卡在腦中的例子之一;earworm 指任何在腦中重複的旋律,不限廣告。"
+    }
+   ]
+  },
+  "50": {
+   "ans": "D",
+   "why": "subject 後面接 explored by many scientists(被許多科學家探討),所以 subject 是「被研究的主題」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "becomes a subject explored by many scientists",
+     "say": "第 1 段:這個現象是科學家探討的主題。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "subject 也可以指實驗的受試者,但這裡被科學家研究的是 earworm 這個現象,不是參加實驗的人。"
+    }
+   ]
+  },
+  "51": {
+   "ans": "B",
+   "why": "第 2 段提到的觸發因素有:簡單輕快的旋律、好記重複的歌詞、最近或反覆聽到歌曲(或一小段)、和歌詞相似的字詞聯想;沒有提到節奏流暢。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "a simple, upbeat melody and catchy, repetitive lyrics",
+     "say": "第 2 段:說的是簡單、輕快的旋律,不是「節奏流暢」。"
+    },
+    {
+     "at": "p2",
+     "text": "Recent or repeated exposure to a song or even a small part of a song",
+     "say": "第 2 段:對應 (A) 和 (C)。"
+    },
+    {
+     "at": "p2",
+     "text": "such as a phrase similar to the lyrics of a song",
+     "say": "第 2 段:對應 (D)。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提(誤以為)",
+     "say": "(C) 有提到:最近接觸到歌曲,甚至只是一小段(a small part of a song),也可能觸發 earworm。"
+    }
+   ]
+  },
+  "52": {
+   "ans": "B",
+   "why": "第 3 段先說多數人覺得 earworm 愉快或無所謂,再說人們怎麼因應取決於對它的感受:有好感就放著不管,反感就唱歌、說話甚至禱告。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "How people cope with their earworms seems to depend on how they feel about them.",
+     "say": "第 3 段:主題句,講人們如何因應。"
+    },
+    {
+     "at": "p3",
+     "text": "prefer to just “let them be,”",
+     "say": "第 3 段:有好感的人選擇不理它,是其中一種反應。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太小",
+     "say": "第 3 段只用一句提到三分之一的人會覺得困擾,沒有解釋為什麼覺得煩;整段重點是人們的感受和因應方式。"
+    }
+   ]
+  },
+  "53": {
+   "ans": "C",
+   "why": "第 1 段說煙霧殺蟲彈其實沒有大家想的有效,第 2 段研究發現它對臭蟲幾乎沒效,第 3 段再說它危險、應是最後手段,主旨是殺蟲彈沒有效用。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Actually, quite the opposite is true.",
+     "say": "第 1 段:殺蟲彈並不像大家以為的那樣有效。"
+    },
+    {
+     "at": "p2",
+     "text": "the foggers had little—if any—effect on the insects",
+     "say": "第 2 段:研究發現殺蟲彈幾乎沒效。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提",
+     "say": "文章只說使用不當可能引發火災或爆炸,並沒有教讀者怎麼正確使用殺蟲彈。"
+    }
+   ]
+  },
+  "54": {
+   "ans": "B",
+   "why": "第 1 段說蟲子一偵測到房間裡的化學煙霧,就會躲進牆裡或其他藏身處;第 2 段也說臭蟲躲在縫隙、床墊下、地毯深處,也就是退到安全的地方。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "they’ll hide themselves in walls or other hideaways",
+     "say": "第 1 段:蟲子會躲起來。"
+    },
+    {
+     "at": "p2",
+     "text": "deep in carpets where foggers won’t reach",
+     "say": "第 2 段:躲到煙霧到不了的地方。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "原文沒提",
+     "say": "文中只說蟲子躲進牆裡、縫隙或地毯深處,沒有說牠們逃到別人家。"
+    }
+   ]
+  },
+  "55": {
+   "ans": "A",
+   "why": "第 3 段說殺蟲彈使用的氣體高度易燃,使用不當會有火災或爆炸的嚴重風險,所以殺蟲彈可能引起火災。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the gases used in bug bombs are highly flammable",
+     "say": "第 3 段:氣體高度易燃。"
+    },
+    {
+     "at": "p3",
+     "text": "pose a serious risk of fire or explosion",
+     "say": "第 3 段:有火災或爆炸的風險。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "與原文相反",
+     "say": "第 3 段說化學混合物會落在流理台、家具、地板和牆上,留下油膩有毒的物質,所以會殘留在家具上。"
+    }
+   ]
+  },
+  "56": {
+   "ans": "D",
+   "why": "第 3 段最後用 Therefore 作結,建議大家把臭蟲問題交給專業人員處理,也就是請教除蟲專家。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "it is suggested that people leave the problem to the professionals",
+     "say": "第 3 段:建議交給專業人員。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "作者說殺蟲彈應該是最後手段,研究測試的三種市售產品也幾乎沒效;作者沒有建議挑對殺蟲彈,而是建議找專業人員。"
+    }
+   ]
+  }
+ },
+ "g": {},
+ "tr": [
+  {
+   "ref": "Since it began operating in 2007, the High Speed Rail has become one of the most convenient and fastest means of transportation in Taiwan.",
+   "alts": [
+    {
+     "en": "Since its launch in 2007, the High Speed Rail has become one of the most convenient and quickest ways to travel in Taiwan.",
+     "note": "since 後也可直接接名詞片語 its launch in 2007,不必用子句。"
+    }
+   ],
+   "checks": [
+    "since + 過去時間點,主要子句用現在完成式 has become。",
+    "「交通工具」寫 means of transportation(means 單複數同形);one of the + 最高級,兩個最高級 the most convenient and fastest 都要寫出。"
+   ]
+  },
+  {
+   "ref": "For people who emphasize efficiency in the workplace, the High Speed Rail is certainly the first choice for business travel.",
+   "alts": [
+    {
+     "en": "For those who value efficiency at work, the High Speed Rail is undoubtedly the best option for business trips.",
+     "note": "those who… 等於 people who…;「強調」也可以用 value,「商務旅行」也可寫 business trips。"
+    }
+   ],
+   "checks": [
+    "用關係子句 who emphasize efficiency 修飾 people,先行詞複數,動詞不加 s;「職場」in the workplace 要寫出。",
+    "「首選」寫 the first choice / the top choice;「當然」用 certainly 或 of course。"
+   ]
+  }
+ ],
+ "kv": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ]
+}

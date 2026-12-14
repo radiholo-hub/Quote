@@ -1,11 +1,11 @@
 {
  "1": {
-  "key": "have it ______ to his house:使役 have + 受詞 + 過去分詞,外送披薩「被送達」。",
+  "key": "看句型:has it ___ to his house,是使役動詞 have + 受詞 + 過去分詞,表示「讓某物被…」。\nJeffery 上網訂披薩,讓披薩「被送到」他家;受詞 it 指披薩,和動作是被動關係。\ndeliver 是「遞送、外送」,過去分詞 delivered,所以選 (B)。",
   "opts": {
-   "A": "advanced 被推進,不合",
-   "B": "delivered 被送達,符合外送語意",
-   "C": "offered 被提供,不指送到家",
-   "D": "stretched 被拉長,不合"
+   "A": "advanced 是「被推進、預先」,披薩不會被「推進」到家裡。",
+   "B": "delivered 是「被送達」,have it delivered 就是請人把披薩送來。",
+   "C": "offered 是「被提供」,強調給予機會或東西,沒有「送到某地」的意思。",
+   "D": "stretched 是「被拉長」,和外送無關。"
   },
   "vocab": [
    [
@@ -16,15 +16,17 @@
     "order",
     "vt 訂購"
    ]
-  ]
+  ],
+  "zh": "Jeffery 不想煮飯時,常常上網訂披薩,請人送到家裡。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "2": {
-  "key": "後句「沒有她的協助無法經營辦公室」,可知 Jane 是最好的助理。",
+  "key": "後一句說「沒有她的幫忙,我無法想像怎麼經營辦公室」。\n能在辦公室裡幫上大忙的人,是「助理」;the best ___ I have ever had 要放一個「人」。\nassistant 是「助理」,所以選 (A)。",
   "opts": {
-   "A": "assistant 助理,正確",
-   "B": "influence 影響(力);雖可指有影響力的人,但「最好的影響者」與後句「沒有她的協助無法經營辦公室」不合",
-   "C": "contribution 貢獻,不指人",
-   "D": "politician 政治人物,與辦公室協助無關"
+   "A": "assistant 是「助理」,和「沒有她的協助就無法經營辦公室」呼應。",
+   "B": "influence 是「影響(力)」,雖然可以指有影響力的人,但「我擁有過最好的影響」和辦公室的協助接不起來。",
+   "C": "contribution 是「貢獻」,不是指人,不能說 Jane is the best contribution。",
+   "D": "politician 是「政治人物」,和辦公室的日常協助無關。"
   },
   "vocab": [
    [
@@ -39,15 +41,17 @@
     "contribution",
     "n 貢獻"
    ]
-  ]
+  ],
+  "zh": "Jane 是我遇過最好的助理,我無法想像沒有她的幫忙要怎麼經營辦公室。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "3": {
-  "key": "與 lion dances、Taiwanese operas 並列的傳統表演,hand puppet show 即布袋戲。",
+  "key": "空格和 lion dances(舞獅)、Taiwanese operas(歌仔戲)並列,都是廟會的傳統表演。\ntraditional hand ___ shows:用手操作的傳統表演,就是布袋戲(hand puppet show)。\npuppet 是「木偶、布偶」,所以選 (C)。",
   "opts": {
-   "A": "chat 聊天,不合",
-   "B": "quiz 測驗,不合",
-   "C": "puppet 木偶,hand puppet 為布袋戲",
-   "D": "variety show 為綜藝,但 hand variety 不成詞"
+   "A": "chat 是「聊天」,chat show 是談話節目,不是廟會的傳統表演,也不會加 hand。",
+   "B": "quiz 是「測驗、問答」,quiz show 是益智節目,和傳統表演無關。",
+   "C": "puppet 是「木偶」,hand puppet show 就是布袋戲。",
+   "D": "variety show 是綜藝節目,但 hand variety show 不是英文說法。"
   },
   "vocab": [
    [
@@ -58,15 +62,17 @@
     "Mazu",
     "n 媽祖"
    ]
-  ]
+  ],
+  "zh": "這間廟以十天的舞獅、歌仔戲和傳統布袋戲表演來慶祝媽祖節。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "4": {
-  "key": "疫苗因致命副作用被禁,修飾 fatal 應為「潛在地」致命。",
+  "key": "疫苗被美國食品藥物管理局禁用,原因是它有 ___ fatal side effects(致命的副作用)。\n空格是副詞,修飾形容詞 fatal;疫苗被禁,是因為副作用「可能」致命,不一定每次都會。\npotentially 是「潛在地、可能地」,所以選 (A)。",
   "opts": {
-   "A": "potentially 潛在地,正確",
-   "B": "delicately 精巧地,不合",
-   "C": "ambiguously 含糊地,不合",
-   "D": "optionally 可選擇地,不合"
+   "A": "potentially 是「潛在地」,potentially fatal(可能致命的)是常見說法。",
+   "B": "delicately 是「精巧地、細緻地」,不能修飾 fatal。",
+   "C": "ambiguously 是「含糊地」,「含糊地致命」說不通。",
+   "D": "optionally 是「可選擇地」,副作用不會是可選擇的。"
   },
   "vocab": [
    [
@@ -81,15 +87,17 @@
     "ban",
     "vt 禁止"
    ]
-  ]
+  ],
+  "zh": "這款新疫苗因為可能造成致命的副作用,被美國食品藥物管理局禁用。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "5": {
-  "key": "主詞需為動名詞,以日期和關鍵字「標註」照片才便於分類。原卷作 help,依一般主動詞一致規則,整個動名詞片語作單數主詞時應用 helps。本站保留原卷文字,答案仍為 A Tagging。",
+  "key": "空格在句首,___ the photos with dates and keywords 是整個主詞,主要動詞是 help,所以空格要放動名詞。\n用日期和關鍵字「標記」照片,才能幫你在檔案裡輕鬆分類;tag 是「加標籤」。\nTagging 是「加上標籤」,所以選 (A)。\n補充:本站保留原卷的 help。依標準主詞動詞一致用法,整個 Tagging the photos with dates and keywords 是動名詞片語,作單數主詞,動詞通常寫成 helps。這不影響本題判斷空格應填 Tagging。",
   "opts": {
-   "A": "Tagging 加標籤,正確",
-   "B": "Flocking 群聚,不合",
-   "C": "Rolling 滾動,不合",
-   "D": "Snapping 猛然折斷/快拍,不合"
+   "A": "Tagging 是「加標籤」,用日期和關鍵字標記照片,才方便分類。",
+   "B": "Flocking 是「群聚、蜂擁」,不能接受詞 the photos。",
+   "C": "Rolling 是「滾動、捲起」,和整理照片無關。",
+   "D": "Snapping 可以是「拍照、快拍」,但「拍照片加上日期和關鍵字」不是在說分類整理。"
   },
   "vocab": [
    [
@@ -100,15 +108,17 @@
     "sort",
     "vt 分類"
    ]
-  ]
+  ],
+  "zh": "用日期和關鍵字為照片加上標籤,可以幫你在檔案裡輕鬆分類。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "6": {
-  "key": "agreeable person 指隨和、好相處的人,呼應 pleasant and easy to get along with;but 後句則提醒隨和的人也不一定凡事都說「好」。",
+  "key": "空格後說這種人 usually pleasant and easy to get along with(通常令人愉快、好相處)。\n好相處的人是「隨和的」人;but 之後提醒:隨和不代表什麼事都會答應。\nagreeable 是「隨和的、好相處的」,和 pleasant、easy to get along with 呼應,所以選 (C)。(四個選項都以母音音素開頭,因此 An 無法區分選項。)",
   "opts": {
-   "A": "enormous 巨大的,不合",
-   "B": "intimate 親密的,不指隨和",
-   "C": "agreeable 隨和的,正確",
-   "D": "ultimate 最終的,不合"
+   "A": "enormous 是「巨大的」,形容體積或數量,不形容個性。",
+   "B": "intimate 是「親密的」,通常形容關係(intimate friends),不是在說一個人好相處。",
+   "C": "agreeable 是「隨和的」,和 pleasant、easy to get along with 呼應。",
+   "D": "ultimate 是「最終的、極致的」,和個性無關。"
   },
   "vocab": [
    [
@@ -123,15 +133,17 @@
     "ultimate",
     "adj 最終的"
    ]
-  ]
+  ],
+  "zh": "隨和的人通常令人愉快又好相處,但別指望他們什麼事都會答應。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "7": {
-  "key": "入口藏在小巷中,路人幾乎「看不見」。",
+  "key": "前半句說餐廳入口藏在小巷深處、夾在許多小店之間。\n藏得這麼隱密,路人「幾乎看不見」入口;be visible to sb 是「被某人看得見」,barely 是「幾乎不」。\nvisible 是「看得見的」,所以選 (B)。",
   "opts": {
-   "A": "identical 相同的,不合",
-   "B": "visible 看得見的,正確",
-   "C": "available 可得的,不合",
-   "D": "remarkable 值得注意的;非凡的,barely remarkable to passersby 語意不通,不表「看不看得見」"
+   "A": "identical 是「完全相同的」,要說 identical to sth,和入口藏起來無關。",
+   "B": "visible 是「看得見的」,barely visible to passersby 就是路人幾乎看不到。",
+   "C": "available 是「可取得的、有空的」,入口不會「對路人有空」。",
+   "D": "remarkable 是「引人注目的」,barely remarkable to passersby 語意不自然,也沒有說出「看不看得見」。"
   },
   "vocab": [
    [
@@ -146,15 +158,17 @@
     "alley",
     "n 巷弄"
    ]
-  ]
+  ],
+  "zh": "這家米其林星級餐廳的入口藏在小巷深處、夾在許多小店之間,路人幾乎看不見。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "8": {
-  "key": "original budget 與 eventual cost(最終花費)對照,高出五成。",
+  "key": "前半句說環島旅行原本的預算(original budget)是五千元,but 後面說 ___ cost 可能高出五成。\n和「原本的預算」對照的是「最後實際的花費」。\neventual 是「最終的」,所以選 (D)。",
   "opts": {
-   "A": "moderate 適度的,不合",
-   "B": "absolute 絕對的,不合",
-   "C": "promising 有希望的,不合",
-   "D": "eventual 最終的,正確"
+   "A": "moderate 是「適度的、中等的」,和「比預算高出五成」矛盾。",
+   "B": "absolute 是「絕對的」,absolute cost 不能和 original budget 形成對照。",
+   "C": "promising 是「有希望的」,不用來形容花費。",
+   "D": "eventual 是「最終的」,eventual cost 和 original budget 形成前後對照。"
   },
   "vocab": [
    [
@@ -165,15 +179,17 @@
     "budget",
     "n 預算"
    ]
-  ]
+  ],
+  "zh": "我環島旅行原本的預算是新台幣五千元,但最後的花費可能會高出五成。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "9": {
-  "key": "go on a quest for 為尋找某物而展開探尋,符合找恐龍化石。",
+  "key": "Adam 看了自然史節目後,決定去南達科他州找恐龍化石。\ngo on a quest for sth 是「去尋找、探尋某物」,後面的 for dinosaur fossils 就是要找的東西。\nquest 是「探尋、追尋」,所以選 (D)。",
   "opts": {
-   "A": "trial 審判/試驗,不合",
-   "B": "route 路線;語法上可接 for,但 go on a route for fossils 不表「去尋找化石」,語意不合",
-   "C": "strike 罷工,不合",
-   "D": "quest 探尋,正確"
+   "A": "trial 是「審判、試驗」,go on trial 是「受審」,和找化石無關。",
+   "B": "route 是「路線」,語法上可接 for,但 go on a route for fossils 不表示「去尋找化石」。",
+   "C": "strike 是「罷工」,go on strike 是罷工,和找化石無關。",
+   "D": "quest 是「探尋」,go on a quest for dinosaur fossils 正是去找恐龍化石。"
   },
   "vocab": [
    [
@@ -184,15 +200,17 @@
     "fossil",
     "n 化石"
    ]
-  ]
+  ],
+  "zh": "看了一個自然史電視節目後,Adam 決定到南達科他州尋找恐龍化石。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "10": {
-  "key": "櫻花盛開的山谷在陽光下如少女般「臉紅/泛紅」,blush 為比喻。",
+  "key": "前面說到處盛開著粉紅色的櫻花,後面把山谷比成 a young bride(年輕的新娘)。\n新娘會害羞「臉紅」,滿山粉紅的櫻花就像山谷泛起紅暈;這是擬人化的比喻。\nblush 是「臉紅」,主詞 the valley 是單數,用 blushes,所以選 (B)。",
   "opts": {
-   "A": "bounces 彈跳,不合",
-   "B": "blushes 臉紅,正確",
-   "C": "polishes 擦亮,不合",
-   "D": "transfers 轉移,不合"
+   "A": "bounces 是「彈跳」,和粉紅櫻花、新娘的比喻無關。",
+   "B": "blushes 是「臉紅」,粉紅的櫻花讓山谷像害羞的新娘一樣泛紅。",
+   "C": "polishes 是「擦亮」,山谷不會自己擦亮,也接不上 like a young bride。",
+   "D": "transfers 是「轉移、調動」,和比喻無關。"
   },
   "vocab": [
    [
@@ -203,7 +221,9 @@
     "blossom",
     "n 花"
    ]
-  ]
+  ],
+  "zh": "粉紅色的櫻花處處盛開,山谷在明亮的春日陽光下,就像年輕的新娘一樣泛起紅暈。",
+  "src": "本站自寫詳解草稿,待老師審核(格式比照 113、114 年第 1–10 題)。題目、選項已對照大考中心 111 學年度試題本;正解已依 ChatGPT 對照大考中心正式公告整理的答案核對,30 題全部一致(2026-11-19);本機未直接查看答案公告(開發環境連不到 ceec.edu.tw)。"
  },
  "11": {
   "key": "Booth 開了第一家二手書店,是這個概念的「發起」者。",
@@ -652,7 +672,7 @@
   "opts": {
    "A": "符合 resisted the urging of governments",
    "B": "抗拒原因文中未說是因奴役",
-   "C": "until recently 才需獨力殺獅,今已非必要",
+   "C": "原文說直到不久以前(up until recently),獨力殺獅是男孩成為「戰士」的唯一方式,不是成年的條件",
    "D": "文中未提女性農耕"
   },
   "vocab": [
@@ -744,7 +764,7 @@
   "opts": {
    "A": "文中只給兩年銷售額,無倍增說法",
    "B": "符合 having witnessed the metal helmet in the War",
-   "C": "1930 年代才在大型工程強制使用",
+   "C": "原文只舉 1931、1933 年的大型工程為例,不能據此推定首次強制配戴的確切年份,也沒說 1920 年代已是建築工人的標準配備",
    "D": "顏色是依角色區分,不是產業"
   },
   "vocab": [

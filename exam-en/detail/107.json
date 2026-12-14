@@ -1,0 +1,943 @@
+{
+ "q": {
+  "16": {
+   "ans": "B",
+   "why": "However 表示和前一句「創造力是少數人才有的特質」相反,後面又說創造力是人人都有的潛能,所以用 less A than B「與其說是 A,不如說是 B」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "creativity is some unusual trait enjoyed by the few",
+     "say": "第 1 段:過去一直以為創造力只屬於少數人。"
+    },
+    {
+     "at": "p1",
+     "text": "a sign of rare genius than a natural human potential",
+     "say": "空格後:less…than 把重點放在 than 後面的「天生的潛能」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "more…than 會變成「創造力比較是罕見天才的象徵,而不是人人都有的潛能」,和 However 的轉折以及下一句「可以培養」相反。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "A",
+   "why": "休息可以幫助「激發」一瞬間的靈感,和後面的 stimulate new ideas(刺激新想法)並列;spark 是「引發、激發」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "a moment of insight",
+     "say": "空格後:受詞是一瞬間的靈感。"
+    },
+    {
+     "at": "p2",
+     "text": "or stimulate new ideas",
+     "say": "空格後:用 or 並列 stimulate,空格的動詞意思應相近。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "drill 是「鑽孔;反覆操練」,靈感是突然被引發的,不是被鑽出來或操練出來的。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "C",
+   "why": "公司鼓勵員工「參加」各種放鬆活動,例如玩彈珠台、在園區散步;take part in 是「參與」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "all sorts of relaxing activities, such as playing pinball",
+     "say": "空格後:受詞是放鬆的活動,是去參加的事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "put up with 是「忍受」,文法上可以接活動,但「鼓勵員工忍受放鬆活動」不合理;放鬆活動是讓人休息的,不需要忍受。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "C",
+   "why": "空格前 the mind turns inward 是完整子句,空格後 it can subconsciously puzzle over… 也是完整子句;where 在這裡承接「心思轉向內在」這個情境,意近「在這樣的狀態下」,所以選 where。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the mind turns inward,",
+     "say": "空格前:完整子句,心思轉向內在。"
+    },
+    {
+     "at": "p2",
+     "text": "it can subconsciously puzzle over subtle meanings and connections",
+     "say": "空格後:子句結構完整,要用關係副詞而非關係代名詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "詞性不合",
+     "say": "which 是關係代名詞,在子句裡要當主詞或受詞;但後面 it can… puzzle over subtle meanings and connections 已經完整,沒有位置給 which。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "D",
+   "why": "突破往往出現在人們冒險「超出」原本的日常習慣或專業領域時,下一句也舉學新技能、去新國家為例;venture beyond 是「冒險走出…之外」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "their usual routines or areas of expertise",
+     "say": "空格後:原本的習慣和專業領域。"
+    },
+    {
+     "at": "p3",
+     "text": "learning new skills or traveling to new countries",
+     "say": "下一句例子:都是走出熟悉範圍的做法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "venture into 是「冒險進入」,會變成走進自己平常的習慣和專業領域;但下一句的例子是學新技能、去新國家,是要走出熟悉的範圍。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "B",
+   "why": "前後兩個子句是讓步關係:雖然吸油的特性對衛生不太好,但對環境可能很有幫助;While 在句首可表「雖然」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "might not always be so great for our hygiene",
+     "say": "空格後:吸油對衛生不好。"
+    },
+    {
+     "at": "p1",
+     "text": "it can be great for the environment",
+     "say": "主要子句:卻對環境很好,前後相對。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "As long as 是「只要」,會變成「只要它對衛生不好,它就對環境很好」,這種條件關係不合邏輯;前後是在對比好處和壞處。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "D",
+   "why": "人類頭髮被稱為終極的可再生「資源」,冒號後還說它的供應無限(unlimited supply);renewable resource 是「可再生資源」的固定搭配。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the ultimate renewable",
+     "say": "空格前:renewable 常和 resource 搭配。"
+    },
+    {
+     "at": "p2",
+     "text": "of which there is an unlimited supply",
+     "say": "空格後:頭髮的供應無限,是可以一直取用的資源。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "ingredient 是「材料、成分」;頭髮確實可以拿來做吸油墊的材料,但這句強調的是可再生(renewable)、供應無限(unlimited supply)、用來清理漏油的資源,所以選 resource。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "B",
+   "why": "收集頭髮和動物毛做成墊子和掃把,是為了吸掉漏油,也就是「清理」每年發生的漏油;clean up after 是「在…之後收拾善後」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the thousands of oil spills that happen each year",
+     "say": "空格後:受詞是每年發生的漏油事件。"
+    },
+    {
+     "at": "p2",
+     "text": "to absorb the oil",
+     "say": "下一句:頭髮做成的墊子用來吸油,是在清理漏油。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "run out of 是「用完」,「收集頭髮來用完漏油事件」說不通;這裡是要清除漏油。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "C",
+   "why": "空格在名詞 waters 前,要用形容詞性的分詞;水域是「被」漏油污染的,用表被動的過去分詞 polluted。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "waters to absorb the oil",
+     "say": "空格後:墊子送到有油的水域吸油,這些水域是被污染的。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語態不合",
+     "say": "polluting 是主動,polluting waters 是「造成污染的水域」;但這裡的水是被漏油污染的一方,要用 polluted。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "A",
+   "why": "美國每天剪下大量頭髮和動物毛,後面又稱它們為 leftover(剩下的),表示這些是「不需要的」毛髮,正好拿來回收利用。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "300,000 pounds of hair and fur are cut",
+     "say": "前一句:每天剪下大量毛髮。"
+    },
+    {
+     "at": "p3",
+     "text": "leftover hair and fur",
+     "say": "後一句:剩下沒用的毛髮,和 unneeded 呼應。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "excluded 是「被排除在外的」,指刻意不被納入某個群體或範圍;剪下的毛髮只是沒用了,不是被排除,說成「收集被排除的毛髮」不通。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "A",
+   "why": "know 後面接兩個受詞:that they are dreaming 和空格引導的名詞子句;of 後面缺受詞,用 what 表示「夢到的內容」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "know that they are dreaming and",
+     "say": "空格前:know 的第二個受詞要是名詞子句。"
+    },
+    {
+     "at": "p1",
+     "text": "they are dreaming of",
+     "say": "空格後:of 缺受詞,由 what 補上。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "which 當疑問詞也能引導名詞子句,但它是指「在特定幾個選項中的哪一個」,這裡沒有可供選擇的範圍,要說的是夢到的內容,用 what。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "D",
+   "why": "空格後用分號對比:做白日夢時身體是醒著的(awake),所以做清醒夢時身體是「睡著的」asleep。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "his/her body is awake",
+     "say": "空格後:做白日夢時身體醒著,和清醒夢形成對比。"
+    },
+    {
+     "at": "p1",
+     "text": "daydreams are really just waking thoughts",
+     "say": "下一句:白日夢只是醒著時的想法,反過來清醒夢是在睡眠中。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "absent 是「缺席的、不在場的」,「身體缺席」說不通,也不能和 awake 形成醒著與睡著的對比。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "C",
+   "why": "Yet 表示轉折,下一句說清醒夢是發揮大腦未用能力的機會,所以它「不只是」一個清楚的夢;more than 是「不只是」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Yet, lucid dreaming is",
+     "say": "空格前:Yet 表示要說出比「清楚的夢」更多的意義。"
+    },
+    {
+     "at": "p2",
+     "text": "It is your chance to play around with the extraordinary abilities",
+     "say": "下一句:清醒夢還能讓人運用非凡的能力。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "nothing but 是「只不過是」,會變成「清醒夢只不過是清楚的夢」,和下一句說它能發揮大腦潛能相反。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "A",
+   "why": "空格後一句把前一句「玩轉大腦未使用部分的能力」換個說法,說成「在睡覺時好好利用大腦最深層的區域」,是重述,用 In other words。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the extraordinary abilities buried in unused parts of your brain",
+     "say": "前一句:大腦未用部分的能力。"
+    },
+    {
+     "at": "p2",
+     "text": "put the deepest areas of your brain to good use",
+     "say": "空格後:同一件事換句話說。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "On the contrary 是「相反地」,用來帶出和前面相反的說法;但後一句和前一句意思一致,沒有相反。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "B",
+   "why": "醒著時是平凡人,睡著時卻可以是超級英雄,「不論」你在現實生活中是誰;regardless of 是「不管、不論」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "an everyday Jane Doe or John Smith while awake but a superhero while sleeping",
+     "say": "空格前:現實身分平凡,夢中卻能當英雄。"
+    },
+    {
+     "at": "p2",
+     "text": "who you are in real life",
+     "say": "空格後:現實中的身分不影響夢中的你。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "with respect to 是「關於、就…而言」,會變成「就你現實中是誰而言,你是超級英雄」,意思不通;這裡要表示現實身分不重要。"
+    }
+   ]
+  },
+  "31": {
+   "ans": "C",
+   "why": "下一句說這些故事沒有一個被證實完全正確,表示關於幸運籤餅的起源有好幾種說法「互相競爭」;competing 修飾 stories。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "There are several",
+     "say": "空格前:有好幾個故事,要用形容詞修飾 stories。"
+    },
+    {
+     "at": "p1",
+     "text": "None of them, however, has been proven to be entirely true.",
+     "say": "下一句:各說各話、沒有定論,是互相競爭的說法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "successful 是形容詞,位置可以,但「好幾個成功的故事」和下一句「沒有一個被證實」接不上;successful 要留給第 34 題。"
+    }
+   ]
+  },
+  "32": {
+   "ans": "I",
+   "why": "主詞 One of these stories 是單數,缺現在式動詞;trace A back to B 是「把 A 追溯到 B」,故事把籤餅的起源追溯到 13、14 世紀的中國。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the cookie’s origin back to 13th- and 14th-century China",
+     "say": "空格後:受詞 + back to + 時間地點,是 trace…back to 的句型。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "搭配不當",
+     "say": "contained 是「包含」,沒有 contain…back to 的用法,也說不出「追溯起源」的意思;contained 要留給第 37 題。"
+    }
+   ]
+  },
+  "33": {
+   "ans": "F",
+   "why": "藏在月餅裡、要推翻蒙古人的革命計畫,當然是「祕密的」計畫;secret 是形容詞,修飾 plans。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "plans for a revolution to overthrow the Mongols",
+     "say": "空格後:要推翻統治者的計畫。"
+    },
+    {
+     "at": "p2",
+     "text": "were hidden in mooncakes",
+     "say": "後半句:計畫被藏在月餅裡,是祕密的。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "successful 也是形容詞,但紙條藏在月餅裡時革命還沒發生,說「成功的計畫」不合;革命成功是下一句才說的,第 34 題要用 successful。"
+    }
+   ]
+  },
+  "34": {
+   "ans": "G",
+   "why": "革命最後促成明朝建立,表示它「成功了」;turn out to be + 形容詞,用 successful。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "eventually led to the formation of the Ming Dynasty",
+     "say": "空格後:革命最後建立明朝,是成功的結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "語意不合",
+     "say": "turned out to be secret 文法上可以,但「革命結果是祕密的」和「最後建立了明朝」的因果接不上;secret 已用在第 33 題。"
+    }
+   ]
+  },
+  "35": {
+   "ans": "J",
+   "why": "the ___ we know of today as fortune cookies 指今天被叫做幸運籤餅的那種「點心」;the 後面要用名詞,treats 是「點心、零嘴」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "we know of today as fortune cookies",
+     "say": "空格後:空格的東西今天被稱為 fortune cookies,一定是食物。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "語意不合",
+     "say": "tastes 是「口味」,口味不能被稱作 fortune cookies;被叫做幸運籤餅的是點心本身。tastes 要留給第 39 題。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "A",
+   "why": "Another ___ claims that… 要用單數名詞當主詞,指另一種「說法」;account 是「敘述、說法」,呼應前文的 stories。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "claims that David Jung",
+     "say": "空格後:動詞 claims,主詞要是單數名詞,且是一種說法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "詞性不合",
+     "say": "competing 是形容詞(或分詞),Another competing 後面缺名詞,不能當 claims 的主詞。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "D",
+   "why": "主詞 Each cookie 後缺動詞,整段用過去式敘述;每塊餅乾裡面「包含」一張寫著聖經語錄的紙條,用 contained。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "a strip of paper inside with an inspirational Bible quotation on it",
+     "say": "空格後:受詞是餅乾裡面的紙條。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "E",
+     "kind": "語意不合",
+     "say": "replaced 也是及物動詞過去式,但「每塊餅乾取代了一張紙條」說不通;紙條是放在餅乾裡面的,要用 contained。replaced 要留給第 40 題。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "B",
+   "why": "主詞 the fortune cookie 後缺動詞,後面直接接時間地點,不接受詞;first appeared 是「首次出現」,用不及物動詞 appeared。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "in either 1907 or 1914 in San Francisco",
+     "say": "空格後:只接時間和地點,沒有受詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語法不合",
+     "say": "contained 是及物動詞,後面一定要接受詞;the fortune cookie first contained in 1907 缺受詞,不成句,而且 contained 已用在第 37 題。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "H",
+   "why": "萩原把食譜改甜,是為了迎合美國人的「口味」;appeal to American tastes 是「投美國人所好」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "Hagiwara sweetened the recipe to appeal to American",
+     "say": "空格前:把食譜加甜,是為了迎合美國人的口味。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "treats 是「點心」,appeal to American treats「迎合美國的點心」說不通;appeal to 後面接人或人的喜好,而且 treats 已用在第 35 題。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "E",
+   "why": "replace A with B 是「用 B 取代 A」;華人餐廳老闆抄了食譜,把感謝紙條換成籤詩紙條,replaced 和 had copied 平行,都當過去分詞。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "had copied the recipe and",
+     "say": "空格前:和 had copied 平行,要用過去分詞。"
+    },
+    {
+     "at": "p4",
+     "text": "the thank-you notes with fortune notes",
+     "say": "空格後:A with B,是 replace A with B 的句型。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "搭配不當",
+     "say": "contained 雖然也是過去分詞,但 contain 沒有 contain A with B 的用法;要表示換成另一種紙條,只能用 replaced。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "D",
+   "why": "文章依時間順序介紹白宮:1790 年選址、1792 年動工、1800 年 John Adams 成為第一位入住的總統,接著談歷任總統開放參觀的做法,最後講 1901 年定名,主旨是白宮的歷史。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "In 1790, President George Washington declared",
+     "say": "第 1 段:從白宮的選址和興建講起。"
+    },
+    {
+     "at": "p3",
+     "text": "President Theodore Roosevelt officially gave the White House its current name in 1901.",
+     "say": "第 3 段:最後講到白宮名稱的演變,整篇都是在講白宮的過往。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太小",
+     "say": "設計只在第 1 段提到 James Hoban 的設計得獎,其餘內容是興建、入住、開放參觀和名稱的歷史。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "A",
+   "why": "this practice 要往前找一種「做法」:本段開頭說 Jefferson 舉辦第一次就職開放參觀,林肯也照做,後來就職人潮多到白宮容納不下,造成問題。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Thomas Jefferson held the first inaugural open house in 1805",
+     "say": "第 2 段:這個做法的起點是就職開放參觀。"
+    },
+    {
+     "at": "p2",
+     "text": "the inaugural crowds became far too large",
+     "say": "第 2 段:就職開放參觀帶來的人潮太多,就是 this practice 造成的問題。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "人潮多到無法舒適容納(accommodate comfortably)是這個做法造成的問題,不是造成問題的做法本身。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "C",
+   "why": "第 1 段說 Washington 宣布聯邦政府設在波多馬克河畔的區域,之後才開始籌備、舉辦設計比賽,他也督導了興建,所以發起興建的是 Washington。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "President George Washington declared that the federal government would reside",
+     "say": "第 1 段:Washington 先宣布政府所在地,興建工作由此開始。"
+    },
+    {
+     "at": "p1",
+     "text": "President Washington oversaw the construction of the house",
+     "say": "第 1 段:他也督導了興建過程。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "James Hoban 是在設計比賽中得獎的建築師,負責的是設計;發起興建並督導的是 Washington。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "B",
+   "why": "第 1 段說白宮的設計者是愛爾蘭出生的建築師 James Hoban,不是美國總統,所以 (B) 與原文不符。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the Irish-born architect James Hoban won the gold medal",
+     "say": "第 1 段:設計者是建築師 Hoban,不是總統。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文有提(其實為真)",
+     "say": "第 2 段說白宮除了戰時以外一直開放參觀(except during wartime),表示戰時不開放,(C) 與原文相符,不是本題答案。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "C",
+   "why": "第 3 段問為什麼 2012 年夏天特別適合病毒和蚊子,並說明氣候和經濟危機的影響;第 4 段再說政府不作為也是原因,整篇在談西尼羅病毒滋生的條件。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Why was the summer of 2012 so hospitable to the West Nile virus",
+     "say": "第 3 段:文章重點是什麼條件讓病毒與蚊子大量繁殖。"
+    },
+    {
+     "at": "p4",
+     "text": "Tropical infections are thus as much related to government inaction as they are to climate.",
+     "say": "第 4 段:結論把氣候和政府不作為都列為病毒擴散的條件。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "範圍太小",
+     "say": "政府是否盡力防疫主要在第 4 段討論(第 2 段只提到市府宣布緊急狀態、空中噴藥),而且只是病毒擴散的條件之一;文章還談了氣候、經濟危機等其他因素。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "A",
+   "why": "第 1 段說如果出現症狀,通常在被蚊子叮咬後 3 到 14 天出現,也就是兩週以內。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "symptoms typically develop between 3 to 14 days after a mosquito bite",
+     "say": "第 1 段:3 到 14 天,就是兩週以內。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "約五分之一(1 in 5)的人出現的是發燒、頭痛、身體痠痛,而且大多一週左右就好;出現高燒、癱瘓、昏迷等嚴重症狀的只有約 150 分之 1,而且 1 in 5 也不是「超過」20%。"
+    }
+   ]
+  },
+  "47": {
+   "ans": "A",
+   "why": "第 2 段說達拉斯宣布進入緊急狀態,並開始從空中噴灑殺蟲劑來殺蚊子。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "began aerial spraying of a pesticide to kill the mosquitoes",
+     "say": "第 2 段:aerial spraying 就是從空中噴灑。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "第 3 段提到被棄置的房子留下游泳池,成了蚊子的溫床,但沒有說達拉斯把游泳池的水排乾。"
+    }
+   ]
+  },
+  "48": {
+   "ans": "D",
+   "why": "第 3 段把 2012 年疫情歸因於天氣:極為溫和的冬天讓比平常更多的蚊子存活下來,也就是前一個冬天不像平常那麼冷。這是文章對 2012 年疫情提出的天氣因素;第 4 段另指出達拉斯郡沒有落實檢測死鳥、設置捕蚊器等防疫措施,但四個選項中只有 (D) 與原文相符。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "An extremely mild winter allowed more mosquitoes than usual to survive",
+     "say": "第 3 段:2012 年疫情的背景原因之一,溫和的冬天讓更多蚊子活下來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提",
+     "say": "第 4 段批評達拉斯沒有檢測死鳥、沒有設捕蚊器,但沒有提到政府是否及時發出警告。"
+    }
+   ]
+  },
+  "49": {
+   "ans": "C",
+   "why": "arid 後面用 where there are limited water resources 說明,前面也說這些地區的淡水可能短缺,所以 arid 是「乾燥的」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "fresh water can be in short supply",
+     "say": "第 1 段:這些地區淡水短缺。"
+    },
+    {
+     "at": "p1",
+     "text": "where there are limited water resources",
+     "say": "第 1 段:沙烏地阿拉伯等地水資源有限,就是乾燥的地區。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "Remote 是「偏遠的」;文中說明這些地區的特點是水資源有限,和地點偏不偏遠無關。"
+    }
+   ]
+  },
+  "50": {
+   "ans": "A",
+   "why": "第 2 段說海水淡化需要大量能源,能源和技術都很貴,最後一句直接說淡化海水可能很昂貴,主旨是成本高。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "requires a lot of energy",
+     "say": "第 2 段:淡化海水很耗能。"
+    },
+    {
+     "at": "p2",
+     "text": "desalinating water can be costly",
+     "say": "第 2 段:結論是淡化海水成本很高。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "第 2 段說的是淡化海水「需要」大量能源,不是在淡化過程中「產生」能源。"
+    }
+   ]
+  },
+  "51": {
+   "ans": "B",
+   "why": "第 3 段說海洋生物可能被吸進淡化廠,殺死小魚苗和浮游生物,擾亂食物鏈。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Sea life can get sucked into desalination plants",
+     "say": "第 3 段:海洋生物被吸進淡化廠。"
+    },
+    {
+     "at": "p3",
+     "text": "upsetting the food chain",
+     "say": "第 3 段:擾亂食物鏈。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "第 2 段說鹽很容易溶於水,形成的化學鍵卻很難打斷;也就是混合容易、除鹽困難,(A) 說反了。"
+    }
+   ]
+  },
+  "52": {
+   "ans": "D",
+   "why": "第 4 段說儘管有經濟和環境上的障礙,海水淡化愈來愈有吸引力,各方正在競相尋找更便宜、更乾淨的方法,而且有令人期待的新發現,作者的態度是充滿希望。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "desalination is becoming increasingly attractive",
+     "say": "第 4 段:海水淡化愈來愈受青睞。"
+    },
+    {
+     "at": "p4",
+     "text": "promising new findings are being reported",
+     "say": "第 4 段:promising(有希望的)新發現,顯示作者看好未來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "第 2、3 段確實談到成本和環境問題,但第 4 段用 Despite 轉折,說明作者對淡化的未來仍然樂觀,不是懷疑。"
+    }
+   ]
+  },
+  "53": {
+   "ans": "B",
+   "why": "第 1 段以巴比倫的嚇人搖籃曲開頭,第 2 段問歌詞內容有什麼作用,第 3 段說搖籃曲大部分的作用是幫母親說出擔憂,整篇談搖籃曲的功能。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Then, what is the function of the content?",
+     "say": "第 2 段:提出歌詞有什麼作用的問題。"
+    },
+    {
+     "at": "p3",
+     "text": "a large part of the function of lullabies is to help a mother vocalize her worries and concerns",
+     "say": "第 3 段:說明搖籃曲對母親的功能。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "範圍太小",
+     "say": "嚇人的搖籃曲只是第 1 段的開頭例子,用來引出搖籃曲常帶有黑暗意涵;文章後面的重點是搖籃曲的功能。"
+    }
+   ]
+  },
+  "54": {
+   "ans": "D",
+   "why": "前文說這首搖籃曲傳達的訊息(its message)一點也不令人安心,dark undertones 指許多搖籃曲歌詞裡隱含的黑暗意思,最接近 Messages。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "its message is far from comforting",
+     "say": "第 1 段:前面先說歌詞傳達的訊息很嚇人。"
+    },
+    {
+     "at": "p1",
+     "text": "have dark undertones",
+     "say": "第 1 段:undertones 是歌詞底下隱含的意思、弦外之音。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "consequences 在第 1 段確實出現過(terrifying consequences),但那是歌詞警告寶寶會有的可怕後果;undertones 指的是搖籃曲裡隱含的意思,不是後果。"
+    }
+   ]
+  },
+  "55": {
+   "ans": "A",
+   "why": "第 2 段用 Research has shown 帶出搖籃曲用得正確時可以安撫、甚至可能幫助嬰兒復原,作者是用研究來支持安撫效果。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Research has shown that lullabies, when used correctly, can soothe",
+     "say": "第 2 段:用研究結果說明安撫效果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "巴比倫的搖籃曲是歷史上的例子,但作者用它來說明搖籃曲常有黑暗的意涵、有些會提供勸告,不是用來證明安撫效果。"
+    }
+   ]
+  },
+  "56": {
+   "ans": "C",
+   "why": "第 2 段說搖籃曲能安撫嬰兒,第 3 段又說搖籃曲可以幫母親說出擔憂,是母親的一種療癒,所以它不只安撫寶寶,也安撫母親。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "can soothe and possibly even help to heal an infant",
+     "say": "第 2 段:搖籃曲能安撫嬰兒。"
+    },
+    {
+     "at": "p3",
+     "text": "Lullabies, therefore, serve as therapy for the mother.",
+     "say": "第 3 段:搖籃曲也是母親的療癒。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "第 2 段說寶寶回應的是照顧者的聲音和音樂的節奏、旋律,不是歌曲的內容(not the content of the song),所以不是對歌詞也有反應。"
+    }
+   ]
+  }
+ },
+ "g": {},
+ "tr": [
+  {
+   "ref": "In recent years, there have been more and more super typhoons, which often cause serious disasters.",
+   "alts": [
+    {
+     "en": "Recently, an increasing number of super typhoons have hit, often resulting in severe damage.",
+     "note": "「越來越多」也可用 an increasing number of + 複數名詞(動詞用複數);分詞 resulting in 表結果。"
+    }
+   ],
+   "checks": [
+    "「近年來」用現在完成式 there have been;「越來越多」寫 more and more + 複數名詞 super typhoons。",
+    "用 , which often cause… 補充說明,先行詞是複數 typhoons,動詞用 cause 不加 s。"
+   ]
+  },
+  {
+   "ref": "When a typhoon strikes, we should prepare enough food, stay indoors, and, if necessary, move quickly to a safe place.",
+   "checks": [
+    "should 後接三個並列原形動詞 prepare, stay, move,保持平行結構,別寫成 staying / to move。",
+    "「若有必要」寫 if necessary,不能漏;「待在室內」是副詞 indoors,不寫 in indoor。"
+   ]
+  }
+ ],
+ "kv": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ]
+}

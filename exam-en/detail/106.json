@@ -1,0 +1,1009 @@
+{
+ "q": {
+  "16": {
+   "ans": "B",
+   "why": "照鏡子要說 look into the mirror(往鏡子裡看),這樣才會在下睫毛根部看到小紅點。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the mirror to find a tiny red spot",
+     "say": "空格後:往鏡子裡看,才發現紅點。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "check out the mirror 是去看看、檢查鏡子這個東西;這裡是照鏡子看自己的眼皮,要用 look into。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "C",
+   "why": "These ___ 指前面提到的眼皮疼痛和小紅點,這些是針眼剛開始時的「症狀」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a bit of pain on your eyelid",
+     "say": "前文:眨眼時眼皮會痛。"
+    },
+    {
+     "at": "p1",
+     "text": "are probably the beginning of an eye stye",
+     "say": "空格後:這些是針眼的開端,也就是生病的徵兆。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "incidents 是「事件」,指發生的事情;疼痛和紅點是身體出現的病徵,不是事件。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "D",
+   "why": "細菌原本在鼻子裡,揉完鼻子再揉眼睛,就被「轉移」到眼睛;be transferred to 是「被轉移到」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "These bacteria are found in the nose",
+     "say": "空格前:細菌原本在鼻子裡。"
+    },
+    {
+     "at": "p2",
+     "text": "when you rub your nose, then your eye",
+     "say": "空格後:先揉鼻子再揉眼睛,細菌就從鼻子跑到眼睛。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "be exposed to 文法可以,但意思是「暴露於…」,會變成細菌暴露在眼睛之下,說不出細菌從鼻子被帶到眼睛。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "D",
+   "why": "前面說針眼有時看起來不太舒服,後面說它通常無害,前後語氣相反,用 Although「雖然」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "a stye can look unpleasant at times",
+     "say": "空格後:看起來不舒服,是負面的。"
+    },
+    {
+     "at": "p3",
+     "text": "it is usually harmless",
+     "say": "主要子句:但通常無害,語氣轉折。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "As 在這裡是「因為」,會變成「因為看起來不舒服,所以通常無害」,因果說不通。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "A",
+   "why": "把溫毛巾輕壓、貼在眼皮上,用 press A against B「把 A 壓在 B 上」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "gently pressing a warm washcloth",
+     "say": "空格前:輕壓溫毛巾。"
+    },
+    {
+     "at": "p3",
+     "text": "your eyelid for 10 minutes",
+     "say": "空格後:壓的位置是眼皮。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "搭配不當",
+     "say": "about 是「關於;在…附近」,press A about B 不是表示「把 A 壓在 B 上」的說法;要貼著眼皮壓要用 against。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "D",
+   "why": "前面是否定意味的「窮人不一定買得到鞋」,後面再進一步說合腳的鞋,用 let alone「更不用說」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "shoes are not always readily available for people living in poverty",
+     "say": "空格前:連鞋子都不一定有,是否定語境。"
+    },
+    {
+     "at": "p1",
+     "text": "shoes that are the right size",
+     "say": "空格後:更難得到的是合腳的鞋。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "except for 是「除了…之外」,會變成「窮人不一定有鞋,但合腳的鞋除外」,好像合腳的鞋反而容易取得,和文意相反。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "C",
+   "why": "孩子腳長大了只能穿太小的鞋,只好「將就」;make do with 是「湊合著用」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "he/she is likely to have grown out of them",
+     "say": "前一句:孩子很快就穿不下鞋子了。"
+    },
+    {
+     "at": "p1",
+     "text": "with shoes that are too small",
+     "say": "空格後:make do with 太小的鞋。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "get done with 是「把…做完、結束」,會變成孩子必須「結束」太小的鞋;前文是說孩子沒有新鞋,只能繼續穿太小的鞋。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "A",
+   "why": "這種鞋能隨著腳長大而「調整」尺寸,下一段也說它可以在三個地方放大。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "as their feet grow",
+     "say": "空格後:隨著腳長大改變尺寸。"
+    },
+    {
+     "at": "p2",
+     "text": "can expand in three places",
+     "say": "第 2 段:鞋子可以在三處放大,就是在調整尺寸。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "overlook 是「忽略」,這種鞋的重點是可以改變尺寸配合腳的成長,不是讓孩子忽略鞋子尺寸。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "B",
+   "why": "說商品「有幾種尺寸、顏色」用 come in;They come in two sizes 是「有兩種尺寸」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "two sizes",
+     "say": "空格後:接尺寸,用 come in。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "come from 是「來自」,「鞋子來自兩種尺寸」說不通;這裡在說鞋子有兩種尺寸可選。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "B",
+   "why": "前半句說鞋跟和鞋頭的帶子控制長度,後半句說兩側的帶子調整寬度,兩件事對照,用連接詞 while「而」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The straps on the heel and toe control the length of the shoe",
+     "say": "空格前:前後兩組帶子各管一件事。"
+    },
+    {
+     "at": "p2",
+     "text": "the two on either side allow for different widths",
+     "say": "空格後:是有主詞、動詞的完整子句,要用連接詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "詞性不合",
+     "say": "with 是介系詞,後面不能接 the two… allow… 這樣有動詞的完整子句;要連接兩個子句得用連接詞 while。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "D",
+   "why": "前一句說研究證實天氣會影響心情,壞天氣帶來焦慮和疲倦;由此很多人「因此」相信壞天氣會降低效率,用 Accordingly。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "cold, rainy days bring anxiety and fatigue",
+     "say": "前文:壞天氣讓人焦慮、疲倦。"
+    },
+    {
+     "at": "p1",
+     "text": "many people believe that bad weather can reduce productivity",
+     "say": "空格後:從前面的研究推出的看法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "In contrast 是「相對地」,用在前後相反時;這裡後句是順著前句推出的結論,不是對比。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "A",
+   "why": "however 表示轉折:大家以為壞天氣降低效率,研究卻發現壞天氣時人更專心,所以信念和實際之間有「落差」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "There is, however, a significant",
+     "say": "空格前:however 表示和前段的看法不同。"
+    },
+    {
+     "at": "p2",
+     "text": "workers are actually most productive when the weather is lousy",
+     "say": "段末:實際結果和一般人的信念相反。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "link 是「關聯」,說信念和實際效果有很大的關聯,和 however 以及後文「實際上壞天氣最有效率」的轉折相反。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "B",
+   "why": "研究用了兩種資料:實驗室的實驗數據,「以及」對一家日本銀行的實地觀察,用 as well as 並列。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "laboratory experiments",
+     "say": "空格前:第一種資料來源。"
+    },
+    {
+     "at": "p2",
+     "text": "observations of a mid-sized Japanese bank in real life",
+     "say": "空格後:第二種資料來源,和前者並列。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "due to 是「由於」,會變成實驗數據「是因為」實地觀察而來;兩者其實是並列的兩種資料。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "C",
+   "why": "天氣不好時,人們不會去想下班後可以「從事」的活動;engage in activities 是「從事活動」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "rather than thinking about activities they could",
+     "say": "空格前:想著可以去做的活動。"
+    },
+    {
+     "at": "p2",
+     "text": "outside of work",
+     "say": "空格後:下班後的活動。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "approve of 是「贊成」,文法可以,但「下班後他們可能贊成的活動」不合;會讓人分心的是想著下班後能去「做」的事。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "B",
+   "why": "戶外活動的照片會讓員工分心,「因此」降低生產力;lower 當動詞是「降低」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "can greatly distract workers and thus",
+     "say": "空格前:分心是原因,thus 帶出結果。"
+    },
+    {
+     "at": "p2",
+     "text": "only if nothing reminds them of good weather",
+     "say": "段末:只有在沒東西讓人想起好天氣時才最有效率,反過來說,被提醒就會降低生產力。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "reform 是「改革、改進」,分心不會改進生產力;段末說只有沒東西讓人想起好天氣時,員工才最有效率。"
+    }
+   ]
+  },
+  "31": {
+   "ans": "C",
+   "why": "no culture ___ onions quite as much as the ancient Egyptians 要過去式及物動詞;下文說洋蔥對埃及人有精神意義、象徵永生,表示他們最「推崇」洋蔥。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "quite as much as the ancient Egyptians",
+     "say": "空格後:和埃及人比較喜愛的程度。"
+    },
+    {
+     "at": "p1",
+     "text": "it held significant",
+     "say": "下一句:洋蔥對埃及人有重大的意義,說明他們特別推崇洋蔥。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "reflected 也是過去式動詞,但「沒有文化像埃及人那樣反映洋蔥」說不通;reflected 要留給第 34 題。"
+    }
+   ]
+  },
+  "32": {
+   "ans": "G",
+   "why": "前一句說洋蔥對埃及人不只是食物或藥物,空格要形容藥物以外的意義,即「精神上的」意義;spiritual 修飾 meaning。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the onion was not just food or medicine",
+     "say": "空格前:不只是食物或藥,要說另一種層次的意義。"
+    },
+    {
+     "at": "p1",
+     "text": "Onions were considered to be",
+     "say": "下一句:洋蔥被視為永生的象徵,屬於精神、信仰層面。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "healing 是「療癒的」,但前句說洋蔥「不只是」藥,這裡要講藥效以外的意義;healing 留給第 35 題。"
+    }
+   ]
+  },
+  "33": {
+   "ans": "I",
+   "why": "be considered to be ___ of eternal life 要複數名詞;下一句說洋蔥圓中有圓的構造代表永恆,所以洋蔥是永生的「象徵」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "of eternal life",
+     "say": "空格後:___ of eternal life。"
+    },
+    {
+     "at": "p1",
+     "text": "The circle-within-a-circle structure of an onion",
+     "say": "下一句:洋蔥的構造被拿來代表永恆,就是象徵。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "parts of eternal life「永生的一部分」文法可以,但下一句說的是洋蔥的形狀代表永恆,是象徵關係,不是一部分。"
+    }
+   ]
+  },
+  "34": {
+   "ans": "A",
+   "why": "主詞是 The circle-within-a-circle structure,中間插入 for them,空格要接受詞 the eternity 的過去式及物動詞;洋蔥的構造「反映」了存在的永恆。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the eternity of existence",
+     "say": "空格後:直接接受詞,動詞要及物。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "詞性不合",
+     "say": "function 是不及物動詞,要說 functioned as;後面不能直接接受詞 the eternity of existence。"
+    }
+   ]
+  },
+  "35": {
+   "ans": "J",
+   "why": "前半句說埃及人也把洋蔥用在醫療上(medicinal purposes),後面說他們把這種力量看成魔法而非醫學,所以是洋蔥「療癒」的力量。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "also used onions for medicinal purposes",
+     "say": "空格前:洋蔥被拿來治病。"
+    },
+    {
+     "at": "p1",
+     "text": "as magical, rather than medical",
+     "say": "空格後:這股力量被看成魔法而不是醫學,指的是治病的力量。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "spiritual power 文法可以,但這句講的是洋蔥被拿來治病,埃及人如何看待它治病的力量;而且 spiritual 已是第 32 題的答案。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "H",
+   "why": "paintings ___ inside pyramids and tombs 中,畫是「被發現」在金字塔和墳墓裡的,用過去分詞 discovered 後置修飾 paintings。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "inside pyramids and tombs",
+     "say": "空格後:接地點,說明畫在哪裡被發現。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "搭配不當",
+     "say": "decorate 是及物動詞,decorating 後面要直接接受詞(如 decorating the walls),不能直接接 inside pyramids;decorating 留給第 39 題。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "D",
+   "why": "They ___ as a funeral offering 中,洋蔥「充當」喪葬祭品;function as 是「作為、充當」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "as a funeral offering",
+     "say": "空格後:as + 角色,和 function 搭配。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "搭配不當",
+     "say": "reflect 作「反映」時要接受詞,They reflected as a funeral offering 說不出「當作祭品」的意思;而且 reflected 是第 34 題的答案。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "B",
+   "why": "on or around various ___ of their bodies 指死者身體的各個「部位」,下一句也列出骨盆、胸部、耳朵、眼睛和腳。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "various",
+     "say": "空格前:various + 複數名詞。"
+    },
+    {
+     "at": "p2",
+     "text": "their pelvis, chest, ears, eyes, and feet",
+     "say": "下一句:列出的正是身體各部位。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "語意不合",
+     "say": "symbols of their bodies 文法可以,但「在身體的象徵上或周圍放洋蔥」說不通;而且 symbols 是第 33 題的答案。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "F",
+   "why": "with + 受詞 + V-ing:木乃伊被發現時,洋蔥和洋蔥花「裝飾著」骨盆、胸部等部位;decorating 後面直接接受詞 their pelvis…。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Mummies have also been found with onions and onion flowers",
+     "say": "空格前:with + 受詞,後面要接分詞。"
+    },
+    {
+     "at": "p2",
+     "text": "their pelvis, chest, ears, eyes, and feet",
+     "say": "空格後:直接接受詞,要用主動的 decorating。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "搭配不當",
+     "say": "discovered 是過去分詞,表被動,後面不能直接接受詞 their pelvis(要說 discovered on…);而且 discovered 是第 36 題的答案。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "E",
+   "why": "would 後面要接原形動詞,又要能接 the dead to breathe again;prompt sb to V 是「促使某人做某事」,強烈的氣味能促使死者再度呼吸。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "their strong scent would",
+     "say": "空格前:would + 原形動詞。"
+    },
+    {
+     "at": "p3",
+     "text": "the dead to breathe again",
+     "say": "空格後:prompt sb to V。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "搭配不當",
+     "say": "admired 是過去式,不能放在 would 後面;而且 admire 不接 sb to V,也已是第 31 題的答案。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "B",
+   "why": "第 3 段依序說明先填問卷、再做遊戲般的測驗、最後拿到報告,講的是在 Dognition 評估狗狗智力的「流程」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Dognition’s website will take you through a questionnaire about your dog",
+     "say": "第 3 段:第一步是填寫關於狗的問卷。"
+    },
+    {
+     "at": "p3",
+     "text": "Then, Dognition guides you through tests",
+     "say": "第 3 段:接著帶你做測驗。"
+    },
+    {
+     "at": "p3",
+     "text": "At the end, you get a report of your dog’s cognitive profile.",
+     "say": "第 3 段:最後拿到報告,三個步驟構成整個流程。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "第 3 段只用一句話說測驗像玩接球、捉迷藏一樣好玩,這只是流程中的一個細節,不是整段的重點。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "A",
+   "why": "第 2 段說人有多種智力,狗也一樣,問題在於你的狗比較依賴哪一種,也就是不同的狗擅長不同的智力。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Just as humans have a wide range of intelligences, so do dogs.",
+     "say": "第 2 段:狗也有多種智力。"
+    },
+    {
+     "at": "p2",
+     "text": "The question is what type your dog relies on more.",
+     "say": "第 2 段:每隻狗依賴的智力類型不同,強項也就不同。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "第 4 段的「九」是指狗可能被歸入的九種類型(categories),不是說認知側寫由九種認知技能組成。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "D",
+   "why": "venture 出現在 the venture’s co-founders(這項事業的共同創辦人),指的就是第 1 段那家新成立的公司 Dognition,所以是「新事業」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a recently-founded company called Dognition",
+     "say": "第 1 段:Dognition 是一家新成立的公司。"
+    },
+    {
+     "at": "p2",
+     "text": "one of the venture’s co-founders",
+     "say": "第 2 段:venture 有共同創辦人,指的就是這家公司。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "venture 本身也有「冒險的嘗試」的意思,但這裡和 co-founders 連用,指的是 Dr. Hare 參與創辦的那家公司。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "C",
+   "why": "第 4 段說 Charmer 很信任主人,寧可用主人給的資訊解決問題,也不用自己眼睛看到的資訊,所以會靠主人指出零食在哪裡。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "a Charmer is a dog that trusts you so much",
+     "say": "第 4 段:Charmer 非常信任主人。"
+    },
+    {
+     "at": "p4",
+     "text": "using information you give it rather than information it can get with its own eyes",
+     "say": "第 4 段:靠主人提供的資訊,而不是自己看到的。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "第 4 段說 Charmer 寧可用主人給的資訊,而不是自己用眼睛得到的資訊,所以不會跟著自己的感官走。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "A",
+   "why": "全文從近 500 年前在巴西的起源、被禁止、被官方認可,一路講到現在傳遍世界,主軸是 Capoeira 的歷史。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Capoeira was created nearly 500 years ago in Brazil by African slaves.",
+     "say": "第 2 段:先講起源。"
+    },
+    {
+     "at": "p3",
+     "text": "At first, Capoeira was considered illegal in Brazil.",
+     "say": "第 3 段:再講被禁到被認可的過程。"
+    },
+    {
+     "at": "p3",
+     "text": "Nowadays, it is performed in movies and music clips.",
+     "say": "第 3 段:最後講到現今的發展,依時間敘述歷史。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "技巧只在第 1 段簡單提到會用到手、腳、腿、手臂和頭,第 2、3 段都在講它的起源和發展。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "C",
+   "why": "第一段描述 Capoeira 結合打鬥、雜技、打鼓、唱歌和舞蹈,技巧使用手、腳、腿、手臂和頭等身體部位,未提到用劍刺擊,所以最不可能出現。(第二段的 without weapons 指的是非洲部落的格鬥,不是直接敘述 Capoeira 表演的規則。)",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "combines elements of fight, acrobatics, drumming, singing, dance, and rituals",
+     "say": "第 1 段:有打鼓和唱歌,所以 A 會出現。"
+    },
+    {
+     "at": "p1",
+     "text": "make use of the hands, feet, legs, arms, and head",
+     "say": "第 1 段:描述的是使用身體部位的技法,未提到用劍刺擊。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "與原文相反",
+     "say": "第 1 段說技巧會用到 legs(腿),用腿掃踢是會出現的動作;選 B 等於認為表演裡不會用腿。"
+    }
+   ]
+  },
+  "47": {
+   "ans": "B",
+   "why": "作者只是依序交代 Capoeira 的起源和發展,說法用了 It is believed、is also believed 這類轉述,沒有加入自己的褒貶,態度客觀。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "It is believed that",
+     "say": "第 2 段:用轉述的方式說明起源,不下個人判斷。"
+    },
+    {
+     "at": "p3",
+     "text": "Capoeira is also believed to have influenced several dancing styles",
+     "say": "第 3 段:同樣是轉述別人的看法,語氣平實。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "第 3 段的 great cultural value 是 Mestre Bimba 說服政府時的主張,不是作者自己在讚美;全文沒有作者表達欽佩的字眼。"
+    }
+   ]
+  },
+  "48": {
+   "ans": "D",
+   "why": "第 3 段說 Mestre Bimba 花了很多心力說服巴西當局,讓 Capoeira 成為官方格鬥形式,並且成功了。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "convincing the Brazilian authorities",
+     "say": "第 3 段:Bimba 努力說服政府。"
+    },
+    {
+     "at": "p3",
+     "text": "He succeeded in his endeavor",
+     "say": "第 3 段:他成功了,Capoeira 因此獲官方認可。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "第 2 段說的是與 Capoeira 有關的非洲部落格鬥,目的是「取得」新娘或心儀的女子;Capoeira 在巴西則是奴隸用來自衛和對抗壓迫者,不是為了保護新娘。"
+    }
+   ]
+  },
+  "49": {
+   "ans": "B",
+   "why": "第 4 段說 This two-week exhibition(這場為期兩週的展覽)展出 Homer 的作品,文章是在介紹並宣傳展覽,最可能出現在美術館的網站上。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "This two-week exhibition highlights",
+     "say": "第 4 段:直接提到「這場展覽」。"
+    },
+    {
+     "at": "p4",
+     "text": "The exhibition offers viewers an opportunity",
+     "say": "第 4 段:邀觀眾來欣賞,是展覽介紹的口吻。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "與原文相反",
+     "say": "第 2 段說 Homer 到英國只待了兩年就回美國,1883 年定居緬因州,他不是英國藝術家;文章也只介紹他一人。"
+    }
+   ]
+  },
+  "50": {
+   "ans": "D",
+   "why": "第 1 段說 Homer 十八歲在故鄉波士頓開始工作,很快就靠畫插畫成名,所以他是先在波士頓以插畫家打響名聲。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "he began his career at age eighteen in his hometown",
+     "say": "第 1 段:在故鄉波士頓起步。"
+    },
+    {
+     "at": "p1",
+     "text": "he soon made a name for himself making illustrations",
+     "say": "第 1 段:靠插畫成名。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "第 2 段說讓他贏得國際肯定的是畫北軍部隊(Union troops)的作品,不是描繪英國的畫。"
+    }
+   ]
+  },
+  "51": {
+   "ans": "A",
+   "why": "第 3 段說他許多作品描繪孩童、農家女孩、獵人,已成為十九世紀美國生活的經典畫面,也就是生動呈現了當時美國人的生活。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "depictions of children at play and in school, farm girls attending to their work",
+     "say": "第 3 段:題材是日常生活。"
+    },
+    {
+     "at": "p3",
+     "text": "have become classic images of nineteenth-century American life",
+     "say": "第 3 段:成為十九世紀美國生活的經典畫面。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "第 3 段的 thoughtful expression 是形容他作品的表現手法,第 2 段只說他被派去報導南北戰爭、畫北軍部隊,沒有說他的作品表達戰爭受難者的心聲。"
+    }
+   ]
+  },
+  "52": {
+   "ans": "C",
+   "why": "前一句主詞是 Many of his works(他的許多作品),Others 與它對照,指「其他作品」,這些作品探討更普遍的主題。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Many of his works—depictions",
+     "say": "前一句:主詞是他的許多作品。"
+    },
+    {
+     "at": "p3",
+     "text": "Others speak to more universal themes",
+     "say": "Others 對照前句的 works,指其他作品。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "images 是前一句說那些作品「成為」經典畫面時的補語,不是被拿來分組的對象;Others 對照的是主詞 Many of his works,所以是其他作品。"
+    }
+   ]
+  },
+  "53": {
+   "ans": "C",
+   "why": "文章從十七世紀凱薩琳王后帶起喝茶風氣,到 1800 年左右的下午茶,再到十九世紀茶變便宜、普及,最後談今天,依時間先後排列。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "in the seventeenth century",
+     "say": "第 1 段:十七世紀。"
+    },
+    {
+     "at": "p2",
+     "text": "Around 1800",
+     "say": "第 2 段:1800 年左右。"
+    },
+    {
+     "at": "p3",
+     "text": "during the nineteenth century",
+     "say": "第 3 段:十九世紀,接著第 4 段講今天,一路依時間推進。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太小",
+     "say": "文中雖有局部因果(例如茶變便宜所以更普及),但整篇是照時代先後交代茶在英國的發展,不是以因果為主軸。"
+    }
+   ]
+  },
+  "54": {
+   "ans": "B",
+   "why": "institution 在這裡指既定的習俗、傳統;雇主在上午端茶給員工,發明了延續至今的「茶休」,所以是英國長久的傳統。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Many employers served a cup of tea to their workers in the middle of the morning",
+     "say": "第 1 段:上午給員工喝茶是一種習慣做法。"
+    },
+    {
+     "at": "p1",
+     "text": "a lasting British institution, the “tea break.”",
+     "say": "第 1 段:institution 指的就是「茶休」這個長久的習俗。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "institution 也有「機構、組織」的意思,但這裡和 the “tea break” 同位,茶休是一種習慣,不是組織。"
+    }
+   ]
+  },
+  "55": {
+   "ans": "D",
+   "why": "第 1 段說在工作場所以外的社交場合喝茶,超出大多數英國人的負擔能力,因為茶價很高又要課稅,所以是太貴。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "was beyond the means of the majority of British people",
+     "say": "第 1 段:大多數人負擔不起。"
+    },
+    {
+     "at": "p1",
+     "text": "It came with a high price tag",
+     "say": "第 1 段:原因是茶很貴。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "第 1 段只說茶也要課稅(tea was taxed as well),沒有說它被當成酒類課稅。"
+    }
+   ]
+  },
+  "56": {
+   "ans": "A",
+   "why": "第 2 段說下午茶約在下午四點;第 3 段說十九世紀工人家庭的 high tea 是工人下班回家後吃的正餐,所以 high tea 比下午茶晚。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "a ceremony taking place at about four o’clock",
+     "say": "第 2 段:下午茶大約四點。"
+    },
+    {
+     "at": "p3",
+     "text": "eaten when workers returned home after a day’s labor",
+     "say": "第 3 段:high tea 在工人下班回家後才吃,時間較晚。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "第 2 段說下午茶是貝德福公爵夫人開始的;Sandwich 伯爵推廣的是夾餡吃麵包(三明治)的新吃法。"
+    }
+   ]
+  }
+ },
+ "g": {},
+ "tr": [
+  {
+   "ref": "Jade Mountain is often covered with thick snow in winter, which makes the whole summit shine like jade.",
+   "alts": [
+    {
+     "en": "In winter, Jade Mountain is often blanketed with heavy snow, making the entire peak glitter like jade.",
+     "note": "用分詞構句 making… 表示結果;「厚厚的雪」也可說 heavy snow。"
+    }
+   ],
+   "checks": [
+    "「覆蓋著厚厚的積雪」用被動 be covered with thick snow,不要漏掉 thick;「常常」often 放在 be 動詞後。",
+    "「使整個山頂閃耀」可用非限定關係子句 , which makes… 或分詞 , making…;make 後接原形 shine,不寫 to shine。"
+   ]
+  },
+  {
+   "ref": "Conquering Jade Mountain has always been one of the most difficult challenges for climbers from home and abroad.",
+   "alts": [
+    {
+     "en": "It has always been one of the toughest challenges for both domestic and foreign mountaineers to conquer Jade Mountain.",
+     "note": "用虛主詞 It…to V 把長主詞移到句尾;「國內外」也可寫 domestic and foreign。"
+    }
+   ],
+   "checks": [
+    "動名詞 Conquering… 當主詞,動詞用單數 has;「一直是」用現在完成式 has always been。",
+    "one of the + 最高級 + 複數名詞(challenges);「國內外」寫 from home and abroad 或 both in Taiwan and abroad,不能漏掉。"
+   ]
+  }
+ ],
+ "kv": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ]
+}

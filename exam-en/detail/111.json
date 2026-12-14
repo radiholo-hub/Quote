@@ -1,0 +1,1236 @@
+{
+ "q": {
+  "31": {
+   "ans": "D",
+   "why": "前一句先說 Obon 是什麼節日,D 用 this annual event 接住它,再說它已變成家人團聚的時光,正好帶出後面「返鄉、與親人相聚」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a Japanese holiday that honors the spirits of the dead",
+     "say": "空格前:先替 Obon 下定義,它是一個「節日」。"
+    },
+    {
+     "at": "opt:D",
+     "text": "this annual event",
+     "say": "選項:this annual event 回指前一句的 holiday,指的是同一個節日。"
+    },
+    {
+     "at": "opt:D",
+     "text": "a time of family reunion",
+     "say": "選項:說這個節日變成家人團聚的時光。"
+    },
+    {
+     "at": "p1",
+     "text": "many people travel back to their hometowns and spend time with loved ones, both past and present",
+     "say": "空格後:返鄉、與已故和在世的親人相聚,具體說明了 family reunion。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "時間順序不合",
+     "say": "C 講節慶怎麼「結束」(concludes),而且 another bonfire 要前文先出現過一次火堆。第一段才剛介紹節日,還沒提到任何火堆,放這裡接不上。"
+    }
+   ],
+   "tip": "開頭段的空格常放「補充定義或由來」的句子。先找選項裡 this / the + 名詞,看它能不能回指前一句剛介紹的主題。"
+  },
+  "32": {
+   "ans": "A",
+   "why": "前一句講迎火引導亡靈回家,A 用 also 再補一件替祖先做的事(掃墓、祈禱),後一句接著講供品,三句都在說節慶開始時怎麼迎接祖先。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "people make a small bonfire in front of their house to guide spirits upon their return back home",
+     "say": "空格前:第一件迎接祖先的事,在家門前點火引路。"
+    },
+    {
+     "at": "opt:A",
+     "text": "Some people also",
+     "say": "選項:also 表示「再加一項」同類的做法,前面要先有第一項。"
+    },
+    {
+     "at": "opt:A",
+     "text": "pray for their ancestors",
+     "say": "選項:對象一樣是祖先,和前後句的 spirits 一致。"
+    },
+    {
+     "at": "p2",
+     "text": "Food offerings are presented at house altars and temples.",
+     "say": "空格後:繼續列舉祭拜祖先的方式(供品)。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "時間順序不合",
+     "say": "前句剛出現火堆,很容易接 C 的 another bonfire。但 C 說節慶「以送火結束」,後面卻還在講供品和黃瓜馬、茄子牛,節慶顯然還沒結束。"
+    },
+    {
+     "opt": "B",
+     "kind": "指涉對不上",
+     "say": "B 的 Such festive activities 指「歡樂的活動」,這裡前文是迎靈、祭祀,不是歡樂活動,找不到可以回指的對象。"
+    }
+   ],
+   "tip": "看到 also、another 這類「再一個」的字,先確認前文已經出現同類的第一項,而且兩者的對象一致。"
+  },
+  "33": {
+   "ans": "C",
+   "why": "第三段開頭轉入節慶尾聲,C 說 Obon 以另一次火堆「送火」結束、送走祖靈,後一句再說燈籠順流陪祖先回安息之處。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Celebration often begins with mukaebi (welcoming fire)",
+     "say": "第二段:節慶「以迎火開始」,這是第一次火堆。"
+    },
+    {
+     "at": "opt:C",
+     "text": "Obon concludes with another bonfire",
+     "say": "選項:concludes with 和前面的 begins with 首尾對照,another bonfire 回指迎火。"
+    },
+    {
+     "at": "opt:C",
+     "text": "see the ancestors’ spirits off",
+     "say": "選項:送走祖先,和迎火的「引導回家」方向相反。"
+    },
+    {
+     "at": "p3",
+     "text": "to accompany the ancestors back to their resting place",
+     "say": "空格後:陪祖先回到安息之處,延續「送走祖先」的主題。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "指涉對不上",
+     "say": "B 也像在講節慶,但 Such festive activities 要回指前文的歡樂活動。這時舞蹈還沒出現,前一段又是祭祀,沒有東西可以讓 such 回指。"
+    }
+   ],
+   "tip": "段首挖空,先看空格後一句在接什麼,再回頭找上一段有沒有伏筆。這題後一句在送祖先回去,上一段已經提過迎火,所以這裡接送火。"
+  },
+  "34": {
+   "ans": "B",
+   "why": "前一句描述大家繞著舞臺跳舞,B 用 Such festive activities 回指這些盆舞活動,再補充它們通常在哪裡舉行。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Many areas will also organize bon-odori dances.",
+     "say": "盆舞登場,後面幾句都在描述這種舞蹈活動。"
+    },
+    {
+     "at": "p3",
+     "text": "dance to the music around the stage",
+     "hi": true,
+     "say": "空格前:參加者穿著輕便和服,繞著舞臺隨音樂跳舞,這就是熱鬧的「歡樂活動」。"
+    },
+    {
+     "at": "opt:B",
+     "text": "Such festive activities",
+     "hi": true,
+     "say": "選項:such + 名詞回指前一句的舞蹈活動,是放這裡的主要依據。"
+    },
+    {
+     "at": "opt:B",
+     "text": "are usually held in parks, temples, and other public places around Japan",
+     "say": "選項:回指之後,才補充這些活動舉辦的地點。"
+    },
+    {
+     "at": "p3",
+     "text": "the dances have now become a symbol of the summer festival themselves",
+     "say": "空格後:主題還是 the dances,B 放中間沒有打斷舞蹈這條線。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "表面同主題但接不起來",
+     "say": "A 也是「有些人在節慶會做的事」,但掃墓、祈禱屬於節慶一開始迎接祖先的祭祀。這裡前後句都在描述盆舞,夾一句掃墓,主題會突然跳開。"
+    }
+   ],
+   "tip": "看到 such / these + 名詞,先回前文找它總括的是哪件事(這裡是盆舞),再看後一句是否還在同一個主題上。地點這類補充資訊只是回指之後的內容,不是判斷的依據。"
+  },
+  "35": {
+   "ans": "B",
+   "why": "原文說馬賽戰士幾乎矛和盾不離身,而且馬賽人身披布(shúkà)、拿著彩繪的盾;選項中只有圖 (B) 同時披著布、拿著長矛和盾。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "rarely seen without his spear and shield",
+     "say": "第 3 段:戰士幾乎矛和盾不離身。"
+    },
+    {
+     "at": "p1",
+     "text": "red blankets and painted shields",
+     "say": "第 1 段:披著紅布、拿著彩繪的盾。"
+    },
+    {
+     "at": "p3",
+     "text": "a sheet of fabric worn wrapped around the body",
+     "say": "第 3 段:shúkà 是裹在身上的一塊布。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "圖 (D) 有長矛,但沒有盾;原文強調戰士是「矛和盾」都不離身。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "A",
+   "why": "第 2 段說肯亞和坦尚尼亞政府一直要馬賽人改過現代生活,也就是要他們放下傳統,但他們拒絕了。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "resisted the urging of the Kenyan and Tanzanian governments",
+     "say": "第 2 段:政府一直在催促他們。"
+    },
+    {
+     "at": "p2",
+     "text": "to adopt a more modern lifestyle",
+     "say": "第 2 段:催促的內容是改過現代生活,等於放下傳統。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "原文說獨自殺一頭獅子是成為「戰士」的方法,而且是 Up until recently(直到最近)的舊習俗,不是成為大人的條件。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "C",
+   "why": "19 世紀和歐洲人交易之前用黏土、貝殼、象牙,之後改用彩色玻璃珠,所以彩色玻璃飾品是 19 世紀以後才流行。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "before trading with the Europeans in the 19th century",
+     "say": "第 4 段:19 世紀和歐洲人交易之前用天然材料。"
+    },
+    {
+     "at": "p4",
+     "text": "replaced by colorful glass beads",
+     "say": "第 4 段:之後改成彩色玻璃珠。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "原文說年輕男子在成年禮(割禮)後穿黑衣幾個月,和成為戰士無關,也沒說之前「不能」穿黑色。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "C",
+   "why": "Blixen 說武器和飾品就像公鹿的角一樣,是他們身體的一部分;引用這句是在強調武器是戰士裝扮中分不開的一部分。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "as much a part of their being as are a stag’s antlers",
+     "say": "第 3 段:武器就像鹿角長在鹿身上一樣,分不開。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "文中拿鹿角做比喻,比的是「武器跟身體分不開」,不是說戰士的行為像公鹿。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "D",
+   "why": "文中談到安全帽的功能(保護頭部)、外觀(顏色代碼)、材質(帆布皮革到熱塑性塑膠),卻沒提到任何缺點或限制。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "protect the head from injuries due to falling objects",
+     "say": "第 1 段:功能。"
+    },
+    {
+     "at": "p3",
+     "text": "A common color code",
+     "say": "第 3 段:外觀(顏色)。"
+    },
+    {
+     "at": "p3",
+     "text": "evolving from canvas and leather to aluminum",
+     "say": "第 3 段:材質的變化。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提(誤以為)",
+     "say": "appearances 不是只指形狀;第 3 段的顏色代碼(黃、白、綠)就是在談安全帽的外觀。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "A",
+   "why": "戰前工人在帽子上塗煤焦油(d),1919 年做出帆布加皮革的安全帽(c),之後材質進步到玻璃纖維(a),最近才加上透明面罩(b)。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "smear their hats with coal tar",
+     "say": "第 2 段:最早是塗焦油的帽子(d)。"
+    },
+    {
+     "at": "p2",
+     "text": "using steamed canvas and leather",
+     "say": "第 2 段:Bullard 的帆布皮革帽(c)。"
+    },
+    {
+     "at": "p3",
+     "text": "aluminum, fiberglass",
+     "say": "第 3 段:材質進步到玻璃纖維(a)。"
+    },
+    {
+     "at": "p3",
+     "text": "see-through face shields were attached",
+     "say": "第 3 段:最近才加上透明面罩(b)。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "順序錯誤",
+     "say": "D 把面罩(b)放在玻璃纖維(a)前面;但面罩是 Recently 新加的配件,比材質演進到玻璃纖維還晚。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "B",
+   "why": "Bullard 從一戰回來,在戰場上親眼看到金屬頭盔救了人命,才決定做出工人用得起的頭部防護,靈感來自戰爭經驗。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "who had just returned from World War I",
+     "say": "第 2 段:剛從一戰回來。"
+    },
+    {
+     "at": "p2",
+     "text": "witnessed the life-saving power of the metal helmet in the War",
+     "say": "第 2 段:在戰場上看到頭盔能救命,這就是靈感。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "原文說安全帽很快被廣泛使用,後來在胡佛水壩(1931)、金門大橋(1933)等大型工程被列為強制配備;這兩項工程只是舉例,不能用來判定何時首次強制配戴,也不能推出 1920 年代安全帽已是建築工人的標準配備。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "B",
+   "why": "文中用 tool(第 1 段)、device(第 2 段)、helmet(第 1 段)和 headgear(第 1、2 段)來指安全帽。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the number one safety tool",
+     "say": "第 1 段:tool。"
+    },
+    {
+     "at": "p2",
+     "text": "a head protection device",
+     "say": "第 2 段:device。"
+    },
+    {
+     "at": "p1",
+     "text": "A hard hat is a helmet",
+     "say": "第 1 段:helmet。"
+    },
+    {
+     "at": "p1",
+     "text": "the headgear has saved countless lives",
+     "say": "第 1 段:headgear。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "accessories 是加裝在安全帽上的「配件」(面罩、收音機等),不是指安全帽本身。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "D",
+   "why": "全文介紹斑馬魚的自我修復能力,重點在科學家希望藉此讓人類器官再生、治療失明,也就是牠們可能帶來的醫學進展。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "may one day allow humans to regenerate such organs",
+     "say": "第 2 段:可能讓人類器官再生。"
+    },
+    {
+     "at": "p3",
+     "text": "new treatments for blindness",
+     "say": "第 3 段:可能帶來治療失明的新方法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提",
+     "say": "原文只說人和斑馬魚有 70% 的基因相同,沒有解釋為什麼相同。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "C",
+   "why": "研究發現降低斑馬魚的 GABA 濃度可以啟動視網膜再生,高濃度反而會抑制。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "lowering GABA levels in zebrafish can trigger retina regeneration",
+     "say": "第 4 段:降低 GABA 會觸發視網膜再生。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "原文說 GABA 會「降低」神經元的活動(reduces the activity of neurons),所以增加 GABA 不會促進神經元活動。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "A",
+   "why": "If the process can be replicated in humans 是說斑馬魚的再生過程如果能在人身上「重現」,所以最接近 reproduced。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "If the process can be replicated in humans",
+     "say": "第 3 段:把同一個過程在人身上再做一次。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "restored 在同一段出現過(vision is restored),但指的是「視力恢復」;這裡被 replicated 的是再生「過程」,不是恢復什麼東西。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "D",
+   "why": "「了解斑馬魚的再生可能讓人類器官再生」是科學家的希望(hope、may one day),還沒有被證實,屬於意見;其他選項都是文中陳述的事實。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Scientists thus hope",
+     "say": "第 2 段:hope 表示這是期望。"
+    },
+    {
+     "at": "p2",
+     "text": "may one day allow humans to regenerate such organs",
+     "say": "may one day 表示推測,不是已確定的事實。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "「科學家正在老鼠身上測試」是正在發生的事(The team is beginning to test),屬於事實;測試的「結果」才是未知。"
+    }
+   ]
+  },
+  "11": {
+   "ans": "A",
+   "why": "Richard Booth 在 1961 年開了第一家二手書店,之後當地人跟進,所以書鎮的概念是由他「發起」的;initiate 是「發起、創始」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "who opened the first second-hand bookshop in Hay-on-Wye, UK in 1961",
+     "say": "空格後:他開了第一家書店,是起頭的人。"
+    },
+    {
+     "at": "p1",
+     "text": "Following him",
+     "say": "下一句:其他人跟著他做,證明他是發起者。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "acknowledged 是「被承認」;原文說 Booth 開了第一家店、別人跟進,強調他是「開始」這個概念的人,不是後來承認它的人。"
+    }
+   ]
+  },
+  "12": {
+   "ans": "D",
+   "why": "Since the 1970s 表示從過去某時一直持續到現在,要用現在完成式;書鎮一直不斷冒出來,用現在完成進行式 have been springing up。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Since the 1970s",
+     "say": "時間副詞:從 1970 年代到現在。"
+    },
+    {
+     "at": "p1",
+     "text": "up all over the world",
+     "say": "spring up 是「冒出來、湧現」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "時態不合",
+     "say": "sprang 是簡單過去式,和 Since the 1970s(持續到現在)不搭配。"
+    }
+   ]
+  },
+  "13": {
+   "ans": "C",
+   "why": "雖然書鎮都有很多書店,但相似之處「到此為止」;下一句馬上說每個書鎮各有特色。that’s where the similarities end 是固定說法。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Although all book towns have a great number of bookshops",
+     "say": "空格前:共同點只有書店很多。"
+    },
+    {
+     "at": "p2",
+     "text": "Each of these towns shows unique features of its own.",
+     "say": "下一句:各有不同特色,所以相似處就到這裡為止。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "form 是「形成」;「相似之處在這裡形成」和下一句「各有特色」接不上。"
+    }
+   ]
+  },
+  "14": {
+   "ans": "B",
+   "why": "每月的書友會邀請作者來談他們的最新「作品」;release 當名詞可以指新出版、新發行的作品。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "hosts authors to discuss their latest",
+     "say": "空格前:作者要談的是自己最新的東西,就是新書。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "announcements 是「公告、宣布」;作者在書友會談的是自己的新作品,不是公告。"
+    }
+   ]
+  },
+  "15": {
+   "ans": "D",
+   "why": "數位閱讀改變了閱讀方式,下一句強調實體書的觸感、氣味和重量,以及保存實體書的重要;所以書鎮對「讓印刷的文字延續下去」特別重要。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "As digital reading is changing our traditional way of reading",
+     "say": "空格前:數位閱讀正在改變我們傳統的閱讀方式。"
+    },
+    {
+     "at": "p3",
+     "text": "the importance of preserving the physical book",
+     "say": "下一句:強調保存實體書的重要。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "與上下文相反",
+     "say": "conform to the new mode 是「順應新模式」;但這段在強調保存實體書,和順應數位閱讀相反。"
+    }
+   ]
+  },
+  "16": {
+   "ans": "D",
+   "why": "but 轉折:圓窗雖然好看,但其實是為了美觀「以外」的理由設計的,後文說的是安全;other than 是「除了…之外的」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "The round windows are indeed pleasant to the eye",
+     "say": "空格前:先承認圓窗好看。"
+    },
+    {
+     "at": "p1",
+     "text": "but they actually were designed for reasons",
+     "say": "but + actually:真正的理由不是美觀。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "contrary to 是「與…相反」;設計理由不是「和美觀相反」,而是美觀以外另有安全上的原因。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "A",
+   "why": "第 1 段說現在的飛機窗戶都是圓角,這句說早期的窗戶「以前是」方形的;used to be 表示過去的狀態,現在已經不同。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "In the early days of aviation",
+     "say": "空格前:講的是航空業早期。"
+    },
+    {
+     "at": "p1",
+     "text": "all plane windows have rounded edges",
+     "say": "第 1 段:現在都是圓角,和過去形成對照。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語氣不合",
+     "say": "must have been 是對過去的推測(一定是);但早期窗戶是方形是確定的史實,後文也直接說 Square windows 是原因,不需要推測。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "D",
+   "why": "飛得越高,機艙內外的壓力差越大,帶來更多應力,所以方窗的問題會「加劇」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "where the difference between the inside and outside pressure increases",
+     "say": "空格後:高空壓差變大。"
+    },
+    {
+     "at": "p2",
+     "text": "causing added stress",
+     "say": "帶來額外應力,問題因此更嚴重。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "understood 是「被理解」;後面說的是壓差變大、應力增加,講的是問題變嚴重,不是被理解。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "C",
+   "why": "在高空反覆加壓,方窗的四個角(應力集中的弱點)可能「釀成災難」;前文三架飛機空中解體就是例子。spell disaster 是「招致災難」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "three planes mysteriously broke apart in midair",
+     "say": "前文:三架飛機在空中解體。"
+    },
+    {
+     "at": "p2",
+     "text": "sharp corners are natural weak spots where stress concentrates",
+     "say": "尖角是應力集中的弱點,反覆受壓就會出事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與上下文相反",
+     "say": "endure shock 是「承受衝擊」;但尖角是弱點,原文要說的是它撐不住,不是能承受。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "A",
+   "why": "圓形比較堅固、能抵抗變形,所以能「承受」機艙內外的極端壓差;tolerate 是「耐受、承受」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Circular shapes are also stronger and resist deformation",
+     "say": "空格前:圓形堅固、不易變形。"
+    },
+    {
+     "at": "p3",
+     "text": "extreme differences in pressure",
+     "say": "受詞:要承受的是極端壓差。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "improve 是「改善」;窗戶不會去改善壓力差,而是撐得住它。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "C",
+   "why": "特技演員做的是危險動作,這些動作對一般演員來說「太危險」;too + 形容詞 + for sb to V,risky 是「有風險的」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "performs dangerous acts",
+     "say": "前一句:特技演員做危險動作。"
+    },
+    {
+     "at": "p1",
+     "text": "for the regular actor to perform",
+     "say": "too ___ for 一般演員去做,要放表示危險的形容詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "possible 也是形容詞,但「太有可能讓一般演員做」說不通;後面舉的跳樓、撞車都是危險動作。possible 要留給第 29 題。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "I",
+   "why": "早期演員自己拍危險鏡頭,直到開始受傷;特技工作就是因為「需要」才慢慢出現的。out of necessity 是「出於需要」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "emerged out of",
+     "say": "空格前:out of + 名詞,說明出現的原因。"
+    },
+    {
+     "at": "p2",
+     "text": "until they began to get injured",
+     "say": "演員受傷,所以需要別人來做。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "cost 當名詞是「成本」,文法上可以接在 out of 後,但「特技工作從成本中出現」說不通。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "F",
+   "why": "當時還沒有「專業的」特技人員,製作人只好雇用夠瘋狂或走投無路的人;後文也說這些人沒受過訓練。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "crew members to perform impressive stunts",
+     "say": "空格後:能表演精彩特技的工作人員。"
+    },
+    {
+     "at": "p2",
+     "text": "These people were not trained to perform stunts",
+     "say": "後文:雇來的人沒受過訓練,對照「沒有專業人員」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "career 是名詞,可以放在名詞前,但 career crew members 不能表達「專業的特技人員」,和後文「沒受過訓練」對照的是 professional。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "H",
+   "why": "他們沒受過訓練,常在正式拍攝時才「第一次嘗試」那些動作;try out 是「試做」,本段用過去式。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "things for the first time during the actual shooting",
+     "say": "空格後:第一次做,而且是在正式拍攝時。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "called for 是「需要、要求」;「他們常在拍攝時第一次需要那些東西」說不通。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "D",
+   "why": "他們只能從錯誤中學,這讓一些人「付出了生命」;cost + 人 + 東西是「使某人失去某物」,which 指前面從錯誤中學習這件事。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "learn from their own mistakes",
+     "say": "空格前:從錯誤中學習。"
+    },
+    {
+     "at": "p2",
+     "text": "some their lives",
+     "say": "cost 後接兩個受詞:some(有些人)和 their lives(生命)。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "E",
+     "kind": "文法不合",
+     "say": "witnessed 是「目睹」,不能接兩個受詞;witnessed some their lives 不合文法。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "G",
+   "why": "觀眾愛看系列動作片,這就「需要」使用專職的特技演員;call for 是「需要、要求」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "audiences developed a taste for serial action movies",
+     "say": "主詞:觀眾愛上系列動作片。"
+    },
+    {
+     "at": "p3",
+     "text": "the use of dedicated stunt people",
+     "say": "受詞:需要專職特技演員。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "語意不合",
+     "say": "tried out 是「試用」;「系列動作片試用了特技演員」不如「需要特技演員」貼切,而且 tried out 是第 24 題的答案。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "J",
+   "why": "擅長騎馬的牛仔當起特技演員,是找到了新的「職業」;find a new career as… 是「以…為新職業」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "many cowboys with masterful skills on horseback found a new",
+     "say": "空格前:找到新的…"
+    },
+    {
+     "at": "p3",
+     "text": "as a stunt person",
+     "say": "as + 職業身分,所以是新職業。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "語意不合",
+     "say": "necessity 是「必需品、必要」;「找到一個新的必要」說不通,後面 as a stunt person 說的是工作身分。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "E",
+   "why": "1960、70 年代「見證了」現代特技技術的發展;時代當主詞時,常用 witness 表示「這段時間出現了某事」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "The 1960s and ’70s",
+     "say": "主詞是年代,後面要接過去式動詞。"
+    },
+    {
+     "at": "p3",
+     "text": "the development of most modern stunt technology",
+     "say": "受詞:那段時期出現的技術發展。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "詞性不合",
+     "say": "possible 是形容詞,不能當句子的動詞接受詞。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "A",
+   "why": "it is now possible to + V:有了 CGI,現在「可以」不用真人特技演員就做出逼真的畫面。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "it is now",
+     "say": "空格前:it is + 形容詞 + to V。"
+    },
+    {
+     "at": "p4",
+     "text": "to create very lifelike scenes without using real stunt people",
+     "say": "CGI 讓這件事變得可行。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "risky 是「有風險的」;CGI 不用真人做危險動作,反而降低風險,不是讓它變危險。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "B",
+   "why": "觀眾想看真實特技的真實感和刺激「感受」;thrilling 修飾名詞,和 realism 並列,sensation 是「感覺、轟動」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "the realism and thrilling",
+     "say": "空格前:和 realism 並列的名詞,由 thrilling 修飾。"
+    },
+    {
+     "at": "p4",
+     "text": "of an actual stunt",
+     "say": "真實特技帶來的刺激感。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "cost 是名詞,文法上可以被 thrilling 修飾,但「刺激的成本」和觀眾想要的真實感並列,語意不通。"
+    }
+   ]
+  }
+ },
+ "g": {
+  "31": {
+   "vocab": [
+    {
+     "w": "originate from",
+     "sense": "起源於、源自(本題:這個節日源自中國的中元節)",
+     "col": "originate from / in + 地方、傳統",
+     "ex": "Many English words originate from Latin.",
+     "exZh": "許多英文單字源自拉丁文。",
+     "seen": [
+      [
+       "109",
+       "43",
+       "originated from",
+       "opt:A"
+      ],
+      [
+       "114",
+       "37",
+       "originated from",
+       "opt:C"
+      ]
+     ]
+    },
+    {
+     "w": "evolve into",
+     "sense": "逐漸演變成(本題:祭祀亡者的節日演變成家人團聚的時光)",
+     "col": "evolve into + 名詞;evolve from + 名詞",
+     "ex": "Over the years, the small family shop evolved into a popular local brand.",
+     "exZh": "多年下來,那家小小的家庭商店發展成受歡迎的在地品牌。",
+     "seen": [
+      [
+       "111",
+       "21-30",
+       "evolve into the present",
+       "passage",
+       "同字不同用法",
+       "第 21–30 題的 the present 指時間,意思是「一路演變至今」。本組第 31 題接的是演變的結果,意思是「逐漸變成家人團聚的時光」。"
+      ]
+     ]
+    },
+    {
+     "w": "see sb off",
+     "sense": "為某人送行(本題:點起送火,送祖先的靈魂離開)",
+     "col": "see sb off at the airport / station",
+     "ex": "My parents came to the airport to see me off.",
+     "exZh": "我爸媽到機場為我送行。"
+    },
+    {
+     "w": "be dedicated to",
+     "sense": "獻給……;專門用於……(本題:舞蹈原本是獻給亡者的)",
+     "col": "be dedicated to + 名詞 / V-ing",
+     "ex": "This small museum is dedicated to the history of tea.",
+     "exZh": "這間小博物館專門介紹茶的歷史。",
+     "seen": [
+      [
+       "110",
+       "41-44",
+       "dedicated to",
+       "passage"
+      ]
+     ]
+    },
+    {
+     "w": "festive",
+     "sense": "歡樂的、節慶氣氛的(本題:such festive activities 指熱鬧的盆舞)",
+     "col": "a festive mood / atmosphere / season",
+     "ex": "With lanterns everywhere, the night market had a festive atmosphere.",
+     "exZh": "到處掛著燈籠,夜市充滿節慶氣氛。"
+    }
+   ]
+  }
+ },
+ "tr": [
+  {
+   "ref": "Keeping a pet is not a short-term life experience but a lifelong commitment to an animal.",
+   "checks": [
+    "「並非 A 而是 B」用 not A but B,A、B 都是名詞片語,保持平行。",
+    "「對…的承諾」寫 a commitment to + 名詞;動名詞 Keeping a pet 當主詞,動詞用 is。"
+   ]
+  },
+  {
+   "ref": "While enjoying the happiness that pets bring us, we should not neglect our responsibility to take good care of them.",
+   "alts": [
+    {
+     "en": "When we enjoy the happiness our pets give us, we must not overlook our duty to look after them well.",
+     "note": "用完整子句 When we enjoy… 代替分詞;關係代名詞 that 作受詞時可省略。"
+    }
+   ],
+   "checks": [
+    "「在享受…時」用 While enjoying…,省略的主詞須和主要子句的 we 相同。",
+    "「善盡照顧的責任」寫 responsibility to take good care of / for taking care of;neglect / ignore 後接名詞。"
+   ]
+  }
+ ],
+ "mx": {
+  "47A": {
+   "refs": [
+    "participating",
+    "participation",
+    "swimming"
+   ],
+   "why": "空格在 her dream of 後面,這裡可接動名詞或名詞;第 1 欄說 Yusra 得到參加奧運的機會,participating 和 participation 都來自原文的 participate;swimming 則可直接取自原文(夢想在奧運游泳)。",
+   "forms": [
+    {
+     "from": "participate",
+     "to": "participating",
+     "note": "動詞改成動名詞"
+    },
+    {
+     "from": "participate",
+     "to": "participation",
+     "note": "動詞改成名詞"
+    },
+    {
+     "from": "swimming",
+     "to": "swimming",
+     "note": "字形不變,可直接取自原文"
+    }
+   ],
+   "clues": [
+    {
+     "at": "col:1:3",
+     "text": "the opportunity to participate in the Olympic Games",
+     "say": "第 1 欄:Yusra 得到「參加」奧運的機會,提供 participate 這個字(可改成 participating 或 participation)。"
+    },
+    {
+     "at": "col:1:3",
+     "text": "superior swimming skills",
+     "say": "第 1 欄:提供 swimming 這個字,可直接取自原文,寫成 dream of swimming in the Olympic Games。"
+    }
+   ]
+  },
+  "47B": {
+   "refs": [
+    "abuse",
+    "cruelty"
+   ],
+   "why": "空格在 the ___ of his coaches 中;第 2 欄說 Popole 被教練殘忍虐待(cruelly abused),可把 abused 改成 abuse,或把 cruelly 改成 cruelty。評分原則也接受 abuses、abusing、cruelties。",
+   "forms": [
+    {
+     "from": "abused",
+     "to": "abuse",
+     "note": "過去分詞改成名詞"
+    },
+    {
+     "from": "cruelly",
+     "to": "cruelty",
+     "note": "副詞改成名詞"
+    }
+   ],
+   "clues": [
+    {
+     "at": "col:2:2",
+     "text": "he was cruelly abused",
+     "say": "第 2 欄:Popole 被殘忍地虐待,cruelly 和 abused 兩個字都能改寫成答案。"
+    },
+    {
+     "at": "col:2:2",
+     "text": "his coaches would lock him in a cage",
+     "say": "第 2 欄:虐待他的人是教練,對應句中的 of his coaches。"
+    }
+   ]
+  },
+  "48": {
+   "refs": [
+    "asylum"
+   ],
+   "why": "題目問哪個字指「國家給外來難民的保護」;第 2 欄最後一段說巴西政府在 2014 年給了 Popole asylum(政治庇護),前一段也說他決定 seek protection,可直接取自原文。",
+   "direct": true,
+   "clues": [
+    {
+     "at": "col:2:3",
+     "text": "granted asylum",
+     "say": "第 2 欄:巴西政府「給予庇護」,答案就是 asylum。"
+    },
+    {
+     "at": "col:2:2",
+     "text": "seek protection",
+     "say": "第 2 欄:前一段先說他要尋求保護,說明 asylum 就是國家給的保護。"
+    }
+   ]
+  }
+ },
+ "m9": {
+  "cond": "要選「兩個人都符合」的敘述:Yusra(左欄)和 Popole(右欄)各找一處根據,只有一人符合就不選。",
+  "colNames": [
+   "Yusra Mardini",
+   "Popole Misenga"
+  ],
+  "opts": {
+   "A": {
+    "say": "原文有寫兩人參加奧運,但文中未提及他們拿過奧運獎牌。",
+    "clues": [
+     {
+      "at": "col:1:3",
+      "text": "won her the opportunity to participate in the Olympic Games"
+     },
+     {
+      "at": "col:2:3",
+      "text": "He made his Olympic debut at Rio 2016"
+     }
+    ],
+    "infer": [
+     "Yusra:原文寫她因此獲得參加奧運的機會、是難民隊成員,沒有寫她得獎。",
+     "Popole:原文寫他在 2016 里約奧運初登場、2021 東京再出賽,沒有寫他得獎。",
+     "→ 兩人都只有「參加」奧運的紀錄,全文沒有奧運獎牌的描述,不能判定符合,不選。"
+    ]
+   },
+   "B": {
+    "say": "關鍵在於 Yusra：原文只說她在戰亂中的敘利亞長大，沒有住在孤兒院的記載。Popole 在九歲後被送到收容流離失所兒童的中心，但原文沒有明確稱該機構為 orphanage，也未交代他是否一直在那裡長大。因此，不能認定兩人都符合。",
+    "clues": [
+     {
+      "at": "col:2:1",
+      "text": "taken to a center for displaced children"
+     },
+     {
+      "at": "col:1:1",
+      "text": "grew up in the war-torn country of Syria"
+     }
+    ],
+    "infer": [
+     "Yusra：原文只說她在戰亂中的敘利亞長大，沒有住在孤兒院的記載。",
+     "Popole：九歲後被送到收容流離失所兒童的中心，但原文沒有明確稱該機構為 orphanage，也未交代他是否一直在那裡長大。",
+     "→ 至少 Yusra 不符合，不能認定兩人都符合，不選。"
+    ]
+   },
+   "C": {
+    "say": "兩人都參加過不只一屆奧運:Yusra 是 2016 里約和 2021 東京兩屆的難民隊成員,Popole 也在 2016 里約初登場、2021 東京再出賽。",
+    "clues": [
+     {
+      "at": "col:1:3",
+      "text": "both the 2016 Rio Games and 2021 Tokyo Games"
+     },
+     {
+      "at": "col:2:3",
+      "text": "He made his Olympic debut at Rio 2016"
+     },
+     {
+      "at": "col:2:3",
+      "text": "He also represented the Refugee Olympic Team in 2021 Tokyo Games"
+     }
+    ],
+    "infer": [
+     "Yusra:2016 里約、2021 東京兩屆都是難民隊成員。",
+     "Popole:2016 里約初登場,2021 東京再代表難民隊出賽。",
+     "→ 兩人都參加超過一次,要選。"
+    ]
+   },
+   "D": {
+    "say": "兩人都因戰爭離鄉:Yusra 的房子毀於內戰而逃離祖國,Popole 的母親死於內戰,他逃離戰區。",
+    "clues": [
+     {
+      "at": "col:1:2",
+      "text": "her house was destroyed in the civil war, so she decided to flee her home country"
+     },
+     {
+      "at": "col:2:1",
+      "text": "Escaping from the war zone"
+     }
+    ],
+    "infer": [
+     "Yusra:房子毀於內戰,決定離開祖國。",
+     "Popole:內戰奪走母親的生命,他逃離戰區。",
+     "→ 兩人都因戰爭離家,要選。"
+    ]
+   },
+   "E": {
+    "say": "依大考中心參考答案，本選項不選。原文記載 Yusra 在敘利亞時已有游泳訓練，Popole 在前往巴西之前已是職業柔道選手；兩人出國後也都繼續參與運動。原文沒有明確把「出國後展現運動天分」寫成兩人的共同特徵。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "Yusra sometimes had to train in pools"
+     },
+     {
+      "at": "col:2:2",
+      "text": "There, Popole discovered judo"
+     },
+     {
+      "at": "col:2:2",
+      "text": "became a professional judoka"
+     },
+     {
+      "at": "col:2:3",
+      "text": "later continued judo training at a youth facility"
+     }
+    ],
+    "infer": [
+     "出國前：Yusra 在敘利亞時已有游泳訓練；Popole 在前往巴西之前已是職業柔道選手。",
+     "出國後：Yusra 獲得參加奧運的機會；Popole 在巴西的青年訓練機構繼續練柔道，並參加奧運。",
+     "→ 原文沒有明確把「出國後展現運動天分」寫成兩人的共同特徵；依大考中心參考答案，本選項不選。"
+    ]
+   },
+   "F": {
+    "say": "Yusra 經過黎巴嫩、土耳其、希臘多國才在德國安頓;Popole 的故事只記載他在巴西比賽時尋求保護、獲巴西庇護,沒有輾轉多國的描述,不能認定兩人都符合。",
+    "clues": [
+     {
+      "at": "col:1:2",
+      "text": "She managed to reach Turkey through Lebanon"
+     },
+     {
+      "at": "col:2:3",
+      "text": "Popole was granted asylum in 2014 by Brazilian government"
+     },
+     {
+      "at": "col:1:3",
+      "text": "Yusra eventually settled in Germany"
+     },
+     {
+      "at": "col:2:2",
+      "text": "at the 2013 World Championships in Brazil, he decided to seek protection"
+     }
+    ],
+    "infer": [
+     "Yusra:經黎巴嫩到土耳其,渡海到希臘的島,最後在德國安頓,確實輾轉多國。",
+     "Popole:原文只記載他到巴西參加 2013 世界錦標賽時決定尋求保護,隔年獲巴西政府庇護,沒有寫他途經其他國家。",
+     "→ 只能確認 Yusra 符合,不能認定兩人都符合,不選。"
+    ]
+   }
+  }
+ },
+ "kv": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ]
+}

@@ -1,0 +1,1161 @@
+{
+ "q": {
+  "31": {
+   "ans": "D",
+   "why": "前一句用 initially 說膠囊旅館「最初」是讓日本商務人士住的,D 用 Today 接「現在」遍及全球大城市的商業中心;initially 和 Today 形成今昔對照。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "these hotels were initially meant for business professionals",
+     "say": "空格前:initially,講最初的用途。",
+     "hi": true
+    },
+    {
+     "at": "opt:D",
+     "text": "Today, they provide low-budget, overnight lodging",
+     "say": "選項:Today 對照 initially,they 指這些旅館。",
+     "hi": true
+    },
+    {
+     "at": "opt:D",
+     "text": "in commerce centers in large cities worldwide",
+     "say": "選項:從日本的商業區擴大到全球大城市的商業中心。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "表面同主題但接不起來",
+     "say": "A 也說這些旅館在改變,但 innovation 指設計上的創新,要到第三段 new chains now feature interior design 才展開;第一段還在介紹定義和起源。"
+    }
+   ],
+   "tip": "看到 initially、at first、originally,下一句常用 today、now、later 對照;先把時間詞配對起來。",
+   "pair": true
+  },
+  "32": {
+   "ans": "C",
+   "why": "這一段在描述單間膠囊的構造(大小、牆、床墊、燈),C 說膠囊並排、上下兩層、上層靠梯子,延續「房間怎麼構成」;The chambers 就是前文的 capsule。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The walls of each capsule",
+     "say": "空格前:描述每個膠囊的牆。",
+     "hi": true
+    },
+    {
+     "at": "opt:C",
+     "text": "The chambers are stacked side-by-side",
+     "say": "選項:chambers 換個說法指膠囊,描述它們怎麼排列。",
+     "hi": true
+    },
+    {
+     "at": "p2",
+     "text": "Each capsule is equipped with a comfortable mattress",
+     "say": "空格後:繼續描述膠囊內的配備。"
+    },
+    {
+     "at": "p2",
+     "text": "Such minimalist design is what makes these hotels both inexpensive and efficient",
+     "say": "段末:把前面的構造總結為「極簡設計」,語氣是正面的。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "表面同主題但接不起來",
+     "say": "前一句剛好講到牆壁是 plastic,很容易接 B 的 thin plastic walls。但 B 在講「缺點」(會聽到打鼾聲),這段卻是中性描述構造,段末還用正面語氣總結;B 屬於第四段的缺點清單。"
+    }
+   ],
+   "tip": "前一句的關鍵字(plastic walls)也出現在選項時要特別小心;先確認整段的語氣是「描述」還是「缺點」,再決定放哪。",
+   "pair": true
+  },
+  "33": {
+   "ans": "A",
+   "why": "前文講膠囊旅館擴散到世界各地,A 說為了回應增加的需求而「創新」;後一句 Instead of the traditional… new chains now feature… 正是創新的具體內容。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "capsule hotels have quickly spread to other cities and countries",
+     "say": "空格前:擴散到世界各地,代表需求增加。"
+    },
+    {
+     "at": "opt:A",
+     "text": "embracing a wave of innovation",
+     "say": "選項:宣布「有新變化」。",
+     "hi": true
+    },
+    {
+     "at": "p3",
+     "text": "Instead of the traditional bare pod-sized style",
+     "say": "空格後:「不再是傳統的…」,說明創新的內容。",
+     "hi": true
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "表面同主題但接不起來",
+     "say": "D 也提到全球大城市,看似延續「擴散」,但後一句 Instead of the traditional… 要先有「改變、創新」的主題句才接得上;D 只描述現況,沒有提到改變。"
+    }
+   ],
+   "tip": "後一句以 Instead of the traditional… 開頭,表示前面要先宣布「有新變化」;找含有 new、innovation、change 概念的選項。",
+   "pair": true
+  },
+  "34": {
+   "ans": "B",
+   "why": "第四段在列舉膠囊旅館的缺點,B 的「薄塑膠牆會傳來鄰居的打鼾聲」是另一項缺點,夾在「通風差」和 Also「要共用浴室」之間。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "capsule hotels may not be suitable for everyone",
+     "say": "段首:先定調,接下來要講缺點。"
+    },
+    {
+     "at": "p4",
+     "text": "leading to poor air flow",
+     "say": "空格前:第一項缺點,通風差。",
+     "hi": true
+    },
+    {
+     "at": "opt:B",
+     "text": "easily transmit the sound of snoring",
+     "say": "選項:第二項缺點,隔音差。",
+     "hi": true
+    },
+    {
+     "at": "p4",
+     "text": "Also, you may have to share common facilities",
+     "say": "空格後:Also 再加一項缺點。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "表面同主題但接不起來",
+     "say": "C 也在講房間構造,但這段開頭已說 may not be suitable for everyone,後面列的都是缺點;中性的構造描述放這裡不合段落語氣。"
+    }
+   ],
+   "tip": "段首先定調(這裡是 may not be suitable for everyone),後面就是同一類的清單;空格要選同類的一項,Also 也提示前面是並列的缺點。"
+  },
+  "35": {
+   "ans": "A",
+   "why": "全文從 1860 年代的手臂式號誌、1920 年的三色燈,一路講到未來自駕車可能不需要紅綠燈,主軸是交通號誌系統的演變。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "proposed a signaling system based on the railway movable-arm signal",
+     "say": "第 1 段:最早的號誌系統。"
+    },
+    {
+     "at": "p4",
+     "text": "traffic signals are no longer necessary",
+     "say": "第 4 段:未來可能連號誌都不需要,依時間一路寫到未來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "範圍太小",
+     "say": "文中雖然提到 Knight 和 Potts 兩位發明者,但只是演變過程中的例子;最後一段談自駕車,和發明者無關。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "C",
+   "why": "Knight 的號誌借用鐵路的可動手臂:手臂平舉是停、下垂 45 度是走,晚上再加紅綠燈;只有圖 C 同時有兩支斜伸的手臂和頂端的燈。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Arms extending horizontally commanded drivers to stop",
+     "say": "第 1 段:有可以平舉的手臂。"
+    },
+    {
+     "at": "p1",
+     "text": "arms lowered to a 45-degree angle",
+     "say": "第 1 段:手臂也能放低成 45 度。"
+    },
+    {
+     "at": "p1",
+     "text": "Red and green gas lamps were added",
+     "say": "第 1 段:另外加上夜間用的燈。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "範圍太小",
+     "say": "圖 B 只有兩支手臂,沒有燈;原文說 Knight 的號誌還加了紅綠瓦斯燈。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "D",
+   "why": "最後一段說隨著自駕車出現,研究人員認為號誌已不再必要,車子會自動調整速度通過路口。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "traffic signals are no longer necessary",
+     "say": "第 4 段:號誌可能不再需要。"
+    },
+    {
+     "at": "p4",
+     "text": "cars automatically adjust their speed to cross through",
+     "say": "第 4 段:車子自己調速通過路口。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "爆炸受傷的是操作號誌的警察(injuring the policeman operating it),不是 Knight 本人。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "C",
+   "why": "This design 要回指一種被全世界沿用的設計;第 3 段最後講 Potts 發明的三色燈系統,接上這句最順,紅黃綠三色燈至今各地都在用。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "A major breakthrough was the yellow light",
+     "say": "第 3 段:重大突破是黃燈。"
+    },
+    {
+     "at": "p3",
+     "text": "Potts’ three-color system",
+     "say": "第 3 段:段尾正是這個三色設計,This design 回指它。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "指涉對不上",
+     "say": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "A",
+   "why": "文中的研究談的是恐懼、焦慮、情緒釋放和創傷,這些都是心理層面的反應,最可能屬於心理學。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "release bottled-up emotions",
+     "say": "第 2 段:研究談情緒的釋放。"
+    },
+    {
+     "at": "p3",
+     "text": "People who are more sensitive to anxiety can panic",
+     "say": "第 3 段:研究談焦慮和恐慌,都是心理學的主題。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "電影是一種傳播媒介,但文中研究的不是電影怎麼傳遞訊息,而是觀眾的心理反應。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "B",
+   "why": "觀眾把自己代入角色、在心裡預演劇情,藉此學到面對危險的方法,是「透過觀察別人來學習」,不是親身經歷。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "take the perspective of the characters",
+     "say": "第 2 段:站在角色的角度看事情。"
+    },
+    {
+     "at": "p2",
+     "text": "picking up tips on how to handle threats",
+     "say": "第 2 段:從中學到處理威脅的方法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "看電影時觀眾並沒有真的遇到危險(rather than under the threat of any real danger),所以不是從親身經驗學到的。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "D",
+   "why": "14 歲以下看恐怖片的孩子,成年後出現焦慮的機會較高;接觸血腥暴力畫面,也可能讓他們對真實暴力較不敏感,並且較能接受攻擊行為。可見看恐怖片可能對性格有長期影響。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "developing anxiety later in adulthood",
+     "say": "第 3 段:影響一直延續到成年。"
+    },
+    {
+     "at": "p3",
+     "text": "more accepting of aggression",
+     "say": "第 3 段:對攻擊行為更能接受,也是性格上的改變。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太大",
+     "say": "原文只說看暴力畫面的「兒童」可能更能接受攻擊行為,沒有說大多數恐怖片愛好者都有攻擊傾向。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "B",
+   "why": "第 2 段講恐怖片的好處,第 3 段用 However 轉到壞處,全文是把一件事的正反兩面並列。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "One benefit of horror movies",
+     "say": "第 2 段:先談好處。"
+    },
+    {
+     "at": "p3",
+     "text": "horror movies can have negative effects on some people",
+     "say": "第 3 段:However 之後轉談壞處。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "文中有說恐怖片會造成某些影響,但整體架構是正反並陳,不是先提出問題再分析原因和結果。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "C",
+   "why": "第 1 段說外界認為俄國人天生愛喝酒,但 there is more to the story;第 2 段接著指出古代俄國很少喝酒、伏特加也不是俄國發明,用來反駁「天生酒鬼」的說法。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "drinking is almost an inherent trait of the Russian people",
+     "say": "第 1 段:要被反駁的說法,喝酒是天性。"
+    },
+    {
+     "at": "p2",
+     "text": "was unusual in ancient Russia",
+     "say": "第 2 段:古代俄國其實很少喝酒。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "範圍太小",
+     "say": "第 2 段雖然提到這種酒最初是從法國傳入的葡萄酒精飲品,但沒談法國對俄國人飲酒習慣的影響;整段的目的是反駁「天生愛喝酒」。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "A",
+   "why": "第 2 段說第一批俄國製的伏特加出現在 15 世紀,也就是俄國開始生產伏特加的時間。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The first Russian-made vodka appeared in the 15th century",
+     "say": "第 2 段:俄國自製伏特加始於 15 世紀。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提",
+     "say": "原文說最早的伏特加是從法國傳來的「葡萄酒精」(grape alcohol),沒有提到小麥。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "D",
+   "why": "This 帶來大筆國庫收入、也助長了伏特加消費,往前找能讓政府賺錢的事,就是皇帝建立的國家專賣制度。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "establish a state monopoly",
+     "say": "第 4 段:皇帝建立國家專賣。"
+    },
+    {
+     "at": "p4",
+     "text": "filled the state treasury with huge revenues",
+     "say": "This 讓國庫進帳大增,只有專賣制度會有這種結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "illegal production 是建立專賣的「原因」,而且非法製酒不會讓國庫有收入。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "A",
+   "why": "最後一段補充 19 世紀開始的反酒運動,以及俄國人均飲酒量至今仍接近前段班,是再提供更多事實,沒有總結或預測。",
+   "clues": [
+    {
+     "at": "p5",
+     "text": "a powerful anti-alcohol movement started in the 19th century",
+     "say": "第 5 段:補充反酒運動的事實。"
+    },
+    {
+     "at": "p5",
+     "text": "it is still close to the top",
+     "say": "第 5 段:再補充現況的事實。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "原文沒提",
+     "say": "最後一段講的是過去和現在的情況,沒有對未來做任何預測。"
+    }
+   ]
+  },
+  "11": {
+   "ans": "B",
+   "why": "故事發生在 1995 年,說他們當時不知道即將創造的東西「之後會」傳遍全世界;站在過去看未來,用 would + 原形動詞。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "None of them had any idea they were about to create",
+     "say": "空格前:時間點是過去(1995 年),他們「即將」創造。"
+    },
+    {
+     "at": "p1",
+     "text": "rapidly around the world",
+     "say": "空格後:傳遍世界是之後才發生的事,屬於「過去的未來」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "時態不合",
+     "say": "had spread 是過去完成式,表示「在那之前已經傳開」;但當時這個創新根本還沒誕生,不可能已經傳開。"
+    }
+   ]
+  },
+  "12": {
+   "ans": "B",
+   "why": "Unfortunately 下起大雨,原本在花園圍大圈討論的計畫「被打亂」,只好擠進客廳;with + 受詞 + 過去分詞表示附帶狀況。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Unfortunately, it started pouring.",
+     "say": "空格前:不巧下起大雨。"
+    },
+    {
+     "at": "p2",
+     "text": "squeezed into the living room",
+     "say": "空格後:只好擠進客廳,原計畫被打亂。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "facilitated 是「被促成」;但前一句是 Unfortunately 下大雨,後面又被迫換地方,計畫顯然是被破壞而不是被促成。"
+    }
+   ]
+  },
+  "13": {
+   "ans": "A",
+   "why": "他們定時停下來換桌,是為了讓想法在各桌之間「流通」並更深入;circulate 和 deepen 並列,主詞是 the insights and ideas。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "periodically stopped their conversations to switch tables",
+     "say": "空格前:定時換桌,讓人和想法移動。"
+    },
+    {
+     "at": "p2",
+     "text": "and deepen",
+     "say": "和 deepen 並列,想法要先流動、交流才能加深。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與上下文相反",
+     "say": "preserve 是「保存」;換桌的目的是讓想法交流、擴散,不是把想法留在原處保存。"
+    }
+   ]
+  },
+  "14": {
+   "ans": "C",
+   "why": "整個上午這種新的討論方式「產生了」一種新的集體合作形式;give rise to 是「引起、帶來」,後面接新產生的東西。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the innovative discussion process",
+     "say": "主詞:創新的討論過程。"
+    },
+    {
+     "at": "p2",
+     "text": "a new form of collective effort",
+     "say": "受詞:一種新的集體合作形式,是討論過程帶出來的結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "made up for(彌補)容易讓人聯想到「彌補被雨打亂的計畫」;但它的受詞是 a new form of collective effort,新的合作形式是被「產生」出來的,不是被彌補的。"
+    }
+   ]
+  },
+  "15": {
+   "ans": "D",
+   "why": "前一段描述雨天換桌討論的經過,這句說 World Café 就這樣誕生了;thus 表示「因此、就這樣」,帶出前面經過的結果。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "transformed the depth, scope, and quality of their discussion",
+     "say": "前一段結尾:新的討論方式徹底改變了討論品質。"
+    },
+    {
+     "at": "p3",
+     "text": "The World Café was",
+     "say": "這句說 World Café 誕生,是前面經過的結果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "also 是「也」,要先有另一件同樣被創造的東西;前文沒有,這裡是在說結果。"
+    }
+   ]
+  },
+  "16": {
+   "ans": "D",
+   "why": "暈動症會「突然發作」,strike 可以表示疾病、災難突然來襲;後面說從不舒服一路變成冒冷汗,描述的就是發作的過程。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "suddenly, progressing from a feeling of uneasiness to a cold sweat",
+     "say": "空格後:突然開始,症狀一路加重。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "搭配不當",
+     "say": "burst 是「爆裂、突然爆發」,常說 burst into tears;但不用 burst 來表示疾病或不適突然發作。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "C",
+   "why": "後一句說這些部位傳來互相衝突的訊息,大腦不知道你是靜止還是在動;訊號「不一致」(do not match)正好對應 conflicting。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "when these parts send conflicting information",
+     "say": "空格後:各部位傳來互相衝突的訊息。"
+    },
+    {
+     "at": "p2",
+     "text": "doesn’t know whether you are stationary or moving",
+     "say": "大腦搞不清楚狀況,因為訊號對不上。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "are not regular 是「不規律」;原文強調的是不同部位的訊號「彼此矛盾」,不是某個訊號忽快忽慢。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "C",
+   "why": "but 前面是 One part…detects that your body is moving,後面說其他部位「沒有偵測到」;省略重複的 detect,用助動詞 don’t 代替,時態也是現在式。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "One part of your balance-sensing system detects that your body is moving",
+     "say": "空格前:一般動詞 detects,現在式。"
+    },
+    {
+     "at": "p2",
+     "text": "but the other parts",
+     "say": "對照:其他部位 don’t (detect),用助動詞代替。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "文法不合",
+     "say": "aren’t 是 be 動詞的否定;前面的動詞是一般動詞 detects,要用 do/does/don’t 來代替,不能用 be 動詞。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "B",
+   "why": "後面接著列出訂動感最小的座位、看遠方、事先吃藥等做法,都是為了避免不舒服,也就是「預防措施」;take measures 是常見搭配。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "to help avoid the discomfort",
+     "say": "空格後:目的是避免不適。"
+    },
+    {
+     "at": "p3",
+     "text": "reserve seats where motion is felt the least",
+     "say": "下一句:第一個具體的預防做法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "potential risks 是「潛在風險」;風險不是可以「採取」來避免不適的東西。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "A",
+   "why": "前一句已提出一個方法(選晃動最小的座位),這句再補充另一個方法:看遠方「也」有幫助;as well 放句尾表示「也」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "reserve seats where motion is felt the least",
+     "say": "前一句:第一個方法。"
+    },
+    {
+     "at": "p3",
+     "text": "Looking out into the distance from the vehicle can help",
+     "say": "這句:再補充一個方法,所以用「也」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "at least 是「至少」,用來退一步說;這裡是並列補充另一個方法,不是退而求其次。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "I",
+   "why": "前一句說聖母院是歐洲最有名的教堂之一,這句說它「以」精緻建築等聞名;be noted for 是「以…著稱」,和 famous 呼應。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "one of the most famous cathedrals in Europe",
+     "say": "前一句:非常有名。"
+    },
+    {
+     "at": "p1",
+     "text": "for its intricate architecture",
+     "say": "空格後:be noted for + 聞名的原因。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "搭配不當",
+     "say": "familiar 常用 be familiar with / to(熟悉),不說 be familiar for(以…聞名)。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "A",
+   "why": "documented 是形容詞,後面要接名詞;reference to 是「提及」,意思是文獻中早在 12 世紀就有提到鐘聲。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "there is documented",
+     "say": "空格前:形容詞 documented 後接名詞。"
+    },
+    {
+     "at": "p2",
+     "text": "to the ringing of bells even before",
+     "say": "空格後:reference to + 被提及的事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "搭配不當",
+     "say": "bearing 當名詞時用 have a bearing on(與…有關),不接 to,也沒有「文獻記載」的意思。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "B",
+   "why": "The 10 bells vary in size, each ___ a name:逗號後是分詞構句,each bearing a name 是「每一口各有一個名字」;bear a name 是「帶有名字」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The 10 bells vary in size, each",
+     "say": "空格前:each 後接分詞,說明每一口鐘。"
+    },
+    {
+     "at": "p2",
+     "text": "a name.",
+     "say": "空格後:bear a name,帶有名字。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "each retained a name 會變成每口鐘「保留了」名字,但這句只是在介紹每口鐘都有自己的名字,沒有「保留」的意思;retained 要留給第 25 題。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "F",
+   "why": "只有 Emmanuel 這口鐘「撐過」法國大革命,其他都被熔掉做成武器;survive + 事件(過去式 survived)是「從…中倖存」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the French Revolution, while the rest were melted down",
+     "say": "空格後:其他鐘都被熔毀,只有它留下來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "retained 是「保留」某樣東西,retain the French Revolution 說不通;熬過事件要用 survive。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "D",
+   "why": "2013 年其他鐘都被換掉,只有 Emmanuel 例外,因為它「保留了」原本有名的好音色;retain 是保留,過去式 retained。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "all of the bells were replaced in 2013—except for Emmanuel",
+     "say": "空格前:只有 Emmanuel 沒被換掉。"
+    },
+    {
+     "at": "p2",
+     "text": "its renowned, excellent sound",
+     "say": "空格後:受詞是它的好音色,被保留下來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "語意不合",
+     "say": "survived 可以接受詞,但 survived its sound(熬過它的音色)說不通;survived 也是第 24 題的答案。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "C",
+   "why": "鐘聲響了幾百年,被巴黎人稱為「大教堂的聲音」,已經成為巴黎生活中「熟悉的」一部分。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "part of life in Paris",
+     "say": "空格後:a ___ part of life,修飾 part 的形容詞。"
+    },
+    {
+     "at": "p3",
+     "text": "the cathedral’s voice",
+     "say": "被暱稱為大教堂的聲音,表示大家都很熟悉。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "E",
+     "kind": "語意不合",
+     "say": "faithful 是「忠實的、虔誠的」,a faithful part of life 不是自然的說法;faithful 要留給第 27 題的 the faithful。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "E",
+   "why": "鐘聲用來召喚人去祈禱,被召喚的是「信徒」;the + 形容詞可以表示一群人,the faithful 就是信徒。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "to call the",
+     "say": "空格前:the 後面接表示一群人的字。"
+    },
+    {
+     "at": "p3",
+     "text": "to prayer",
+     "say": "召喚去祈禱的對象是信徒。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "the familiar 不是指一群人;被召喚去禱告的應該是信徒。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "G",
+   "why": "in times of ___ and of mourning:空格和 mourning(哀悼)對照;後面舉的皇室婚禮、國王加冕是喜事,所以是「慶祝」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "and of mourning",
+     "say": "和「哀悼」並列對照。"
+    },
+    {
+     "at": "p3",
+     "text": "royal weddings and coronations of kings",
+     "say": "後面舉的例子都是喜慶場合。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "語意不合",
+     "say": "restoration 是「修復」,和婚禮、加冕這些喜事無關;它要留給第 30 題。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "J",
+   "why": "2019 年大火之後,鐘聲停了下來;fall silent 是固定用法,意思是「變得沉寂」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "after the devastating fire that damaged the cathedral in 2019",
+     "say": "空格前:大火讓教堂受損。"
+    },
+    {
+     "at": "p4",
+     "text": "the bells fell",
+     "say": "fall + 形容詞 = 變得…,fall silent 是固定搭配。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "fall familiar 不是自然搭配;fall 表示「變得」時,常見的是 fall silent(變得沉寂)、fall asleep(睡著)這類說法。而且「大火後鐘聲變得熟悉」也和前文不合。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "H",
+   "why": "大火後教堂經歷了複雜又耗時的「修復」過程,最後在 2024 年重新開放;process of + 名詞。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "complex and time-consuming process of",
+     "say": "空格前:process of 後接名詞。"
+    },
+    {
+     "at": "p4",
+     "text": "was finally reopened",
+     "say": "空格後:修復完成後重新開放。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "celebration 是「慶祝」,複雜又耗時的「慶祝過程」說不通,和大火後的情況也不合。"
+    }
+   ]
+  }
+ },
+ "g": {
+  "31": {
+   "vocab": [
+    {
+     "w": "accommodation",
+     "sense": "住宿(的地方)(本題:膠囊旅館是便宜的住宿)",
+     "col": "affordable / budget accommodation; provide accommodation",
+     "ex": "The school provides accommodation for students from other cities.",
+     "exZh": "學校為外縣市學生提供住宿。"
+    },
+    {
+     "w": "be equipped with",
+     "sense": "配備有……(本題:每個膠囊配有床墊和小燈)",
+     "col": "be equipped with + 設備、工具",
+     "ex": "The new classroom is equipped with a smart board.",
+     "exZh": "新教室配有智慧黑板。",
+     "seen": [
+      [
+       "113",
+       "17",
+       "Equipped with",
+       "opt:C"
+      ]
+     ]
+    },
+    {
+     "w": "in response to",
+     "sense": "為了回應……(本題:因應需求增加而創新)",
+     "col": "in response to demand / a request / criticism",
+     "ex": "In response to students’ requests, the library now opens on Sundays.",
+     "exZh": "為了回應學生的要求,圖書館現在星期日也開放。"
+    },
+    {
+     "w": "think twice",
+     "sense": "三思、再考慮一下(本題:怕密閉空間就要考慮清楚再訂房)",
+     "col": "think twice before + V-ing",
+     "ex": "You should think twice before posting photos of your friends online.",
+     "exZh": "把朋友的照片貼上網前,你應該三思。"
+    },
+    {
+     "w": "stack",
+     "sense": "堆疊(本題:膠囊並排、上下兩層疊放)",
+     "col": "be stacked side-by-side / on top of each other",
+     "ex": "The chairs were stacked against the wall after the meeting.",
+     "exZh": "會議結束後,椅子都疊在牆邊。"
+    }
+   ]
+  }
+ },
+ "tr": [
+  {
+   "ref": "Human imagination and creativity are the greatest driving force behind technological progress.",
+   "checks": [
+    "主詞是 imagination and creativity 兩樣東西,動詞用複數 are。",
+    "「驅動力」寫 driving force,常搭配 behind / of technological progress;「最大的」用 the greatest 或 the biggest。"
+   ]
+  },
+  {
+   "ref": "The amazing objects that once appeared in science fiction movies are now becoming real, one by one.",
+   "alts": [
+    {
+     "en": "Magical gadgets seen in sci-fi films in the past are now becoming reality one after another.",
+     "note": "用過去分詞 seen 代替關係子句 that appeared,句子更精簡。"
+    }
+   ],
+   "checks": [
+    "用關係子句 that once appeared in… 修飾 objects,把「過去在科幻電影中出現的」放在名詞後面。",
+    "形容科幻作品中的物件逐漸成為現實，可使用 become real 或 become a reality。come true 較常搭配 dreams、wishes、predictions。『正逐一』可用 are becoming … one by one。"
+   ]
+  }
+ ],
+ "mx": {
+  "47": {
+   "refs": [
+    "educating",
+    "entertaining"
+   ],
+   "why": "空格和 conserving endangered species 用 as well as 並列,要用同樣的 V-ing;前言說現代動物園著重保育和「教育」,Amy 則提到為了人類的「娛樂」,把名詞改成動名詞 educating 或 entertaining。",
+   "forms": [
+    {
+     "from": "education",
+     "to": "educating",
+     "note": "名詞改成動名詞,和 conserving 並列"
+    },
+    {
+     "from": "entertainment",
+     "to": "entertaining",
+     "note": "名詞改成動名詞"
+    }
+   ],
+   "clues": [
+    {
+     "at": "intro:1",
+     "text": "most modern zoos now focus on conservation and education",
+     "say": "前言:現代動物園的兩個目的,保育(對應 conserving)和教育(education)。"
+    },
+    {
+     "at": "box:A",
+     "text": "for our entertainment",
+     "say": "Amy:關動物是為了人類的娛樂(entertainment),也能說明動物園「娛樂遊客」。"
+    }
+   ]
+  },
+  "48": {
+   "refs": [
+    "confined",
+    "caged"
+   ],
+   "why": "空格修飾 the animals,動物是「被關起來」的,要用過去分詞表示被動;前言的 confining animals、Amy 的 caging animals 都是把動物關起來的意思。",
+   "forms": [
+    {
+     "from": "confining",
+     "to": "confined",
+     "note": "改成過去分詞,表示動物被關"
+    },
+    {
+     "from": "caging",
+     "to": "caged",
+     "note": "改成過去分詞,表示動物被關在籠裡"
+    }
+   ],
+   "clues": [
+    {
+     "at": "intro:1",
+     "text": "confining animals",
+     "say": "前言:confine 是「關住、限制」,動物是被關的一方。"
+    },
+    {
+     "at": "box:A",
+     "text": "caging animals",
+     "say": "Amy:cage 是「把…關進籠子」,同樣表示動物被關。"
+    }
+   ]
+  },
+  "50": {
+   "refs": [
+    "fostering empathy"
+   ],
+   "why": "題目說的「培養理解並體會他人感受的能力」,就是 Irene 開頭的 Fostering empathy(培養同理心);後面說近距離看到動物會讓人更敏感、更有同情心,也說明了這個意思。",
+   "direct": true,
+   "clues": [
+    {
+     "at": "box:I",
+     "text": "Fostering empathy",
+     "say": "Irene:開頭的片語就是答案,可直接取自原文。"
+    },
+    {
+     "at": "box:I",
+     "text": "more sensitive and compassionate",
+     "say": "Irene:更能體會、同情其他物種,正是 empathy 的意思。"
+    }
+   ]
+  }
+ },
+ "m9": {
+  "cond": "要選「對動物園抱持正面態度」的發言:說出動物園的好處才選;反對、質疑,或只是勉強接受、中立陳述都不選。",
+  "opts": {
+   "A": {
+    "say": "Amy 直接說自己反對動物園,也不贊成為了娛樂把動物關起來。",
+    "clues": [
+     {
+      "at": "box:A",
+      "text": "Personally I’m against zoos"
+     }
+    ]
+   },
+   "B": {
+    "say": "Ben 質疑人類憑什麼捕捉、圈養其他物種,即使瀕危也不該限制自由,是負面態度。",
+    "clues": [
+     {
+      "at": "box:B",
+      "text": "What gives humans the right to capture, confine, or breed other species?"
+     }
+    ]
+   },
+   "C": {
+    "say": "Cathy 認為逛動物園是健康的家庭活動,和野生動物相遇令人難忘,是正面態度。",
+    "clues": [
+     {
+      "at": "box:C",
+      "text": "a visit to a zoo is a wholesome family activity"
+     }
+    ]
+   },
+   "D": {
+    "say": "Daniel 認為動物園對野外難以找到伴侶的瀕危物種是好地方,是正面態度。",
+    "clues": [
+     {
+      "at": "box:D",
+      "text": "a zoo can be a good place for endangered species"
+     }
+    ]
+   },
+   "E": {
+    "say": "Eddie 對北極熊在小空間來回踱步的記憶揮之不去,質疑把動物養在不適合的地方,是負面態度。",
+    "clues": [
+     {
+      "at": "box:E",
+      "text": "Is it a good idea to keep animals in sites not suited to them?"
+     }
+    ]
+   },
+   "F": {
+    "say": "Frank 說如果動物園無可避免,就應改善圈養條件,並未表達支持。",
+    "clues": [
+     {
+      "at": "box:F",
+      "text": "if zoos are an inevitability"
+     }
+    ],
+    "infer": [
+     "Frank 用 if 開頭:「如果動物園無可避免」。",
+     "接著要求的是改善圈養條件,沒有說動物園的好處。",
+     "→ 是勉強接受,不是正面態度,不選。"
+    ]
+   },
+   "G": {
+    "say": "George 認為動物園有教育意義,親眼看到動物比較容易學習,是正面態度。",
+    "clues": [
+     {
+      "at": "box:G",
+      "text": "Zoos have an educational aspect to it."
+     }
+    ]
+   },
+   "H": {
+    "say": "Henry 指出動物園裡多數動物並不瀕危,圈養繁殖的動物也幾乎無法野放,是在反駁動物園的保育理由,屬於負面看法。",
+    "clues": [
+     {
+      "at": "box:H",
+      "text": "Most animals in zoos are not endangered"
+     },
+     {
+      "at": "box:H",
+      "text": "it is nearly impossible to release captive-bred animals"
+     }
+    ],
+    "infer": [
+     "Henry 指出動物園裡多數動物並不瀕危,圈養繁殖的動物也幾乎無法野放。",
+     "這兩點都在反駁「動物園保育動物」的理由。",
+     "→ 是負面看法,不選。"
+    ]
+   },
+   "I": {
+    "say": "Irene 認為近距離看動物能培養大眾對瀕危物種的同理心,是正面態度。",
+    "clues": [
+     {
+      "at": "box:I",
+      "text": "the public could be encouraged to be more sensitive and compassionate"
+     }
+    ]
+   },
+   "J": {
+    "say": "Jack 說的是只要有需求,動物園就會繼續存在,這不是在支持動物園。",
+    "clues": [
+     {
+      "at": "box:J",
+      "text": "Like it or not, zoos will continue to exist as long as there is a demand for them."
+     },
+     {
+      "at": "box:J",
+      "text": "they certainly do make money"
+     }
+    ],
+    "infer": [
+     "Jack 說支持和反對的兩方都宣稱在拯救動物,而動物園確實能賺錢。",
+     "「只要有需求就會繼續存在」是在陳述現況,不是支持。",
+     "→ 態度中立,不選。"
+    ]
+   }
+  }
+ },
+ "kv": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "_說明": "教師內部復原紀錄（2026-12-14）。不由 build 讀取，不在學生頁顯示。以下 9 欄目前保留候選 A 的較舊文字，僅為暫時保留，不是新核准版本；12/10 最終版原文遺失，不得自行編造。",
+ "items": [
+  {
+   "id": "110-27-trapA",
+   "field": "detail/110 q.27.traps[opt=A].say",
+   "status": "待補回 12/10 最終版",
+   "currentText": "occasional 是「偶爾的」;冰川持續快速變薄,不是偶爾才受到威脅。",
+   "currentSource": "11/30 Artifact 原文",
+   "lostVersion": "stage33 冰原四欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-29-why",
+   "field": "detail/110 q.29.why",
+   "status": "待補回 12/10 最終版",
+   "currentText": "下一句說對許多巴布亞原住民來說,冰川是神聖的象徵,山谷是神的手腳、冰川是頭,所以冰川消失會帶來「文化上」的衝擊。",
+   "currentSource": "11/30 Artifact 原文",
+   "lostVersion": "stage33 冰原四欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-29-clue1",
+   "field": "detail/110 q.29.clues[0].say",
+   "status": "待補回 12/10 最終版",
+   "currentText": "後文:冰川是原住民的神聖象徵。",
+   "currentSource": "11/30 Artifact 原文",
+   "lostVersion": "stage33 冰原四欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-29-key",
+   "field": "explain/110 29.key",
+   "status": "待補回 12/10 最終版",
+   "currentText": "後文談原住民視冰川為神聖象徵,故為「文化」影響。",
+   "currentSource": "11/30 Artifact 原文",
+   "lostVersion": "stage33 冰原四欄（12/10）",
+   "studentVisible": false,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-27-why",
+   "field": "detail/110 q.27.why",
+   "status": "待補回 12/10 最終版",
+   "currentText": "後面說冰原變薄的速度是幾年前的五倍以上,十年內就會完全消失,所以升溫帶來的是「迫切的」威脅;immediate 是「立即的、迫切的」。",
+   "currentSource": "11/30 Artifact 原文",
+   "lostVersion": "stage34 最後三欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-28-trapD",
+   "field": "detail/110 q.28.traps[opt=D] kind+say",
+   "status": "待補回 12/10 最終版",
+   "currentText": "語態較不貼切｜Having been shrunk 是被動的完成式分詞，意思是「已經被縮小」。shrink 也可以當及物動詞（例如 Hot water shrinks wool.），所以這個寫法在文法上可以成立，不是錯誤的句子。但前後文講的都是冰河本身的變化：變薄、縮小、消失，沒有要強調是被什麼縮小，用主動的 Having shrunk 最貼切。",
+   "currentSource": "第二階段寫入紀錄 #6（12/10）",
+   "lostVersion": "stage34 最後三欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-29-optC",
+   "field": "explain/110 29.opts.C",
+   "status": "待補回 12/10 最終版",
+   "currentText": "political 是「政治的」，a significant political impact 文法上可以成立；但後文沒有談政府、政策或權力，談的是原住民把冰河視為神聖象徵的信仰，所以冰河消失帶來的是文化上的衝擊（cultural）。",
+   "currentSource": "第四階段第一批寫入紀錄（12/08）",
+   "lostVersion": "stage34 最後三欄（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-27-optB",
+   "field": "explain/110 27.opts.B",
+   "status": "待補回 12/10 最終版",
+   "currentText": "elaborate 是「精心設計的、詳盡複雜的」。an elaborate threat 文法上可以成立，但後文強調的是冰原變薄的速度是幾年前的五倍以上、十年內就會消失，重點在時間緊迫，所以用 immediate（迫切的）。",
+   "currentSource": "第四階段第一批寫入紀錄（12/08）",
+   "lostVersion": "stage35 Q27 B、D 最終修訂（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  },
+  {
+   "id": "110-27-optD",
+   "field": "explain/110 27.opts.D",
+   "status": "待補回 12/10 最終版",
+   "currentText": "offensive 是「冒犯的、攻擊性的」，an offensive threat 文法上可以成立，看起來像「攻擊性的威脅」。但後文說的是冰原變薄加速、十年內就會消失，強調的是威脅迫在眉睫，不是冒犯或攻擊，所以用 immediate。",
+   "currentSource": "第四階段第一批寫入紀錄（12/08）",
+   "lostVersion": "stage35 Q27 B、D 最終修訂（12/10）",
+   "studentVisible": true,
+   "date": "2026-12-14"
+  }
+ ]
+}

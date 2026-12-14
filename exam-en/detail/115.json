@@ -1,0 +1,1109 @@
+{
+ "q": {
+  "31": {
+   "ans": "C",
+   "why": "第一段最後問：微笑代表快樂和友善，這在不同時代、不同文化都成立嗎？第二段先回答「時代」的部分。空格後一句用 for example 舉例，說 1700 年代以前的西方肖像，人物通常表情嚴肅、不笑。所以空格要先說出這個例子想證明的事。(C) 說，在人類有文字記載的大部分歷史中，露齒而笑並不流行。前後接得上，因此選 (C)。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "But does this hold true across time and cultures?",
+     "say": "前一段結尾：提出問題，接下來要分「時代」和「文化」討論。"
+    },
+    {
+     "at": "opt:C",
+     "text": "the open smile has been deeply unfashionable",
+     "say": "選項：露齒而笑長期不流行。",
+     "hi": true
+    },
+    {
+     "at": "p2",
+     "text": "typically depicted them with a serious, unsmiling expression",
+     "say": "空格後：早期肖像通常把人物畫得神情嚴肅、不露笑容，替 C 舉證。",
+     "hi": true
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "表面同主題但接不起來",
+     "say": "D 講真笑和假笑的差別，雖然也和微笑有關，但後一句舉的例子是「早期肖像裡的人通常不笑」，和真笑、假笑無關，接不起來。D 是本題組多出來的選項，四個空格都放不進去。"
+    }
+   ],
+   "tip": "空格後面如果是 for example，先用一句話說出例子的重點（1700 年代以前的肖像通常不笑），再找這個例子在證明哪一個選項。",
+   "pair": true
+  },
+  "32": {
+   "ans": "E",
+   "why": "前一句說某些文化認為微笑的人比較不聰明,E 用 In fact 舉俄羅斯諺語「無故而笑是愚蠢的表現」佐證:諺語把無故微笑視為愚蠢,呼應前文把微笑的人評為比較不聰明的說法。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "judged as less intelligent when smiling",
+     "say": "空格前:某些文化覺得微笑的人比較不聰明。",
+     "hi": true
+    },
+    {
+     "at": "opt:E",
+     "text": "a well-known Russian proverb",
+     "say": "選項:舉一個具體文化的例子。"
+    },
+    {
+     "at": "opt:E",
+     "text": "a sign of stupidity",
+     "say": "選項:諺語把無故微笑視為愚蠢,呼應前文把微笑的人評為比較不聰明的說法。",
+     "hi": true
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "表面同主題但接不起來",
+     "say": "D 也在說微笑代表什麼,但講的是真笑與假笑的心理差別,不是「不同文化看法不同」,也沒有呼應 less intelligent。"
+    }
+   ],
+   "tip": "段尾空格通常是補例子或補充說明;找和前一句說法相呼應的內容(這裡是「比較不聰明」和「愚蠢的表現」)。",
+   "pair": true
+  },
+  "33": {
+   "ans": "A",
+   "why": "前文提出影響微笑多寡的因素(個人主義、人口少),A 用 Another crucial factor 再加一個因素「移民多元」;後一句 Newcomers from different parts of the world 說的正是移民。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "high in individualism and low in population",
+     "say": "空格前:第一組影響因素。"
+    },
+    {
+     "at": "opt:A",
+     "text": "immigration diversity",
+     "say": "選項:另一個因素,移民多元。",
+     "hi": true
+    },
+    {
+     "at": "p4",
+     "text": "Newcomers from different parts of the world",
+     "say": "空格後:來自世界各地的新移民,對應 immigration。",
+     "hi": true
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "順序不合",
+     "say": "B 也提到 factors,看似接得上,但 thus 是總結語氣,放在段中之後還有新論點;而且後一句的 Newcomers 需要前面先提到移民。"
+    }
+   ],
+   "tip": "Another + 名詞表示前面已有同類項目;再確認後一句的具體內容(Newcomers)能對到選項的新項目(immigration)。"
+  },
+  "34": {
+   "ans": "B",
+   "why": "最後一段要總結,B 用 thus 把前面談到的時代、文化、個人主義、移民等 Various factors 收攏起來,後一句再說微笑比看起來更複雜。",
+   "clues": [
+    {
+     "at": "opt:B",
+     "text": "Various factors have thus contributed",
+     "say": "選項:Various factors 總括前文各段的因素,thus 表示總結。",
+     "hi": true
+    },
+    {
+     "at": "p5",
+     "text": "far more complicated than it may appear",
+     "say": "空格後:因為受到這麼多因素影響,所以微笑比看起來複雜。",
+     "hi": true
+    },
+    {
+     "at": "p5",
+     "text": "this simple gesture",
+     "say": "空格後:this simple gesture 指微笑這個動作。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "表面同主題但接不起來",
+     "say": "D 是新的細節(真笑和假笑),不是總結;後一句說 this simple gesture is in fact far more complicated,需要的是「各種因素都影響微笑」這種總括說法。"
+    }
+   ],
+   "tip": "結尾段的空格多半是總結句;留意 thus、therefore、various 這類收攏全文的字,並回想各段的主題是否都被涵蓋。"
+  },
+  "35": {
+   "ans": "C",
+   "why": "全文從出發、受困浮冰、棄船、划救生艇求救,一路寫到全員獲救,主軸是一趟艱困的南極航程。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "set sail on the Endurance toward the South Pole",
+     "say": "第 2 段:故事從啟航前往南極開始。"
+    },
+    {
+     "at": "p5",
+     "text": "All the members of the expedition team survived",
+     "say": "第 5 段:結尾是全員獲救,中間各段都是航程中的困境。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "發現沉船只在第 1 段和最後一句出現,是故事的開頭與收尾;第 2–5 段都在講航程本身。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "D",
+   "why": "exacerbate 是「使惡化」:冰已經把船板壓壞,冰水湧入又讓情況更糟,和「火上加油」意思最接近。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the pressure from the ice buckled the planks",
+     "say": "前一句:船板已被冰壓壞,情況本來就不好。"
+    },
+    {
+     "at": "p3",
+     "text": "exacerbated the situation",
+     "say": "冰水湧入「讓情況更糟」,要找表示雪上加霜的成語。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "Broke the ice 字面有 ice,和本文的浮冰很像,但它是「打破僵局、化解尷尬」的意思,和情況惡化無關。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "A",
+   "why": "1914 年 8 月 4 日出發,1916 年 8 月 30 日才回到 Elephant Island 救出其餘隊員,整趟超過兩年。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "On August 4, 1914",
+     "say": "第 2 段:出發日期。"
+    },
+    {
+     "at": "p5",
+     "text": "On August 30, 1916",
+     "say": "第 5 段:回到 Elephant Island 救人的日期,相隔兩年多。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "「五個月」是在浮冰上紮營(on the pack ice),不是在 Elephant Island;他們是之後才划救生艇到那座島。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "C",
+   "why": "船離開 South Georgia 後被浮冰困住,先往南漂、再被冰推向北,最後沉在 Weddell Sea,從沒到過 Elephant Island;只有圖 C 的路線停在 Weddell Sea 裡。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "was soon completely trapped in pack ice",
+     "say": "第 2 段:離開 South Georgia 後就被浮冰困住。"
+    },
+    {
+     "at": "p3",
+     "text": "drifting down south slowly and then pushed northward by the ice",
+     "say": "第 3 段:先往南漂,再被冰往北推。"
+    },
+    {
+     "at": "p3",
+     "text": "sink beneath the Weddell Sea",
+     "say": "第 3 段:船沉在 Weddell Sea,航線在這裡結束。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "圖 A 把船員棄船後的行程也算進去了。題目問的是 Endurance 號本身，船沉在 Weddell Sea，沒有到 Elephant Island。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "D",
+   "why": "最後一句說螺旋梯的古典設計魅力永不退流行,所以現代豪宅、辦公室都愛用,回答了「為什麼現代受歡迎」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "The timeless appeal of their classical design",
+     "say": "第 4 段:受歡迎的原因,古典設計的魅力。"
+    },
+    {
+     "at": "p4",
+     "text": "a much-desired feature in luxury homes, offices, and public buildings nowadays",
+     "say": "第 4 段:現代很搶手。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "原文沒提",
+     "say": "文中只說聖經提到所羅門神殿有螺旋梯、現存最古老的在圖拉真柱,沒有說第一座建在哪裡。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "A",
+   "why": "守城的人熟悉樓梯的樣式,所以能沿著 them 快速往上撤退;能「往上退」的對象只有樓梯。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "were familiar with the stair pattern",
+     "say": "同一句前半:守方熟悉樓梯的樣式。"
+    },
+    {
+     "at": "p3",
+     "text": "retreat up them",
+     "say": "retreat up + 地方:往上撤退的「通道」就是樓梯。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "Defenders 是這句的主詞,也就是「往上撤退的人」;them 是他們爬上去的東西,不會是自己。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "A",
+   "why": "石材出現在西元 113 年的螺旋梯,鑄鐵在維多利亞時代,鋼架在 20 世紀後半,玻璃是最近才有,順序是石→鐵→鋼→玻璃。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "carved in stone and marble",
+     "say": "第 2 段:西元 113 年,石材。"
+    },
+    {
+     "at": "p4",
+     "text": "cast iron spiral staircases",
+     "say": "第 4 段:維多利亞時代,鑄鐵。"
+    },
+    {
+     "at": "p4",
+     "text": "steel frames became cost-effective",
+     "say": "第 4 段:20 世紀後半,鋼。"
+    },
+    {
+     "at": "p4",
+     "text": "recently even glass",
+     "say": "第 4 段:最近才出現玻璃。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提",
+     "say": "wood 只出現在「今天」的材料清單裡,原文沒說木材比鑄鐵早。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "B",
+   "why": "第 3 段說，樓梯是順時針往上轉的，所以往上爬的人右手會緊貼樓梯最窄、靠近中柱的那一側，結果沒辦法有效用劍。原文把「右手被擠在最窄的地方」和「用不好劍」連在一起，可見這裡談的是右手持劍的情況，而這種設計妨礙的是往上攻的人。同一段也說，螺旋梯成為城堡的特色，主要是因為有助於防守。對攻擊者不利，就是對防守者有利，而這項不利是針對右手持劍來說的，所以可以推論出 (B)。原文沒有直接寫防守者用哪一隻手、站在什麼位置，(B) 是由以上兩點推論出來的。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the stairs were designed to turn clockwise upwards",
+     "say": "第 3 段：樓梯順時針往上轉。"
+    },
+    {
+     "at": "p3",
+     "text": "were unable to use their sword effectively",
+     "say": "第 3 段：往上爬的人右手緊貼最窄的那一側，因此沒辦法有效用劍。這是對攻擊者不利的地方。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與原文相反",
+     "say": "原文說守方 could retreat up them very swiftly，窄只是讓攻方不能一擁而上，不是讓人退不了。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "C",
+   "why": "文章先介紹古代不同文化曾採東向或南向,再談北向如何成為慣例,最後帶到 GPS 如何隨行進方向調整。全文主軸是地圖的朝向如何隨時間改變。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "that wasn’t always the case",
+     "say": "第 1 段:北方朝上並非一直如此,點出主題。"
+    },
+    {
+     "at": "p5",
+     "text": "map orientation is taking on a new perspective",
+     "say": "第 5 段:到了現在,地圖的朝向又有新變化。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "範圍太小",
+     "say": "大航海時代只是第 4 段的內容,是演變中的一個階段,不是全文主旨。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "D",
+   "why": "this 回指前一句「古印度的地圖可能以東方朝上」;後面才說雖然沒有實物證據支持這件事,但語言上有線索。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "maps were most likely oriented to the east",
+     "say": "前一句:古印度地圖可能以東方朝上。"
+    },
+    {
+     "at": "p2",
+     "text": "no physical evidence to support this",
+     "say": "沒有實物證據支持「這件事」,指的就是東方朝上。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "physical evidence 是同一句裡「用來支持」的東西,this 則是「被支持」的說法,兩者不能是同一件事。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "A",
+   "why": "less a rule and more a blip 把 blip 和 rule(常規)對比,後面又說我們繞了一圈回到起點,可見北方朝上只是一段暫時的現象。",
+   "clues": [
+    {
+     "at": "p6",
+     "text": "less a rule and more a blip",
+     "say": "主要依據:blip 和 rule(常規)對比,表示不是長久的規則,而是短暫的現象。"
+    },
+    {
+     "at": "p6",
+     "text": "ended up right where we began",
+     "say": "補強線索:下一句又回到古代的起點,支持作者把北方朝上看成暫時現象的解讀。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提",
+     "say": "最後一段沒有談到任何「決定」,只說北方朝上不是恆久的規則。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "D",
+   "why": "第 3 段說早期穆斯林住在麥加北邊，南方朝上的地圖讓信徒看起來是「仰望」聖城，這是宗教上的理由。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the earliest Muslims lived north of Mecca",
+     "say": "第 3 段：早期穆斯林住在麥加北方。"
+    },
+    {
+     "at": "p3",
+     "text": "looking up toward their holy city",
+     "say": "第 3 段：南方朝上，信徒就像在仰望聖城。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "聖經時代之前的地圖是「東方」朝上（第 2 段 east was at the top），南方朝上的是古埃及和阿拉伯地圖。"
+    }
+   ]
+  },
+  "11": {
+   "ans": "B",
+   "why": "前一句說人類一直聚在一起分享消息,白犀牛竟然「也一樣」,it turns out(結果發現)用來帶出這個出人意料的事實。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "people have always gathered together to share the latest news",
+     "say": "空格前:人類聚在一起交換消息。"
+    },
+    {
+     "at": "p1",
+     "text": "do the same thing—only their choice of meeting place is a giant pile of poop",
+     "say": "空格後:白犀牛也一樣,只是地點是一大坨糞便,是令人意外的發現。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意關係不合",
+     "say": "what is more 是「而且、更何況」,用來在同一方向上追加論點;這裡是從人類轉到犀牛,帶出新發現,不是追加。"
+    }
+   ]
+  },
+  "12": {
+   "ans": "C",
+   "why": "後文說犀牛在糞便裡留下訊息,就像人類在社群媒體留言,所以是用很臭的方式「溝通」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "leave messages in their poop",
+     "say": "空格後:在糞便裡留下訊息。"
+    },
+    {
+     "at": "p2",
+     "text": "just like humans leaving messages on social media",
+     "say": "同段:把它比成人類在社群媒體上留言,就是溝通。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "demonstrate 是「示範、展示」;後文講的是互相傳遞訊息,不是展示什麼東西。"
+    }
+   ]
+  },
+  "13": {
+   "ans": "D",
+   "why": "化學物質透露每隻犀牛的年齡、性別、健康和生殖狀況,這些是讓同伴判斷對方狀態的「線索」,clues about 是常見搭配。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "about the age, sex, general health, and reproductive conditions",
+     "say": "空格後:提供的是關於各種狀況的資訊。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "doubts about 是「對…的懷疑」;化學物質是在「提供」資訊,不會提供懷疑。"
+    }
+   ]
+  },
+  "14": {
+   "ans": "D",
+   "why": "前一句說這件事對群體的和平和諧很重要;成員彼此了解狀況,打架的可能就「比較低」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "This is of great significance for the peace and harmony in the group.",
+     "say": "空格前:重點是群體的和平。"
+    },
+    {
+     "at": "p2",
+     "text": "know what’s going on with each other",
+     "say": "彼此了解狀況,所以比較不會打架。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "hardly surprising 會變成「他們會打架一點也不奇怪」,和前一句強調的和平和諧相反。"
+    }
+   ]
+  },
+  "15": {
+   "ans": "A",
+   "why": "後一句說，雄犀牛聞這種假糞便聞得比較久，也更常回到同一個地方。這表示牠們對這種假糞便很有反應，所以選 responsive to（對……有反應）。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "sniff it for longer duration",
+     "say": "空格後：聞得比較久。"
+    },
+    {
+     "at": "p3",
+     "text": "come back to the same spot more frequently",
+     "say": "空格後：更常回來，表示很有反應。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提",
+     "say": "annoyed at 是「對……感到惱怒」。文章強調雄犀牛聞得比較久，也更常回到同一個地點，藉此蒐集交配資訊；並沒有描述牠們感到惱怒，因此不能選 B。"
+    }
+   ]
+  },
+  "16": {
+   "ans": "A",
+   "why": "絲路上的旅人需要休息的地方,茶館於是興起來「接待」疲憊的旅人,還提供茶讓他們恢復體力,accommodate 有接待、容納的意思。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "needed places to rest",
+     "say": "空格前:旅人需要休息處。"
+    },
+    {
+     "at": "p1",
+     "text": "offering them a cup of tea to help them regain energy",
+     "say": "空格後:茶館招待旅人、讓他們恢復體力。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "compensate 是「補償」;旅人沒有受到損失,茶館不需要補償他們。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "B",
+   "why": "but 表示轉折:茶館雖然興起,點心藝術卻「還沒發展出來」,因為當時認為茶配食物不恰當;直到幾百年後才出現點心。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "for it was considered inappropriate to pair tea with food",
+     "say": "空格後:當時認為茶不該配食物,所以點心還沒出現。"
+    },
+    {
+     "at": "p1",
+     "text": "Centuries later",
+     "say": "下一句:幾百年後才開始提供點心,證明當時「尚未」發展。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "與上下文相反",
+     "say": "was fast developing(正快速發展)和後面「茶配食物不恰當」、「幾百年後才出現」都矛盾。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "D",
+   "why": "前一句說點心不只是一種中式料理,這句接著說它的本意(原先的目的)就是成為一種可以吃上好幾個小時的用餐體驗,be meant to be 是「本意是、原本就是要成為」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Dim sum is more than just an example of Chinese cuisine.",
+     "say": "空格前:不只是料理。"
+    },
+    {
+     "at": "p2",
+     "text": "an enjoyable dining experience that can span hours",
+     "say": "空格後:它的本意就是成為一種享受,而且可以吃很久。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "thought to have 變成「被認為擁有一種用餐體驗」,點心本身不會「擁有」用餐體驗,語意不通。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "B",
+   "why": "前文說，這些點心原本設計成小份量，目的只是稍稍「觸動人心」，這也呼應了點心名稱的字面意思。後文則說，它們最初是作為小吃供人享用。as such 承接前面「小份量點心」的特點，在這裡可以順譯為「因此、也就」。前後語意連貫，因此選 (B)。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The small portions were designed to merely",
+     "say": "說明點心原本設計成小份量。"
+    },
+    {
+     "at": "p2",
+     "text": "were first enjoyed as snacks",
+     "say": "說明這些點心最初的食用方式。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "if so 是「如果是這樣的話」，通常用來承接某種條件或假設。本句是在陳述點心的特性與食用方式，不是提出假設。"
+    },
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "by then 是「到那個時候」。前文雖然有 Centuries later 這個時間，但這裡需要承接的是小份量點心的特性，不是強調到某個時間點為止的情況。"
+    },
+    {
+     "opt": "D",
+     "kind": "文法不合",
+     "say": "in that 是「在於、因為」，通常後面要接完整子句。空格後是 were first enjoyed as snacks，沒有獨立的主詞，不能直接用 in that 連接。"
+    }
+   ],
+   "syntax": "The small portions 是共同主詞，and 連接 were designed to merely “touch the heart” 和 were first enjoyed as snacks 兩個動詞片語，所以第二個 were 前面沒有再寫一次主詞。such 承接的是前文描述的特點，不是後面省略了名詞；as such 是副詞片語，修飾 were first enjoyed as snacks。",
+   "tip": "遇到 as such，先確認前面描述了什麼身分或特點，再看後面的內容是否承接這個意思。不要把 as such 一律當成 therefore。"
+  },
+  "20": {
+   "ans": "C",
+   "why": "大群人一起吃簡單的菜,重點是一起相處的樂趣;最後一句也說食物只是點心體驗的一小部分,所以是「歡樂的社交活動」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "big groups to enjoy simple dishes together",
+     "say": "空格前:大團體一起吃。"
+    },
+    {
+     "at": "p2",
+     "text": "is only a small part of the dim sum experience",
+     "say": "下一句:食物只是一小部分,重點在相聚的體驗。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "a widely known delicacy 指「知名佳餚」,講的是食物本身;但這句在說大家一起吃的「活動」,而且下一句說食物只是小部分。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "E",
+   "why": "by no means 表示「絕不是」,此處後面需要補語;依本題句意,應選能評價午睡的形容詞。後一句 In fact 說午睡是讓大腦和身體充電,所以午睡「絕不是沒有生產力的」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "is by no means",
+     "say": "空格前:「絕不是」,後面需要補語;本題要的是評價午睡的形容詞。"
+    },
+    {
+     "at": "p1",
+     "text": "some time to recharge",
+     "say": "空格後:午睡是在充電,和「沒效率」相反。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "語意不合",
+     "say": "dramatic 也是形容詞,但「午睡絕不戲劇化」和後面「讓身心充電」接不起來。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "G",
+   "why": "and 前是名詞 brain size,空格要放和它並列的名詞;後面說午睡能提升認知和記憶,這是大腦的「功能」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "linked with brain size and",
+     "say": "空格前:和 brain size 並列的名詞。"
+    },
+    {
+     "at": "p2",
+     "text": "it can boost our cognition and memory",
+     "say": "空格後:認知和記憶都是大腦的功能。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "語意不合",
+     "say": "risk 也是名詞,但「午睡和腦的大小及風險有關」說不通;risk 要留給第 23 題的 dementia risk。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "F",
+   "why": "increases 後面接名詞;大腦萎縮會讓晚年罹患失智症的「風險」增加,dementia risk 是常見說法。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "increases dementia",
+     "say": "空格前:增加失智症的…,要接名詞。"
+    },
+    {
+     "at": "p2",
+     "text": "lower the possibility of developing dementia",
+     "say": "同段後文:降低罹患失智症的可能,對應「風險」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "function 是名詞,但「增加失智症的功能」說不通。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "D",
+   "why": "may 後面接原形動詞;午睡讓大腦大小保存得比較好,所以能「延緩」老化造成的腦萎縮,進而降低失智的可能。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "age-related brain shrinkage",
+     "say": "空格後:受詞是老化造成的腦萎縮。"
+    },
+    {
+     "at": "p2",
+     "text": "is found to be better preserved",
+     "say": "前一句:常午睡的人大腦保存得比較好,也就是萎縮被延緩。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "retain 是「保留」;保留腦萎縮剛好和前一句「大腦保存得比較好」相反。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "A",
+   "why": "help 後面接原形動詞;前一句說午睡能增強記憶和學習,所以能幫助考生「留住」已經學會的知識和技能。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "naps can enhance memory and learning",
+     "say": "空格前:午睡增強記憶和學習。"
+    },
+    {
+     "at": "p2",
+     "text": "acquired knowledge and learned skills",
+     "say": "空格後:受詞是學到的知識和技能,適合用「保留」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "delay 也是動詞,但「延緩已學會的知識」說不通;delay 要留給第 24 題的腦萎縮。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "J",
+   "why": "while 把前後兩類研究放在一起比較：有些研究建議睡 20 到 40 分鐘，others（其他研究）則認為短一點比較好，例如 15 到 20 分鐘。前半用的動詞是 recommend（建議），空格要放意思相近的動詞。point to 原本是「指向」，用在研究上表示「研究結果顯示……比較好」，後面可以接名詞 shorter naps，因此選 (J)。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Some studies recommend napping for 20 to 40 minutes, while others",
+     "say": "空格前：others 是其他研究，要接動詞。"
+    },
+    {
+     "at": "p3",
+     "text": "shorter naps, such as 15 to 20 minutes",
+     "say": "空格後：受詞是更短的午睡。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "depend on 也能接名詞，但「其他研究取決於更短的午睡」說不通。depend on 用在第 27 題：最佳的午睡長度取決於個人的身體狀況。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "B",
+   "why": "may 後面接原形動詞;最佳午睡長度「取決於」每個人的身體狀況和疲勞程度。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "The best nap length, however, may",
+     "say": "空格前:may 後接原形動詞。"
+    },
+    {
+     "at": "p3",
+     "text": "a person’s physical condition and fatigue level",
+     "say": "空格後:長度要看個人狀況而定。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "point to 是「指出、指向」;「最佳長度指出一個人的身體狀況」說不通,這裡要的是「依…而定」。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "I",
+   "why": "surprisingly 是副詞,修飾形容詞 dramatic,dramatic 再修飾名詞 benefits;連五分鐘的小睡都能帶來好處,表示效果「出奇地顯著」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "even a five-minute nap can bring about surprisingly",
+     "say": "空格前:短短五分鐘,卻有出乎意料的效果。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "H",
+     "kind": "與上下文相反",
+     "say": "minimal(極少的)也是形容詞,但 even 強調「連」短短幾分鐘都有效,要接很大的好處,不是很少的好處。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "H",
+   "why": "前面說適合午睡的是暗的空間,後面又提到遮光窗簾,所以要找光線「極少」的地方。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "A dark space with little distraction is ideal for napping.",
+     "say": "空格前:最好是暗的空間。"
+    },
+    {
+     "at": "p4",
+     "text": "or with blackout curtains",
+     "say": "空格後:或是用遮光窗簾,同樣是讓光線很少。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "與上下文相反",
+     "say": "dramatic light 是強烈、戲劇性的光線,和前文要的暗處相反。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "C",
+   "why": "create a relaxing 後面接名詞;加入讓人放鬆的大自然聲音,是在營造放鬆的「氣氛」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "add some soothing nature sounds",
+     "say": "空格前:加入讓人放鬆的大自然聲音。"
+    },
+    {
+     "at": "p4",
+     "text": "create a relaxing",
+     "say": "空格前:營造放鬆的…,要接名詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "G",
+     "kind": "語意不合",
+     "say": "function 也是名詞,但「營造放鬆的功能」說不通;聲音營造的是氣氛。"
+    }
+   ]
+  }
+ },
+ "g": {
+  "31": {
+   "vocab": [
+    {
+     "w": "stem from",
+     "sense": "源自、由……引起(本題:不笑部分是為了遮住蛀牙)",
+     "col": "stem from + 名詞",
+     "ex": "Much of his stress stems from his heavy workload.",
+     "exZh": "他的壓力大多來自繁重的工作量。",
+     "seen": [
+      [
+       "108",
+       "16",
+       "stems from",
+       "opt:C"
+      ]
+     ]
+    },
+    {
+     "w": "resort to",
+     "sense": "訴諸、只好採取(本題:語言不通時只好靠微笑)",
+     "col": "resort to + 名詞 / V-ing",
+     "ex": "When the app stopped working, we had to resort to a paper map.",
+     "exZh": "應用程式當掉後,我們只好改用紙本地圖。"
+    },
+    {
+     "w": "take precedence over",
+     "sense": "優先於……(本題:個人的需求優先於群體)",
+     "col": "take precedence over + 名詞",
+     "ex": "For him, family always takes precedence over work.",
+     "exZh": "對他來說,家庭永遠比工作優先。"
+    },
+    {
+     "w": "contribute to",
+     "sense": "促成、造成(本題:各種因素造成微笑的現象)",
+     "col": "contribute to a problem / success / the growth of",
+     "ex": "Lack of sleep can contribute to poor grades.",
+     "exZh": "睡眠不足可能是成績變差的原因之一。"
+    },
+    {
+     "w": "manifestation",
+     "sense": "表現、徵兆(本題:微笑曾被視為缺乏自制的表現)",
+     "col": "a manifestation of + 名詞",
+     "ex": "Her shaking hands were a manifestation of her nervousness.",
+     "exZh": "她的手在發抖,顯示出她很緊張。"
+    }
+   ]
+  }
+ },
+ "tr": [
+  {
+   "ref": "Nowadays, more and more high school English teachers have increased the percentage of English used in class.",
+   "alts": [
+    {
+     "en": "These days, a growing number of senior high school English teachers have raised the percentage of English they use in the classroom.",
+     "note": "「越來越多」也可以寫 a growing number of;「增加」也可以用 raise。"
+    }
+   ],
+   "checks": [
+    "「越來越多」寫 more and more + 複數名詞;「已經增加」用現在完成式 have increased。",
+    "「使用英文的百分比」可寫 the percentage of English used in class,不要漏掉「百分比」這個關鍵意思。percentage 和 proportion 都可表達這裡的「比例」,重點是有譯出比例提高,不只是使用次數變多。"
+   ]
+  },
+  {
+   "ref": "They divide students into different groups according to their English proficiency and conduct a variety of listening and speaking activities.",
+   "alts": [
+    {
+     "en": "They divide students into different groups based on their English ability and conduct various listening and speaking activities.",
+     "note": "「依…」也可以用 based on;「英語能力」也可寫 English ability;「多樣的」也可寫 various。"
+    }
+   ],
+   "checks": [
+    "「把 A 分成 B」用 divide A into B;「依…」用 according to 或 based on。",
+    "「多樣的」寫 a variety of / various,後面接複數名詞 activities。"
+   ]
+  }
+ ],
+ "mx": {
+  "47": {
+   "refs": [
+    "innovation"
+   ],
+   "why": "空格和 tradition(傳統)對照,要放名詞;The Pinery 那段說菜單上有「創新的」菜色,也說這裡是新舊交會之處,把形容詞 innovative 改成名詞 innovation。",
+   "forms": [
+    {
+     "from": "innovative",
+     "to": "innovation",
+     "note": "形容詞改成名詞,和 tradition 對照"
+    }
+   ],
+   "clues": [
+    {
+     "at": "box:F",
+     "text": "innovative menu items",
+     "say": "The Pinery:創新的菜色,提供「創新」這個字(原文是形容詞)。"
+    },
+    {
+     "at": "box:F",
+     "text": "the old meets the new",
+     "say": "The Pinery:新舊交會,說明句子要和傳統對照的是「新」的東西。"
+    }
+   ]
+  },
+  "48": {
+   "refs": [
+    "blended"
+   ],
+   "why": "After Work 的披薩把烤鴨和起司放在一起，文章說這是 a truly unique blend（非常獨特的組合），這裡提供了關鍵字 blend。摘要句要表達的是本地特色與外來元素融合在一起。依照這個意思，句子用 are blended with（和……融合在一起）的被動結構，所以把 blend 改成過去分詞 blended。",
+   "forms": [
+    {
+     "from": "blend",
+     "to": "blended",
+     "note": "原文的 blend 是名詞。摘要句依語意使用被動結構 are blended with，所以改用動詞 blend 的過去分詞 blended。"
+    }
+   ],
+   "clues": [
+    {
+     "at": "box:B",
+     "text": "roast duck and, yes, creamy delicious cheese",
+     "say": "After Work：披薩把烤鴨和起司放在一起。文章沒有說哪一樣是本地的、哪一樣是外來的；這裡是把這個組合對照摘要句的「本地特色與外來元素」來理解。"
+    },
+    {
+     "at": "box:B",
+     "text": "A truly unique blend!",
+     "say": "After Work：文章把這種組合稱為 blend，答案要用的字就在這裡。"
+    }
+   ]
+  },
+  "50": {
+   "refs": [
+    "one of a kind"
+   ],
+   "why": "題目問 Joseph Tang 用哪個片語形容商店的「獨特」;他說每家店在 Wonder Village 都是 one of a kind(獨一無二),可直接取自原文。",
+   "direct": true,
+   "clues": [
+    {
+     "at": "box:C",
+     "text": "one of a kind",
+     "say": "Aroma Paradise:Joseph Tang 說每家店都是獨一無二的。"
+    }
+   ]
+  }
+ },
+ "m9": {
+  "cond": "陳家要買三樣東西：(1) 19 世紀的油燈、(2) 回收塑膠太陽眼鏡、(3) 原住民木珠項鍊。文章沒有逐件列出這些商品，要看每家店的介紹，選出商品類別最符合的店。",
+  "opts": {
+   "A": {
+    "say": "回收塑膠太陽眼鏡是環保商品；Oh Eco 專賣環保用品，商品類別最符合。",
+    "clues": [
+     {
+      "at": "box:A",
+      "text": "She sells environmentally friendly items"
+     }
+    ],
+    "infer": [
+     "要買的「回收塑膠太陽眼鏡」屬於環保商品。",
+     "Oh Eco 專賣環保用品，例如可重複使用的水瓶、竹牙刷。",
+     "→ 文章沒有列出太陽眼鏡，但商品類別最符合，要選。"
+    ]
+   },
+   "B": {
+    "say": "After Work 賣手工啤酒和披薩，是餐飲店，和三樣商品都對不上。",
+    "clues": [
+     {
+      "at": "box:B",
+      "text": "Aside from handcrafted beer, the menu boasts hand-made gourmet pizzas"
+     }
+    ]
+   },
+   "C": {
+    "say": "Aroma Paradise 是客製香氛的店，和三樣商品都對不上。",
+    "clues": [
+     {
+      "at": "box:C",
+      "text": "The fragrances at this scent shop are largely customized"
+     }
+    ]
+   },
+   "D": {
+    "say": "19 世紀的油燈是古董；Something Different 是賣傳統風格家飾的古董店，商品類別最符合。",
+    "clues": [
+     {
+      "at": "box:D",
+      "text": "this tiny antique store"
+     },
+     {
+      "at": "box:D",
+      "text": "the store features traditional-style home accessories"
+     }
+    ],
+    "infer": [
+     "要買的「19 世紀油燈」是古董，也是家飾。",
+     "Something Different 是 1996 年開業、賣傳統風格家飾的古董店。",
+     "→ 文章沒有列出油燈，但商品類別最符合，要選。"
+    ]
+   },
+   "E": {
+    "say": "原住民木珠項鍊屬於時尚商品（fashion items）；Beyond World 只賣在地製作者和原住民經營的小店的商品，從時尚商品到米果都有，商品類別最符合。",
+    "clues": [
+     {
+      "at": "box:E",
+      "text": "showcase the skill and spirit of neighborhood artisans"
+     },
+     {
+      "at": "box:E",
+      "text": "From fashion items to rice snacks, it carries products only from local makers and small businesses owned by indigenous people."
+     }
+    ],
+    "infer": [
+     "原住民木珠項鍊屬於飾品，可以歸在 fashion items（時尚商品）類別。Beyond World 的介紹提到這類商品，而且販售在地製作者及原住民經營的小店所提供的商品，因此是最符合需求的店家；但文章並未明確列出這條項鍊。",
+     "Beyond World 只賣在地製作者和原住民經營的小店的商品，從時尚商品到米果都有。",
+     "→ 文章沒有列出項鍊，但商品類別最符合，要選。"
+    ]
+   },
+   "F": {
+    "say": "The Pinery 是餐廳，菜單特色是鳳梨料理，和三樣商品都對不上。",
+    "clues": [
+     {
+      "at": "box:F",
+      "text": "This restaurant got its name from the pineapple farms"
+     }
+    ]
+   }
+  }
+ },
+ "kv": 1
+}

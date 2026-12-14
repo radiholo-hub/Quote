@@ -1,0 +1,1140 @@
+{
+ "q": {
+  "31": {
+   "ans": "D",
+   "why": "D 的 This 回指第一段「醫師扭傷背後反而去跑步」;空格後一句說一般建議是先停止運動,D 的 run counter to the common practice 正好點出兩者相反。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "So he decided to go out for a run.",
+     "say": "前一段:背扭傷了,醫師卻去跑步。",
+     "hi": true
+    },
+    {
+     "at": "opt:D",
+     "text": "run counter to the common practice",
+     "say": "選項:這種做法和一般常規相反。",
+     "hi": true
+    },
+    {
+     "at": "p2",
+     "text": "they are usually advised not to go right back to exercising until the pain goes away",
+     "say": "空格後:一般常規是痛消了才回去運動,和醫師的做法相反。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "表面同主題但接不起來",
+     "say": "B 也講受傷時運動,但它是全文的結論口吻;放在第二段開頭太早,而且後一句講的是一般建議「先休息」,和 B 的方向相反。"
+    }
+   ],
+   "tip": "段首空格要同時看上一段結尾和這段的下一句。這題上一段是「受傷去跑步」,下一句是「一般建議休息」,要找能點出兩者衝突的句子。",
+   "pair": true
+  },
+  "32": {
+   "ans": "C",
+   "why": "C 的 Many 開啟「有些專家這樣說」;後一句 They nevertheless caution 的 They 就是這群專家,nevertheless 是在「可以繼續原本的運動」之後補上限制;接著 Others、Still others 再列其他派的意見。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the specific advice can differ from specialist to specialist",
+     "say": "空格前:預告接下來會列出不同專家的建議。"
+    },
+    {
+     "at": "opt:C",
+     "text": "Many suggest",
+     "say": "選項:第一派專家的說法。",
+     "hi": true
+    },
+    {
+     "at": "p3",
+     "text": "They nevertheless caution that a cutback may be necessary",
+     "say": "空格後:They 指同一派專家,nevertheless 在允許之後補上限制。",
+     "hi": true
+    },
+    {
+     "at": "p3",
+     "text": "Others say the patients may need to engage in sports outside of their usual, main sport",
+     "say": "空格後:接著列第二派(交叉訓練)。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "順序不合",
+     "say": "A 舉的是「改騎車、游泳」這種交叉訓練的例子,但交叉訓練要到 Others say 那句才提出;放在 32 會變成先舉例、後提概念。"
+    }
+   ],
+   "tip": "看到 Many…、Others…、Still others… 這種列舉,先把每一派的說法排好;代名詞 They 和轉折詞 nevertheless 會告訴你前一句是哪一派、說了什麼。",
+   "pair": true
+  },
+  "33": {
+   "ans": "A",
+   "why": "A 的 cycling and swimming instead of running 是「交叉訓練」的具體例子,回應前兩句的 cross-train。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "(that is, to cross-train)",
+     "say": "空格前:先解釋交叉訓練就是改做平常主要項目以外的運動。"
+    },
+    {
+     "at": "p3",
+     "text": "cross-train all the time until the pain is gone",
+     "say": "空格前:另一派主張痛消之前都交叉訓練。",
+     "hi": true
+    },
+    {
+     "at": "opt:A",
+     "text": "cycling and swimming instead of running",
+     "say": "選項:跑者改騎車、游泳,就是交叉訓練。",
+     "hi": true
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "表面同主題但接不起來",
+     "say": "B 是總結口吻,但後一句 Their consensus, however 的 Their 要指前面列舉的各派專家;中間夾入 researchers 的總結,however 就失去對比的對象。"
+    }
+   ],
+   "tip": "選項以 For example 開頭時,例子裡的具體內容(騎車、游泳取代跑步)要能對到前文剛提出的概念(cross-train)。"
+  },
+  "34": {
+   "ans": "B",
+   "why": "後一句以 Thus 開頭,表示它是結果;B 說研究者逐漸了解「受傷時運動」的重要,所以「越來越多病人被建議繼續活動」。B 的 Over time 也和 more and more…now 互相呼應。",
+   "clues": [
+    {
+     "at": "opt:B",
+     "text": "the importance of exercising when injured",
+     "say": "選項:原因,研究者發現受傷時運動很重要。",
+     "hi": true
+    },
+    {
+     "at": "p4",
+     "text": "Thus, more and more patients are now advised to keep moving",
+     "say": "空格後:Thus 帶出結果,病人被建議繼續動。",
+     "hi": true
+    },
+    {
+     "at": "opt:B",
+     "text": "Over time",
+     "say": "選項:「隨著時間」和 more and more…now 的變化相呼應。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "指涉對不上",
+     "say": "D 的 This 要回指一個違反常規的具體做法,但前一段結尾是專家共識「適度運動可加速痊癒」;而且後一句 Thus 需要一個原因,D 提供不了因果。"
+    }
+   ],
+   "tip": "空格後一句以 Thus、Therefore、As a result 開頭時,空格就是「原因」。把選項代進去讀「選項 → 所以 → 後一句」,因果通順的就是答案。"
+  },
+  "35": {
+   "ans": "B",
+   "why": "de Mestral 的發明是一面有許多小鉤、一面有毛圈,兩面一壓就黏住的扣件(魔鬼氈);圖 B 正是兩片毛面互相黏合的魔鬼氈。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "many small hooks that clung firmly to the loops",
+     "say": "第 2 段:小鉤勾住布上的毛圈。"
+    },
+    {
+     "at": "p2",
+     "text": "making hooks-and-loops that bind to each other firmly",
+     "say": "第 2 段:他要做的就是「鉤面+毛圈面」的扣件。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "圖 D 的內衣排扣也是「鉤子」,但它是一個鉤子扣一個環;魔鬼氈是整片密密麻麻的小鉤和毛圈互相黏住。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "D",
+   "why": "他一看到黏在褲子上的芒刺,就立刻衝去用顯微鏡觀察,接著想出新發明;lightbulb moment 就是「靈光一閃」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "immediately rushed to his microscope",
+     "say": "第 1 段:立刻衝去研究,表示突然想到點子。"
+    },
+    {
+     "at": "p1",
+     "text": "feeling a lightbulb moment coming on",
+     "say": "像燈泡亮起來一樣,突然有靈感。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "A blessing in disguise 是「塞翁失馬」,指壞事變好事;但沾到芒刺本身不算壞事,文中強調的是「突然想到點子」。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "B",
+   "why": "他一開始試過棉,但棉太軟,經不起反覆撕開、黏合,也就是不夠耐用。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "He first tried cotton",
+     "say": "第 3 段:先試了棉。"
+    },
+    {
+     "at": "p3",
+     "text": "could not withstand repeated openings and closures",
+     "say": "棉經不起一再撕開、黏上,不夠耐用。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "Velcro 取自兩個法文字(velours、crochet),但原文說專利是瑞士政府核發,沒說它最早在法國生產。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "A",
+   "why": "文中提到運動器材(sports)、NASA 太空設備(aerospace)、血壓計袖帶和人工心臟(medical),只有土木工程沒出現。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "limited to athletic equipment",
+     "say": "第 4 段:運動器材。"
+    },
+    {
+     "at": "p4",
+     "text": "NASA began using it",
+     "say": "第 4 段:太空設備。"
+    },
+    {
+     "at": "p4",
+     "text": "blood pressure cuffs and surgeons’ gowns",
+     "say": "第 4 段:醫療用品。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提(誤以為)",
+     "say": "醫療用途只在段落後半提到,容易漏看;其實血壓計袖帶、手術衣、人工心臟移植都是醫療技術。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "D",
+   "why": "第 2 段說 Moran 替 Langford 的黃石故事畫插畫,被文中描述的奇景吸引,想親眼看看,這就是他開始畫黃石的原因。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Captivated by the utterly fantastic sights Langford described",
+     "say": "第 2 段:被 Langford 描述的奇景吸引。"
+    },
+    {
+     "at": "p2",
+     "text": "became eager to see this odd territory for himself",
+     "say": "第 2 段:想親眼看看,於是加入考察、畫下黃石。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提",
+     "say": "原文只說他 7 歲隨家人移居費城,沒有說明搬家的原因。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "A",
+   "why": "後面接著說家鄉大街是陰暗的洞、河流是一條髒水,又是工業革命的中心,可見 blackened 指被工業污染得很嚴重。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the blackened heart of the Industrial Revolution",
+     "say": "第 2 段:工業革命的「黑色心臟」。"
+    },
+    {
+     "at": "p2",
+     "text": "a string of dirty water",
+     "say": "第 2 段:河水是髒的,說明污染嚴重。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "原文的 a dark, unattractive hole 是用來形容大街很陰暗,是比喻,不是說城裡到處都是黑洞。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "B",
+   "why": "第 4 段說 Moran 去之前,大眾想像中的黃石是荒涼、到處冒熱水的可怕地方;他的畫出現後(1871 年起),黃石的美才為人所知。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "Before Moran arrived",
+     "say": "第 4 段:在 Moran 去之前(1871 年)。"
+    },
+    {
+     "at": "p4",
+     "text": "a harsh, wild place",
+     "say": "第 4 段:大家只覺得黃石荒涼可怕,不知道它很美。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "最後一句說他還畫了另外十幾個後來成為國家公園或紀念地的地方,所以黃石不是唯一。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "C",
+   "why": "Moran 的水彩是這個地區「第一批彩色描繪」,而同行的攝影師也拍了照;既然彩色畫是第一批,可推論當時照片並不是彩色的。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the first color renderings of the area",
+     "say": "第 3 段:他的水彩是第一批彩色圖像。"
+    },
+    {
+     "at": "p3",
+     "text": "Jackson’s photos",
+     "say": "第 3 段:同時也有照片,但「第一批彩色」是 Moran 的畫,推論照片不是彩色。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "與原文相反",
+     "say": "他是先替 Langford 的故事畫插畫、讀了描述才想去,1871 年才第一次親自到黃石。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "D",
+   "why": "第 2 段說計畫的目標是充分利用每一條捕到的魚,也就是把海洋資源用到最好。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "It aims to encourage full utilization of each fish caught",
+     "say": "第 2 段:目標是把每條魚完全用盡。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "跨產業合作是第 4 段說的「達成目標的方法」,不是計畫本身的主要目標。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "B",
+   "why": "前一句講 Oddsson 的魚皮移植是 100% Fish 計畫的成果之一;this pioneering procedure(這項開創性的手術)就是指這個移植手術。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Oddsson’s fish skin transplantation",
+     "say": "第 2 段:前面提到的醫療手術。"
+    },
+    {
+     "at": "p2",
+     "text": "from which this pioneering procedure emerged",
+     "say": "procedure 指醫療程序,回指魚皮移植。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "100% Fish 是「產生」這項手術的計畫(from which…emerged),不是手術本身。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "C",
+   "why": "第 4 段說冰島的成功主要靠跨產業合作,各領域分享知識,做出許多創新產品,證明合作很有成效。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "cooperative efforts across various industries",
+     "say": "第 4 段:跨產業的合作。"
+    },
+    {
+     "at": "p4",
+     "text": "creation of various innovative products was made possible",
+     "say": "合作的成果:做出各種創新產品。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "30% 是冰島從每條鱈魚多得到的「價值」(30% more value),不是漁獲量增加 30%。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "C",
+   "why": "第 3 段說冰島人現在用掉一條鱈魚的近 95%,魚皮、魚頭、魚骨都做成產品;接一句「魚幾乎沒有東西被丟進垃圾桶」最自然。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "using almost 95% of a cod",
+     "say": "第 3 段:幾乎整條魚都用上了。"
+    },
+    {
+     "at": "p3",
+     "text": "what was once cod catch detritus",
+     "say": "第 3 段:以前的廢料也做成產品,接上「幾乎沒東西丟掉」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "範圍太大",
+     "say": "第 2 段只是介紹計畫的目標(encourage full utilization),還沒說明實際成果;要先有 95% 這類具體數字,這句總結才接得上。"
+    }
+   ]
+  },
+  "11": {
+   "ans": "B",
+   "why": "神秘客又叫 secret shoppers,他們是「假扮成」一般顧客去買東西、吃飯、詢問或退貨;pose as 是「假扮成」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Sometimes referred to as secret shoppers",
+     "say": "空格前:又稱「秘密顧客」,身分是隱藏的。"
+    },
+    {
+     "at": "p1",
+     "text": "regular customers to purchase items",
+     "say": "空格後:以一般顧客的樣子去購物。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "engage in 是「從事、參與」,後面要接活動;engage in regular customers(從事一般顧客)說不通,也沒有「假扮」的意思。"
+    }
+   ]
+  },
+  "12": {
+   "ans": "D",
+   "why": "他們被分派到某些商店:be assigned to + 地方;把 to 移到關係代名詞前面,就是 the stores to which they are assigned。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "environment of the stores",
+     "say": "先行詞是 the stores(地方)。"
+    },
+    {
+     "at": "p1",
+     "text": "they are assigned.",
+     "say": "be assigned to a store,介系詞要用 to。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "搭配不當",
+     "say": "with which 會變成 be assigned with the stores,但「被分派到某處」要用 assigned to,介系詞不對。"
+    }
+   ]
+  },
+  "13": {
+   "ans": "D",
+   "why": "神秘客要照標準程序、依照清單觀察,目的是確保評分一致,也就是避免「個人偏見」影響判斷。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "follow certain standard procedures",
+     "say": "空格前:要照固定程序。"
+    },
+    {
+     "at": "p2",
+     "text": "to ensure consistency",
+     "say": "下一句:清單是為了確保一致性,避免每個人主觀判斷不同。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "keen competitions 是「激烈競爭」;照標準程序和清單評分,解決的是主觀判斷的問題,不是避免競爭。"
+    }
+   ]
+  },
+  "14": {
+   "ans": "A",
+   "why": "後面說他們會沒有正當理由就和店員爭執,這是在假扮「難搞的」顧客,看店員怎麼應對。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "arguing with a salesperson without a good reason",
+     "say": "空格後:無理取鬧地跟店員爭吵。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "神秘客本來就是匿名的(anonymous),但這句後面描述的是「無理爭吵」,要說明的是顧客很難搞,不是匿名。"
+    }
+   ]
+  },
+  "15": {
+   "ans": "C",
+   "why": "蒐集資料後能找出需要「改善」的地方,進而提升產品和服務品質;areas for improvement 是常見說法。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "identify areas for",
+     "say": "空格前:找出某方面的地方。"
+    },
+    {
+     "at": "p2",
+     "text": "help enhance the quality of products and services",
+     "say": "空格後:接著是提升品質,所以找的是需要改善之處。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "management 是「管理」;areas for management 不是自然說法,也接不上後面「提升品質」。"
+    }
+   ]
+  },
+  "16": {
+   "ans": "B",
+   "why": "可調整的鬧鐘在 19 世紀中期已經發明,所以工人「本來可以」用鬧鐘;但鬧鐘又貴又不可靠,他們實際上沒用,而是靠 knocker-up。could have + p.p. 表示過去可以做卻沒做。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "because adjustable alarms had been invented by the mid-19th century",
+     "say": "空格後:鬧鐘當時已經存在,所以「可以用」。"
+    },
+    {
+     "at": "p2",
+     "text": "But the new device was still relatively expensive and unreliable.",
+     "say": "下一句:但又貴又不可靠,所以實際上沒用。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與上下文相反",
+     "say": "were mostly using 是「大多在用鬧鐘」;但後面說英國工人 relied on 人工叫醒服務,和大多用鬧鐘矛盾。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "C",
+   "why": "後面說這些人會拿東西敲窗、用乾豌豆射窗戶,可見他們身上「配備著」棍子或豌豆吹管;Equipped with 是分詞構句。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "sticks or pea shooters, the human alarms would tour the streets",
+     "say": "空格後:帶著棍子或吹管巡街。"
+    },
+    {
+     "at": "p2",
+     "text": "tap on windows, or blast them with dried peas",
+     "say": "用這些工具敲窗、射豌豆,證明是隨身配備。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "Exhausted by 是「因…而筋疲力盡」;拿著棍子去敲窗叫人,和「被棍子累壞」接不起來。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "A",
+   "why": "下一句說每天早上大街小巷都看得到他們,所以 knocker-up 成了英國各地「熟悉的身影」。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "Every morning",
+     "say": "下一句:每天都出現。"
+    },
+    {
+     "at": "p3",
+     "text": "were seen in big streets and small alleys",
+     "say": "到處都看得到他們,大家都很熟悉。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "原文沒提",
+     "say": "public eyesores 是「礙眼的東西」;文中說他們專業地叫醒顧客,沒有任何負面評價。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "D",
+   "why": "這種做法雖然在部分地區持續到 1970 年代,但隨著鬧鐘越來越普及、便宜,它就「逐漸減少」;as 帶出原因。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "continued in some parts of the country until the 1970s",
+     "say": "While 讓步:雖然有些地方一直延續。"
+    },
+    {
+     "at": "p4",
+     "text": "as alarm clocks became more widespread and affordable",
+     "say": "原因:鬧鐘普及又便宜,人工叫醒自然衰退。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "remained 是「保持不變」;但鬧鐘普及、便宜之後,人工叫醒的需求只會變少,不會維持。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "C",
+   "why": "However 轉折:現代鬧鐘雖然更簡單方便,卻「比不上」豌豆吹管敲窗帶來的個人關照;cannot match 是「比不上」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "are surely simpler and more convenient",
+     "say": "前一句:現代鬧鐘的優點。"
+    },
+    {
+     "at": "p4",
+     "text": "However, they cannot",
+     "say": "However 轉折,說它們有比不上的地方。"
+    },
+    {
+     "at": "p4",
+     "text": "the personal attention coming from the distinctive tap of a pea shooter",
+     "say": "比不上的就是人工叫醒的個人關照。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "change 是「改變」;「鬧鐘無法改變個人關照」接不上 However 前後的對比。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "E",
+   "why": "their 和 loved ones 中間要放形容詞,後面說這些親人在海嘯中過世,所以是「已故的」親人;departed 可當形容詞。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "loved ones who died in the tsunami",
+     "say": "空格後:這些親人在海嘯中去世。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "詞性不合",
+     "say": "passed on 是動詞片語(過世),不能放在 their 和 loved ones 中間當形容詞。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "I",
+   "why": "that ___ day 要放形容詞修飾 day,指奪走一萬八千條人命的海嘯那天,是「命運攸關、不幸的」一天;fateful 是形容詞。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "that claimed 18,000 lives",
+     "say": "前一句:那場海嘯奪走一萬八千條人命。"
+    },
+    {
+     "at": "p1",
+     "text": "the words they never got to say on that",
+     "say": "那天之後再也沒機會說的話,指的是改變命運的那一天。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "詞性不合",
+     "say": "sorrow 是名詞,that sorrow day 不合文法;修飾 day 要用形容詞。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "J",
+   "why": "The idea…was first ___ by…:被動語態,「想法最早是由某人提出」;bring forth 是「提出、產生」,過去分詞 brought forth。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The idea for the wind phone was first",
+     "say": "主詞是「點子」,was + 過去分詞的被動語態。"
+    },
+    {
+     "at": "p2",
+     "text": "by a Japanese garden designer",
+     "say": "by 帶出提出點子的人。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "passed on 也是過去分詞,但「點子最早被傳遞」不如「被提出」自然;passed on 要留給第 26 題的「傳遞思念」。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "C",
+   "why": "Sasaki 正為一位堂表親的死傷心,需要一個私人空間幫他走過「悲傷」;navigate through the sorrow 是「走過悲傷」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "who was grieving over the death of his cousin",
+     "say": "空格前:他正在哀悼一位堂表親。"
+    },
+    {
+     "at": "p2",
+     "text": "help him navigate through the",
+     "say": "the 後面接名詞,是他要走過的情緒。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "hope 也是名詞,但「走過希望」說不通;他正在哀悼,要度過的是悲傷。hope 要留給第 30 題。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "G",
+   "why": "The booth he built 是主詞,空格是動詞(過去式);電話亭裡面「只放著」一支舊撥號電話,house 當動詞是「容納、裝著」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "The booth he built",
+     "say": "主詞是電話亭,後面要接過去式動詞。"
+    },
+    {
+     "at": "p2",
+     "text": "only an old dial phone with a disconnected phone line",
+     "say": "受詞:亭子裡只有一支斷線的舊電話。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "brought forth 是「提出、產生」;電話亭不會「產生」一支舊電話。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "A",
+   "why": "Sasaki 說他的思念無法透過一般電話線「傳遞」出去,所以想讓風帶走;couldn’t be passed on 是被動語態。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Because my thoughts couldn’t be",
+     "say": "主詞是 my thoughts,be + 過去分詞的被動語態。"
+    },
+    {
+     "at": "p2",
+     "text": "through a regular phone line",
+     "say": "透過電話線傳出去,也就是「傳遞」。"
+    },
+    {
+     "at": "p2",
+     "text": "carried on the wind",
+     "say": "後半句:改讓風來傳送,對照「無法用電話線傳遞」。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "brought forth 是「提出」;「思念無法透過電話線被提出」說不通,這裡講的是傳送出去。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "H",
+   "why": "render + 受詞 + 形容詞:風之電話讓哀悼的過程變得比較「能夠承受、處理」;more manageable 是比較級形容詞。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "renders the grieving process more",
+     "say": "render + 受詞 + more + 形容詞,讓過程變得更…。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "I",
+     "kind": "語意不合",
+     "say": "fateful 是形容詞,但「讓哀悼過程更命中注定」說不通;前面說風之電話給他有意義的單向對話,是在幫他走過悲傷。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "B",
+   "why": "電話亭讓生者可以對逝者說話,成了「連接生者與逝者的橋梁」;a bridge between A and B 是常見說法。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "between the living and the dead",
+     "say": "空格後:連接兩邊的東西。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "語意不合",
+     "say": "mechanism 是「機制」,a mechanism between the living and the dead 不自然;mechanism 要留給第 29 題的 coping mechanism。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "F",
+   "why": "a natural ___ for coping with loss:哀悼是面對失去親人的一種自然「機制」;coping mechanism 是常見搭配。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "Grieving is a natural",
+     "say": "a natural + 名詞,說明哀悼是什麼。"
+    },
+    {
+     "at": "p4",
+     "text": "for coping with loss of a loved one",
+     "say": "用來應對失去親人,也就是因應機制。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "bridge 也是名詞,但「哀悼是應對失去的一座自然橋梁」說不通;bridge 已用在第 28 題。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "D",
+   "why": "冒號後說明:他們相信訊息會以某種方式傳到逝者那裡,所以對這些人來說「希望」一直都在;hope 是不可數名詞,動詞用 is。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "They believe that their messages will",
+     "say": "冒號後:他們相信訊息會…"
+    },
+    {
+     "at": "p4",
+     "text": "reach the deceased",
+     "say": "…傳到逝者那裡,這是一種希望。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "與上下文相反",
+     "say": "sorrow(悲傷)也是名詞,但冒號後是「相信訊息會送達」的正面內容,和「悲傷一直都在」不合。"
+    }
+   ]
+  }
+ },
+ "g": {
+  "31": {
+   "vocab": [
+    {
+     "w": "run counter to",
+     "sense": "與……背道而馳、相牴觸(本題:醫師的做法和一般建議相反)",
+     "col": "run counter to common practice / expectations",
+     "ex": "His advice runs counter to what most coaches say.",
+     "exZh": "他的建議和大多數教練的說法相反。"
+    },
+    {
+     "w": "counterproductive",
+     "sense": "適得其反的(本題:醫師認為受傷就完全停練反而有害)",
+     "col": "be / prove counterproductive",
+     "ex": "Studying all night before an exam can be counterproductive.",
+     "exZh": "考前熬夜念書可能適得其反。"
+    },
+    {
+     "w": "rule out",
+     "sense": "排除(可能性)(本題:先排除嚴重傷害)",
+     "col": "rule out a possibility / a serious illness",
+     "ex": "The doctor ordered an X-ray to rule out a broken bone.",
+     "exZh": "醫生安排照 X 光,排除骨折的可能。"
+    },
+    {
+     "w": "rule of thumb",
+     "sense": "經驗法則、基本原則(本題:基本原則是先看醫生)",
+     "col": "as a rule of thumb; a good rule of thumb",
+     "ex": "A good rule of thumb is to drink water before you feel thirsty.",
+     "exZh": "一個好用的原則是:還沒口渴就先喝水。"
+    },
+    {
+     "w": "consensus",
+     "sense": "共識(本題:各派專家的共同看法)",
+     "col": "reach a consensus; a consensus on + 名詞",
+     "ex": "The class finally reached a consensus on where to go for the trip.",
+     "exZh": "全班終於對校外教學的地點達成共識。",
+     "seen": [
+      [
+       "112",
+       "11-15",
+       "no consensus on",
+       "passage"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "tr": [
+  {
+   "ref": "Every election season, we always see politicians visiting famous temples all over the country.",
+   "alts": [
+    {
+     "en": "Whenever it is election season, politicians can always be seen visiting well-known temples everywhere.",
+     "note": "see sb V-ing 改成被動時是 sb be seen V-ing;whenever 表「每逢」。"
+    }
+   ],
+   "checks": [
+    "「每逢選舉季節」寫 Every election season 或 Whenever election season comes,不能漏;「各地」寫 all over the country / in different places。",
+    "感官動詞 see + 受詞 + V-ing(visiting),表示看到正在進行的動作。"
+   ]
+  },
+  {
+   "ref": "In addition to praying for good election results, they also hope to show their respect for local culture and customs.",
+   "checks": [
+    "In addition to / Besides 是介系詞,後接動名詞 praying,不寫 pray。",
+    "「對…的尊重」寫 respect for…;「在地」寫 local,customs 指習俗要用複數。"
+   ]
+  }
+ ],
+ "mx": {
+  "47": {
+   "refs": [
+    "collective",
+    "group"
+   ],
+   "why": "空格在 intelligence 前面當修飾語,指「群體的」智慧;第 2 欄說龜蟻靠 working collectively 讓路線更有效率,第 1 欄說寒鴉 as a group 一起飛,把副詞 collectively 改成形容詞 collective,或直接用名詞 group 當修飾語。",
+   "forms": [
+    {
+     "from": "collectively",
+     "to": "collective",
+     "note": "副詞改成形容詞,修飾 intelligence"
+    },
+    {
+     "from": "group",
+     "to": "group",
+     "note": "字形不變,名詞放在 intelligence 前面當修飾語(group intelligence)"
+    }
+   ],
+   "clues": [
+    {
+     "at": "col:2:1",
+     "text": "By working collectively",
+     "say": "第 2 欄:龜蟻「集體」合作,提供 collective 這個字。"
+    },
+    {
+     "at": "col:1:1",
+     "text": "together as a group",
+     "say": "第 1 欄:寒鴉以「群體」方式飛行,提供 group 這個字。"
+    }
+   ]
+  },
+  "48": {
+   "refs": [
+    "adapting"
+   ],
+   "why": "空格和 solving problems 用 and 並列,都接在介系詞 in 後面,要用 V-ing;第 2 欄最後說龜蟻能適應不斷變化的環境,把動詞 adapt 改成動名詞 adapting,接後面的 to。",
+   "forms": [
+    {
+     "from": "adapt",
+     "to": "adapting",
+     "note": "原形動詞改成動名詞,和 solving 並列"
+    }
+   ],
+   "clues": [
+    {
+     "at": "col:2:1",
+     "text": "adapt to their ever-changing environment",
+     "say": "第 2 欄:龜蟻「適應」多變的環境,提供 adapt to 和 environment。"
+    }
+   ]
+  },
+  "50": {
+   "refs": [
+    "a predator",
+    "a fox"
+   ],
+   "why": "題目問寒鴉遇到的「干擾」是什麼;第 1 欄說只要有掠食者(例如狐狸)出現,牠們的飛行模式就會立刻改變,答案 a predator 或 a fox 可直接取自原文。",
+   "direct": true,
+   "clues": [
+    {
+     "at": "col:1:1",
+     "text": "if a predator (such as a fox) is present",
+     "say": "第 1 欄:掠食者(如狐狸)出現時,寒鴉的飛行就被打亂,這就是干擾。"
+    },
+    {
+     "at": "col:1:1",
+     "text": "flee from the predator",
+     "say": "第 1 欄:寒鴉要躲避的正是掠食者。"
+    }
+   ]
+  }
+ },
+ "m9": {
+  "cond": "要選「寒鴉(左欄)和龜蟻(右欄)都符合」的敘述:兩欄各要找到根據,只有一方符合或兩方都沒提到就不選。",
+  "colNames": [
+   "寒鴉 jackdaws",
+   "龜蟻 turtle ants"
+  ],
+  "opts": {
+   "A": {
+    "say": "只有龜蟻發展出把食物來源和巢穴連起來的搜尋策略;寒鴉只寫往返覓食地,文中未提及牠們怎麼找食物。",
+    "clues": [
+     {
+      "at": "col:2:1",
+      "text": "They have evolved search strategies to link their food source to their nests."
+     }
+    ],
+    "infer": [
+     "龜蟻:發展出把食物來源和巢穴連起來的搜尋策略。",
+     "寒鴉:只寫在巢和覓食地之間往返,沒寫牠們用什麼策略找食物。",
+     "→ 只有龜蟻符合,不選。"
+    ]
+   },
+   "B": {
+    "say": "文中未提及任何一方有領導者;寒鴉看周圍固定距離內的同伴飛行,龜蟻是集體合作找路。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "they now focus only on the birds within a fixed distance from them"
+     },
+     {
+      "at": "col:2:1",
+      "text": "By working collectively"
+     }
+    ],
+    "infer": [
+     "寒鴉:有天敵時,每隻鳥只注意自己周圍固定距離內的同伴,沒有一隻帶頭的鳥。",
+     "龜蟻:靠集體合作找出最有效率的路線,也沒有領導者。",
+     "→ 兩者都沒有「由領導者帶領」,不選。"
+    ]
+   },
+   "C": {
+    "say": "兩者都和同伴共享資訊:寒鴉依據其他成員傳來的資訊調整飛行,龜蟻沿路留下費洛蒙讓同伴跟隨。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "based on information coming from other members"
+     },
+     {
+      "at": "col:2:1",
+      "text": "laying down trails of pheromone (a chemical substance) behind them so that other ants can follow"
+     }
+    ],
+    "infer": [
+     "寒鴉:依據其他成員傳來的資訊調整飛行。",
+     "龜蟻:沿路留下費洛蒙讓同伴跟隨,等於把資訊傳給同伴。",
+     "→ 兩者都和同伴共享資訊,要選。"
+    ]
+   },
+   "D": {
+    "say": "只有寒鴉在有天敵(如狐狸)時改變飛行方式;龜蟻面對的干擾是風雨打斷路徑,文中未提及敵人。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "if a predator (such as a fox) is present"
+     },
+     {
+      "at": "col:2:1",
+      "text": "these trails can easily be broken by wind or rain"
+     }
+    ],
+    "infer": [
+     "寒鴉:有天敵時改變飛行方式,和同伴保持安全距離。",
+     "龜蟻:遇到的干擾是風雨打斷路徑,不是敵人。",
+     "→ 只有寒鴉符合,不選。"
+    ]
+   },
+   "E": {
+    "say": "文中未提及兩者搬巢:寒鴉是在巢與覓食地之間往返,龜蟻是另找新路線繞過斷點,換的是路線不是巢。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "from their nesting site to their feeding ground"
+     },
+     {
+      "at": "col:2:1",
+      "text": "find new paths to get around the broken points"
+     }
+    ],
+    "infer": [
+     "寒鴉:往返於巢和覓食地之間,巢沒有換。",
+     "龜蟻:路徑斷了就另找新路線,換的是路線,不是巢。",
+     "→ 兩者都沒有搬巢,不選。"
+    ]
+   },
+   "F": {
+    "say": "龜蟻：原文明確指出費洛蒙路徑形成一種溝通網絡。寒鴉：原文明確指出牠們根據其他成員傳來的資訊調整飛行；將這種資訊傳遞視為牠們特有的溝通方式，是根據原文作出的合理推論。",
+    "clues": [
+     {
+      "at": "col:1:1",
+      "text": "based on information coming from other members"
+     },
+     {
+      "at": "col:2:1",
+      "text": "forming a sort of communication network"
+     }
+    ],
+    "infer": [
+     "寒鴉：原文明說牠們依據其他成員傳來的資訊調整飛行；把這種資訊傳遞視為牠們特有的溝通方式，是根據原文的合理推論。",
+     "龜蟻：原文明說費洛蒙路徑形成一種溝通網絡。",
+     "→ 兩者的行為都由各自的溝通方式支配,要選。"
+    ]
+   }
+  }
+ },
+ "kv": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ]
+}

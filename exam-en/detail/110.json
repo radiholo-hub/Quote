@@ -1,0 +1,978 @@
+{
+ "q": {
+  "16": {
+   "ans": "D",
+   "why": "去歐洲大城市玩,要是「沒有」遇到鴿子,感覺就不一樣了;冒號後列出到處都看得到牠們。without + V-ing 表示「沒有做某事」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Street pigeons are a common sight in many European cities.",
+     "say": "前一句:街頭鴿子到處可見。"
+    },
+    {
+     "at": "p1",
+     "text": "would not be the same",
+     "say": "空格前:「就不一樣了」,前提是沒遇到牠們。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "though encountering them 表示「雖然遇到牠們」,是讓步語氣;這裡要說的是「沒遇到就不一樣」,要用 without。"
+    }
+   ]
+  },
+  "17": {
+   "ans": "C",
+   "why": "However 轉折:在巴塞隆納,鴿子多到在紀念碑、建築物甚至遊客身上大便,快要「佔領」歷史城區;take over 是「接管、佔據」。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "In Barcelona, however, the birds are now threatening to",
+     "say": "However:巴塞隆納的鴿子成了威脅。"
+    },
+    {
+     "at": "p1",
+     "text": "pooping on monuments, buildings, and even tourists",
+     "say": "到處大便,像是佔據了整個城區。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "break down 是「故障、崩潰、分解」;鴿子不會讓城區「故障」,原文說的是牠們多到佔據各處。"
+    }
+   ]
+  },
+  "18": {
+   "ans": "B",
+   "why": "市議會原本打算把鴿子抓來射殺,目的是「減少」鴿子數量;propose + V-ing,受詞是 the pigeon population。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the pigeon population by gathering the birds and shooting them",
+     "say": "空格後:用抓捕、射殺的方式處理鴿群數量。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與上下文相反",
+     "say": "maintaining 是「維持」;抓來射殺是要讓數量變少,不是維持。"
+    }
+   ]
+  },
+  "19": {
+   "ans": "D",
+   "why": "射殺的提議遭動保團體抗議,政府改考慮另一個「同樣」有效的方法:讓鴿子節育;similarly effective 是和射殺一樣能減少鴿群。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "the government was finally persuaded to consider another",
+     "say": "空格前:another 表示另一個方法,要和前一個方法比較。"
+    },
+    {
+     "at": "p2",
+     "text": "effective method: giving the pigeons birth control",
+     "say": "節育也能有效減少鴿群,效果和射殺相當。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "nearly effective 是「差不多有效」,沒有說出和前一個方法「一樣有效」的比較關係,語氣也不自然。"
+    }
+   ]
+  },
+  "20": {
+   "ans": "B",
+   "why": "餵食器是「被安裝」在全市各處的,用過去分詞 installed 當後置修飾,表示被動;等於 which were installed throughout the city。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the pills were placed in 40 bird feeders",
+     "say": "空格前:修飾的名詞是 bird feeders。"
+    },
+    {
+     "at": "p3",
+     "text": "throughout the city",
+     "say": "餵食器被裝設在全市各地。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語態不合",
+     "say": "installing 是主動,表示「餵食器在安裝東西」;但餵食器是被人安裝的,要用過去分詞。"
+    }
+   ]
+  },
+  "21": {
+   "ans": "C",
+   "why": "一輩子被雷打到一次的機率已經只有三千分之一,「更別說」被打到七次;not to mention 用來帶出更極端的情況。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "the odds of being hit by lightning are 1 in 3,000",
+     "say": "空格前:被打到一次的機率已經很低。"
+    },
+    {
+     "at": "p1",
+     "text": "the probability of being struck seven different times",
+     "say": "空格後:七次的機率更低,用「更不用說」帶出。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "with regard to 是「關於」,只是轉換話題,說不出「七次更不可能」的遞進語氣。"
+    }
+   ]
+  },
+  "22": {
+   "ans": "C",
+   "why": "Sullivan 在 36 年職涯中被雷擊中七次,而且每一次都「活了下來」;感嘆號強調這件事很驚人。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Sullivan was struck by lightning seven times—and",
+     "say": "空格前:被打中七次。"
+    },
+    {
+     "at": "p1",
+     "text": "each shock!",
+     "say": "空格後:受詞是每一次電擊,他都撐過來了。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "語意不合",
+     "say": "rejected 是「拒絕」;人不能拒絕被雷打到,這裡要說的是撐過每一次電擊。"
+    }
+   ]
+  },
+  "23": {
+   "ans": "A",
+   "why": "前三次他覺得只是運氣不好,第四次之後才開始「害怕」死亡,並在打雷時採取預防措施;be fearful of 是「害怕」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Strikes one, two, and three were pure bad luck, he thought.",
+     "say": "前一句:前三次只覺得倒楣。"
+    },
+    {
+     "at": "p2",
+     "text": "took precautions during lightning strikes",
+     "say": "空格後:開始採取預防措施,表示他害怕了。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與上下文相反",
+     "say": "positive about death 是「對死亡樂觀」;他開始採取預防措施,顯然是怕死,不是樂觀。"
+    }
+   ]
+  },
+  "24": {
+   "ans": "A",
+   "why": "他覺得有朵雲在「追著」他,於是拚命跑,但還是被打中;前一句也說暴風雲 chased him。come after 是「追趕」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "A storm cloud “chased” him until he was struck.",
+     "say": "前一次:雲「追著」他。"
+    },
+    {
+     "at": "p2",
+     "text": "and tried all he could to run",
+     "say": "空格後:他拚命逃跑,因為覺得雲在追他。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "watching out for 是「提防、留意」;雲不會「提防」他,這裡要說的是雲在追他。"
+    }
+   ]
+  },
+  "25": {
+   "ans": "D",
+   "why": "If he was(上帝在追我的話)是和現在事實相反的假設,主句說的是「過去」那第一道閃電,要用 would have + p.p.:如果上帝要對付我,第一道閃電早就夠了(我早就死了)。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "“If he was,",
+     "say": "if 子句:假設上帝在追殺他,和現在事實相反。"
+    },
+    {
+     "at": "p2",
+     "text": "the first bolt",
+     "say": "主句的主詞是過去發生的第一道閃電,所以要用 would have been。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "時態不合",
+     "say": "would be 是對現在的假設;但第一道閃電是過去的事,要表達「當時早就夠了」,用 would have been。"
+    }
+   ]
+  },
+  "26": {
+   "ans": "A",
+   "why": "有些南美洲、非洲和印尼的山脈也「有」冰河和冰原;be home to 是「是…的所在地」。下一句 These tropical glaciers 也證明這些山上真的有冰河。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Glaciers are usually associated with colder climates.",
+     "say": "前一句:冰河通常和寒冷氣候有關。"
+    },
+    {
+     "at": "p1",
+     "text": "These tropical glaciers",
+     "say": "下一句:熱帶也有冰河,所以這些山脈是冰河的所在地。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "room for 是「有…的空間」,只表示「可以容納」,不能說明這些山上確實有冰河。"
+    }
+   ]
+  },
+  "27": {
+   "ans": "C",
+   "why": "後面說冰原變薄的速度是幾年前的五倍以上,十年內就會完全消失,所以升溫帶來的是「迫切的」威脅;immediate 是「立即的、迫切的」。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "are thinning over five times as quickly compared to a few years ago",
+     "say": "空格後:冰原變薄的速度大增。"
+    },
+    {
+     "at": "p2",
+     "text": "will completely disappear within a decade",
+     "say": "十年內就會消失,威脅迫在眉睫。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "occasional 是「偶爾的」;冰川持續快速變薄,不是偶爾才受到威脅。"
+    }
+   ]
+  },
+  "28": {
+   "ans": "C",
+   "why": "分詞構句：意義上的主詞是後面的 Papua’s glaciers（巴布亞的冰河）。冰河縮小 85% 這件事，發生在「將在十年內完全消失」之前，所以用完成式分詞 Having + 過去分詞；「已經」的意思來自句中的 already。這裡說的是冰河自己變小，shrink 用的是不及物的用法，所以用主動的 Having shrunk。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "already shrunk by 85% to a mere 0.5 square kilometers",
+     "say": "空格後:shrunk 是過去分詞,前面接 Having 構成完成式分詞。"
+    },
+    {
+     "at": "p2",
+     "text": "Papua’s glaciers will completely disappear",
+     "say": "主要子句的主詞就是分詞構句的意義主詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語態較不貼切",
+     "say": "Having been shrunk 是被動的完成式分詞，意思是「已經被縮小」。shrink 也可以當及物動詞（例如 Hot water shrinks wool.），所以這個寫法在文法上可以成立，不是錯誤的句子。但前後文講的都是冰河本身的變化：變薄、縮小、消失，沒有要強調是被什麼縮小，用主動的 Having shrunk 最貼切。"
+    }
+   ]
+  },
+  "29": {
+   "ans": "A",
+   "why": "下一句說對許多巴布亞原住民來說,冰川是神聖的象徵,山谷是神的手腳、冰川是頭,所以冰川消失會帶來「文化上」的衝擊。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "the ice sheets represent a sacred symbol",
+     "say": "後文:冰川是原住民的神聖象徵。"
+    },
+    {
+     "at": "p3",
+     "text": "the glaciers are the head",
+     "say": "在原住民信仰裡,冰河是神的頭,屬於文化與信仰。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "冰河消失當然也會影響環境,但這段後面談的是原住民的神聖象徵和信仰,說明的是文化上的衝擊。"
+    }
+   ]
+  },
+  "30": {
+   "ans": "D",
+   "why": "研究警告:如果溫室氣體「放任不管」、氣溫持續上升,巴布亞的冰河只是第一批消失的;leave sth unchecked 是「任由…不受控制」。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "temperatures continue rising",
+     "say": "空格後:氣溫持續上升,和放任排放並列。"
+    },
+    {
+     "at": "p4",
+     "text": "are only the “first to go”",
+     "say": "巴布亞冰河只是第一批,前提是溫室氣體不受控制。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "與上下文相反",
+     "say": "kept balanced(保持平衡)是理想狀態;如果溫室氣體受到控制,就不會有「第一批消失」的警告。"
+    }
+   ]
+  },
+  "31": {
+   "ans": "J",
+   "why": "破折號後補充說明:就算一天只運動 15 分鐘也有幫助,所以是「適量、少量」的運動;modest 修飾 amounts。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "amounts of exercise—even just 15 minutes a day",
+     "say": "空格後:就算只有 15 分鐘,表示運動量不大。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "E",
+     "kind": "語意不合",
+     "say": "demanding 是「吃力的、要求高的」,和「一天 15 分鐘就夠」相反;它要留給第 36 題。"
+    }
+   ]
+  },
+  "32": {
+   "ans": "G",
+   "why": "you don’t have to be a fitness ___:運動會讓人快樂,而且你不必是個健身「狂」;a fitness fanatic 是熱衷健身的人,冠詞 a 後要接單數名詞。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "you don’t have to be a fitness",
+     "say": "a fitness + 名詞,指某一種人。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "means 是名詞(方法),但「你不必是一種健身方法」說不通;這裡指的是人。"
+    }
+   ]
+  },
+  "33": {
+   "ans": "F",
+   "why": "把「慢慢開始、玩得開心」當成座右銘來「遵守」;a motto to abide by 是「要遵守的座右銘」,abide by 後面的受詞就是 motto。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "make “start slow and have fun” a motto to",
+     "say": "a motto to + 動詞,這個動詞要能以座右銘當受詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "point to 是「指出、顯示」;「一個要指出的座右銘」說不通,座右銘是拿來遵守的。"
+    }
+   ]
+  },
+  "34": {
+   "ans": "H",
+   "why": "「沒有痛就沒有收穫」已經過時,「現在的」健康研究證明運動不用痛也有效;current 修飾 health studies,和 old-fashioned 形成對照。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "is now considered old-fashioned",
+     "say": "前一句:舊觀念已經過時。"
+    },
+    {
+     "at": "p2",
+     "text": "health studies prove that exercise doesn’t have to hurt to be effective",
+     "say": "空格後:新的研究提出不同看法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "語意不合",
+     "say": "modest 是「適度的」;「適度的健康研究」說不通,這裡要和過時的觀念對照,是「現在的」研究。"
+    }
+   ]
+  },
+  "35": {
+   "ans": "D",
+   "why": "might 後接原形動詞,後面又接 that 子句;你「也許會主張」運動不痛就沒效,argue that… 是提出看法。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "You might",
+     "say": "might 後接原形動詞。"
+    },
+    {
+     "at": "p2",
+     "text": "that if working out doesn’t give you pain, it isn’t working",
+     "say": "後面接 that 子句,是你可能抱持的看法。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "語意不合",
+     "say": "point to 後面要接名詞,不接 that 子句;而且「你可能指向…」也不是在表達看法。"
+    }
+   ]
+  },
+  "36": {
+   "ans": "E",
+   "why": "physically ___ exercises 會讓人喘、肌肉暫時痠痛,所以是「費力的、對體力要求高的」運動;demanding 是形容詞,被 physically 修飾。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "may make you breathe heavily and your muscles may ache temporarily",
+     "say": "空格後:會喘、會痠,表示運動很吃力。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "與上下文相反",
+     "say": "modest(適度的)運動不太會讓人大喘氣、肌肉痠痛,和後面的描述不合。"
+    }
+   ]
+  },
+  "37": {
+   "ans": "C",
+   "why": "如果運動會痛,這可能「表示」受傷或肌肉拉傷;point to 是「指出、顯示」,前面有 may,用原形。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "if it is, it may",
+     "say": "空格前:may 後接原形動詞,主詞 it 指疼痛。"
+    },
+    {
+     "at": "p2",
+     "text": "an injury or muscle strain",
+     "say": "受詞:疼痛顯示的可能問題。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "語意不合",
+     "say": "argue 文法上可以接無生命主詞,但「疼痛可能主張受傷」語意不通;這裡要的是「顯示」,而且 argue 是第 35 題的答案。"
+    }
+   ]
+  },
+  "38": {
+   "ans": "B",
+   "why": "空格和 discomfort(不舒服)用 or 並列,都是名詞;有些人把運動聯想成「痠痛」和不舒服,散步、游泳這類運動則不會。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "or discomfort some people associate with exercise",
+     "say": "和 discomfort 並列,要放名詞。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "語意不合",
+     "say": "means 是名詞(方法),但「沒有那些人們聯想到運動的方法或不適」說不通;要和不舒服並列的是「痠痛」。"
+    }
+   ]
+  },
+  "39": {
+   "ans": "A",
+   "why": "短時間的低強度運動是改善健康的有力「方法」;a powerful ___ to improve your health,means 是「方法、手段」(單複數同形),可接 a。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "serve as a powerful",
+     "say": "a powerful + 單數名詞。"
+    },
+    {
+     "at": "p3",
+     "text": "to improve your health",
+     "say": "後接不定詞,說明這個方法的用途。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "J",
+     "kind": "詞性不合",
+     "say": "modest 是形容詞,a powerful modest 後面沒有名詞,句子不完整。"
+    }
+   ]
+  },
+  "40": {
+   "ans": "I",
+   "why": "不管多忙,每天都要「撥出時間」運動;make time for sth 是固定搭配,後面的 for exercise 就是要撥時間做的事。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "no matter how busy you are, try to",
+     "say": "try to + 原形動詞,前面說「不管多忙」。"
+    },
+    {
+     "at": "p3",
+     "text": "for exercise every day",
+     "say": "make time for + 事情,撥出時間做某事。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "F",
+     "kind": "搭配不當",
+     "say": "abide by 是「遵守」,後面直接接規則,不會再接 for exercise。"
+    }
+   ]
+  },
+  "41": {
+   "ans": "B",
+   "why": "第 1 段說科學家為仙人掌找到新用途:產生再生能源;後面幾段都在介紹把仙人掌外皮變成電力的計畫和它的好處,目的是介紹一種新能源。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "a new use for the bright green plant: producing renewable energy",
+     "say": "第 1 段:點出主題,仙人掌成為新能源。"
+    },
+    {
+     "at": "p5",
+     "text": "the prickly pear could be the key to Mexico’s energy future",
+     "say": "第 5 段:結尾回到能源的未來。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太小",
+     "say": "文章確實提到仙人掌的好處,但目的是介紹它當作新能源;第 1 段的食用、藥用只是背景。"
+    }
+   ]
+  },
+  "42": {
+   "ans": "D",
+   "why": "第 1 段列出墨西哥人吃它、喝它,還用在藥品和洗髮精裡,分別對應飲食、治病和個人清潔;只有園藝造景沒有提到。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "eat it, drink it, and even use it in medicines and shampoos",
+     "say": "第 1 段:食用、飲用、藥品、洗髮精。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提(誤以為)",
+     "say": "personal hygiene(個人衛生)看起來沒提到,但洗髮精(shampoos)就屬於個人清潔用品。"
+    }
+   ]
+  },
+  "43": {
+   "ans": "D",
+   "why": "第 1 段說仙人掌在墨西哥國旗上佔了「重要位置」(a prime spot),和 a prominent place 意思相同。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "it occupies a prime spot on Mexico’s national flag",
+     "say": "第 1 段:國旗上的顯著位置。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "20 萬噸是這個地區每年的仙人掌「產量」,每天被丟棄的最多只有約 10 噸,不是每年 20 萬噸都變成廢棄物。"
+    }
+   ]
+  },
+  "44": {
+   "ans": "B",
+   "why": "發電只用仙人掌的外殼,裡面的果肉照樣拿來吃,所以拿它當燃料不會對糧價造成壓力。",
+   "clues": [
+    {
+     "at": "p4",
+     "text": "only the husk of the cactus is used for generating biofuel",
+     "say": "第 4 段:只用外殼發電。"
+    },
+    {
+     "at": "p4",
+     "text": "will not put pressure on food prices",
+     "say": "第 4 段:所以不影響糧價。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "原文沒提",
+     "say": "原文比較的是對糧價、水和土地的影響,沒有說仙人掌產生的能量比其他作物多。"
+    }
+   ]
+  },
+  "45": {
+   "ans": "A",
+   "why": "文章從約西元前 450 年的旅行文件,講到中世紀、15 世紀的亨利五世,最後到第一次世界大戰,是照時間先後安排的。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "appeared in about 450 B.C.",
+     "say": "第 1 段:最早的紀錄。"
+    },
+    {
+     "at": "p2",
+     "text": "Later, in the medieval Islamic Caliphate",
+     "say": "第 2 段:Later 帶到中世紀。"
+    },
+    {
+     "at": "p3",
+     "text": "until the First World War",
+     "say": "第 3 段:最後到一次大戰。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "文中各階段的文件是依年代排列介紹,沒有說前一個造成了後一個,不是因果結構。"
+    }
+   ]
+  },
+  "46": {
+   "ans": "B",
+   "why": "最早被提到、類似護照的文件,是波斯國王 Artaxerxes 給他的官員 Nehemiah 的信。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "Nehemiah, an official serving King Artaxerxes of ancient Persia",
+     "say": "第 1 段:Nehemiah 是服侍波斯國王的官員。"
+    },
+    {
+     "at": "p1",
+     "text": "gave Nehemiah a letter",
+     "say": "第 1 段:國王把信交給他。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "Judah 是 Nehemiah 要前往的地方,信是波斯國王發的,不是猶大的國王。"
+    }
+   ]
+  },
+  "47": {
+   "ans": "C",
+   "why": "這類文件最早見於 15 世紀的國會法案,而 passport 這個詞「大約一百年後」才開始使用,也就是 16 世紀。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "a 15th-century Act of Parliament",
+     "say": "第 3 段:文件最早出現在 15 世紀。"
+    },
+    {
+     "at": "p3",
+     "text": "came into use about a century later",
+     "say": "passport 一詞約一百年後才使用,即 16 世紀。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "偷換概念",
+     "say": "亨利五世時代已經有這種文件,但 passport 這個名稱是大約一百年後才出現的。"
+    }
+   ]
+  },
+  "48": {
+   "ans": "D",
+   "why": "文中當作護照的形式有:信(Nehemiah)、納稅收據(bara’a)、證明身分的文件(亨利五世);歐洲文件上列的是可以進入的城鎮,不是海港清單。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "contained a list of towns and cities",
+     "say": "第 2 段:清單列的是城鎮。"
+    },
+    {
+     "at": "p2",
+     "text": "documents were not required for travel to seaports",
+     "say": "第 2 段:去海港反而不需要文件。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "原文沒提(誤以為)",
+     "say": "proof of identity 有提到:亨利五世的護照是為了幫子民在國外證明自己的身分(prove who they were)。"
+    }
+   ]
+  },
+  "49": {
+   "ans": "D",
+   "why": "文中說玻璃半球穿在一根鐵桿上、由大到小套疊,再接上像紡車的裝置,用腳踏控制讓它轉動;圖 (D) 櫃子裡有一排套疊的玻璃碗,旁邊有輪子,最符合。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "so that they could nest together from largest to smallest",
+     "say": "第 2 段:玻璃半球由大到小套疊在桿上。"
+    },
+    {
+     "at": "p2",
+     "text": "a device shaped like a spinning wheel, with a foot control",
+     "say": "第 2 段:像紡車的裝置,用腳控制。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "圖 (A) 是擺在盒子裡的一排玻璃杯,比較像富蘭克林聽到的 musical glasses;他的發明是把玻璃半球穿在轉動的鐵桿上。"
+    }
+   ]
+  },
+  "50": {
+   "ans": "D",
+   "why": "富蘭克林把手指沾濕,按在轉動中的玻璃半球邊緣,發出獨特的聲音;所以演奏時手指要稍微濕潤。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "Franklin moistened his fingers",
+     "say": "第 2 段:先把手指弄濕。"
+    },
+    {
+     "at": "p2",
+     "text": "held them against the rims of the glass hemispheres as they turned",
+     "say": "第 2 段:按在轉動的玻璃邊緣發聲。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "C",
+     "kind": "偷換概念",
+     "say": "鐵桿是用來穿過半球、帶動它們旋轉的,不是拿來敲玻璃;發聲是靠濕手指摩擦邊緣。"
+    }
+   ]
+  },
+  "51": {
+   "ans": "C",
+   "why": "19 世紀音樂從小廳堂移到大型音樂廳,玻璃琴沒有擴音就聽不見,所以逐漸被淘汰。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "into the large concert halls of the 19th century",
+     "say": "第 3 段:音樂廳變大了。"
+    },
+    {
+     "at": "p3",
+     "text": "without amplification, the glass armonica simply couldn’t be heard",
+     "say": "第 3 段:沒有擴音就聽不見。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "D",
+     "kind": "與原文相反",
+     "say": "當時的評論說玻璃琴聽起來很美(sounded wonderful),只是聽不清楚,沒有說它笨拙或不時髦。"
+    }
+   ]
+  },
+  "52": {
+   "ans": "B",
+   "why": "鐵桿穿過每個半球頂端的洞,讓「它們」由大到小套疊在一起;能由大到小套疊的是玻璃半球。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "through a hole in the top of each hemisphere",
+     "say": "前半句:鐵桿穿過每個半球。"
+    },
+    {
+     "at": "p2",
+     "text": "they could nest together from largest to smallest",
+     "say": "they 由大到小套疊,指的是半球。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "偷換概念",
+     "say": "鐵桿只有一根,是穿過半球的工具;由大到小、一個套一個的是半球本身。"
+    }
+   ]
+  },
+  "53": {
+   "ans": "B",
+   "why": "文章先說明公園由誰建立、為什麼建立,再介紹輪椅友善的設施、GPS 手環和新開的戲水區,主旨是這座特殊主題樂園的建立和特色。",
+   "clues": [
+    {
+     "at": "p1",
+     "text": "The creation of the park was inspired by his daughter",
+     "say": "第 1 段:建立的緣由。"
+    },
+    {
+     "at": "p3",
+     "text": "the park features 25 acres of attractions",
+     "say": "第 3 段:介紹園區的各種特色。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太小",
+     "say": "新增的 Inspiration Island 只是第 4 段的內容,是園區特色的一部分,不是全文主旨。"
+    }
+   ]
+  },
+  "54": {
+   "ans": "A",
+   "why": "ultra-accessible 指園區對所有人都非常方便使用:各年齡、各種能力的人都能一起玩,整個園區輪椅都能通行、方便使用。",
+   "clues": [
+    {
+     "at": "p2",
+     "text": "people of all ages and abilities can come together and play",
+     "say": "第 2 段:所有人都能一起玩。"
+    },
+    {
+     "at": "p3",
+     "text": "Completely wheelchair-accessible",
+     "say": "第 3 段:輪椅完全可通行。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "偷換概念",
+     "say": "只有特殊需求的遊客免費,一般民眾是打折收費,不是所有年齡的人都免費。"
+    }
+   ]
+  },
+  "55": {
+   "ans": "C",
+   "why": "文中提到可以釣魚(fishing lake)、開車(test their driving skills)、野餐(picnic areas),沒有提到健行。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "a catch-and-release fishing lake, and picnic areas",
+     "say": "第 3 段:釣魚和野餐。"
+    },
+    {
+     "at": "p3",
+     "text": "test their driving skills in sporty vehicles",
+     "say": "第 3 段:開車。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "B",
+     "kind": "原文沒提(誤以為)",
+     "say": "driving 有提到:Off-Road Adventure 讓遊客開跑車試身手。"
+    }
+   ]
+  },
+  "56": {
+   "ans": "D",
+   "why": "GPS 手環讓遊客能互相追蹤位置,也能參加電子活動,例如掃描手環就會拍照寄到信箱,這就是電子裝置帶來的便利。",
+   "clues": [
+    {
+     "at": "p3",
+     "text": "allows them to keep track of each other",
+     "say": "第 3 段:手環能互相追蹤。"
+    },
+    {
+     "at": "p3",
+     "text": "The band also enables them to take part in electronic activities.",
+     "say": "第 3 段:手環還能參加電子活動。"
+    }
+   ],
+   "traps": [
+    {
+     "opt": "A",
+     "kind": "範圍太大",
+     "say": "防水椅是給輪椅遊客在戲水區使用的,原文沒說能用它逛遍整個園區。"
+    }
+   ]
+  }
+ },
+ "g": {},
+ "tr": [
+  {
+   "ref": "According to news reports, more than one million people around the world lose their lives in road accidents every year.",
+   "checks": [
+    "「超過百萬人」寫 more than one million people(million 前有數字不加 s);「全球」around the world 不能漏。",
+    "「喪失性命」寫 lose their lives(life 的複數 lives);每年發生的事實用現在簡單式。"
+   ]
+  },
+  {
+   "ref": "Therefore, traffic laws must be strictly enforced to ensure the safety of all road users.",
+   "alts": [
+    {
+     "en": "Thus, it is necessary to enforce traffic regulations strictly so as to guarantee the safety of everyone on the road.",
+     "note": "用 It is necessary to V 句型;「以便」也可寫 so as to / in order to。"
+    }
+   ],
+   "checks": [
+    "以 traffic laws 當主詞時，應使用被動語態 must be strictly enforced，不能寫成 traffic laws must strictly enforce。若改用主動語態，需有能執行法規的主詞，例如 the authorities must strictly enforce traffic laws。",
+    "「以確保」用不定詞 to ensure 表目的;「用路人」寫 road users。"
+   ]
+  }
+ ],
+ "kv": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ]
+}
