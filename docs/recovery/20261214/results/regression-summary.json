@@ -1,0 +1,534 @@
+{
+ "desktop": {
+  "checksA": "51/51",
+  "checksB": "51/51",
+  "failsA": [],
+  "errorsA": 0,
+  "errorsB": 0,
+  "texts": 81,
+  "textsDifferAB": [],
+  "checks": [
+   {
+    "name": "106 全對 72/72",
+    "pass": true,
+    "info": "106 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "106 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "107 全對 72/72",
+    "pass": true,
+    "info": "107 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "107 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "108 全對 72/72",
+    "pass": true,
+    "info": "108 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "108 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "109 全對 72/72",
+    "pass": true,
+    "info": "109 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "109 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "110 全對 72/72",
+    "pass": true,
+    "info": "110 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "110 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 全對 62/62",
+    "pass": true,
+    "info": "111 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "111 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 全對 62/62",
+    "pass": true,
+    "info": "112 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "112 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 全對 62/62",
+    "pass": true,
+    "info": "113 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "113 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 全對 62/62",
+    "pass": true,
+    "info": "114 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "114 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 全對 62/62",
+    "pass": true,
+    "info": "115 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "115 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：開始顯示 剩 100:00",
+    "pass": true,
+    "info": "剩 99:59"
+   },
+   {
+    "name": "計時：30 分鐘後 剩 70:00",
+    "pass": true,
+    "info": "剩 69:59"
+   },
+   {
+    "name": "儲存：重新整理後保留 10 題作答",
+    "pass": true,
+    "info": "10"
+   },
+   {
+    "name": "儲存：重新整理後時間接續",
+    "pass": true,
+    "info": "剩 69:59"
+   },
+   {
+    "name": "儲存：localStorage session 有 10 題",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "首頁顯示未完成作答",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：到期顯示 時間到",
+    "pass": true,
+    "info": "時間到"
+   },
+   {
+    "name": "計時：到期後選項鎖定",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：到期後無法再作答",
+    "pass": true,
+    "info": "10"
+   },
+   {
+    "name": "到期交卷不需確認且成績 10 題答對",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "成績紀錄 locked=true、用時 100 分鐘",
+    "pass": true,
+    "info": "6000000"
+   },
+   {
+    "name": "歷史紀錄寫入",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "106 review-all 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "106 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "106 vocab 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "111 review-all 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "111 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "111 vocab 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "115 review-all 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "115 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   },
+   {
+    "name": "115 vocab 無水平捲動",
+    "pass": true,
+    "info": "1280,1280"
+   }
+  ]
+ },
+ "phone": {
+  "checksA": "51/51",
+  "checksB": "51/51",
+  "failsA": [],
+  "errorsA": 0,
+  "errorsB": 0,
+  "texts": 81,
+  "textsDifferAB": [],
+  "checks": [
+   {
+    "name": "106 全對 72/72",
+    "pass": true,
+    "info": "106 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "106 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "107 全對 72/72",
+    "pass": true,
+    "info": "107 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "107 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "108 全對 72/72",
+    "pass": true,
+    "info": "108 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "108 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "109 全對 72/72",
+    "pass": true,
+    "info": "109 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "109 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "110 全對 72/72",
+    "pass": true,
+    "info": "110 學年度 成績\n單選原始分數\n72 / 72 分\n答對 56 / 56 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "110 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 全對 62/62",
+    "pass": true,
+    "info": "111 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "111 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 全對 62/62",
+    "pass": true,
+    "info": "112 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "112 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 全對 62/62",
+    "pass": true,
+    "info": "113 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "113 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 全對 62/62",
+    "pass": true,
+    "info": "114 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "114 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 全對 62/62",
+    "pass": true,
+    "info": "115 學年度 成績\n單選原始分數\n62 / 62 分\n答對 46 / 46 題\n答錯 0\n未作答 0\n\n只含單選題,不是整卷分數,也不是級分。\n\n檢討全部題目"
+   },
+   {
+    "name": "115 全空白 0 分",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：開始顯示 剩 100:00",
+    "pass": true,
+    "info": "剩 99:59"
+   },
+   {
+    "name": "計時：30 分鐘後 剩 70:00",
+    "pass": true,
+    "info": "剩 69:59"
+   },
+   {
+    "name": "儲存：重新整理後保留 10 題作答",
+    "pass": true,
+    "info": "10"
+   },
+   {
+    "name": "儲存：重新整理後時間接續",
+    "pass": true,
+    "info": "剩 69:59"
+   },
+   {
+    "name": "儲存：localStorage session 有 10 題",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "首頁顯示未完成作答",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：到期顯示 時間到",
+    "pass": true,
+    "info": "時間到"
+   },
+   {
+    "name": "計時：到期後選項鎖定",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "計時：到期後無法再作答",
+    "pass": true,
+    "info": "10"
+   },
+   {
+    "name": "到期交卷不需確認且成績 10 題答對",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "成績紀錄 locked=true、用時 100 分鐘",
+    "pass": true,
+    "info": "6000000"
+   },
+   {
+    "name": "歷史紀錄寫入",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "111 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "112 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "113 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "114 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 完整原卷 紀錄 mode=full",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "115 混合題全對不出現「待評」以外的錯誤",
+    "pass": true,
+    "info": ""
+   },
+   {
+    "name": "106 review-all 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "106 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "106 vocab 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "111 review-all 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "111 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "111 vocab 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "115 review-all 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "115 review-wrong 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   },
+   {
+    "name": "115 vocab 無水平捲動",
+    "pass": true,
+    "info": "390,390"
+   }
+  ]
+ }
+}
