@@ -46,6 +46,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
   <p class="muted">付款完成後回到這頁按「重新整理」。狀態變成 paid，代表伺服器已收到綠界通知並開通。</p>
 </div>
 <div class="card"><b>付費資格</b>：<span id="paid">—</span></div>
+<div class="card"><b>影片播放測試</b>（測試用合成影片 90 秒，不是課程內容）<br>
+  <button id="vbtn" style="padding:6px 12px;margin:6px 0">取得播放網址並播放</button> <span id="vmsg" class="muted"></span>
+  <video id="vid" controls playsinline preload="metadata" style="width:100%;margin-top:6px;background:#000;display:none"></video>
+  <p class="muted" style="font-size:13px">請測：播放、拖曳到 1:00、暫停後繼續、全螢幕。撤銷資格後不重新整理，直接拖曳到還沒播過的位置，應該無法再載入。</p></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -70,6 +74,17 @@ async function refresh(){
   $('#paid').textContent=!f?'無法確認（網路問題）':f.status===200?'有（可以下載付費詳解）':f.status===403?'沒有':f.status===401?'登入已失效，請重新登入':'無法確認（'+f.status+'）';
 }
 $('#ref').onclick=refresh;
+// 影片：先帶登入 token 取得播放網址（綁定這次登入），<video> 的每個分段請求都由伺服器即時檢查付費資格
+$('#vbtn').onclick=async function(){
+  var s=(await sb.auth.getSession()).data.session;if(!s){$('#vmsg').textContent='請先登入';return}
+  $('#vmsg').textContent='取得播放網址中…';
+  var r=await fetch(SB_URL+'/functions/v1/paid-content?f=lesson4.mp4&mode=ticket',{headers:{'Authorization':'Bearer '+s.access_token,'apikey':SB_KEY},cache:'no-store'}).catch(function(){return null});
+  if(!r){$('#vmsg').textContent='網路錯誤';return}
+  if(r.status!==200){$('#vmsg').textContent=r.status===403?'沒有付費資格（403）':r.status===401?'登入已失效（401）':'失敗（'+r.status+'）';return}
+  var v=$('#vid');v.src=(await r.json()).url;v.style.display='block';$('#vmsg').textContent='已取得，播放中';
+  v.onerror=function(){$('#vmsg').textContent='影片載入失敗（可能資格已撤銷）'};
+  v.play().catch(function(){$('#vmsg').textContent='已取得，請按播放'});
+};
 $('#go').onclick=async function(){
   $('#go').disabled=true;$('#msg').textContent='建立訂單中…';
   try{
