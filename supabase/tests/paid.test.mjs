@@ -1,7 +1,7 @@
 // node --test supabase/tests/paid.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { handlePaid, FILES } from '../functions/_shared/paid.js';
+import { handlePaid, FILES, makeTicket, readTicket, TICKET_TTL_SEC } from '../functions/_shared/paid.js';
 
 const ORIGIN = 'https://sr-lis-test.pages.dev';
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString('base64url');
@@ -23,6 +23,14 @@ function deps(w) {
     getUser: async (j) => { w.calls.push('getUser'); return w.users[j] || null; },
     check: async (uid, sid) => { w.calls.push('check'); return { session_ok: w.sessions.has(uid + ':' + sid), paid: w.paid.has(uid) }; },
     download: async (p) => { w.calls.push('download'); return w.files[p] || null; },
+    secret: 'test-secret', publicUrl: 'https://x.supabase.co',
+    storageFetch: async (p, m, range) => {
+      w.calls.push('storage:' + (range || 'full'));
+      const all = w.files[p]; if (!all) return new Response('no', { status: 400 });
+      if (!range) return new Response(all, { status: 200, headers: { 'content-length': String(all.length) } });
+      const [a, b] = range.slice(6).split('-'); const s = Number(a || 0), e = Math.min(b ? Number(b) : all.length - 1, all.length - 1);
+      return new Response(all.slice(s, e + 1), { status: 206, headers: { 'content-length': String(e - s + 1), 'content-range': `bytes ${s}-${e}/${all.length}` } });
+    },
   };
 }
 function req(q = 'f=listening-paid.json', h = {}, method = 'GET') {
@@ -91,7 +99,7 @@ test('only whitelisted files; no path tricks', async () => {
     assert.equal(r.response.status, 404, q);
     assert.deepEqual(w.calls, [], q);
   }
-  assert.deepEqual(Object.keys(FILES), ['listening-paid.json']);
+  assert.ok(Object.values(FILES).every((f) => /^[a-z0-9.-]+$/.test(f.path)));
 });
 
 test('other site origin → 403 and no CORS allow', async () => {
@@ -101,7 +109,7 @@ test('other site origin → 403 and no CORS allow', async () => {
   assert.equal(r.response.headers.get('access-control-allow-origin'), null);
 });
 
-test('only GET/OPTIONS', async () => {
+test('only GET/HEAD/OPTIONS', async () => {
   const w = world();
   assert.equal((await handlePaid(req(undefined, auth(), 'POST'), deps(w))).response.status, 405);
   const p = await handlePaid(req(undefined, {}, 'OPTIONS'), deps(w));
@@ -116,4 +124,84 @@ test('db failure → 500, never the file', async () => {
   assert.equal(r.response.status, 500);
   assertNoStore(r.response);
   assert.ok(!w.calls.includes('download'));
+});
+
+// ---------- 影片：票證＋分段請求 ----------
+const VIDEO = new Uint8Array(1000).map((_, i) => i % 251);
+function vworld() { const w = world(); w.files['lesson4.mp4'] = VIDEO; return w; }
+async function getTicketUrl(w, d) {
+  const r = await handlePaid(req('f=lesson4.mp4&mode=ticket', auth()), d);
+  assert.equal(r.response.status, 200);
+  assertNoStore(r.response);
+  return (await r.response.json()).url;
+}
+const vreq = (url, h = {}) => new Request(url, { headers: h });   // <video> 不帶 Origin、不帶登入標頭
+
+test('video: paid member gets ticket URL; Range request → 206 slice, no-store', async () => {
+  const w = vworld(); const d = deps(w);
+  const url = await getTicketUrl(w, d);
+  assert.match(url, /^https:\/\/x\.supabase\.co\/functions\/v1\/paid-content\?f=lesson4\.mp4&t=/);
+  const r = await handlePaid(vreq(url, { range: 'bytes=100-199' }), d);
+  assert.equal(r.response.status, 206);
+  assertNoStore(r.response);
+  assert.equal(r.response.headers.get('content-range'), 'bytes 100-199/1000');
+  assert.equal(r.response.headers.get('accept-ranges'), 'bytes');
+  assert.equal(r.response.headers.get('content-type'), 'video/mp4');
+  assert.deepEqual(new Uint8Array(await r.response.arrayBuffer()), VIDEO.slice(100, 200));
+  const full = await handlePaid(vreq(url), d);
+  assert.equal(full.response.status, 200);
+  assert.equal((await full.response.arrayBuffer()).byteLength, 1000);
+});
+
+test('video: revoke stops the very next Range request with the same URL', async () => {
+  const w = vworld(); const d = deps(w);
+  const url = await getTicketUrl(w, d);
+  assert.equal((await handlePaid(vreq(url, { range: 'bytes=0-99' }), d)).response.status, 206);
+  w.paid.delete('u1');
+  const r = await handlePaid(vreq(url, { range: 'bytes=100-199' }), d);
+  assert.equal(r.response.status, 403);
+  assert.ok(!w.calls.includes('storage:bytes=100-199'));
+  w.paid.add('u1');
+  assert.equal((await handlePaid(vreq(url, { range: 'bytes=100-199' }), d)).response.status, 206);
+});
+
+test('video: logout kills existing playback URL', async () => {
+  const w = vworld(); const d = deps(w);
+  const url = await getTicketUrl(w, d);
+  w.sessions.clear();
+  assert.equal((await handlePaid(vreq(url, { range: 'bytes=0-9' }), d)).response.status, 401);
+});
+
+test('video: unpaid cannot get a ticket; no ticket → no stream', async () => {
+  const w = vworld(); w.paid.clear(); const d = deps(w);
+  assert.equal((await handlePaid(req('f=lesson4.mp4&mode=ticket', auth()), d)).response.status, 403);
+  assert.equal((await handlePaid(vreq('https://x.supabase.co/functions/v1/paid-content?f=lesson4.mp4'), d)).response.status, 401);
+  w.paid.add('u1');
+  assert.equal((await handlePaid(req('f=lesson4.mp4', auth()), d)).response.status, 400);   // 影片不能整份用 token 下載
+});
+
+test('video: forged, tampered, expired, other-file tickets rejected', async () => {
+  const w = vworld(); w.files['lesson5.mp4'] = VIDEO; const d = deps(w);
+  const url = await getTicketUrl(w, d);
+  const t = new URL(url).searchParams.get('t');
+  const bad = [
+    t.slice(0, -2) + (t.endsWith('AA') ? 'BB' : 'AA'),
+    'x.' + t.split('.')[1],
+    await makeTicket('other-secret', { u: 'u1', s: 's1', f: 'lesson4.mp4' }),
+    await makeTicket('test-secret', { u: 'u1', s: 's1', f: 'lesson4.mp4' }, Date.now() - (TICKET_TTL_SEC + 5) * 1000),
+  ];
+  for (const b of bad) assert.equal((await handlePaid(vreq(`https://x.supabase.co/functions/v1/paid-content?f=lesson4.mp4&t=${b}`), d)).response.status, 401, b);
+  // 用第 4 課的票證拿第 5 課
+  assert.equal((await handlePaid(vreq(`https://x.supabase.co/functions/v1/paid-content?f=lesson5.mp4&t=${t}`), d)).response.status, 401);
+  // 票證不能拿來下載文字檔
+  assert.equal((await handlePaid(vreq(`https://x.supabase.co/functions/v1/paid-content?f=listening-paid.json&t=${t}`), d)).response.status, 400);
+  assert.equal(await readTicket('test-secret', t) !== null, true);
+});
+
+test('video: malformed Range → 416, no storage call', async () => {
+  const w = vworld(); const d = deps(w);
+  const url = await getTicketUrl(w, d);
+  const r = await handlePaid(vreq(url, { range: 'bytes=0-1,5-9' }), d);
+  assert.equal(r.response.status, 416);
+  assert.ok(!w.calls.some((c) => c.startsWith('storage:')));
 });
