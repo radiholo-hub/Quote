@@ -1,0 +1,1213 @@
+{
+ "checks": [
+  [
+   "選項庫 10 字與題庫相同",
+   true
+  ],
+  [
+   "Q21 答案 I",
+   true
+  ],
+  [
+   "Q22 答案 A",
+   true
+  ],
+  [
+   "Q23 答案 B",
+   true
+  ],
+  [
+   "Q24 答案 F",
+   true
+  ],
+  [
+   "Q25 答案 D",
+   true
+  ],
+  [
+   "涵蓋 40 則非易錯錯選項，無重複（40）",
+   true
+  ],
+  [
+   "114-21A 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21A 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21A 線索逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "114-21A 說明以選項字 reference 開頭",
+   true
+  ],
+  [
+   "114-21A 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21A 註明 A 是第 22 題的正解",
+   true
+  ],
+  [
+   "114-21A 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21B 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-21B 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-21B 盤點等級 A",
+   true
+  ],
+  [
+   "114-21D 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21D 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21D 線索逐字在原文：above all, its bells",
+   true
+  ],
+  [
+   "114-21D 說明以選項字 retained 開頭",
+   true
+  ],
+  [
+   "114-21D 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21D 註明 D 是第 25 題的正解",
+   true
+  ],
+  [
+   "114-21D 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21E 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21E 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21E 線索逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "114-21E 說明以選項字 faithful 開頭",
+   true
+  ],
+  [
+   "114-21E 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21E 註明 E 是第 27 題的正解",
+   true
+  ],
+  [
+   "114-21E 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21F 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21F 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21F 線索逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "114-21F 說明以選項字 survived 開頭",
+   true
+  ],
+  [
+   "114-21F 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21F 註明 F 是第 24 題的正解",
+   true
+  ],
+  [
+   "114-21F 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21G 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21G 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21G 線索逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "114-21G 說明以選項字 celebration 開頭",
+   true
+  ],
+  [
+   "114-21G 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21G 註明 G 是第 28 題的正解",
+   true
+  ],
+  [
+   "114-21G 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21H 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21H 線索逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "114-21H 線索逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "114-21H 說明以選項字 restoration 開頭",
+   true
+  ],
+  [
+   "114-21H 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21H 註明 H 是第 30 題的正解",
+   true
+  ],
+  [
+   "114-21H 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-21J 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-21J 線索逐字在原文：above all, its bells",
+   true
+  ],
+  [
+   "114-21J 線索逐字在原文：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "114-21J 說明以選項字 silent 開頭",
+   true
+  ],
+  [
+   "114-21J 說明指出正解 noted",
+   true
+  ],
+  [
+   "114-21J 註明 J 是第 29 題的正解",
+   true
+  ],
+  [
+   "114-21J 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22C 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22C 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22C 線索逐字在原文：to the ringing of bells",
+   true
+  ],
+  [
+   "114-22C 說明以選項字 familiar 開頭",
+   true
+  ],
+  [
+   "114-22C 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22C 註明 C 是第 26 題的正解",
+   true
+  ],
+  [
+   "114-22C 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22D 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22D 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22D 線索逐字在原文：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "114-22D 說明以選項字 retained 開頭",
+   true
+  ],
+  [
+   "114-22D 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22D 註明 D 是第 25 題的正解",
+   true
+  ],
+  [
+   "114-22D 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22E 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22E 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22E 線索逐字在原文：to the ringing of bells",
+   true
+  ],
+  [
+   "114-22E 說明以選項字 faithful 開頭",
+   true
+  ],
+  [
+   "114-22E 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22E 註明 E 是第 27 題的正解",
+   true
+  ],
+  [
+   "114-22E 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22F 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22F 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22F 線索逐字在原文：dating as far back as the 12th century",
+   true
+  ],
+  [
+   "114-22F 說明以選項字 survived 開頭",
+   true
+  ],
+  [
+   "114-22F 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22F 註明 F 是第 24 題的正解",
+   true
+  ],
+  [
+   "114-22F 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22G 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-22G 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-22G 盤點等級 A",
+   true
+  ],
+  [
+   "114-22H 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22H 線索逐字在原文：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "114-22H 線索逐字在原文：even before the cathedral’s construction was completed",
+   true
+  ],
+  [
+   "114-22H 說明以選項字 restoration 開頭",
+   true
+  ],
+  [
+   "114-22H 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22H 註明 H 是第 30 題的正解",
+   true
+  ],
+  [
+   "114-22H 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22I 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22I 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22I 線索逐字在原文：to the ringing of bells",
+   true
+  ],
+  [
+   "114-22I 說明以選項字 noted 開頭",
+   true
+  ],
+  [
+   "114-22I 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22I 註明 I 是第 21 題的正解",
+   true
+  ],
+  [
+   "114-22I 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-22J 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-22J 線索逐字在原文：there is documented",
+   true
+  ],
+  [
+   "114-22J 線索逐字在原文：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "114-22J 說明以選項字 silent 開頭",
+   true
+  ],
+  [
+   "114-22J 說明指出正解 reference",
+   true
+  ],
+  [
+   "114-22J 註明 J 是第 29 題的正解",
+   true
+  ],
+  [
+   "114-22J 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23A 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23A 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23A 線索逐字在原文：The largest one, named “Emmanuel,”",
+   true
+  ],
+  [
+   "114-23A 說明以選項字 reference 開頭",
+   true
+  ],
+  [
+   "114-23A 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23A 註明 A 是第 22 題的正解",
+   true
+  ],
+  [
+   "114-23A 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23C 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23C 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23C 線索逐字在原文：The largest one, named “Emmanuel,”",
+   true
+  ],
+  [
+   "114-23C 說明以選項字 familiar 開頭",
+   true
+  ],
+  [
+   "114-23C 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23C 註明 C 是第 26 題的正解",
+   true
+  ],
+  [
+   "114-23C 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23E 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23E 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23E 線索逐字在原文：The largest one, named “Emmanuel,”",
+   true
+  ],
+  [
+   "114-23E 說明以選項字 faithful 開頭",
+   true
+  ],
+  [
+   "114-23E 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23E 註明 E 是第 27 題的正解",
+   true
+  ],
+  [
+   "114-23E 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23F 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23F 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23F 說明以選項字 survived 開頭",
+   true
+  ],
+  [
+   "114-23F 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23F 註明 F 是第 24 題的正解",
+   true
+  ],
+  [
+   "114-23F 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23G 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23G 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23G 線索逐字在原文：The largest one, named “Emmanuel,”",
+   true
+  ],
+  [
+   "114-23G 說明以選項字 celebration 開頭",
+   true
+  ],
+  [
+   "114-23G 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23G 註明 G 是第 28 題的正解",
+   true
+  ],
+  [
+   "114-23G 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23H 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23H 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23H 說明以選項字 restoration 開頭",
+   true
+  ],
+  [
+   "114-23H 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23H 註明 H 是第 30 題的正解",
+   true
+  ],
+  [
+   "114-23H 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23I 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23I 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23I 線索逐字在原文：The largest one, named “Emmanuel,”",
+   true
+  ],
+  [
+   "114-23I 說明以選項字 noted 開頭",
+   true
+  ],
+  [
+   "114-23I 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23I 註明 I 是第 21 題的正解",
+   true
+  ],
+  [
+   "114-23I 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-23J 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-23J 線索逐字在原文：The 10 bells vary in size, each",
+   true
+  ],
+  [
+   "114-23J 說明以選項字 silent 開頭",
+   true
+  ],
+  [
+   "114-23J 說明指出正解 bearing",
+   true
+  ],
+  [
+   "114-23J 註明 J 是第 29 題的正解",
+   true
+  ],
+  [
+   "114-23J 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24A 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24A 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24A 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24A 說明以選項字 reference 開頭",
+   true
+  ],
+  [
+   "114-24A 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24A 註明 A 是第 22 題的正解",
+   true
+  ],
+  [
+   "114-24A 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24B 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24B 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24B 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24B 說明以選項字 bearing 開頭",
+   true
+  ],
+  [
+   "114-24B 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24B 註明 B 是第 23 題的正解",
+   true
+  ],
+  [
+   "114-24B 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24C 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24C 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24C 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24C 說明以選項字 familiar 開頭",
+   true
+  ],
+  [
+   "114-24C 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24C 註明 C 是第 26 題的正解",
+   true
+  ],
+  [
+   "114-24C 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24E 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24E 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24E 線索逐字在原文：while the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24E 說明以選項字 faithful 開頭",
+   true
+  ],
+  [
+   "114-24E 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24E 註明 E 是第 27 題的正解",
+   true
+  ],
+  [
+   "114-24E 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24G 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24G 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24G 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24G 說明以選項字 celebration 開頭",
+   true
+  ],
+  [
+   "114-24G 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24G 註明 G 是第 28 題的正解",
+   true
+  ],
+  [
+   "114-24G 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24H 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24H 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24H 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24H 說明以選項字 restoration 開頭",
+   true
+  ],
+  [
+   "114-24H 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24H 註明 H 是第 30 題的正解",
+   true
+  ],
+  [
+   "114-24H 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24I 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24I 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24I 線索逐字在原文：while the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24I 說明以選項字 noted 開頭",
+   true
+  ],
+  [
+   "114-24I 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24I 註明 I 是第 21 題的正解",
+   true
+  ],
+  [
+   "114-24I 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-24J 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-24J 線索逐字在原文：It is the only one of the whole group that",
+   true
+  ],
+  [
+   "114-24J 線索逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "114-24J 說明以選項字 silent 開頭",
+   true
+  ],
+  [
+   "114-24J 說明指出正解 survived",
+   true
+  ],
+  [
+   "114-24J 註明 J 是第 29 題的正解",
+   true
+  ],
+  [
+   "114-24J 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25A 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25A 線索逐字在原文：due to their poor acoustic quality, all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25A 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25A 說明以選項字 reference 開頭",
+   true
+  ],
+  [
+   "114-25A 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25A 註明 A 是第 22 題的正解",
+   true
+  ],
+  [
+   "114-25A 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25B 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25B 線索逐字在原文：due to their poor acoustic quality, all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25B 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25B 說明以選項字 bearing 開頭",
+   true
+  ],
+  [
+   "114-25B 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25B 註明 B 是第 23 題的正解",
+   true
+  ],
+  [
+   "114-25B 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25C 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25C 線索逐字在原文：all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25C 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25C 說明以選項字 familiar 開頭",
+   true
+  ],
+  [
+   "114-25C 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25C 註明 C 是第 26 題的正解",
+   true
+  ],
+  [
+   "114-25C 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25E 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25E 線索逐字在原文：all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25E 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25E 說明以選項字 faithful 開頭",
+   true
+  ],
+  [
+   "114-25E 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25E 註明 E 是第 27 題的正解",
+   true
+  ],
+  [
+   "114-25E 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25G 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25G 線索逐字在原文：all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25G 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25G 說明以選項字 celebration 開頭",
+   true
+  ],
+  [
+   "114-25G 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25G 註明 G 是第 28 題的正解",
+   true
+  ],
+  [
+   "114-25G 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25H 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25H 線索逐字在原文：all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25H 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25H 說明以選項字 restoration 開頭",
+   true
+  ],
+  [
+   "114-25H 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25H 註明 H 是第 30 題的正解",
+   true
+  ],
+  [
+   "114-25H 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25I 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25I 線索逐字在原文：due to their poor acoustic quality, all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25I 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25I 說明以選項字 noted 開頭",
+   true
+  ],
+  [
+   "114-25I 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25I 註明 I 是第 21 題的正解",
+   true
+  ],
+  [
+   "114-25I 撇號一律用 ’",
+   true
+  ],
+  [
+   "114-25J 目前完全缺漏（D 完全缺漏）",
+   true
+  ],
+  [
+   "114-25J 線索逐字在原文：all of the bells were replaced in 2013",
+   true
+  ],
+  [
+   "114-25J 線索逐字在原文：except for Emmanuel, which",
+   true
+  ],
+  [
+   "114-25J 說明以選項字 silent 開頭",
+   true
+  ],
+  [
+   "114-25J 說明指出正解 retained",
+   true
+  ],
+  [
+   "114-25J 註明 J 是第 29 題的正解",
+   true
+  ],
+  [
+   "114-25J 撇號一律用 ’",
+   true
+  ],
+  [
+   "引用片語逐字在原文：for its intricate architecture",
+   true
+  ],
+  [
+   "引用片語出現在說明中：for its intricate architecture",
+   true
+  ],
+  [
+   "引用片語逐字在原文：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "引用片語出現在說明中：one of the most famous cathedrals in Europe",
+   true
+  ],
+  [
+   "引用片語逐字在原文：above all",
+   true
+  ],
+  [
+   "引用片語出現在說明中：above all",
+   true
+  ],
+  [
+   "引用片語逐字在原文：its bells",
+   true
+  ],
+  [
+   "引用片語出現在說明中：its bells",
+   true
+  ],
+  [
+   "引用片語逐字在原文：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "引用片語出現在說明中：have been ringing for over 800 years",
+   true
+  ],
+  [
+   "引用片語逐字在原文：to the ringing of bells",
+   true
+  ],
+  [
+   "引用片語出現在說明中：to the ringing of bells",
+   true
+  ],
+  [
+   "引用片語逐字在原文：even before the cathedral’s construction was completed",
+   true
+  ],
+  [
+   "引用片語出現在說明中：even before the cathedral’s construction was completed",
+   true
+  ],
+  [
+   "引用片語逐字在原文：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "引用片語出現在說明中：the rest were melted down for weapons",
+   true
+  ],
+  [
+   "引用片語逐字在原文：the French Revolution",
+   true
+  ],
+  [
+   "引用片語出現在說明中：the French Revolution",
+   true
+  ],
+  [
+   "引用片語逐字在原文：poor acoustic quality",
+   true
+  ],
+  [
+   "引用片語出現在說明中：poor acoustic quality",
+   true
+  ],
+  [
+   "引用片語逐字在原文：were replaced",
+   true
+  ],
+  [
+   "引用片語出現在說明中：were replaced",
+   true
+  ],
+  [
+   "引用片語逐字在原文：its renowned, excellent sound",
+   true
+  ],
+  [
+   "引用片語出現在說明中：its renowned, excellent sound",
+   true
+  ],
+  [
+   "引用片語逐字在原文：dating as far back as the 12th century",
+   true
+  ],
+  [
+   "引用片語出現在說明中：dating as far back as the 12th century",
+   true
+  ]
+ ],
+ "fail": []
+}
