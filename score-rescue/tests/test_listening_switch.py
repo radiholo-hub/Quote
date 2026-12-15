@@ -229,11 +229,11 @@ def test_stage_site_fails_when_switch_script_missing(tmp_path):
     import os
     r = tmp_path / 'repo'
     (r / 'tools').mkdir(parents=True)
-    for f in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py'):
-        shutil.copy(ROOT / 'tools' / f, r / 'tools')
+    for f in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py', 'gsat_vocab_signoff.py', 'gsat_public_vocab.py'):
+        if (ROOT / 'tools' / f).exists():
+            shutil.copy(ROOT / 'tools' / f, r / 'tools')
     shutil.copytree(ROOT / 'gsat', r / 'gsat', ignore=shutil.ignore_patterns('tests', '__pycache__'))
-    (r / 'docs' / 'gsat').mkdir(parents=True)
-    shutil.copy(ROOT / 'docs' / 'gsat' / 'audio-provenance.json', r / 'docs' / 'gsat')
+    shutil.copytree(ROOT / 'docs' / 'gsat', r / 'docs' / 'gsat')            # GSAT 整理需要的基準資料（原樣複製，不修改）
     for f in ['index.html', 'style.css', 'app.js', 'quotes.js', 'audio/1.mp3', 'score-rescue/index.html', 'score-rescue/pos/l4.html']:
         (r / f).parent.mkdir(parents=True, exist_ok=True)
         (r / f).write_text('x')

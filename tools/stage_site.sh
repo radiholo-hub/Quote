@@ -28,6 +28,9 @@ if grep -rlE 'L[4-7]-(DEMO|PR|CHK)-[0-9]|FINAL-[0-9][0-9]' "$OUT"/score-rescue >
 fi
 cp -r gsat "$OUT"/gsat
 rm -rf "$OUT"/gsat/tests
+# gsat/data/ 原本整個原樣公開。單字資料（vocab.js、ext_practice.js、audio_manifest.js）改為先通過 fail-closed 檢查再寫出公開版：
+# legacy 內容須與基準快照相同；新詞條／片語須 reviewed 且有獨立簽核；內部審核欄位剝除。有問題整理直接失敗（見 tools/gsat_public_vocab.py）。
+python3 tools/gsat_public_vocab.py project gsat/data "$OUT"/gsat/data
 # 公開內容的保守 allowlist（試題文字已獲負責人回報授權；試題圖片、評分原則頁面、PDF 本版仍不公開）：
 #  1. gsat/exam/ 不是整個複製，而是由 tools/gsat_public_exams.py 只輸出六個檔：選擇題文字（需要附圖的題目移除圖片路徑並標記）、
 #     官方答案、原創詳解、出現索引，以及非選擇題與混合題兩個空殼。img/、vocab_reviews.js 與任何 pdf／jpg／png 都不會進公開輸出。
@@ -47,6 +50,11 @@ if find "$OUT"/gsat -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.pn
   echo "::error::公開輸出的 gsat/ 含有點陣圖或 PDF"; exit 1
 fi
 python3 tools/gsat_public_exams.py --check-site "$OUT"/gsat
+if [ "${GSAT_PUBLISH_EXAMS:-}" = 0 ]; then
+  python3 tools/gsat_public_vocab.py check-site "$OUT"/gsat --emergency
+else
+  python3 tools/gsat_public_vocab.py check-site "$OUT"/gsat
+fi
 if grep -rlE 'exam/img|figureWithheld.*\.(jpe?g|png)' "$OUT"/gsat/exam >/dev/null 2>&1; then
   echo "::error::公開輸出的 gsat/exam 仍含有試題圖片路徑"; exit 1
 fi
