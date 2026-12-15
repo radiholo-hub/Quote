@@ -1,0 +1,1989 @@
+{
+ "total": 395,
+ "passed": 395,
+ "kinds": {
+  "語意不合": 17,
+  "詞性不合": 15,
+  "文法不合": 1,
+  "搭配不當": 3
+ },
+ "proposal_sha256": "aa0db649e4cd9ae712db72ab3a20f638c3f89e2ae050b88317650aea6fd46f50",
+ "explain114_sha256": "1a1bf18413c4c994892ecd355ea1358c9d89d997165faf1e08cfd45659012855",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "version v1",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "bank 與題庫一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27 正解 E",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28 正解 G",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29 正解 J",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 正解 H",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "共 40 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "涵蓋所有非正解、非陷阱選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "新撰 36 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26 陷阱 E 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26 正解 C 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27 陷阱 C 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27 正解 E 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28 陷阱 H 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28 正解 G 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29 陷阱 C 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29 正解 J 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 陷阱 G 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 正解 H 未列入提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26A 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26B 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26D 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26F 沿用文字＝題庫現值",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26F 沿用文字＝12/13 學生頁逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26F 狀態為定稿沿用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26G 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26G 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26G 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26H 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26H 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26H 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26I 沿用文字＝題庫現值",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26I 沿用文字＝12/13 學生頁逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26I 狀態為定稿沿用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "26J 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "26J 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26J 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27A 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27B 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27D 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27F 沿用文字＝題庫現值",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27F 沿用文字＝12/13 學生頁逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27F 狀態為定稿沿用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27G 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27G 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27G 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27H 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27H 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27H 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27I 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27I 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27I 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "27J 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "27J 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27J 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "28A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28A 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "28B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28B 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28C 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28C 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28D 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28E 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28E 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28E 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28F 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28F 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28F 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28I 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28I 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28I 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "28J 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28J 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28J 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "29A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29A 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 分類合法",
+   "ok": true,
+   "info": "文法不合"
+  },
+  {
+   "check": "29B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29B 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 分類合法",
+   "ok": true,
+   "info": "搭配不當"
+  },
+  {
+   "check": "29D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29D 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29E 沿用文字＝題庫現值",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29E 沿用文字＝12/13 學生頁逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29E 狀態為定稿沿用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 分類合法",
+   "ok": true,
+   "info": "搭配不當"
+  },
+  {
+   "check": "29F 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29F 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29F 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "29G 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29G 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29G 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "29H 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29H 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29H 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 分類合法",
+   "ok": true,
+   "info": "搭配不當"
+  },
+  {
+   "check": "29I 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "29I 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29I 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "30A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30A 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 分類合法",
+   "ok": true,
+   "info": "語意不合"
+  },
+  {
+   "check": "30B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30B 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30C 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30C 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30D 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30E 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30E 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30E 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30F 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30F 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30F 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30I 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30I 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30I 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 題庫目前無此欄（將為新增）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 分類合法",
+   "ok": true,
+   "info": "詞性不合"
+  },
+  {
+   "check": "30J 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 以選項字開頭",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 提到本題正解字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "30J 未使用「分詞構句」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 語意不合者不稱文法錯誤",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30J 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "exam-en 工作區無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}
