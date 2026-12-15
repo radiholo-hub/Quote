@@ -1,0 +1,26 @@
+[
+ {
+  "key": "11D",
+  "kind": "（沿用定稿，無分類欄）",
+  "v1": "「would have + 過去分詞」通常用來說「本來會……（但實際上沒有）」。放進來會變成這項創新「本來會傳遍世界」，好像後來沒有傳開；但第三段說 World Café 的做法後來被世界各地的企業、產業和教育機構採用，是真的傳開了。這裡只是從 1995 年往後看，說它「之後會」傳開，所以用 would spread。",
+  "v2": "在這一句裡，would have + 過去分詞容易讓人理解為『本來會……（但實際上沒有）』。放進來會變成這項創新「本來會傳遍世界」，好像後來沒有傳開；但第三段說 World Café 的做法後來被世界各地的企業、產業和教育機構採用，是真的傳開了。這裡只是從 1995 年往後看，說它「之後會」傳開，所以用 would spread。"
+ },
+ {
+  "key": "18D",
+  "kind": "時態不合",
+  "v1": "haven’t 是現在完成式的否定（have not + 過去分詞），放進來要讀成 the other parts haven’t (detected that …)，意思是「其他部位到目前為止還沒有偵測到」。這樣說強調的是「到現在完成了沒有」，好像其他部位等一下就會偵測到。但前半句用現在簡單式 detects，說的是暈動症發生時的一般情況：同一個時間，一個部位偵測到身體在動，其他部位卻沒有，訊號才會互相衝突。後半句要和前半句一樣用現在簡單式，省略的是一般動詞 detect，主詞 the other parts 是複數，所以用 don’t。",
+  "v2": "haven’t 是 have not，若承接前面的 detect，可理解為 haven’t detected（截至目前尚未偵測到）。這樣會把重點放在截至某個時間點的偵測結果，而原文是在描述暈動症發生的一般情況：一個部位偵測到身體正在移動，其他部位卻沒有偵測到相同的動作，訊號因而互相衝突。前半句使用現在簡單式 detects，後半句同樣用現在簡單式 don’t，省略重複的 detect，最能表達兩者在同一情況下的對比。"
+ },
+ {
+  "key": "19A",
+  "kind": "語意不合",
+  "v1": "special opportunities 是「特別的機會」。take an opportunity（把握機會）是常見說法，所以 take some special opportunities 文法和搭配都說得通。但後面列出的是訂晃動最小的座位、看遠方、搭車前吃藥，這些都是為了避免不適而「採取的做法」，不是可以把握的機會；空格後面的 to help avoid the discomfort 也表示目的是預防。所以用 preventive measures（預防措施），take measures 是「採取措施」的常見搭配。",
+  "v2": "special opportunities 是「特別的機會」。take an opportunity to do something 可以表示「把握機會做某事」，因此從詞性和基本句型來看，opportunities 並非不能放在 take 後面。但本句說的是可以採取哪些做法來預防不適，後文列出選擇晃動較小的座位、看向遠方、事先服藥等具體措施，而不是可以把握的機會。因此應選 preventive measures（預防措施），take measures 表示「採取措施」，更符合上下文。"
+ },
+ {
+  "key": "19D",
+  "kind": "搭配不當",
+  "v1": "significant advantages 是「顯著的優點、好處」。take advantage of（利用）是固定說法，advantage 不加 s，後面要接 of 和利用的對象；take some significant advantages 不符合這個用法，也說不出「採取優點」的意思。後面列出的是訂座位、看遠方、事先吃藥等具體做法，目的是避免不適（to help avoid the discomfort），所以用 preventive measures（預防措施）。",
+  "v2": "significant advantages 是「顯著的優點、好處」。advantage 可以使用複數，但固定片語 take advantage of（利用）通常使用單數 advantage，後面接 of 和利用的對象。本句若填入 take some significant advantages，雖有名詞受詞，卻無法自然表達「採取預防措施」的意思。後文列出選擇座位、看向遠方和事先服藥等具體做法，目的都是避免不適，所以應選 preventive measures（預防措施），使用常見搭配 take measures（採取措施）。"
+ }
+]
