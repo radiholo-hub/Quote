@@ -88,16 +88,17 @@ def test_disabled_no_link_no_promise(tmp_path):
 
 
 def test_disabled_output_equals_pre_launch_text(tmp_path):
-    """停用時，第 4～7 課與 #111 之前的網站逐字相同；首頁只差一個不提聽力的標籤（「閱讀 100 題」）。"""
+    """停用時，每個被開關的頁面＝原始檔只把聽力文案換回上線前文字，其他內容一個字都不變（和其他 PR 一起合併也成立）。"""
     site = make_site(tmp_path, enabled=False)
     assert run(site).returncode == 0
-    base = 'origin/claude/daily-quotes-website-lbh2wi'
-    if subprocess.run(['git', 'rev-parse', '--verify', '-q', base], cwd=ROOT, capture_output=True).returncode:
-        pytest.skip('沒有基準分支')
-    for n in (4, 5, 6, 7):
-        old = subprocess.run(['git', 'show', f'{base}:score-rescue/pos/l{n}.html'], cwd=ROOT, capture_output=True, text=True).stdout
-        if '聽力模考' not in old and '3 份模擬試題' in old:
-            assert read(site, f'score-rescue/pos/l{n}.html') == old
+    for rel in sorted({r for r, *_ in listening_switch.PAIRS}):
+        expected = (ROOT / rel).read_text(encoding='utf-8')
+        for r, on, off, n in listening_switch.PAIRS:
+            if r == rel:
+                expected = expected.replace(on, off)
+        assert read(site, rel) == expected, rel
+    # 換回的文字就是上線前的版本（#111 之前網站上的句子）
+    assert listening_switch.LESSON[1] == '完整方案包含詞性小課第 4～7 課、30 天個人化路線和 3 份模擬試題。'
 
 
 def test_enabled_keeps_copy_and_link_target_exists(tmp_path):
