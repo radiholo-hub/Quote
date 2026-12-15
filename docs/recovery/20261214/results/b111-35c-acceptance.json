@@ -1,0 +1,156 @@
+{
+ "baseline": {
+  "local": "1e6857b436c3807496436ac88ccf7bf4f991b231",
+  "remote": "1e6857b436c3807496436ac88ccf7bf4f991b231",
+  "filesIdenticalToRemote": [
+   "exam-en/explain/111.json",
+   "exam-en/detail/111.json",
+   "exam-en/app.js",
+   "exam-en/explain.js"
+  ]
+ },
+ "leafdiff": {
+  "changed": 1,
+  "path": "explain/111.json /35/opts/C"
+ },
+ "builds": {
+  "identical": true,
+  "missing": 0,
+  "translationIssues": 0,
+  "changedBuilt": [
+   "exam-en/explain.js"
+  ]
+ },
+ "sweep": {
+  "phone": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "multi": 0,
+   "changed": [
+    "111-35C"
+   ],
+   "q35C": {
+    "before": [],
+    "after": [
+     "你選擇 (C):圖 (C) 的人物拿著一面長橢圓形的盾牌，但沒有看見長矛；身上只有腰間圍布，沒有像圖 (B) 一樣披著裹住身體的布。原文第 3 段指出，馬賽戰士幾乎矛、盾不離身（rarely seen without his spear and shield），並介紹代表性服裝 shúkà 是裹在身上的布。因此圖 (C) 雖符合「持盾牌」這項特徵，卻缺少其他重要特徵，不是最能代表典型馬賽戰士的圖片。"
+    ]
+   },
+   "verbatim": true,
+   "q35others": {
+    "A": true,
+    "D": true
+   }
+  },
+  "desktop": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "multi": 0,
+   "changed": [
+    "111-35C"
+   ],
+   "q35C": {
+    "before": [],
+    "after": [
+     "你選擇 (C):圖 (C) 的人物拿著一面長橢圓形的盾牌，但沒有看見長矛；身上只有腰間圍布，沒有像圖 (B) 一樣披著裹住身體的布。原文第 3 段指出，馬賽戰士幾乎矛、盾不離身（rarely seen without his spear and shield），並介紹代表性服裝 shúkà 是裹在身上的布。因此圖 (C) 雖符合「持盾牌」這項特徵，卻缺少其他重要特徵，不是最能代表典型馬賽戰士的圖片。"
+    ]
+   },
+   "verbatim": true,
+   "q35others": {
+    "A": true,
+    "D": true
+   }
+  }
+ },
+ "regression": {
+  "phone": {
+   "pass": 51,
+   "fail": [],
+   "errors": [],
+   "textDiffVsPrev": []
+  },
+  "desktop": {
+   "pass": 51,
+   "fail": [],
+   "errors": [],
+   "textDiffVsPrev": []
+  }
+ },
+ "view": {
+  "phone": {
+   "vp": "phone",
+   "checks": [
+    {
+     "k": "111-35C",
+     "mine": [
+      "你選擇 (C):圖 (C) 的人物拿著一面長橢圓形的盾牌，但沒有看見長矛；身上只有腰間圍布，沒有像圖 (B) 一樣披著裹住身體的布。原文第 3 段指出，馬賽戰士幾乎矛、盾不離身（rarely seen without his spear and shield），並介紹代表性服裝 shúkà 是裹在身上的布。因此圖 (C) 雖符合「持盾牌」這項特徵，卻缺少其他重要特徵，不是最能代表典型馬賽戰士的圖片。"
+     ],
+     "ok": true
+    },
+    {
+     "k": "111-35A",
+     "mine": [
+      "你選擇 (A):持弓箭、幾乎無衣,不合"
+     ],
+     "ok": true
+    },
+    {
+     "k": "111-35D",
+     "mine": [
+      "你選擇 (D):圖 (D) 有長矛,但沒有盾;原文強調戰士是「矛和盾」都不離身。"
+     ],
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  },
+  "desktop": {
+   "vp": "desktop",
+   "checks": [
+    {
+     "k": "111-35C",
+     "mine": [
+      "你選擇 (C):圖 (C) 的人物拿著一面長橢圓形的盾牌，但沒有看見長矛；身上只有腰間圍布，沒有像圖 (B) 一樣披著裹住身體的布。原文第 3 段指出，馬賽戰士幾乎矛、盾不離身（rarely seen without his spear and shield），並介紹代表性服裝 shúkà 是裹在身上的布。因此圖 (C) 雖符合「持盾牌」這項特徵，卻缺少其他重要特徵，不是最能代表典型馬賽戰士的圖片。"
+     ],
+     "ok": true
+    },
+    {
+     "k": "111-35A",
+     "mine": [
+      "你選擇 (A):持弓箭、幾乎無衣,不合"
+     ],
+     "ok": true
+    },
+    {
+     "k": "111-35D",
+     "mine": [
+      "你選擇 (D):圖 (D) 有長矛,但沒有盾;原文強調戰士是「矛和盾」都不離身。"
+     ],
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  }
+ }
+}
