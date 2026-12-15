@@ -263,7 +263,7 @@ function bankWhy(y,n,a){
 function mineWhy(p,q,x){
   var a=mineOpt(p),y=+p[0],n=+p[1],e=dxOf(p[0],p[1]);if(!a)return "";
   var tr=(e.traps||[]).filter(function(t){return t.opt===a})[0],t=tr?tr.say:"";
-  if(!t&&((y>=111&&y<=115&&n>=35&&n<=46)||(y===115&&n>=11&&n<=34)||(y===110&&n>=16&&n<=56)||(y===111&&((n>=11&&n<=20)||(n>=31&&n<=34))))&&x&&x.opts&&x.opts[a])t=x.opts[a];
+  if(!t&&((y>=111&&y<=115&&n>=35&&n<=46)||(y===115&&n>=11&&n<=34)||(y===110&&n>=16&&n<=56)||(y===111&&((n>=11&&n<=25)||(n>=31&&n<=34))))&&x&&x.opts&&x.opts[a])t=x.opts[a];
   if(!t&&y===115&&n>=21&&n<=34)t=bankWhy(p[0],n,a);
   return t?'<p class="dxmine"><b>你選擇 ('+a+'):</b>'+esc(t)+'</p>':"";
 }
