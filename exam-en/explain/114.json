@@ -238,8 +238,8 @@
   "opts": {
    "A": "had spread 過去完成,語意為已傳播,與 were about to create 時序不符",
    "B": "would spread 過去未來式,正確",
-   "C": "had been spreading 完成進行,不合",
-   "D": "「would have + 過去分詞」通常用來說「本來會……（但實際上沒有）」。放進來會變成這項創新「本來會傳遍世界」，好像後來沒有傳開；但第三段說 World Café 的做法後來被世界各地的企業、產業和教育機構採用，是真的傳開了。這裡只是從 1995 年往後看，說它「之後會」傳開，所以用 would spread。"
+   "C": "had been spreading 是過去完成進行式，表示到過去某個時間點為止，某件事「已經持續進行了一段時間」。放進來會變成這項創新在 1995 年那時「早就一直在世界各地傳開」；但前面說他們當時 were about to create（即將創造）這項創新，它還沒有誕生，不可能已經在傳播。這裡是站在 1995 年看之後的事，說它「之後會」迅速傳遍世界，所以用 would spread。",
+   "D": "在這一句裡，would have + 過去分詞容易讓人理解為『本來會……（但實際上沒有）』。放進來會變成這項創新「本來會傳遍世界」，好像後來沒有傳開；但第三段說 World Café 的做法後來被世界各地的企業、產業和教育機構採用，是真的傳開了。這裡只是從 1995 年往後看，說它「之後會」傳開，所以用 would spread。"
   },
   "vocab": [
    [
@@ -257,8 +257,8 @@
   "opts": {
    "A": "facilitated 促進,與下雨矛盾",
    "B": "disrupted 被打亂,符合",
-   "C": "disclosed 揭露,不合",
-   "D": "fulfilled 實現,不合"
+   "C": "disclosed 是 disclose（揭露、公開）的過去分詞。「with + 受詞 + 過去分詞」的結構沒有問題，但 disclose 的對象通常是祕密或資訊，例如 disclose the details；「計畫被雨公開」說不通。前一句說 Unfortunately, it started pouring（不巧下起大雨），後面大家只好擠進客廳（squeezed into the living room），可見原本在花園討論的計畫被雨「打亂」了，所以用 disrupted。",
+   "D": "fulfilled 是 fulfill（實現、完成）的過去分詞。fulfill a plan 是自然的搭配，with their plan fulfilled 文法上也可以，意思是「計畫實現了」。但原本的計畫是在花園裡圍成大圈討論（was supposed to have a large-circle discussion in their beautiful garden），前一句用 Unfortunately 說下起大雨，後面大家被迫擠進客廳，計畫顯然沒有實現，雨也不是幫他們完成計畫的原因。計畫是被雨「打亂」，所以用 disrupted。"
   },
   "vocab": [
    [
@@ -280,7 +280,7 @@
   "opts": {
    "A": "circulate 流通、傳播,符合",
    "B": "emphasize 是「強調」，後面通常要接受詞，說明強調的是什麼。這裡的主詞是 the insights and ideas（見解和想法），空格後面直接接 and deepen，沒有受詞，「讓見解和想法可以強調」意思不完整。他們換桌，是為了讓想法在各桌之間流通（circulate）並且更深入。",
-   "C": "recover 恢復,不合",
+   "C": "recover 當不及物動詞是「恢復、復原」，例如病人康復，放進來文法上可以。但 recover 的前提是原本受損、失去或變差；文中的見解和想法並沒有先消失或受挫，換桌也不是為了讓它們復原。他們定時停下來換桌（periodically stopped their conversations to switch tables），是讓想法在各桌之間「流通」，再一起加深（and deepen），所以用 circulate。",
    "D": "preserve 保存,與換桌交流相反"
   },
   "vocab": [
@@ -298,9 +298,9 @@
   "key": "討論過程「產生/促成」一種新的集體合作形式。",
   "opts": {
    "A": "made up for 彌補,不合",
-   "B": "kept track of 追蹤,不合",
+   "B": "kept track of 是 keep track of（追蹤、記錄）的過去式，後面接受詞，文法上可以。文中提到大家把想法寫在紙桌布上（recording their insights on paper tablecloths），容易讓人聯想到「記錄」；但這一句的主詞是 the innovative discussion process（創新的討論過程），受詞是 a new form of collective effort（一種新的集體合作形式）。這種合作形式是在那個早上才出現的，討論過程不是在追蹤它，而是「帶出、產生」了它，所以用 gave rise to。",
    "C": "gave rise to 導致產生,符合",
-   "D": "looked out for 留意,不合"
+   "D": "looked out for 是 look out for 的過去式，意思是「留意、提防」或「照顧（某人）」，主詞通常是人，例如 look out for each other。這裡的主詞是 the innovative discussion process（創新的討論過程），「討論過程留意（或照顧）了一種新的合作形式」說不通。這一句說的是那個早上的討論方式「產生了」新的集體合作形式，而且這種形式改變了討論的深度、廣度和品質，所以用 gave rise to。"
   },
   "vocab": [
    [
@@ -322,7 +322,7 @@
   "opts": {
    "A": "still 是「仍然」。The World Café was still created 可以讀成「（雖然下雨、計畫被打亂）World Café 仍然誕生了」，文法上說得通，這樣理解也不是完全不能成立。不過，在這裡 still 會帶出「儘管遇到阻礙，結果照樣發生」的意味，好像他們本來就打算創造它，只是克服了下雨才完成。但第一段說，當時沒有人知道自己即將創造出這項創新（None of them had any idea they were about to create a social innovation）；第二段也描述，他們因為下雨擠進客廳，分成小桌討論、不時換桌，才在那個早上發展出新的合作形式。從這段經過來看，下雨不像是被克服的阻礙，反而是促成這個新做法的起點。這一句是在總結前面這段經過帶來的結果，所以用 thus（就這樣、因此）最能承接前文。",
    "B": "also 也,無因果",
-   "C": "further 進一步,不合",
+   "C": "further 當副詞是「進一步地」，放在 was 和 created 之間，文法位置上可以，但 was further created 的意思是「被進一步地創造」，好像 World Café 原本已經存在，這時再往前發展。第 1 段說他們當時還不知道自己即將創造出這項創新；這一句說的是 World Café 就在那個早上「誕生」，下一句 Since that rainy morning in Mill Valley 也是從那天算起。這句在總結前面雨天討論的經過帶來的結果，所以用 thus（就這樣、因此）。",
    "D": "thus 因此,承接前述經過"
   },
   "vocab": [
@@ -335,8 +335,8 @@
  "16": {
   "key": "暈動症「突然襲來」,strike 可指疾病突然發作。",
   "opts": {
-   "A": "crash 撞擊,不用於症狀",
-   "B": "flush 臉紅/沖洗,不合",
+   "A": "crash 當不及物動詞是「撞毀、墜毀」，也可以指電腦當機、股市暴跌，通常用在車輛、機器或市場。主詞 It 指前一句的 motion sickness（暈動症），一般不說疾病或不適 crash；文中雖然提到搭車，但會「發作」的是暈動症，不是車子。空格後面說它突然出現，從不安一路變成冒冷汗，講的是症狀「突然發作」；strike 可以用來表示疾病、災難突然來襲，所以用 strike。",
+   "B": "flush 當不及物動詞是「（臉）發紅」或「（馬桶）沖水」，主詞通常是人或臉，例如 Her face flushed。這裡的主詞 It 是 motion sickness（暈動症），「暈動症突然發紅」說不通。空格後面描述的是不適突然出現並一路加重（progressing from a feeling of uneasiness to a cold sweat），這是在說症狀「突然發作」，所以用 strike。",
    "C": "burst 爆裂、突然爆發,不用來表示疾病突然發作",
    "D": "strike 襲擊、突發,符合"
   },
@@ -359,9 +359,9 @@
   "key": "後文說各部位訊息互相衝突,即訊息「不一致」do not match。",
   "opts": {
    "A": "are not regular 不規律,不合衝突之意",
-   "B": "can hardly move 動不了,不合",
+   "B": "can hardly move 是「幾乎不能動」，接在主詞後面文法上可以。但主詞是 the signals your brain receives（大腦接收到的訊號），訊號不是會不會「動」的東西；文中談到「動」的是身體（whether you are stationary or moving）。下一句說這些部位傳來互相衝突的訊息（send conflicting information），可見暈動症是因為各部位的訊號「彼此對不上」，所以用 do not match。",
    "C": "do not match 不吻合,呼應 conflicting",
-   "D": "are rarely cued 少被提示,不合"
+   "D": "cue 當動詞是「給（某人）提示、暗示」，例如演員等待上場的提示；are rarely cued 是「很少被提示」。放進來文法上可以，但「訊號很少被提示」說不出合理的意思，文中也沒有談到訊號有沒有被提示。下一句的關鍵是 conflicting information（互相衝突的訊息）：眼睛、耳朵和身體傳來的訊號不一致，大腦才分不清你是靜止還是在動，所以用 do not match。"
   },
   "vocab": [
    [
@@ -380,7 +380,7 @@
    "A": "aren't 為 be 動詞否定,但此處省略的是一般動詞 detect,須用 don't 代替,不合",
    "B": "won’t 是 will not，通常用來講未來的事，或表示「不肯、不願意」。放進來，文法上說得通，後半句會變成「其他部位將不會（或不肯）偵測到」。但前半句用現在式 detects，說的是暈動症發生時的一般情況：一個部位偵測到身體在動，其他部位卻沒有。兩邊是同一個時間的對比，用現在式最自然，也最符合「訊號互相衝突」這個說明。省略的是一般動詞 detect，主詞 the other parts 是複數，所以用 don’t（= don’t detect that your body is moving）。",
    "C": "don't 代替 don't detect,正確",
-   "D": "haven't 完成式,不合"
+   "D": "haven’t 是 have not，若承接前面的 detect，可理解為 haven’t detected（截至目前尚未偵測到）。這樣會把重點放在截至某個時間點的偵測結果，而原文是在描述暈動症發生的一般情況：一個部位偵測到身體正在移動，其他部位卻沒有偵測到相同的動作，訊號因而互相衝突。前半句使用現在簡單式 detects，後半句同樣用現在簡單式 don’t，省略重複的 detect，最能表達兩者在同一情況下的對比。"
   },
   "vocab": [
    [
@@ -396,10 +396,10 @@
  "19": {
   "key": "後文列出避免不適的做法,即「預防措施」。",
   "opts": {
-   "A": "special opportunities 特殊機會,不合",
+   "A": "special opportunities 是「特別的機會」。take an opportunity to do something 可以表示「把握機會做某事」，因此從詞性和基本句型來看，opportunities 並非不能放在 take 後面。但本句說的是可以採取哪些做法來預防不適，後文列出選擇晃動較小的座位、看向遠方、事先服藥等具體措施，而不是可以把握的機會。因此應選 preventive measures（預防措施），take measures 表示「採取措施」，更符合上下文。",
    "B": "preventive measures 預防措施,符合",
    "C": "potential risks 潛在風險,不合",
-   "D": "significant advantages 顯著優點,不合"
+   "D": "significant advantages 是「顯著的優點、好處」。advantage 可以使用複數，但固定片語 take advantage of（利用）通常使用單數 advantage，後面接 of 和利用的對象。本句若填入 take some significant advantages，雖有名詞受詞，卻無法自然表達「採取預防措施」的意思。後文列出選擇座位、看向遠方和事先服藥等具體做法，目的都是避免不適，所以應選 preventive measures（預防措施），使用常見搭配 take measures（採取措施）。"
   },
   "vocab": [
    [
@@ -418,7 +418,7 @@
    "A": "as well 也,符合",
    "B": "by far 是「遠遠地、顯然」，通常用來加強比較級或最高級（例如 by far the best）。這一句沒有在比較。前一句已經提出一個方法（選晃動最小的座位），這一句再補一個方法：看遠方「也」有幫助，所以用 as well。",
    "C": "at least 至少,不合",
-   "D": "after all 畢竟,不合"
+   "D": "after all 放句尾常表示「終究、到頭來（和原本預期的不同）」，例如 It didn’t rain after all；也可以表示「畢竟」，用來補充理由。放在這裡，can help after all 會變成「看遠方終究還是有幫助」，好像前面有人認為它沒用；但前文沒有這樣的預期，這句也不是在說明理由。前一句提出第一個方法（訂晃動最小的座位），這一句再補一個方法，下一句又用 also 補第三個，所以用 as well（也）。"
   },
   "vocab": [
    [

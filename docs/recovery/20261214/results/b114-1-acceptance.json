@@ -1,0 +1,312 @@
+{
+ "source": "v2 教師核准版 commit 84d517a，b114-1-proposal-v2.json sha256 730c112f0771fbdf80064b6b717911b1d736356c4087a1d623752f55a112a597",
+ "baseline": "84d517a2711c80f078bbc925e8c495e0c624b413",
+ "fields": [
+  "11C",
+  "11D",
+  "12C",
+  "12D",
+  "13C",
+  "14B",
+  "14D",
+  "15C",
+  "16A",
+  "16B",
+  "17B",
+  "17D",
+  "18D",
+  "19A",
+  "19D",
+  "20D"
+ ],
+ "leafdiff": {
+  "changed": 16,
+  "allVerbatim": true
+ },
+ "builds": {
+  "identical": true,
+  "changedBuilt": [
+   "exam-en/explain.js"
+  ],
+  "appJsSha256": "66416f92fce65a1871951877827d61c5e64f0632b1b316285b6f7f69917b2c58",
+  "appJsUnchanged": true,
+  "explainJsChangedOpts": 16,
+  "missing": 0,
+  "translationIssues": 0
+ },
+ "sweep": {
+  "phone": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [],
+   "q114": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  },
+  "desktop": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [],
+   "q114": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  }
+ },
+ "tempDisplayTest": {
+  "where": "隔離副本（scratch），127.0.0.1:8766；測試用 app.js 條件 (y===114&&n>=11&&n<=20)，未進 commit",
+  "phone": {
+   "vp": "phone",
+   "errs": [],
+   "checks": [
+    {
+     "k": "114-11C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-12C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-13B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-14B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-15A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-16A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-17B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-18B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-19A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-20B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-11D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-12D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-13C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-14D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-15C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-16B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-17D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-18D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-19D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-20D",
+     "lines": 1,
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  },
+  "desktop": {
+   "vp": "desktop",
+   "errs": [],
+   "checks": [
+    {
+     "k": "114-11C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-12C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-13B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-14B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-15A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-16A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-17B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-18B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-19A",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-20B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-11D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-12D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-13C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-14D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-15C",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-16B",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-17D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-18D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-19D",
+     "lines": 1,
+     "ok": true
+    },
+    {
+     "k": "114-20D",
+     "lines": 1,
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  }
+ },
+ "evidence": {
+  "a114_before": 11,
+  "a114_after": 26
+ }
+}
