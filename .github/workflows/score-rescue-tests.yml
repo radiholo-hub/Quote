@@ -16,6 +16,12 @@ on:
       - 'tools/stage_site.sh'
       - 'tools/gsat_public_exams.py'
       - 'tools/gsat_audio_provenance.py'
+      - 'tools/gsat_vocab_signoff.py'
+      - 'tools/gsat_public_vocab.py'
+      - 'docs/gsat/vocab-legacy/**'
+      - 'gsat/data/vocab.js'
+      - 'gsat/data/ext_practice.js'
+      - 'gsat/data/audio_manifest.js'
       - 'docs/gsat/audio-provenance.json'
       - '.github/workflows/score-rescue-tests.yml'
   workflow_dispatch:
@@ -45,6 +51,12 @@ jobs:
             tools/stage_site.sh
             tools/gsat_public_exams.py
             tools/gsat_audio_provenance.py
+            tools/gsat_vocab_signoff.py
+            tools/gsat_public_vocab.py
+            docs/gsat/vocab-legacy
+            gsat/data/vocab.js
+            gsat/data/ext_practice.js
+            gsat/data/audio_manifest.js
           sparse-checkout-cone-mode: false
       - name: Install test tools
         timeout-minutes: 5
