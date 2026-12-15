@@ -1,0 +1,93 @@
+{
+ "entries": 40,
+ "approved": false,
+ "dup": [],
+ "writes_answer_option": [],
+ "writes_existing_trap": [],
+ "explain_key_already_exists": [],
+ "tail_label_mismatch": [],
+ "unchanged_vs_v1": 34,
+ "changed_vs_v1": [
+  "26D",
+  "28G",
+  "28H",
+  "29F",
+  "29I",
+  "30F"
+ ],
+ "kinds": {
+  "詞性不合": 28,
+  "語意不合": 12
+ },
+ "put_back_or_pattern": [
+  "26D：which cost the use of dedicated stunt people",
+  "26E：which witnessed the use of dedicated stunt people",
+  "27A：found a new possible",
+  "27B：found a new sensation as a stunt person",
+  "27B：find a new career as",
+  "27C：found a new risky",
+  "27E：found a new witnessed",
+  "27F：a new professional",
+  "27F：found a new professional as a stunt person",
+  "27F：find a new career as",
+  "27G：found a new called for",
+  "27H：found a new tried out",
+  "28D：s cost the development of",
+  "28G：s called for the development of most modern stunt technology",
+  "28H：s tried out the development of most modern stunt technology",
+  "29D：it is now cost to create",
+  "29E：it is now witnessed to create",
+  "29F：it is now professional to create very lifelike scenes without using real stunt people",
+  "29G：it is now called for to create",
+  "29H：it is now tried out to create",
+  "29I：it is now necessity to create",
+  "29I：it is now a necessity to create",
+  "29J：it is now career to create",
+  "30F：the realism and thrilling professional of an actual stunt",
+  "30G：thrilling called for",
+  "30H：thrilling tried out",
+  "30I：the realism and thrilling necessity of an actual stunt",
+  "30J：thrilling career of an actual stunt"
+ ],
+ "simulated_111_coverage": "157/198 -> 197/198",
+ "existing5_identical_to_v1_record": true,
+ "existing5_identical_to_1130_baseline": true,
+ "existing_traps_unchanged_reference": {
+  "26": [
+   {
+    "opt": "H",
+    "kind": "語意不合",
+    "say": "tried out 是「試用」;「系列動作片試用了特技演員」不如「需要特技演員」貼切,而且 tried out 是第 24 題的答案。"
+   }
+  ],
+  "27": [
+   {
+    "opt": "I",
+    "kind": "語意不合",
+    "say": "necessity 是「必需品、必要」;「找到一個新的必要」說不通,後面 as a stunt person 說的是工作身分。"
+   }
+  ],
+  "28": [
+   {
+    "opt": "A",
+    "kind": "詞性不合",
+    "say": "possible 是形容詞,不能當句子的動詞接受詞。"
+   }
+  ],
+  "29": [
+   {
+    "opt": "C",
+    "kind": "語意不合",
+    "say": "risky 是「有風險的」;CGI 不用真人做危險動作,反而降低風險,不是讓它變危險。"
+   }
+  ],
+  "30": [
+   {
+    "opt": "D",
+    "kind": "語意不合",
+    "say": "cost 是名詞,文法上可以被 thrilling 修飾,但「刺激的成本」和觀眾想要的真實感並列,語意不通。"
+   }
+  ]
+ },
+ "checked_against": "recovery branch c9db2fb exam-en data/detail/explain"
+}
