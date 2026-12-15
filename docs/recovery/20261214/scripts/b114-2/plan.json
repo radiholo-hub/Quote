@@ -1,0 +1,465 @@
+{
+ "rows": [
+  {
+   "key": "21A",
+   "field": "explain/114.json /21/opts/A",
+   "action": "新增",
+   "current": null,
+   "target": "reference 可以當名詞「參考、提及」，也可以當動詞「引用、提到」。但在 is ___ for its intricate architecture 這個結構中，不能直接使用動詞原形 reference；若要構成被動語態，形式應是 is referenced，而選項並非 referenced。把 reference 當名詞直接接在 is 後面，也無法形成這裡所需的自然表達。前一句說聖母院是歐洲最著名的教堂之一，接著列出它的建築、彩繪玻璃和鐘聲等特色，因此應選 noted，構成 be noted for（以……著稱）。（A 是第 22 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21B",
+   "field": "explain/114.json /21/opts/B",
+   "action": "不變",
+   "current": "bearing 是 bear（帶有、承受）的現在分詞。is bearing for its intricate architecture 會變成「正帶著……」，卻沒有說帶著什麼，句子的意思不完整，也不是在說它出名。空格後面的 for 接的是它出名的原因，be noted for（以……聞名）正好承接前一句的 famous。（B 是第 23 題的正解。）",
+   "target": "bearing 是 bear（帶有、承受）的現在分詞。is bearing for its intricate architecture 會變成「正帶著……」，卻沒有說帶著什麼，句子的意思不完整，也不是在說它出名。空格後面的 for 接的是它出名的原因，be noted for（以……聞名）正好承接前一句的 famous。（B 是第 23 題的正解。）",
+   "kind": "（沿用定稿，無分類欄）",
+   "level_now": "A 有明確教師核准與寫入紀錄",
+   "visible_now": "no"
+  },
+  {
+   "key": "21D",
+   "field": "explain/114.json /21/opts/D",
+   "action": "新增",
+   "current": null,
+   "target": "retained 是 retain（保留）的過去分詞，is retained for … 是被動語態，文法上可以，意思是「因為……而被保留下來」。但這一句接在 one of the most famous cathedrals in Europe 後面，列出精緻的建築、彩繪玻璃，最後用 above all 強調鐘聲，是在說聖母院以哪些特色出名，不是在說它為什麼被保留。be noted for 是「以……著稱」，正好承接前一句的 famous，所以用 noted。（D 是第 25 題的正解。）",
+   "kind": "語意不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21E",
+   "field": "explain/114.json /21/opts/E",
+   "action": "新增",
+   "current": null,
+   "target": "faithful 是形容詞「忠實的、忠誠的」，常用 be faithful to（忠於……），一般不說 be faithful for；「這座教堂因為建築而忠實」意思也不通。這句是在說聖母院以精緻的建築、彩繪玻璃和鐘聲聞名，承接前一句的 famous，be noted for 是「以……著稱」，所以用 noted。（E 是第 27 題的正解。）",
+   "kind": "搭配不當",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21F",
+   "field": "explain/114.json /21/opts/F",
+   "action": "新增",
+   "current": null,
+   "target": "survived 是 survive（倖存、存活）的過去式或過去分詞。雖然 is survived 可以構成被動形式，但常見的 be survived by 多用於訃聞，表示某人過世後留下哪些親屬；is survived for its intricate architecture 不是本句自然的動詞搭配，也不能表示「以建築聞名」。前一句已說聖母院非常著名，後面是在列出它聞名的特色，所以應選 noted，構成 be noted for。（F 是第 24 題的正解。）",
+   "kind": "搭配不當",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21G",
+   "field": "explain/114.json /21/opts/G",
+   "action": "新增",
+   "current": null,
+   "target": "celebration 是名詞「慶祝」。is celebration for … 說成「這座教堂是慶祝」，意思不通。要注意，形容詞 celebrated（著名的）可以說 be celebrated for，但選項是名詞 celebration，不能這樣用。這句是在說聖母院以精緻的建築、彩繪玻璃和鐘聲聞名，承接前一句的 famous，be noted for 是「以……著稱」，所以用 noted。（G 是第 28 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21H",
+   "field": "explain/114.json /21/opts/H",
+   "action": "新增",
+   "current": null,
+   "target": "restoration 是名詞「修復」。空格在 is 和 for its intricate architecture 之間，要放形容詞或過去分詞，說明這座教堂因為建築等特色而有名；is restoration for … 說成「這座教堂是修復」，意思不通。文中的修復是 2019 年大火之後的事，到第 4 段才出現。這句承接前一句的 famous，be noted for 是「以……著稱」，所以用 noted。（H 是第 30 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "21J",
+   "field": "explain/114.json /21/opts/J",
+   "action": "新增",
+   "current": null,
+   "target": "silent 是形容詞「安靜的、無聲的」，放在 is 後面文法上可以，但 is silent for its intricate architecture 說不出合理的意思；而且這句最後用 above all 強調的正是它的鐘（its bells），下一段也說鐘聲已經響了八百多年（have been ringing for over 800 years），和「安靜」相反。這句承接前一句的 famous，說明聖母院以什麼聞名，be noted for 是「以……著稱」，所以用 noted。（J 是第 29 題的正解。）",
+   "kind": "語意不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22C",
+   "field": "explain/114.json /22/opts/C",
+   "action": "新增",
+   "current": null,
+   "target": "familiar 是形容詞「熟悉的」。there is documented ___ to … 中，documented（有文獻記載的）是形容詞，後面要接名詞，當 there is 的主詞；familiar 也是形容詞，放進來句子缺少名詞，文法不通。空格後面的 to the ringing of bells 說的是文獻「提到」鳴鐘，reference to 是「提到……」，所以用 reference。（C 是第 26 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22D",
+   "field": "explain/114.json /22/opts/D",
+   "action": "新增",
+   "current": null,
+   "target": "retained 是 retain（保留）的過去式或過去分詞，不是名詞。documented 後面要接名詞，當 there is 的主詞，there is documented retained to … 文法不通。這句用 In fact 補充前一句「鐘聲已經響了八百多年」的證據：早在 12 世紀就有文獻提到鳴鐘。reference to 是「提到……」，所以用 reference。（D 是第 25 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22E",
+   "field": "explain/114.json /22/opts/E",
+   "action": "新增",
+   "current": null,
+   "target": "faithful 是形容詞「忠實的」；the faithful 雖然可以表示「信徒」，但要和 the 連用。這裡 documented 後面要接一個名詞，當 there is 的主詞，faithful 放進來文法不通，也說不出意思。空格後的 to the ringing of bells 說的是文獻「提到」鳴鐘，所以用 reference（reference to：提到……）。（E 是第 27 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22F",
+   "field": "explain/114.json /22/opts/F",
+   "action": "新增",
+   "current": null,
+   "target": "survived 是動詞 survive 的過去式或過去分詞，不是名詞；documented 後面要接名詞，當 there is 的主詞，there is documented survived to … 文法不通。這句說早在 12 世紀、教堂還沒完工時，就有文獻提到鳴鐘（dating as far back as the 12th century），用來證明鐘聲歷史悠久；reference to 是「提到……」，所以用 reference。（F 是第 24 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22G",
+   "field": "explain/114.json /22/opts/G",
+   "action": "不變",
+   "current": "celebration 是名詞「慶祝」，放在 documented 後面，文法位置上可以；但 celebration 後面通常接 of（慶祝某事），不太接 to。更重要的是上下文：前一句說這些鐘已經響了八百多年，這句用 In fact 補充證據，說早在 12 世紀、教堂還沒完工時，就已經有文獻記載鳴鐘這件事。這裡需要的是「提到、記載」的意思，不是「慶祝」。reference to 是「提到……」，there is documented reference to the ringing of bells 就是「有文獻提到鳴鐘」。（G 是第 28 題的正解。）",
+   "target": "celebration 是名詞「慶祝」，放在 documented 後面，文法位置上可以；但 celebration 後面通常接 of（慶祝某事），不太接 to。更重要的是上下文：前一句說這些鐘已經響了八百多年，這句用 In fact 補充證據，說早在 12 世紀、教堂還沒完工時，就已經有文獻記載鳴鐘這件事。這裡需要的是「提到、記載」的意思，不是「慶祝」。reference to 是「提到……」，there is documented reference to the ringing of bells 就是「有文獻提到鳴鐘」。（G 是第 28 題的正解。）",
+   "kind": "（沿用定稿，無分類欄）",
+   "level_now": "A 有明確教師核准與寫入紀錄",
+   "visible_now": "no"
+  },
+  {
+   "key": "22H",
+   "field": "explain/114.json /22/opts/H",
+   "action": "新增",
+   "current": null,
+   "target": "restoration 是名詞「修復、恢復」，詞性可以放在 documented 後面。但 restoration to 通常表示「恢復到某種狀態」，若要表達「鐘聲的恢復」，較自然的說法是 restoration of bell ringing，而不是本句的 documented restoration to the ringing of bells。更重要的是，前一句說鐘聲已有八百多年歷史，這句用 In fact 補充早在 12 世紀已有文獻提到鳴鐘，重點是早期記錄，不是鐘聲曾中斷後恢復。因此應選 reference，構成 documented reference to the ringing of bells。（H 是第 30 題的正解。）",
+   "kind": "搭配不當",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22I",
+   "field": "explain/114.json /22/opts/I",
+   "action": "新增",
+   "current": null,
+   "target": "noted 是形容詞「著名的」，也可以是 note（注意到、記下）的過去式或過去分詞，但都不是名詞；documented 後面要接名詞，當 there is 的主詞，there is documented noted to … 文法不通。這句說文獻早在 12 世紀就「提到」鳴鐘，reference to 是「提到……」，所以用 reference。（I 是第 21 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "22J",
+   "field": "explain/114.json /22/opts/J",
+   "action": "新增",
+   "current": null,
+   "target": "silent 是形容詞「沉默的」。documented 後面要接名詞，當 there is 的主詞，there is documented silent to … 文法不通。而且這句是在證明鐘聲歷史悠久（前一句說鐘聲已經響了八百多年），早在 12 世紀就有文獻提到鳴鐘，不是在說鐘聲沉寂。reference to 是「提到……」，所以用 reference。（J 是第 29 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23A",
+   "field": "explain/114.json /23/opts/A",
+   "action": "新增",
+   "current": null,
+   "target": "reference 可以當名詞（提及），也可以當動詞（引用、提到）。這裡是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞；原形 reference 放進來文法不通，「每口鐘提到一個名字」意思也不對。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也介紹最大的鐘名叫 Emmanuel，所以用 bearing。（A 是第 22 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23C",
+   "field": "explain/114.json /23/opts/C",
+   "action": "新增",
+   "current": null,
+   "target": "familiar 是形容詞「熟悉的」，不能直接接受詞（要說 familiar with 或 familiar to）。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞；each familiar a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也說最大的那口名叫 Emmanuel，所以用 bearing。（C 是第 26 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23E",
+   "field": "explain/114.json /23/opts/E",
+   "action": "新增",
+   "current": null,
+   "target": "faithful 是形容詞「忠實的」，後面不能直接接受詞（要說 faithful to）。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each faithful a name 文法不通。下一句介紹最大的鐘名叫 Emmanuel，可見這裡是說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（E 是第 27 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23F",
+   "field": "explain/114.json /23/opts/F",
+   "action": "新增",
+   "current": null,
+   "target": "survived 是 survive 的過去式或過去分詞。原句 The 10 bells vary in size, each bearing a name 使用獨立主格結構，each 是明示的主詞，bearing 是帶有主動意義、可以接受詞 a name 的現在分詞。若填 survived 作過去分詞，無法在此自然地接上 a name，表達「各有名字」的意思；若把 survived 當有時態的過去式，each survived a name 就成為另一個完整子句，卻只用逗號和前句連接，形成 comma splice（逗號拼接錯誤）。而且「每口鐘熬過一個名字」也不符合上下文。下一句介紹最大的鐘名叫 Emmanuel，因此應選 bearing（帶有）。（F 是第 24 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23G",
+   "field": "explain/114.json /23/opts/G",
+   "action": "新增",
+   "current": null,
+   "target": "celebration 是名詞「慶祝」。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each celebration a name 文法不通。下一句說最大的鐘名叫 Emmanuel，可見這裡在說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（G 是第 28 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23H",
+   "field": "explain/114.json /23/opts/H",
+   "action": "新增",
+   "current": null,
+   "target": "restoration 是名詞「修復」。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each restoration a name 文法不通；修復也是大火之後的事，和介紹鐘的名字無關。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（H 是第 30 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23I",
+   "field": "explain/114.json /23/opts/I",
+   "action": "新增",
+   "current": null,
+   "target": "noted 可以是形容詞「著名的」，也可以是 note（注意到、記下）的過去式或過去分詞。原句使用 each bearing a name 的獨立主格結構；在這裡把 noted 當形容詞或過去分詞，都無法自然接上 a name，表達「每口鐘各有名字」。如果把 noted 當有時態的過去式，each noted a name 會成為另一個完整子句，卻只用逗號和前句連接，形成 comma splice（逗號拼接錯誤）；「每口鐘記下一個名字」也不符合文章意思。下一句介紹最大的鐘名叫 Emmanuel，這裡需要的是 bear a name（帶有名字），所以應選 bearing。（I 是第 21 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "23J",
+   "field": "explain/114.json /23/opts/J",
+   "action": "新增",
+   "current": null,
+   "target": "silent 是形容詞「沉默的」，後面不能直接接受詞。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each silent a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（J 是第 29 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24A",
+   "field": "explain/114.json /24/opts/A",
+   "action": "新增",
+   "current": null,
+   "target": "reference 可以當動詞（提到、引用），但 that 指的是單數的 the only one，又是在講過去的事，動詞要用 referenced；原形 reference 放進來文法不合。就算改成 referenced，「它是唯一提到法國大革命的鐘」也說不通。後半句說其他的鐘都被熔掉做成武器（the rest were melted down for weapons），可見只有它「熬過」了法國大革命；survive 是「從……中倖存」，所以用 survived。（A 是第 22 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24B",
+   "field": "explain/114.json /24/opts/B",
+   "action": "新增",
+   "current": null,
+   "target": "bearing 是 bear（帶有、承受）的現在分詞。that 子句需要一個有時態的動詞，現在分詞不能單獨當動詞用，that bearing the French Revolution 文法不通。後半句說其他的鐘都被熔掉做成武器（the rest were melted down for weapons），只有它留了下來；survive 是「從……中倖存」，所以用 survived。（B 是第 23 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24C",
+   "field": "explain/114.json /24/opts/C",
+   "action": "新增",
+   "current": null,
+   "target": "familiar 是形容詞「熟悉的」。that 子句需要一個動詞來接受詞 the French Revolution，形容詞不能當動詞用，that familiar the French Revolution 文法不通。後半句說其他的鐘都被熔掉做成武器，只有 Emmanuel 留了下來，所以用 survived（從……中倖存）。（C 是第 26 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24E",
+   "field": "explain/114.json /24/opts/E",
+   "action": "新增",
+   "current": null,
+   "target": "faithful 是形容詞「忠實的」，不能當動詞接受詞 the French Revolution，that faithful the French Revolution 文法不通。後半句用 while 對照：其他的鐘都被熔掉做成武器，只有 Emmanuel 留了下來；survive 是「從……中倖存」，所以用 survived。（E 是第 27 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24G",
+   "field": "explain/114.json /24/opts/G",
+   "action": "新增",
+   "current": null,
+   "target": "celebration 是名詞「慶祝」。that 子句需要動詞來接受詞 the French Revolution，名詞不能當動詞，that celebration the French Revolution 文法不通。後半句說其他的鐘都被熔掉，只有 Emmanuel 熬過了法國大革命，所以用 survived。（G 是第 28 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24H",
+   "field": "explain/114.json /24/opts/H",
+   "action": "新增",
+   "current": null,
+   "target": "restoration 是名詞「修復」。that 子句需要動詞來接受詞 the French Revolution，restoration 不能當動詞，文法不通。後半句說其他的鐘都被熔掉做成武器，只有 Emmanuel 留了下來；survive 是「從……中倖存」，所以用 survived。（H 是第 30 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24I",
+   "field": "explain/114.json /24/opts/I",
+   "action": "新增",
+   "current": null,
+   "target": "noted 可以是 note（注意到、記下）的過去式，that noted the French Revolution 文法上可以，意思是「它注意到（或記下）了法國大革命」。但鐘不會注意或記錄事情；後半句用 while 對照，說其他的鐘都被熔掉做成武器，可見這裡要說的是只有 Emmanuel「熬過」了法國大革命，所以用 survived。（I 是第 21 題的正解。）",
+   "kind": "語意不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "24J",
+   "field": "explain/114.json /24/opts/J",
+   "action": "新增",
+   "current": null,
+   "target": "silent 是形容詞「沉默的」，不能當動詞接受詞 the French Revolution，that silent the French Revolution 文法不通（動詞「使安靜」是 silence）。後半句說其他的鐘都被熔掉，只有 Emmanuel 留了下來，所以用 survived（從……中倖存）。（J 是第 29 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25A",
+   "field": "explain/114.json /25/opts/A",
+   "action": "新增",
+   "current": null,
+   "target": "reference 可以當動詞（提到），但 which 指單數的 Emmanuel，又是講過去的事，原形 reference 放進來文法不合；就算改成 referenced，「Emmanuel 提到它有名的好音色」也說不通。前面說其他的鐘因為音質不好（poor acoustic quality）在 2013 年全被換掉，只有 Emmanuel 例外，因為它「保留」了原本有名的好音色，所以用 retained。（A 是第 22 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25B",
+   "field": "explain/114.json /25/opts/B",
+   "action": "新增",
+   "current": null,
+   "target": "bearing 是 bear（帶有）的現在分詞。which 子句需要有時態的動詞，現在分詞不能單獨當動詞，which bearing its renowned, excellent sound 文法不通。前面說其他的鐘因為音質不好被換掉，只有 Emmanuel 例外，重點是它「保留」了原本的好音色；retain 是「保留」，所以用 retained。（B 是第 23 題的正解。）",
+   "kind": "文法不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25C",
+   "field": "explain/114.json /25/opts/C",
+   "action": "新增",
+   "current": null,
+   "target": "familiar 是形容詞「熟悉的」，不能當動詞接受詞 its renowned, excellent sound，which familiar its … sound 文法不通。前面說其他的鐘因為音質不好在 2013 年被換掉，只有 Emmanuel 例外，因為它「保留」了有名的好音色，所以用 retained。（C 是第 26 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25E",
+   "field": "explain/114.json /25/opts/E",
+   "action": "新增",
+   "current": null,
+   "target": "faithful 是形容詞「忠實的」，不能當動詞接受詞，which faithful its renowned, excellent sound 文法不通。前面說其他的鐘因為音質不好在 2013 年被換掉，只有 Emmanuel 因為「保留」了原本有名的好音色而沒換；retain 是「保留」，所以用 retained。（E 是第 27 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25G",
+   "field": "explain/114.json /25/opts/G",
+   "action": "新增",
+   "current": null,
+   "target": "celebration 是名詞「慶祝」，不能當動詞接受詞 its renowned, excellent sound，文法不通。前面說其他的鐘因為音質不好被換掉，只有 Emmanuel 例外，因為它「保留」了有名的好音色，所以用 retained。（G 是第 28 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25H",
+   "field": "explain/114.json /25/opts/H",
+   "action": "新增",
+   "current": null,
+   "target": "restoration 是名詞「修復」，不能當動詞接受詞，which restoration its … sound 文法不通。而且文中說的是其他的鐘因為音質不好被「換掉」（were replaced），不是修復；Emmanuel 沒被換，是因為它「保留」了原本的好音色，所以用 retained。（H 是第 30 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25I",
+   "field": "explain/114.json /25/opts/I",
+   "action": "新增",
+   "current": null,
+   "target": "noted 可以是 note（注意到、記下）的過去式，which noted its renowned, excellent sound 文法上可以，意思是「Emmanuel 注意到（或記下）了自己有名的好音色」，說不通。前面說其他的鐘因為音質不好（poor acoustic quality）在 2013 年全被換掉，只有 Emmanuel 例外，原因是它「保留」了原本有名的好音色，所以用 retained。（I 是第 21 題的正解。）",
+   "kind": "語意不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  },
+  {
+   "key": "25J",
+   "field": "explain/114.json /25/opts/J",
+   "action": "新增",
+   "current": null,
+   "target": "silent 是形容詞「沉默的」，不能當動詞接受詞 its renowned, excellent sound，文法不通；動詞「使安靜」是 silence。意思上，這口鐘正是因為聲音好才被留下，和「沉默」相反。retain 是「保留」，所以用 retained。（J 是第 29 題的正解。）",
+   "kind": "詞性不合",
+   "level_now": "D 完全缺漏",
+   "visible_now": "no"
+  }
+ ],
+ "traps": {
+  "21": [
+   {
+    "opt": "C",
+    "kind": "搭配不當",
+    "say": "familiar 常用 be familiar with / to(熟悉),不說 be familiar for(以…聞名)。"
+   }
+  ],
+  "22": [
+   {
+    "opt": "B",
+    "kind": "搭配不當",
+    "say": "bearing 當名詞時用 have a bearing on(與…有關),不接 to,也沒有「文獻記載」的意思。"
+   }
+  ],
+  "23": [
+   {
+    "opt": "D",
+    "kind": "語意不合",
+    "say": "each retained a name 會變成每口鐘「保留了」名字,但這句只是在介紹每口鐘都有自己的名字,沒有「保留」的意思;retained 要留給第 25 題。"
+   }
+  ],
+  "24": [
+   {
+    "opt": "D",
+    "kind": "語意不合",
+    "say": "retained 是「保留」某樣東西,retain the French Revolution 說不通;熬過事件要用 survive。"
+   }
+  ],
+  "25": [
+   {
+    "opt": "F",
+    "kind": "語意不合",
+    "say": "survived 可以接受詞,但 survived its sound(熬過它的音色)說不通;survived 也是第 24 題的答案。"
+   }
+  ]
+ },
+ "existing_opt_keys": {
+  "21": [
+   "B",
+   "C",
+   "I"
+  ],
+  "22": [
+   "A",
+   "B",
+   "G"
+  ],
+  "23": [
+   "B",
+   "D"
+  ],
+  "24": [
+   "D",
+   "F"
+  ],
+  "25": [
+   "D",
+   "F"
+  ]
+ }
+}
