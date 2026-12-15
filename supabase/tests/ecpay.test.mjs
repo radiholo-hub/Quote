@@ -239,7 +239,7 @@ test('退款函式：保留其他有效購買來源的條件仍在，且有對�
                    "x.status = 'refunded'", 'security invoker', 'from public, anon, authenticated, service_role'])
     assert.ok(sql.includes(s), s);
   const t = await readFile(new URL('./orders_refund.test.sql', import.meta.url), 'utf8');
-  for (const s of ["'人工轉帳 2026-12-01'", 'FAIL A', 'FAIL C2', 'FAIL D2', 'FAIL I', 'FAIL J', 'FAIL K', 'ALL PASS']) assert.ok(t.includes(s), s);
+  for (const s of ["'人工轉帳 2026-12-01'", 'FAIL A', 'FAIL C2', 'FAIL D2', 'FAIL I', 'FAIL J', 'FAIL K', 'FAIL M1', 'FAIL M2', 'FAIL M3', 'ALL PASS']) assert.ok(t.includes(s), s);
 });
 
 
@@ -269,4 +269,6 @@ test('開通由資料庫一次完成：notify 不再分開寫付費名單或開�
   assert.match(sql, /where trade_no = p_trade_no for update/);                 // 開通鎖定訂單
   assert.match(sql, /where x\.email = em order by x\.trade_no for update/);    // 退款鎖定同 Email 所有訂單
   assert.ok(sql.includes("'retained-after-refund:'"));                         // 指定保留會被記錄
+  assert.ok(sql.includes("where p.email = o.email and p.note like 'ecpay:%';"),  // 不論來源訂單是否已退款，指定保留都生效
+    '指定保留必須套用到任何線上付款來源');
 });

@@ -95,6 +95,29 @@ begin
   select * into r from public.orders_mark_refunded('SRTESTL3', true);
   if r.revoked or not exists (select 1 from public.paid_users where email = 'ref-chain@example.com') then raise exception 'FAIL J3: %', row_to_json(r); end if;
 
+  -- M（第三輪審查重現）：A 付款開通 → B 重複付款 → 先退 B 並指定保留 → 再退 A 要求撤銷 → 指定保留的資格不得消失
+  insert into public.orders(trade_no, user_id, email, plan, amount, status) values ('SRTESTM1', uid, 'ref-keepb@example.com', 'full', 499, 'paid');
+  if public.orders_grant_paid('SRTESTM1') <> 'granted' then raise exception 'FAIL M: A 未開通'; end if;
+  insert into public.orders(trade_no, user_id, email, plan, amount, status) values ('SRTESTM2', uid, 'ref-keepb@example.com', 'full', 499, 'paid');
+  if public.orders_grant_paid('SRTESTM2') <> 'already_member' then raise exception 'FAIL M: B 應為重複付款'; end if;
+  select * into r from public.orders_mark_refunded('SRTESTM2', false);
+  if r.revoked or r.kept_reason <> 'revoke_not_requested' then raise exception 'FAIL M1: %', row_to_json(r); end if;
+  if not exists (select 1 from public.paid_users where email = 'ref-keepb@example.com' and note like 'retained-after-refund:SRTESTM2 (ecpay:SRTESTM1)') then
+    raise exception 'FAIL M1: 指定保留沒有被記錄（來源訂單 A 尚未退款時）'; end if;
+  select * into r from public.orders_mark_refunded('SRTESTM1', true);
+  if r.revoked or r.kept_reason <> 'other_purchase_source' then raise exception 'FAIL M: 指定保留的資格被刪 %', row_to_json(r); end if;
+  if not exists (select 1 from public.paid_users where email = 'ref-keepb@example.com') then raise exception 'FAIL M: 資格不見'; end if;
+  -- M2：指定保留之後再有新付款、再退款（要求撤銷）→ 仍保留，且不改動保留紀錄
+  insert into public.orders(trade_no, user_id, email, plan, amount, status) values ('SRTESTM3', uid, 'ref-keepb@example.com', 'full', 499, 'paid');
+  if public.orders_grant_paid('SRTESTM3') <> 'already_member' then raise exception 'FAIL M2: 新付款'; end if;
+  select * into r from public.orders_mark_refunded('SRTESTM3', true);
+  if r.revoked or (select note from public.paid_users where email = 'ref-keepb@example.com') not like 'retained-after-refund:SRTESTM2%' then
+    raise exception 'FAIL M2: %', row_to_json(r); end if;
+  -- M3：人工轉帳會員退款時指定保留 → 人工來源不被改寫
+  insert into public.orders(trade_no, user_id, email, plan, amount, status) values ('SRTESTM4', uid, 'ref-manual@example.com', 'full', 499, 'paid');
+  select * into r from public.orders_mark_refunded('SRTESTM4', false);
+  if (select note from public.paid_users where email = 'ref-manual@example.com') <> '人工轉帳 2026-12-01' then raise exception 'FAIL M3: 人工來源被改寫'; end if;
+
   -- K：退款後，綠界重送付款通知（開通函式）不得恢復已撤銷資格，也不得開通已退款訂單
   if public.orders_grant_paid('SRTESTB1') <> 'not_paid' then raise exception 'FAIL K1: 已退款訂單被開通'; end if;
   if exists (select 1 from public.paid_users where email = 'ref-only@example.com') then raise exception 'FAIL K1: 已撤銷資格被恢復'; end if;
@@ -128,7 +151,7 @@ begin
 
   -- 退款狀態
   select count(*) into n from public.orders where trade_no like 'SRTEST%' and status = 'refunded';
-  if n <> 14 then raise exception 'FAIL: 已退款筆數 %，應為 14', n; end if;
+  if n <> 18 then raise exception 'FAIL: 已退款筆數 %，應為 18', n; end if;
 
-  raise exception 'ALL PASS（A 人工轉帳保留、B 撤銷、C/D 兩種順序、E 不撤銷、F 非會員、G 未付款與重複退款被拒、H 網頁身分被拒、I 手動恢復保留、J 指定保留後重複付款退款仍保留、J3 保留鏈、K 退款後重送不恢復與開通函式）';
+  raise exception 'ALL PASS（A 人工轉帳保留、B 撤銷、C/D 兩種順序、E 不撤銷、F 非會員、G 未付款與重複退款被拒、H 網頁身分被拒、I 手動恢復保留、J 指定保留後重複付款退款仍保留、J3 保留鏈、K 退款後重送不恢復與開通函式、M 來源訂單未退款時指定保留仍有效）';
 end $$;
