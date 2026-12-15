@@ -36,16 +36,9 @@ Deno.serve(async (req) => {
         .eq('trade_no', no).eq('status', from).select('trade_no'), 'setStatus');
       return !!(r.data && r.data.length);
     },
-    async grant(email: string, no: string) {
-      must(await admin.from('paid_users').upsert({ email, note: `ecpay:${no}` }, { onConflict: 'email', ignoreDuplicates: true }), 'grant');
-    },
-    async isMember(email: string) {
-      const r = must(await admin.from('paid_users').select('email').eq('email', email).maybeSingle(), 'isMember');
-      return !!r.data;
-    },
-    async markGranted(no: string) {
-      must(await admin.from('orders').update({ granted_at: new Date().toISOString(), updated_at: new Date().toISOString() })
-        .eq('trade_no', no).is('granted_at', null), 'markGranted');
+    async grantPaid(no: string) {
+      const r = must(await admin.rpc('orders_grant_paid', { p_trade_no: no }), 'grantPaid');
+      return r.data as string;
     },
   };
   const r = await handleNotify(params, {

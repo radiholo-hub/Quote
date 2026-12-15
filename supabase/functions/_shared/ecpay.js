@@ -126,9 +126,9 @@ export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, a
  * db.getOrder(tradeNo) → {trade_no,email,amount,status,granted_at} | null
  * db.recordNotify(tradeNo, params)          紀錄通知次數與內容
  * db.setStatus(tradeNo, fromStatus, patch)  只在目前狀態為 fromStatus 時更新，回傳是否更新
- * db.grant(email, tradeNo)                  加入付費名單（已存在則略過）
- * db.markGranted(tradeNo)                   記錄這筆訂單已開通（之後重複通知不再開通）
- * db.isMember(email)                        付款成功前，這個 Email 是否已在付費名單（重複付款偵測）
+ * db.grantPaid(tradeNo) → 'granted'|'already_member'|'already_granted'|'not_paid'|'no_order'
+ *     資料庫函式 orders_grant_paid：在訂單資料列鎖定下一次完成「確認仍是 paid、加入付費名單、記錄開通、
+ *     付款前已是會員則標記待退款」，和退款函式用同一組鎖，付款通知與退款同時發生也不會出錯。
  * 任何資料庫操作失敗都必須丟出錯誤：此時回 500「0|…」，綠界會重送，下次通知可補完未完成的步驟。
  * 回傳 {status: HTTP 狀態, body: 給綠界的回應, outcome: 內部結果代碼}
  * 綠界收到 "1|OK" 才停止重送。
@@ -161,22 +161,20 @@ export async function handleNotify(params, cfg, db) {
     if (order.status === 'paid') {
       // 重複通知：已開通過就不再碰付費名單（老師撤銷的資格不會被恢復）；只有上次開通失敗才補開通。
       if (order.granted_at) return { status: 200, body: '1|OK', outcome: 'duplicate' };
-      await db.grant(order.email, order.trade_no);
-      await db.markGranted(order.trade_no);
-      return { status: 200, body: '1|OK', outcome: 'grant_recovered' };
+      const g = await db.grantPaid(order.trade_no);
+      return { status: 200, body: '1|OK', outcome: g === 'granted' || g === 'already_member' ? 'grant_recovered' : 'grant_skipped_' + g };
     }
     if (order.status !== 'pending' && order.status !== 'failed') {
       return { status: 200, body: '1|OK', outcome: 'ignored_' + order.status };
     }
-    // 重複付款：付款前這個 Email 已有完整方案（另一筆線上付款、轉帳開通…）→ 照常記為已付款，但標記待退款，交由老師在綠界後台退款
-    const dup = await db.isMember(order.email);
-    const patch = { ...base, status: 'paid', paid_at: new Date().toISOString() };
-    if (dup) patch.review = 'duplicate_payment';
-    const moved = await db.setStatus(order.trade_no, order.status, patch);
+    const moved = await db.setStatus(order.trade_no, order.status, { ...base, status: 'paid', paid_at: new Date().toISOString() });
     if (!moved) return { status: 500, body: '0|state changed, retry', outcome: 'race' };
-    await db.grant(order.email, order.trade_no);
-    await db.markGranted(order.trade_no);
-    return { status: 200, body: '1|OK', outcome: dup ? 'paid_duplicate' : 'paid' };
+    // 開通（資料庫內一次完成）。重複付款：付款前這個 Email 已有完整方案（另一筆線上付款、轉帳開通…）
+    // → 照常記為已付款、不改動原本的資格來源，但標記待退款，交由老師在綠界後台退款。
+    const g = await db.grantPaid(order.trade_no);
+    if (g === 'already_member') return { status: 200, body: '1|OK', outcome: 'paid_duplicate' };
+    if (g === 'granted') return { status: 200, body: '1|OK', outcome: 'paid' };
+    return { status: 200, body: '1|OK', outcome: 'paid_grant_skipped_' + g };   // 例如同時被退款：not_paid，不開通
   } catch (e) {
     return { status: 500, body: '0|server error', outcome: 'db_error', error: String(e && e.message || e) };
   }

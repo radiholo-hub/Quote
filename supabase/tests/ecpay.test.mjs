@@ -30,9 +30,18 @@ function fakeDb(order, opts = {}) {
     async getOrder(no) { return s.order && s.order.trade_no === no ? { ...s.order } : null; },
     async recordNotify() { s.notifies++; },
     async setStatus(no, from, patch) { if (s.order.status !== from) return false; Object.assign(s.order, patch); return true; },
-    async grant(email, no) { if (s.failGrant > 0) { s.failGrant--; throw new Error('paid_users write failed'); } if (!s.grants.includes(email)) s.grants.push(email); },
-    async markGranted() { if (!s.order.granted_at) s.order.granted_at = 'now'; },
-    async isMember(email) { return s.grants.includes(email); },
+    // 模擬資料庫函式 orders_grant_paid（訂單鎖定下一次完成）
+    async grantPaid(no) {
+      if (s.failGrant > 0) { s.failGrant--; throw new Error('paid_users write failed'); }
+      if (!s.order || s.order.trade_no !== no) return 'no_order';
+      if (s.order.status !== 'paid') return 'not_paid';
+      if (s.order.granted_at) return 'already_granted';
+      const existed = s.grants.includes(s.order.email);
+      if (!existed) s.grants.push(s.order.email);
+      else if ((s.notes || {})[s.order.email] !== 'ecpay:' + no && !s.order.review) s.order.review = 'duplicate_payment';
+      s.order.granted_at = 'now';
+      return existed ? 'already_member' : 'granted';
+    },
   } };
 }
 const CFG = { merchantId: MID, hashKey: KEY, hashIV: IV };
@@ -230,5 +239,34 @@ test('退款函式：保留其他有效購買來源的條件仍在，且有對�
                    "x.status = 'refunded'", 'security invoker', 'from public, anon, authenticated, service_role'])
     assert.ok(sql.includes(s), s);
   const t = await readFile(new URL('./orders_refund.test.sql', import.meta.url), 'utf8');
-  for (const s of ["'人工轉帳 2026-12-01'", 'FAIL A', 'FAIL C2', 'FAIL D2', 'FAIL I', 'ALL PASS']) assert.ok(t.includes(s), s);
+  for (const s of ["'人工轉帳 2026-12-01'", 'FAIL A', 'FAIL C2', 'FAIL D2', 'FAIL I', 'FAIL J', 'FAIL K', 'ALL PASS']) assert.ok(t.includes(s), s);
+});
+
+
+// ---- 12/15 晚：付款通知與退款同時發生 ----
+test('付款通知寫入 paid 後，開通前訂單已被退款 → 不開通（不會讓已退款訂單又開通）', async () => {
+  const { s, db } = fakeDb(ORDER);
+  const set = db.setStatus;
+  db.setStatus = async (...a) => { const ok = await set(...a); s.order.status = 'refunded'; return ok; };   // 退款剛好插在中間
+  const r = await handleNotify(NOTIFY, CFG, db);
+  assert.equal(r.body, '1|OK'); assert.equal(r.outcome, 'paid_grant_skipped_not_paid'); assert.equal(s.grants.length, 0);
+});
+
+test('補開通途中訂單被退款 → 不補開通', async () => {
+  const f = fakeDb({ ...ORDER, status: 'paid', granted_at: null });
+  const get = f.db.getOrder;
+  f.db.getOrder = async (no) => { const o = await get(no); f.s.order.status = 'refunded'; return o; };
+  const r = await handleNotify(NOTIFY, CFG, f.db);
+  assert.equal(r.outcome, 'grant_skipped_not_paid'); assert.equal(f.s.grants.length, 0);
+});
+
+test('開通由資料庫一次完成：notify 不再分開寫付費名單或開通時間', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const ts = await readFile(new URL('../functions/ecpay-notify/index.ts', import.meta.url), 'utf8');
+  assert.ok(ts.includes("rpc('orders_grant_paid'"));
+  assert.ok(!ts.includes("from('paid_users')"), 'notify 不得直接寫 paid_users');
+  const sql = await readFile(new URL('../migrations/20261215000000_orders_refund_review.sql', import.meta.url), 'utf8');
+  assert.match(sql, /where trade_no = p_trade_no for update/);                 // 開通鎖定訂單
+  assert.match(sql, /where x\.email = em order by x\.trade_no for update/);    // 退款鎖定同 Email 所有訂單
+  assert.ok(sql.includes("'retained-after-refund:'"));                         // 指定保留會被記錄
 });
