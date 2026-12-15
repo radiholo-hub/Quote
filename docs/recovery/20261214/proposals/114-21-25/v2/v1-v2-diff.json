@@ -1,0 +1,90 @@
+[
+ {
+  "key": "21A",
+  "type": "實質修訂",
+  "kind_v1": "詞性不合",
+  "kind_v2": "文法不合",
+  "v1": "reference 是名詞「提及、參考」。空格在 is 和 for its intricate architecture 之間，要放形容詞或過去分詞，說明這座教堂因為建築、彩繪玻璃和鐘聲而「怎麼樣」；名詞 reference 放進來，說成「這座教堂是參考」，意思不通。前一句說聖母院是歐洲最有名的教堂之一（one of the most famous cathedrals in Europe），這句接著說明它以什麼著稱，be noted for 是「以……著稱」，所以用 noted。（A 是第 22 題的正解。）",
+  "v2": "reference 可以當名詞「參考、提及」，也可以當動詞「引用、提到」。但在 is ___ for its intricate architecture 這個結構中，不能直接使用動詞原形 reference；若要構成被動語態，形式應是 is referenced，而選項並非 referenced。把 reference 當名詞直接接在 is 後面，也無法形成這裡所需的自然表達。前一句說聖母院是歐洲最著名的教堂之一，接著列出它的建築、彩繪玻璃和鐘聲等特色，因此應選 noted，構成 be noted for（以……著稱）。（A 是第 22 題的正解。）"
+ },
+ {
+  "key": "21F",
+  "type": "實質修訂",
+  "kind_v1": "語意不合",
+  "kind_v2": "搭配不當",
+  "v1": "survived 是 survive（從……中倖存）的過去分詞。survive 是及物動詞，被動的 is survived 文法上可以，但常見用法是訃聞裡的 be survived by（身後留下某些親人），和這裡無關；「這座教堂因為建築而被倖存」說不通。前一句說聖母院非常有名，這句列出它出名的原因，be noted for 是「以……著稱」，所以用 noted。（F 是第 24 題的正解。）",
+  "v2": "survived 是 survive（倖存、存活）的過去式或過去分詞。雖然 is survived 可以構成被動形式，但常見的 be survived by 多用於訃聞，表示某人過世後留下哪些親屬；is survived for its intricate architecture 不是本句自然的動詞搭配，也不能表示「以建築聞名」。前一句已說聖母院非常著名，後面是在列出它聞名的特色，所以應選 noted，構成 be noted for。（F 是第 24 題的正解。）"
+ },
+ {
+  "key": "22H",
+  "type": "實質修訂",
+  "kind_v1": "語意不合",
+  "kind_v2": "搭配不當",
+  "v1": "restoration 是名詞「修復、恢復」，放在 documented 後面文法位置上可以，restoration to 也可以表示「恢復到某種狀態」。但「有文獻記載鳴鐘的恢復」暗示鐘聲曾經中斷又恢復；這句用 In fact 補充的是前一句「鐘聲已經響了八百多年」，說早在教堂還沒完工時（even before the cathedral’s construction was completed），文獻就已經提到鳴鐘，重點是最早的紀錄，不是恢復。reference to 是「提到……」，所以用 reference。（H 是第 30 題的正解。）",
+  "v2": "restoration 是名詞「修復、恢復」，詞性可以放在 documented 後面。但 restoration to 通常表示「恢復到某種狀態」，若要表達「鐘聲的恢復」，較自然的說法是 restoration of bell ringing，而不是本句的 documented restoration to the ringing of bells。更重要的是，前一句說鐘聲已有八百多年歷史，這句用 In fact 補充早在 12 世紀已有文獻提到鳴鐘，重點是早期記錄，不是鐘聲曾中斷後恢復。因此應選 reference，構成 documented reference to the ringing of bells。（H 是第 30 題的正解。）"
+ },
+ {
+  "key": "23A",
+  "type": "術語修正",
+  "kind_v1": "文法不合",
+  "kind_v2": "文法不合",
+  "v1": "reference 可以當名詞（提及），也可以當動詞（引用、提到）。這裡是逗號後的分詞構句，each 是意義上的主詞，空格要放分詞，再接受詞 a name；原形 reference 放進來文法不通，「每口鐘提到一個名字」意思也不對。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也介紹最大的鐘名叫 Emmanuel，所以用 bearing。（A 是第 22 題的正解。）",
+  "v2": "reference 可以當名詞（提及），也可以當動詞（引用、提到）。這裡是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞；原形 reference 放進來文法不通，「每口鐘提到一個名字」意思也不對。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也介紹最大的鐘名叫 Emmanuel，所以用 bearing。（A 是第 22 題的正解。）"
+ },
+ {
+  "key": "23C",
+  "type": "術語修正",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "v1": "familiar 是形容詞「熟悉的」，不能直接接受詞（要說 familiar with 或 familiar to）。each ___ a name 是逗號後的分詞構句，空格要放能接受詞 a name 的分詞；each familiar a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也說最大的那口名叫 Emmanuel，所以用 bearing。（C 是第 26 題的正解。）",
+  "v2": "familiar 是形容詞「熟悉的」，不能直接接受詞（要說 familiar with 或 familiar to）。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞；each familiar a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，下一句也說最大的那口名叫 Emmanuel，所以用 bearing。（C 是第 26 題的正解。）"
+ },
+ {
+  "key": "23E",
+  "type": "術語修正",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "v1": "faithful 是形容詞「忠實的」，後面不能直接接受詞（要說 faithful to）。each ___ a name 是逗號後的分詞構句，空格要放能接受詞 a name 的分詞，each faithful a name 文法不通。下一句介紹最大的鐘名叫 Emmanuel，可見這裡是說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（E 是第 27 題的正解。）",
+  "v2": "faithful 是形容詞「忠實的」，後面不能直接接受詞（要說 faithful to）。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each faithful a name 文法不通。下一句介紹最大的鐘名叫 Emmanuel，可見這裡是說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（E 是第 27 題的正解。）"
+ },
+ {
+  "key": "23F",
+  "type": "實質修訂",
+  "kind_v1": "文法不合",
+  "kind_v2": "文法不合",
+  "v1": "survived 是 survive 的過去式或過去分詞。如果當過去分詞放在分詞構句裡，過去分詞帶被動意思，後面不能再接受詞 a name；如果當過去式動詞，逗號後面就多出一個完整子句 each survived a name，兩個子句只用逗號連接，時態也和前面的 vary 不一致。意思上，「每口鐘熬過一個名字」也說不通。bear a name 是「帶有一個名字」，each bearing a name 是「每口鐘各有一個名字」，所以用 bearing。（F 是第 24 題的正解。）",
+  "v2": "survived 是 survive 的過去式或過去分詞。原句 The 10 bells vary in size, each bearing a name 使用獨立主格結構，each 是明示的主詞，bearing 是帶有主動意義、可以接受詞 a name 的現在分詞。若填 survived 作過去分詞，無法在此自然地接上 a name，表達「各有名字」的意思；若把 survived 當有時態的過去式，each survived a name 就成為另一個完整子句，卻只用逗號和前句連接，形成 comma splice（逗號拼接錯誤）。而且「每口鐘熬過一個名字」也不符合上下文。下一句介紹最大的鐘名叫 Emmanuel，因此應選 bearing（帶有）。（F 是第 24 題的正解。）"
+ },
+ {
+  "key": "23G",
+  "type": "術語修正",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "v1": "celebration 是名詞「慶祝」。逗號後的 each ___ a name 是分詞構句，空格要放能接受詞 a name 的分詞，each celebration a name 文法不通。下一句說最大的鐘名叫 Emmanuel，可見這裡在說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（G 是第 28 題的正解。）",
+  "v2": "celebration 是名詞「慶祝」。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each celebration a name 文法不通。下一句說最大的鐘名叫 Emmanuel，可見這裡在說每口鐘各有名字；bear a name 是「帶有一個名字」，所以用 bearing。（G 是第 28 題的正解。）"
+ },
+ {
+  "key": "23H",
+  "type": "術語修正",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "v1": "restoration 是名詞「修復」。each ___ a name 是逗號後的分詞構句，空格要放能接受詞 a name 的分詞，each restoration a name 文法不通；修復也是大火之後的事，和介紹鐘的名字無關。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（H 是第 30 題的正解。）",
+  "v2": "restoration 是名詞「修復」。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each restoration a name 文法不通；修復也是大火之後的事，和介紹鐘的名字無關。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（H 是第 30 題的正解。）"
+ },
+ {
+  "key": "23I",
+  "type": "實質修訂",
+  "kind_v1": "文法不合",
+  "kind_v2": "文法不合",
+  "v1": "noted 可以是形容詞「著名的」，也可以是 note（注意到、記下）的過去式或過去分詞。當過去分詞放在分詞構句裡帶被動意思，後面不能再接受詞 a name；當過去式動詞，逗號後面就多出一個子句，只用逗號和前句連接，時態也和 vary 不一致。「每口鐘記下一個名字」意思也不對。下一句介紹最大的鐘名叫 Emmanuel，這裡是說每口鐘各有名字，bear a name 是「帶有一個名字」，所以用 bearing。（I 是第 21 題的正解。）",
+  "v2": "noted 可以是形容詞「著名的」，也可以是 note（注意到、記下）的過去式或過去分詞。原句使用 each bearing a name 的獨立主格結構；在這裡把 noted 當形容詞或過去分詞，都無法自然接上 a name，表達「每口鐘各有名字」。如果把 noted 當有時態的過去式，each noted a name 會成為另一個完整子句，卻只用逗號和前句連接，形成 comma splice（逗號拼接錯誤）；「每口鐘記下一個名字」也不符合文章意思。下一句介紹最大的鐘名叫 Emmanuel，這裡需要的是 bear a name（帶有名字），所以應選 bearing。（I 是第 21 題的正解。）"
+ },
+ {
+  "key": "23J",
+  "type": "術語修正",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "v1": "silent 是形容詞「沉默的」，後面不能直接接受詞。each ___ a name 是逗號後的分詞構句，空格要放能接受詞 a name 的分詞，each silent a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（J 是第 29 題的正解。）",
+  "v2": "silent 是形容詞「沉默的」，後面不能直接接受詞。each ___ a name 是獨立主格結構，each 是明示的主詞，空格後直接接 a name，在目前選項中需要能直接帶受詞的現在分詞，each silent a name 文法不通。bear a name 是「帶有一個名字」，each bearing a name 就是「每口鐘各有一個名字」，所以用 bearing。（J 是第 29 題的正解。）"
+ }
+]
