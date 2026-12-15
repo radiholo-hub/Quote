@@ -101,8 +101,23 @@ def _obj(v, allowed, required=()):
     return isinstance(v, dict) and set(v) <= set(allowed) and all(k in v and _is_str(v[k]) for k in required) and all(isinstance(x, str) for x in v.values())
 
 
+def _str(v):
+    return isinstance(v, str)                                              # 允許合法空字串（例如沒有補充說明的 note）
+
+
+def _rel_item(keys):
+    return lambda x: isinstance(x, dict) and set(x) == set(keys) and all(_is_str(v) for v in x.values())
+
+
+WORD_REQUIRED = ('id', 'hw', 'key', 'pos', 'zh', 'forms', 'family', 'status', 'amb', 'alsoPos', 'coll', 'ex', 'note', 'rel', 'full')   # 前端與工具直接使用，必須存在
+PHRASE_REQUIRED = ('t', 'zh')
+
+
 def schema_problems(kind, e, rid):
-    """回傳這筆詞條的結構問題清單。kind＝word／phrase。未知欄位（含巢狀）、巢狀的內部審核欄位、型別錯誤都算問題。"""
+    """回傳這筆詞條的結構問題清單。kind＝word／phrase。未知欄位（含巢狀）、巢狀的內部審核欄位、型別錯誤、缺少前端必要欄位都算問題。
+    單字詞條的欄位契約來自 gsat/learn.js 與 tools（review sheet、index、audio manifest）的實際用法：
+      forms 非空字串陣列；amb 物件（可空）；alsoPos、note 字串（可為空字串）；coll／ex 陣列（可空）；full 布林值；
+      rel 必須同時有 syn／ant／confusable 三個陣列，syn／ant 項目為 {w, zh}，confusable 項目為 {w, note}。"""
     out = []
     pub = WORD_PUBLIC if kind == 'word' else PHRASE_PUBLIC
     if not isinstance(e, dict):
@@ -110,15 +125,17 @@ def schema_problems(kind, e, rid):
     for k in e:
         if k not in pub and k not in STRIP:
             out.append(f'{kind} {rid}：未知欄位 {k}')
-    req = ('id', 'hw', 'key', 'pos', 'zh', 'forms', 'family', 'status') if kind == 'word' else ('zh', 't')
-    for k in req:
+    for k in (WORD_REQUIRED if kind == 'word' else PHRASE_REQUIRED):
         if k not in e:
-            out.append(f'{kind} {rid}：缺少欄位 {k}')
+            out.append(f'{kind} {rid}：缺少必要欄位 {k}')
     if 'id' in e and e['id'] != rid:
         out.append(f'{kind} {rid}：id 與鍵不一致')
-    for k in ('id', 'hw', 'key', 'pos', 'zh', 'alsoPos', 'family', 'note', 't', 'status', 'reviewer', 'reviewedAt', 'reviewNotes'):
+    for k in ('id', 'hw', 'key', 'pos', 'zh', 'family', 't', 'status', 'reviewer', 'reviewedAt', 'reviewNotes'):
         if k in e and not _is_str(e[k]):
             out.append(f'{kind} {rid}：{k} 必須是非空字串')
+    for k in ('alsoPos', 'note'):
+        if k in e and not _str(e[k]):
+            out.append(f'{kind} {rid}：{k} 必須是字串（可為空字串）')
     if 'forms' in e and not (_list_of(e['forms'], _is_str) and e['forms']):
         out.append(f'{kind} {rid}：forms 必須是非空字串陣列')
     if 'patterns' in e and not (_list_of(e['patterns'], _is_str) and e['patterns']):
@@ -135,16 +152,42 @@ def schema_problems(kind, e, rid):
         out.append(f'{kind} {rid}：aiFlags 必須是字串陣列')
     if 'rel' in e:
         r = e['rel']
-        ok = isinstance(r, dict) and set(r) <= {'syn', 'ant', 'confusable'}
-        ok = ok and all(_list_of(v, lambda x: _is_str(x) or _obj(x, ('w', 'zh', 'note'), ('w',))) for v in r.values()) if ok else False
+        ok = isinstance(r, dict) and set(r) == {'syn', 'ant', 'confusable'} \
+            and _list_of(r['syn'], _rel_item(('w', 'zh'))) and _list_of(r['ant'], _rel_item(('w', 'zh'))) and _list_of(r['confusable'], _rel_item(('w', 'note')))
         if not ok:
-            out.append(f'{kind} {rid}：rel 結構不符（只允許 syn／ant／confusable，項目為字串或 {{w, zh, note}}）')
+            out.append(f'{kind} {rid}：rel 必須同時有 syn／ant／confusable 陣列；syn／ant 項目為 {{w, zh}}，confusable 項目為 {{w, note}}')
     return out
+
+
+def meta_ok(meta):
+    return isinstance(meta, dict) and set(meta) == {'schema', 'note'} and meta['schema'] == 1 and type(meta['schema']) is int and _is_str(meta['note'])
 
 
 def public_form(e):
     """公開輸出的詞條：剝除允許存在的內部審核欄位。"""
     return {k: v for k, v in e.items() if k not in STRIP}
+
+
+# ------------------------------------------------------------------ 音檔雜湊與朗讀文字規則（與既有工具逐字相同；測試會逐筆比對）
+def sr_hash(text):
+    """cyrb53（UTF-16 code unit），和 tools/make_score_rescue_audio.py 的 sr_hash 及前端 srHash() 相同。"""
+    M = 0xFFFFFFFF
+    mul = lambda a, b: (a * b) & M
+    h1, h2 = 0xDEADBEEF, 0x41C6CE57
+    b = text.encode('utf-16-le')
+    for i in range(0, len(b), 2):
+        ch = b[i] | (b[i + 1] << 8)
+        h1 = mul(h1 ^ ch, 2654435761)
+        h2 = mul(h2 ^ ch, 1597334677)
+    h1 = mul(h1 ^ (h1 >> 16), 2246822507) ^ mul(h2 ^ (h2 >> 13), 3266489909)
+    h2 = mul(h2 ^ (h2 >> 16), 2246822507) ^ mul(h1 ^ (h1 >> 13), 3266489909)
+    return format(4294967296 * (h2 & 2097151) + (h1 & M), 'x')
+
+
+def spoken(text):
+    """朗讀用文字：sb. → somebody、sth. → something（和 tools/build_gsat_audio_manifest.py 的 spoken() 相同）。"""
+    t = re.sub(r'\bsb\.?(?=\W|$)', 'somebody', text, flags=re.I)
+    return re.sub(r'\bsth\.?(?=\W|$)', 'something', t, flags=re.I)
 
 
 # ------------------------------------------------------------------ 內容指紋與簽核
@@ -239,6 +282,8 @@ def vocab_problems(root=ROOT, snap=None, exams=None, counts=LEGACY_COUNTS):
         return [f'vocab.js 無法嚴格解析：{ex}'], set(), set(), None
     if not isinstance(vocab, dict) or set(vocab) != {'meta', 'entries', 'families', 'phrases'}:
         return ['vocab.js 頂層結構不符（只允許 meta／entries／families／phrases）'], set(), set(), vocab
+    if not meta_ok(vocab['meta']):
+        out.append('vocab.meta 只允許 schema（=1）與 note（字串），不得夾帶其他資料')
     sc = {'entries': len(snap['entries']), 'phrases': len(snap['phrases']), 'families': len(snap['families'])}
     if counts is not None and sc != counts:
         out.append(f'legacy 快照筆數必須固定為 {counts}，現為 {sc}')

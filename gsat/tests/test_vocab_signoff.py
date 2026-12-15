@@ -26,20 +26,23 @@ HEADER = '// 測試用合成資料\n'
 def entry(i, fam=None, **kw):
     e = {'id': i, 'hw': i.split('-')[0], 'key': i.split('-')[1], 'pos': 'n.', 'zh': '測試', 'forms': [i.split('-')[0]], 'family': fam or i.split('-')[0],
          'coll': [{'t': f'{i.split("-")[0]} alpha', 'zh': '甲'}], 'ex': [{'en': f'This is a synthetic sentence about {i.split("-")[0]}.', 'zh': '合成句'}],
-         'note': '合成說明', 'full': False, 'status': 'draft'}
+         'note': '合成說明', 'full': False, 'status': 'draft', 'amb': {}, 'alsoPos': '', 'rel': {'syn': [], 'ant': [], 'confusable': []}}
     e.update(kw)
     return e
 
 
 def legacy_vocab():
-    return {'meta': {'schema': 1}, 'entries': {'aa-n': entry('aa-n'), 'bb-n': entry('bb-n')},
+    return {'meta': {'schema': 1, 'note': '合成'}, 'entries': {'aa-n': entry('aa-n'), 'bb-n': entry('bb-n')},
             'families': {'aa': {'root': 'aa', 'members': ['aa-n']}, 'bb': {'root': 'bb', 'members': ['bb-n']}},
             'phrases': {'p1': {'t': 'legacy phrase', 'zh': '舊片語'}}}
 
 
 def man_item(text, kind, refs, rate='normal'):
-    h = hashlib.sha256((rate + text).encode()).hexdigest()[:13]
-    return {'hash': h, 'kind': kind, 'text': text, 'rate': rate, 'file': h + '.mp3', 'refs': refs}
+    h = S.sr_hash(('slow\n' + text) if rate == 'slow' else text)                 # 真實的雜湊規則（合成資料也必須符合）
+    it = {'hash': h, 'kind': kind, 'text': text, 'rate': rate, 'file': h + '.mp3', 'refs': refs}
+    if S.spoken(text) != text:
+        it['speak'] = S.spoken(text)
+    return it
 
 
 def legacy_ext():
@@ -398,3 +401,89 @@ def test_ci_checks_out_and_triggers_on_the_new_tools():
         assert covered(t, ci_sparse_entries()) and t in ci_push_paths(), t
     for d in ('docs/gsat/vocab-legacy/vocab-legacy-snapshot.json', 'docs/gsat/vocab-signoffs/README.md'):
         assert covered(d, ci_sparse_entries()) and 'docs/gsat/**' in ci_push_paths()
+
+
+# ------------------------------------------------------------------ 審查補強：前端必要資料結構與 meta
+REAL_VOCAB = S.load_js(REPO / 'gsat/data/vocab.js', 'VOCAB')[1]
+
+
+def test_every_real_legacy_entry_already_satisfies_the_strict_front_end_contract():
+    for rid, e in REAL_VOCAB['entries'].items():
+        assert S.schema_problems('word', e, rid) == [], rid
+    for rid, e in REAL_VOCAB['phrases'].items():
+        assert S.schema_problems('phrase', e, rid) == [], rid
+
+
+@pytest.mark.parametrize('field', list(S.WORD_REQUIRED))
+def test_new_word_missing_any_required_front_end_field_is_refused(repo, field):
+    repo.add_word('cc-n', sign=False)
+    del repo.vocab['entries']['cc-n'][field]
+    repo.save(); repo.sign('word', 'cc-n') if field != 'id' else None
+    assert has(repo.problems(), f'缺少必要欄位 {field}') or field in ('status', 'family')       # status／family 缺少時另有更早的拒絕訊息
+
+
+@pytest.mark.parametrize('field', ['status', 'family'])
+def test_missing_status_or_family_is_also_refused(repo, field):
+    repo.add_word('cc-n', sign=False)
+    del repo.vocab['entries']['cc-n'][field]
+    repo.save()
+    assert repo.problems()
+
+
+@pytest.mark.parametrize('patch', [
+    lambda e: e['rel'].pop('syn'), lambda e: e['rel'].pop('ant'), lambda e: e['rel'].pop('confusable'), lambda e: e.update(rel={}),
+    lambda e: e['rel'].update(syn=[{'w': 'x'}]), lambda e: e['rel'].update(ant=[{'w': 'x'}]), lambda e: e['rel'].update(confusable=[{'w': 'x', 'zh': 'y'}]),
+    lambda e: e['rel'].update(syn=['plain string']), lambda e: e['rel'].update(syn={'w': 'x', 'zh': 'y'}),
+    lambda e: e.update(amb=[]), lambda e: e.update(alsoPos=None), lambda e: e.update(note=None), lambda e: e.update(coll=None), lambda e: e.update(ex=None),
+    lambda e: e.update(family=''), lambda e: e.update(full=1),
+])
+def test_front_end_contract_violations_are_refused(repo, patch):
+    repo.add_word('cc-n', sign=False)
+    patch(repo.vocab['entries']['cc-n'])
+    repo.save(); repo.sign('word', 'cc-n')
+    assert repo.problems()
+
+
+def test_legitimately_empty_optional_content_is_allowed(repo):
+    repo.add_word('cc-n', note='', alsoPos='', coll=[], ex=[], amb={})
+    e = repo.vocab['entries']['cc-n']
+    assert e['rel'] == {'syn': [], 'ant': [], 'confusable': []} and repo.problems() == []        # 空陣列、空字串合法；不強迫選填教材非空
+
+
+def test_rel_items_with_proper_shape_are_allowed(repo):
+    repo.add_word('cc-n', rel={'syn': [{'w': 'a', 'zh': '甲'}], 'ant': [{'w': 'b', 'zh': '乙'}], 'confusable': [{'w': 'c', 'note': '辨析'}]})
+    assert repo.problems() == []
+
+
+@pytest.mark.parametrize('meta', [{'schema': 1, 'note': 'x', 'privateDraft': 'SYNTHETIC_UNAPPROVED_TEXT'}, {'schema': 2, 'note': 'x'}, {'schema': True, 'note': 'x'},
+                                  {'schema': 1}, {'note': 'x'}, {'schema': 1, 'note': ''}, {'schema': 1, 'note': 5}, [], None])
+def test_vocab_meta_is_whitelisted_and_typed(repo, meta):
+    repo.vocab['meta'] = meta
+    repo.save()
+    assert has(repo.problems(), 'vocab.meta')
+
+
+def test_real_meta_with_an_injected_field_is_refused(tmp_path):
+    """審查重現：在真實 vocab.js 的 meta 加入 privateDraft，兩層驗證都必須拒絕。"""
+    t = (REPO / 'gsat/data/vocab.js').read_text(encoding='utf8')
+    bad = t.replace('"schema": 1,', '"schema": 1,\n  "privateDraft": "SYNTHETIC_UNAPPROVED_TEXT",', 1)
+    assert bad != t
+    (tmp_path / 'gsat/data').mkdir(parents=True)
+    (tmp_path / 'gsat/data/vocab.js').write_text(bad, encoding='utf8')
+    probs = S.vocab_problems(tmp_path, S.load_snapshot(REPO))[0]
+    assert has(probs, 'vocab.meta')
+
+
+# ------------------------------------------------------------------ 音檔雜湊與朗讀文字規則與既有工具一致
+def _load(path, cut=None):
+    src = path.read_text(encoding='utf8')
+    g = {'__name__': 'x', '__file__': str(path)}
+    exec(src[:src.index(cut)] if cut else src, g)
+    return g
+
+
+def test_sr_hash_and_spoken_are_identical_to_the_existing_tools():
+    ref_hash = _load(REPO / 'tools/make_score_rescue_audio.py', 'async def main')['sr_hash']
+    ref_spoken = _load(REPO / 'tools/build_gsat_audio_manifest.py')['spoken']
+    for t in ['tight', 'a tight schedule', 'sb. should tell sth. to sb', 'Hello, sb.', 'slow\nsth. is', '中文 text', '', 'x' * 200]:
+        assert S.sr_hash(t) == ref_hash(t) and S.spoken(t) == ref_spoken(t), t

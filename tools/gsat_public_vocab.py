@@ -82,6 +82,13 @@ def manifest_problems(man, snap, vocab, public_words, public_phrases):
         if it['kind'] not in KINDS or it['rate'] not in ('normal', 'slow') or not isinstance(it['text'], str) or not isinstance(it['refs'], list) or not it['refs'] \
                 or not all(isinstance(r, str) for r in it['refs']):
             out.append(f'{tag}：kind／rate／text／refs 不符'); continue
+        # 雜湊必須是「該文字依既有規則算出的值」（慢速版為 'slow\n' + 文字），不是任意與 file 互相拼接一致的字串
+        t = it['text'].strip()
+        if it['hash'] != S.sr_hash(('slow\n' + t) if it['rate'] == 'slow' else t):
+            out.append(f'{tag}：hash 不是該朗讀文字依既有規則算出的值'); continue
+        sp = S.spoken(t)                                       # speak 只能是縮寫展開（sb./sth.），而且只在需要展開時出現
+        if ('speak' in it) != (sp != t) or it.get('speak', sp) != sp or not isinstance(it.get('speak', ''), str):
+            out.append(f'{tag}：speak 不符合既有朗讀文字轉換規則'); continue
         # 同一段文字（同雜湊）被新詞條共用時，建置工具會在 legacy 項目後面追加 ref：核心欄位必須與 legacy 相同，且 legacy 的 ref 一個都不能少
         core = S.sha({k: v for k, v in it.items() if k != 'refs'})
         old = set(snap['audioManifest']['cores'].get(core, []))
@@ -96,15 +103,65 @@ def manifest_problems(man, snap, vocab, public_words, public_phrases):
     return out
 
 
+IDX_META = {'schema': int, 'questions': int, 'units': int, 'years': list, 'entriesIndexed': int, 'scope': str, 'notice': str, 'rules': list}
+IDX_ENTRY = {'total': int, 'role': dict, 'answerExact': int, 'answerRecords': int, 'passageUnits': int, 'units': int, 'questions': int,
+             'years': list, 'perYear': dict, 'first': (str, type(None)), 'last': (str, type(None)), 'records': list, 'review': list, 'rejected': list}
+IDX_ROLE = ('answer', 'distractor', 'stem', 'passage')
+IDX_REC = {'y': str, 'u': str, 't': str, 'role': str, 'loc': str, 'c': int, 'f': list, 'r': (str, type(None)), 'k': str, 'qs': list, 'n': int, 'exact': bool, 'reviewed': str}
+IDX_REC_REQUIRED = ('y', 'u', 't', 'role', 'loc', 'c', 'f', 'r', 'k')
+
+
+def _typed(v, t):
+    ts = t if isinstance(t, tuple) else (t,)
+    return any(type(v) is x for x in ts)                     # type() 比對：bool 不冒充 int
+
+
+def index_shape_problems(idx):
+    """歷屆索引（來源與公開輸出共用）的白名單與型別檢查：只允許既有欄位；未知欄位或型別不符一律拒絕。不檢查次數內容，也不改變統計。"""
+    out = []
+    if not isinstance(idx, dict) or set(idx) != {'meta', 'entries'}:
+        return ['vocab_index.js：頂層結構不符']
+    m = idx['meta']
+    if not isinstance(m, dict) or set(m) != set(IDX_META) or not all(_typed(m[k], t) for k, t in IDX_META.items() if k in m):
+        out.append('vocab_index.meta：欄位或型別不符（只允許既有欄位）')
+    elif not (all(isinstance(y, str) for y in m['years']) and all(isinstance(r, str) for r in m['rules'])):
+        out.append('vocab_index.meta：years／rules 必須是字串陣列')
+    if not isinstance(idx['entries'], dict):
+        return out + ['vocab_index.entries 必須是物件']
+    for k, e in idx['entries'].items():
+        tag = f'vocab_index 詞條 {k}'
+        if not isinstance(e, dict) or set(e) != set(IDX_ENTRY):
+            out.append(f'{tag}：欄位不符（未知或缺少欄位）'); continue
+        for f, t in IDX_ENTRY.items():
+            if not _typed(e[f], t):
+                out.append(f'{tag}：{f} 型別不符')
+        if isinstance(e['role'], dict) and not (set(e['role']) == set(IDX_ROLE) and all(_typed(v, int) for v in e['role'].values())):
+            out.append(f'{tag}：role 只允許 answer／distractor／stem／passage 整數')
+        if isinstance(e['perYear'], dict) and not all(isinstance(a, str) and _typed(b, int) for a, b in e['perYear'].items()):
+            out.append(f'{tag}：perYear 必須是 字串→整數')
+        if isinstance(e['years'], list) and not all(isinstance(y, str) for y in e['years']):
+            out.append(f'{tag}：years 必須是字串陣列')
+        for lst in ('records', 'review', 'rejected'):
+            for i, r in enumerate(e[lst] if isinstance(e[lst], list) else []):
+                if not isinstance(r, dict) or set(r) - set(IDX_REC) or not set(IDX_REC_REQUIRED) <= set(r):
+                    out.append(f'{tag}.{lst}[{i}]：欄位不符（未知或缺少欄位）'); continue
+                for f, v in r.items():
+                    if not _typed(v, IDX_REC[f]):
+                        out.append(f'{tag}.{lst}[{i}]：{f} 型別不符')
+                if not all(isinstance(x, str) for x in r['f']) or not all(_typed(x, int) for x in r.get('qs', [])):
+                    out.append(f'{tag}.{lst}[{i}]：f／qs 內容型別不符')
+    return out
+
+
 def index_problems(idx, public_words):
     out = []
     if idx is None:
         return out
-    if not isinstance(idx, dict) or set(idx) != {'meta', 'entries'}:
-        return ['vocab_index.js：頂層結構不符']
-    for k in idx['entries']:
-        if k not in public_words:
-            out.append(f'vocab_index：詞條 {k} 不是公開詞條（索引不得帶出未公開詞條）')
+    out += index_shape_problems(idx)
+    if isinstance(idx, dict) and isinstance(idx.get('entries'), dict):
+        for k in idx['entries']:
+            if k not in public_words:
+                out.append(f'vocab_index：詞條 {k} 不是公開詞條（索引不得帶出未公開詞條）')
     return out
 
 
@@ -147,6 +204,12 @@ def source_problems(root=ROOT, snap=None, grams='auto', counts=S.LEGACY_COUNTS):
     except (ValueError, OSError) as ex:
         return out + [f'資料檔無法嚴格解析：{ex}'], None
     out += ext_problems(ext, snap, pw) + manifest_problems(man, snap, vocab, pw, pp)
+    ix = root / 'gsat' / 'exam' / 'vocab_index.js'
+    if ix.exists():                                                   # 來源索引也要檢查（不只公開輸出）；合成測試 repo 可以沒有
+        try:
+            out += index_problems(S.load_js(ix, 'VOCAB_INDEX')[1], pw)
+        except ValueError as ex:
+            out.append(f'vocab_index.js 無法嚴格解析：{ex}')
     return out, (vocab, pw, pp)
 
 
@@ -199,6 +262,8 @@ def site_problems(site, emergency=False, snap=None, root=ROOT):
     except (ValueError, OSError) as ex:
         return [f'公開輸出的資料檔無法嚴格解析：{ex}']
     pw, pp = set(), set()
+    if not S.meta_ok(vocab.get('meta')):
+        out.append('公開輸出的 vocab.meta 只允許 schema（=1）與 note（字串）')
     for kind, table, snap_t, pub in (('word', vocab['entries'], snap['entries'], pw), ('phrase', vocab['phrases'], snap['phrases'], pp)):
         for rid, e in table.items():
             if rid in snap_t:

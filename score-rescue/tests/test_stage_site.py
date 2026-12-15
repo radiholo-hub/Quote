@@ -36,7 +36,7 @@ def repo(tmp_path):
     (r / 'gsat' / 'data' / 'figures' / '115-38.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"/>')       # 原創替代圖 allowlist 裡的檔案
     ex = r / 'gsat' / 'exam'
     (ex / 'exams.js').write_text('window.EXAMS = [{"year":"115","sections":[{"type":"vocab","name":"詞彙","groups":[{"questions":[{"n":1,"stem":"Q?","opts":["a","b"]},{"n":38,"stem":"Fig?","opts":["圖 A","圖 B"],"img":"exam/img/a.jpg"}]}]}]}];\n')
-    for f, v in (('answers.js', "window.ANSWERS = {'115': \"AB\"};\n"), ('explain.js', 'window.EXPLAIN = {};\n'), ('vocab_index.js', 'window.VOCAB_INDEX = {"meta":{"schema":1},"entries":{}};\n')):
+    for f, v in (('answers.js', "window.ANSWERS = {'115': \"AB\"};\n"), ('explain.js', 'window.EXPLAIN = {};\n'), ('vocab_index.js', 'window.VOCAB_INDEX = {"meta":{"schema":1,"questions":0,"units":0,"years":["115"],"entriesIndexed":0,"scope":"s","notice":"n","rules":["r"]},"entries":{}};\n')):
         (ex / f).write_text('// 維護者註解\n' + v)
     (r / 'docs' / 'gsat').mkdir(parents=True)
     shutil.copytree(SCRIPT.parent.parent / 'docs' / 'gsat' / 'vocab-legacy', r / 'docs' / 'gsat' / 'vocab-legacy')      # legacy 基準快照

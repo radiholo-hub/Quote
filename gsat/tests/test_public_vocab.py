@@ -17,7 +17,8 @@ sys.path.insert(0, str(REPO / 'tools'))
 import gsat_public_vocab as P  # noqa: E402
 
 DATA = ('vocab.js', 'ext_practice.js', 'audio_manifest.js')
-INDEX = 'window.VOCAB_INDEX = {"meta":{"schema":1},"entries":{}};\n'
+VALID_INDEX = {'meta': {'schema': 1, 'questions': 0, 'units': 0, 'years': ['115'], 'entriesIndexed': 0, 'scope': 's', 'notice': 'n', 'rules': ['r']}, 'entries': {}}
+INDEX = 'window.VOCAB_INDEX = ' + json.dumps(VALID_INDEX) + ';\n'
 
 
 @pytest.fixture
@@ -314,3 +315,169 @@ def test_cli_check_commands_pass_on_the_real_repository():
     for tool in ('gsat_vocab_signoff.py', 'gsat_public_vocab.py'):
         p = subprocess.run([sys.executable, str(REPO / 'tools' / tool), 'check'], capture_output=True, text=True)
         assert p.returncode == 0, p.stdout + p.stderr
+
+
+# ------------------------------------------------------------------ 審查補強：manifest 的 speak／hash、索引與 meta
+REAL_SNAP = S.load_snapshot(REPO)
+REAL_VOCAB = S.load_js(REPO / 'gsat/data/vocab.js', 'VOCAB')[1]
+REAL_WORDS, REAL_PHRASES = set(REAL_VOCAB['entries']), set(REAL_VOCAB['phrases'])
+
+
+def real_man():
+    return copy.deepcopy(S.load_js(REPO / 'gsat/data/audio_manifest.js', 'AUDIO_MANIFEST')[1])
+
+
+def real_man_problems(man):
+    return P.manifest_problems(man, REAL_SNAP, REAL_VOCAB, REAL_WORDS, REAL_PHRASES)
+
+
+def test_real_187_manifest_items_all_satisfy_the_hash_and_speak_rules():
+    man = real_man()
+    assert len(man['items']) == 187 and real_man_problems(man) == []
+    for it in man['items']:
+        t = it['text'].strip()
+        assert it['hash'] == S.sr_hash(('slow\n' + t) if it['rate'] == 'slow' else t) and it.get('speak', t) == S.spoken(t)
+    assert any('speak' in it for it in man['items'])                       # 真實資料裡確實有需要 speak 的項目
+
+
+def test_review_repro_speak_injected_into_a_legacy_item_is_refused_without_leaking_it():
+    man = real_man()
+    tight = next(i for i in man['items'] if i['text'] == 'tight')
+    tight['speak'] = 'SYNTHETIC_UNAPPROVED_TEXT'
+    probs = real_man_problems(man)
+    assert has(probs, 'speak 不符合') and not any('SYNTHETIC' in p for p in probs)
+
+
+@pytest.mark.parametrize('speak', ['', 'tight', 'somebody', None, 5, ['x']])
+def test_any_speak_that_is_not_the_exact_spoken_conversion_is_refused(speak):
+    man = real_man()
+    next(i for i in man['items'] if i['text'] == 'tight')['speak'] = speak
+    assert has(real_man_problems(man), 'speak 不符合')
+
+
+def test_speak_is_required_when_the_text_needs_expansion_and_must_match():
+    man = real_man()
+    need = next(i for i in man['items'] if 'speak' in i)
+    good = need['speak']
+    probs = real_man_problems(man)
+    assert probs == []
+    del need['speak']
+    assert has(real_man_problems(man), 'speak 不符合')
+    need['speak'] = good + ' extra words'
+    assert has(real_man_problems(man), 'speak 不符合')
+
+
+def test_valid_file_name_but_wrong_hash_is_refused_for_a_new_item(repo):
+    e = repo.add_word('cc-n')
+    it = man_item('cc', 'word', ['cc-n'])
+    it['hash'] = 'abc123def456'
+    it['file'] = it['hash'] + '.mp3'                                       # file 與 hash 互相一致，但不是由文字算出的雜湊
+    repo.man['items'].append(it)
+    repo.save()
+    assert has(prob(repo), 'hash 不是該朗讀文字')
+    repo.man['items'][-1] = man_item('cc', 'word', ['cc-n'], rate='slow')
+    repo.man['items'][-1]['hash'] = S.sr_hash('cc')                        # 慢速版必須用 'slow\n' + 文字
+    repo.man['items'][-1]['file'] = repo.man['items'][-1]['hash'] + '.mp3'
+    repo.save()
+    assert has(prob(repo), 'hash 不是該朗讀文字') or has(prob(repo), '未公開、未知')
+
+
+def test_new_item_with_valid_hash_and_speak_is_accepted(repo):
+    repo.add_word('cc-n', ex=[{'en': 'Ask sb. to give you sth. useful today.', 'zh': '合成'}])
+    ex = repo.vocab['entries']['cc-n']['ex'][0]['en']
+    it = man_item(ex, 'sentence', ['cc-n'])
+    assert it['speak'] == 'Ask somebody to give you something useful today.'
+    repo.man['items'].append(it)
+    repo.save()
+    assert prob(repo) == []
+    it['speak'] = 'Ask somebody to give you something useful today. Also SYNTHETIC.'
+    repo.save()
+    assert has(prob(repo), 'speak 不符合')
+
+
+# --- 索引
+def real_index():
+    return copy.deepcopy(S.load_js(REPO / 'gsat/exam/vocab_index.js', 'VOCAB_INDEX')[1])
+
+
+def test_real_index_passes_and_public_index_is_identical_in_shape():
+    assert P.index_problems(real_index(), REAL_WORDS) == []
+    assert P.index_shape_problems(real_index()) == []
+
+
+@pytest.mark.parametrize('where', ['entry', 'record', 'review', 'rejected', 'meta', 'top'])
+def test_review_repro_unknown_fields_anywhere_in_the_index_are_refused(where):
+    idx = real_index()
+    ent = idx['entries']['tight-adj']
+    tgt = {'entry': ent, 'record': ent['records'][0], 'review': (next(e for e in idx['entries'].values() if e['review']))['review'][0],
+           'rejected': (next(e for e in idx['entries'].values() if e['rejected']))['rejected'][0], 'meta': idx['meta'], 'top': idx}[where]
+    tgt['privateDraft'] = 'SYNTHETIC_UNAPPROVED_TEXT'
+    probs = P.index_problems(idx, REAL_WORDS)
+    assert probs and not any('SYNTHETIC' in p for p in probs)
+
+
+@pytest.mark.parametrize('patch', [
+    lambda i: i['entries']['tight-adj'].update(total='2'), lambda i: i['entries']['tight-adj'].update(total=True),
+    lambda i: i['entries']['tight-adj'].pop('perYear'), lambda i: i['entries']['tight-adj']['role'].update(extra=1),
+    lambda i: i['entries']['tight-adj']['role'].pop('stem'), lambda i: i['entries']['tight-adj']['records'][0].update(c='1'),
+    lambda i: i['entries']['tight-adj']['records'][0].update(f='tight'), lambda i: i['entries']['tight-adj']['records'][0].pop('loc'),
+    lambda i: i['entries']['tight-adj']['records'][0].update(exact='yes'), lambda i: i['entries']['tight-adj']['records'][0].update(reviewer='x'),
+    lambda i: i['entries']['tight-adj']['records'][0].update(aiFlags=['x']), lambda i: i['entries']['tight-adj'].update(first=5),
+    lambda i: i['entries']['tight-adj']['perYear'].update({'115': '2'}), lambda i: i['entries']['tight-adj'].update(years=[115]),
+    lambda i: i['meta'].pop('notice'), lambda i: i['meta'].update(rules='x'), lambda i: i['meta'].update(questions='510'),
+    lambda i: i.update(entries=[]), lambda i: i['entries']['tight-adj'].update(rejected={}),
+])
+def test_index_types_and_required_fields_are_enforced(patch):
+    idx = real_index()
+    patch(idx)
+    assert P.index_problems(idx, REAL_WORDS)
+
+
+def test_index_check_does_not_change_or_recount_anything():
+    idx = real_index()
+    before = S.canonical(idx)
+    P.index_problems(idx, REAL_WORDS)
+    assert S.canonical(idx) == before and idx['meta']['questions'] == 510 and idx['meta']['entriesIndexed'] == 59
+
+
+def test_source_index_is_checked_too_not_only_the_public_output(repo):
+    ix = repo.root / 'gsat/exam/vocab_index.js'
+    bad = copy.deepcopy(VALID_INDEX)
+    bad['entries'] = {'aa-n': dict(real_index()['entries']['tight-adj'], privateDraft='SYNTHETIC_UNAPPROVED_TEXT')}
+    write_js(ix, 'VOCAB_INDEX', bad)
+    probs = P.source_problems(repo.root, repo.snap, grams=None, counts=None)[0]
+    assert has(probs, '欄位不符')
+    good = copy.deepcopy(VALID_INDEX)
+    good['entries'] = {'aa-n': real_index()['entries']['tight-adj']}
+    write_js(ix, 'VOCAB_INDEX', good)
+    assert P.source_problems(repo.root, repo.snap, grams=None, counts=None)[0] == []
+
+
+def test_public_output_index_with_unknown_field_is_refused_in_both_modes(repo, tmp_path):
+    site = stage_out(repo, tmp_path)
+    bad = copy.deepcopy(VALID_INDEX)
+    bad['meta']['privateDraft'] = 'SYNTHETIC_UNAPPROVED_TEXT'
+    write_js(site / 'exam/vocab_index.js', 'VOCAB_INDEX', bad)
+    assert has(P.site_problems(site, False, repo.snap), 'vocab_index.meta')
+    site0 = stage_out(repo, tmp_path / 'e', True)
+    write_js(site0 / 'exam/vocab_index.js', 'VOCAB_INDEX', bad)
+    assert P.site_problems(site0, True, repo.snap)
+
+
+# --- meta（公開輸出）
+def test_public_output_vocab_meta_with_unknown_field_is_refused(repo, tmp_path):
+    site = stage_out(repo, tmp_path)
+    p = site / 'data/vocab.js'
+    head, v = S.split_js(p.read_text(encoding='utf8'), 'VOCAB')
+    v['meta']['privateDraft'] = 'SYNTHETIC_UNAPPROVED_TEXT'
+    p.write_text(P.render_vocab(head, v), encoding='utf8')
+    assert has(P.site_problems(site, False, repo.snap), 'vocab.meta')
+
+
+def test_incomplete_new_entry_cannot_be_projected_even_with_a_valid_signoff(repo, tmp_path):
+    repo.add_word('cc-n', sign=False)
+    for f in ('coll', 'ex', 'rel'):
+        del repo.vocab['entries']['cc-n'][f]
+    repo.save(); repo.sign('word', 'cc-n')
+    with pytest.raises(SystemExit):
+        stage_out(repo, tmp_path)
