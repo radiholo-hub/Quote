@@ -220,3 +220,15 @@ test('建單：正式環境誤用測試商店代號 → 拒絕', async () => {
   const r = await handleCreate({ jwt: 'good', body: {} }, { ...CCFG, mode: 'prod' }, deps);
   assert.equal(r.status, 503); assert.equal(s.inserted.length, 0);
 });
+
+// 退款 SQL（orders_mark_refunded）在 Postgres 執行，完整回歸測試是 supabase/tests/orders_refund.test.sql（測試專案執行）。
+// 這裡在 CI 確認保護條件沒有被拿掉：其他有效購買來源（人工轉帳、另一筆有效訂單）不得因退款被刪除。
+test('退款函式：保留其他有效購買來源的條件仍在，且有對應的 SQL 回歸測試', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const sql = await readFile(new URL('../migrations/20261215000000_orders_refund_review.sql', import.meta.url), 'utf8');
+  for (const s of ["why := 'other_paid_order'", "why := 'other_purchase_source'", "src = 'ecpay:' || x.trade_no",
+                   "x.status = 'refunded'", 'security invoker', 'from public, anon, authenticated, service_role'])
+    assert.ok(sql.includes(s), s);
+  const t = await readFile(new URL('./orders_refund.test.sql', import.meta.url), 'utf8');
+  for (const s of ["'人工轉帳 2026-12-01'", 'FAIL A', 'FAIL C2', 'FAIL D2', 'FAIL I', 'ALL PASS']) assert.ok(t.includes(s), s);
+});
