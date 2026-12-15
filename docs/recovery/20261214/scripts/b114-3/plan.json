@@ -1,0 +1,122 @@
+{
+ "26": {
+  "existing": [
+   "C",
+   "E",
+   "I",
+   "F"
+  ],
+  "add": [
+   "A",
+   "B",
+   "D",
+   "G",
+   "H",
+   "J"
+  ],
+  "trap": "E",
+  "traps": [
+   {
+    "opt": "E",
+    "kind": "語意不合",
+    "say": "faithful 是「忠實的、虔誠的」,a faithful part of life 不是自然的說法;faithful 要留給第 27 題的 the faithful。"
+   }
+  ]
+ },
+ "27": {
+  "existing": [
+   "E",
+   "C",
+   "F"
+  ],
+  "add": [
+   "A",
+   "B",
+   "D",
+   "G",
+   "H",
+   "I",
+   "J"
+  ],
+  "trap": "C",
+  "traps": [
+   {
+    "opt": "C",
+    "kind": "語意不合",
+    "say": "the familiar 不是指一群人;被召喚去禱告的應該是信徒。"
+   }
+  ]
+ },
+ "28": {
+  "existing": [
+   "G",
+   "H"
+  ],
+  "add": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "I",
+   "J"
+  ],
+  "trap": "H",
+  "traps": [
+   {
+    "opt": "H",
+    "kind": "語意不合",
+    "say": "restoration 是「修復」,和婚禮、加冕這些喜事無關;它要留給第 30 題。"
+   }
+  ]
+ },
+ "29": {
+  "existing": [
+   "J",
+   "C",
+   "E"
+  ],
+  "add": [
+   "A",
+   "B",
+   "D",
+   "F",
+   "G",
+   "H",
+   "I"
+  ],
+  "trap": "C",
+  "traps": [
+   {
+    "opt": "C",
+    "kind": "語意不合",
+    "say": "fall familiar 不是自然搭配;fall 表示「變得」時,常見的是 fall silent(變得沉寂)、fall asleep(睡著)這類說法。而且「大火後鐘聲變得熟悉」也和前文不合。"
+   }
+  ]
+ },
+ "30": {
+  "existing": [
+   "H",
+   "G"
+  ],
+  "add": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "I",
+   "J"
+  ],
+  "trap": "G",
+  "traps": [
+   {
+    "opt": "G",
+    "kind": "語意不合",
+    "say": "celebration 是「慶祝」,複雜又耗時的「慶祝過程」說不通,和大火後的情況也不合。"
+   }
+  ]
+ }
+}
