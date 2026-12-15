@@ -1,0 +1,98 @@
+[
+ {
+  "n": 22,
+  "L": "B",
+  "kind_v1": "語意不合",
+  "kind_v2": "語意不合",
+  "say_v1": "sensation 是名詞「轟動；感覺」，接在 out of 後面，文法上可以。但「特技工作是從轟動中產生的」和後文接不上：後文說的不是特技引起轟動，而是演員親自拍危險場面，until they began to get injured（直到開始受傷），才需要別人代做。所以用 necessity，out of necessity 是「出於需要」。（B 是第 30 題的正解。）",
+  "say_v2": "sensation 是名詞「感覺、轟動」，詞性符合 out of 後面接名詞的基本要求，但 out of sensation 並不是本句自然的原因表達。後文說早期演員自己拍危險場面，直到開始受傷，才需要有人代替他們執行特技。因此特技工作是因實際需要而逐漸產生的，使用固定搭配 out of necessity（出於需要）最符合上下文。（B 是第 30 題的正解。）"
+ },
+ {
+  "n": 22,
+  "L": "F",
+  "kind_v1": "語意不合",
+  "kind_v2": "文法不合",
+  "say_v1": "professional 當名詞是「專業人士」，是可數名詞，單數要加冠詞，out of professional 不成立；當形容詞也不能直接接在介系詞後面。意思上也和後文矛盾：下一句說當時還沒有專業的工作人員來表演特技（第 23 題），特技工作不可能是從專業人士中產生的。後文說演員受傷，才需要找人代做，所以用 necessity。（F 是第 23 題的正解。）",
+  "say_v2": "professional 可以當形容詞「專業的」，也可以當可數名詞「專業人士」。但本句是 out of ___，如果把 professional 當單數可數名詞使用，通常需要冠詞，直接寫 out of professional 不符合這裡的名詞結構。即使改成 out of a professional，意思也不是文章要表達的原因。後文說早期演員受傷，才需要有人代替他們做危險動作，因此特技工作是 out of necessity（出於需要）產生的。（F 是第 23 題的正解。）"
+ },
+ {
+  "n": 22,
+  "L": "J",
+  "kind_v1": "語意不合",
+  "kind_v2": "文法不合",
+  "say_v1": "career 是名詞「職業、生涯」，但它是可數名詞，out of career 這樣不加冠詞的說法不自然。更重要的是意思：「特技工作是從職業中產生的」說不通。第二段說的是當時還沒有專業人員，製片只能隨便雇人；要到第三段，牛仔才 found a new career as a stunt person（找到特技演員這個新職業）。這裡說的是特技工作出現的原因，所以用 necessity。（J 是第 27 題的正解。）",
+  "say_v2": "career 是可數名詞「職業、生涯」，單數使用時通常需要冠詞或其他限定詞，out of career 不是本句自然、完整的搭配。意思也不符合：文章在解釋特技工作為什麼出現，而不是從某種職業中產生。後文提到演員受傷，因而需要有人代做危險動作，所以正解是 out of necessity（出於需要）。（J 是第 27 題的正解。）"
+ },
+ {
+  "n": 23,
+  "L": "B",
+  "kind_v1": "詞性不合",
+  "kind_v2": "搭配不當",
+  "say_v1": "sensation 是名詞「轟動；感覺」。名詞放在名詞前修飾要有固定意思，sensation crew members（轟動工作人員）不成立。空格要放修飾 crew members 的形容詞；後文說製片雇來的人 were not trained to perform stunts（沒受過特技訓練），對照的是「專業的」，所以用 professional。（B 是第 30 題的正解。）",
+  "say_v2": "sensation 是名詞「轟動、感覺」。英文雖然可以使用名詞修飾另一個名詞，但 sensation crew members 並不是這裡自然的搭配，也無法表達文章需要的意思。後文說製片雇用的人沒有受過特技訓練（These people were not trained to perform stunts），所以當時缺少的是 professional crew members（專業的工作人員）。（B 是第 30 題的正解。）"
+ },
+ {
+  "n": 23,
+  "L": "C",
+  "kind_v1": "語意不合",
+  "kind_v2": "語意不合",
+  "say_v1": "risky 是形容詞，放在 crew members 前面，文法上可以。但 risky 是「有風險的」，通常形容行為或情況，例如 risky actions；放在人前面，意思會變成「讓人擔心、不可靠的人員」，不是「願意冒險的人員」。而且下一句說製片會雇用 anyone crazy or desperate enough to do it，敢冒險的人其實有；缺的是受過訓練的人（These people were not trained to perform stunts），所以用 professional。（C 是第 21 題的正解。）",
+  "say_v2": "risky 是形容詞「有風險的」，可以修飾人或事物。risky crew members 可以讓人理解成「雇用他們可能帶來風險的工作人員」，但並不能直接表示「願意冒險的特技演員」。下一句說製片會雇用任何夠瘋狂或走投無路、願意表演危險動作的人，因此問題不是找不到願意冒險的人，而是當時缺少受過專業訓練的工作人員。後文 These people were not trained to perform stunts 就是關鍵線索，所以用 professional。（C 是第 21 題的正解。）"
+ },
+ {
+  "n": 23,
+  "L": "D",
+  "kind_v1": "詞性不合",
+  "kind_v2": "搭配不當",
+  "say_v1": "cost 是動詞或名詞「成本」，cost crew members（成本工作人員）不成立，也看不出意思。空格要放修飾 crew members 的形容詞；後文說製片雇來的人 were not trained to perform stunts（沒受過特技訓練），對照的是「專業的」，所以用 professional。（D 是第 25 題的正解。）",
+  "say_v2": "cost 可以當名詞「成本、代價」，也可以當動詞。雖然英文允許名詞修飾名詞，但 cost crew members 在這個情境中不是自然的表達，也不能表示專業的特技工作人員。後文說這些人沒有受過特技訓練，因此需要的是 professional（專業的），不是 cost。（D 是第 25 題的正解。）"
+ },
+ {
+  "n": 23,
+  "L": "I",
+  "kind_v1": "詞性不合",
+  "kind_v2": "搭配不當",
+  "say_v1": "necessity 是名詞「必要、需要」。要說「必要的人員」，形容詞是 necessary，不是 necessity，no necessity crew members 不成立。而且這句要對照的不是「必要」，而是「專業」：後文說製片雇來的人 were not trained to perform stunts（沒受過特技訓練），所以用 professional。（I 是第 22 題的正解。）",
+  "say_v2": "necessity 是名詞「必要、需要」。英文名詞有時可以放在另一個名詞前作修飾語，但 necessity crew members 在本句沒有自然的意義，也不能表達「受過專業訓練的人員」。後文指出製片雇用的人 were not trained to perform stunts，強調他們缺乏專業訓練，因此選 professional。（I 是第 22 題的正解。）"
+ },
+ {
+  "n": 24,
+  "L": "D",
+  "kind_v1": "語意不合",
+  "kind_v2": "語意不合",
+  "say_v1": "cost 可以當動詞，過去式也是 cost，放在這裡文法位置對。但 cost 是「花費、使付出代價」，通常是事物讓人付出代價，例如 The mistake cost him his job.（這個錯誤害他丟了工作；自編例句），they often cost things 意思說不通。這句說他們沒受過訓練，所以常在正式拍攝時才「第一次嘗試」這些動作，用 tried out。（D 是第 25 題的正解。）",
+  "say_v2": "cost 可以當動詞，過去式也是 cost。它除了表示「使某人付出代價」，也可以表示「估算某物的成本」。放進 they often cost things for the first time，動詞形式本身可以成立，但意思會偏向「第一次估算東西的成本」，不是特技演員在正式拍攝時親自試做危險動作。前面說這些人沒有接受訓練，下一句又說他們必須從自己的錯誤中學習，可見這裡強調的是第一次實際嘗試，所以選 tried out。（D 是第 25 題的正解。）"
+ },
+ {
+  "n": 24,
+  "L": "E",
+  "kind_v1": "語意不合",
+  "kind_v2": "語意不合",
+  "say_v1": "witnessed 是 witness（目睹、見證）的過去式，they often witnessed things for the first time 文法上說得通，意思是「常在拍攝時第一次看到這些事」。但這些人是被雇來親自做危險動作的，witness 是在旁邊看；下一句 They had to learn from their own mistakes（他們必須從自己的錯誤中學習）也說明是他們自己動手、自己犯錯。所以這裡要說「第一次親自嘗試」，用 tried out。（E 是第 28 題的正解。）",
+  "say_v2": "witnessed 是 witness（目睹、見證）的過去式。they often witnessed things for the first time 在文法上可以成立，表示他們第一次目睹某些事情。但 witness 強調看到或見證事件，不等於自己親手試做。本文說這些人被雇來執行危險動作，而且沒有接受訓練；後面 They had to learn from their own mistakes 也說明他們是在實際操作中犯錯、學習。所以用 tried out（親自嘗試）更符合原文。（E 是第 28 題的正解。）"
+ },
+ {
+  "n": 25,
+  "L": "A",
+  "kind_v1": "詞性不合",
+  "kind_v2": "詞性不合",
+  "say_v1": "possible 是形容詞「可能的」。which ___ some their lives 中，which 指前面「從自己的錯誤中學習」這件事，空格是 which 子句的動詞，possible 不是動詞，不合文法。空格後有兩個受詞 some（有些人）和 their lives（他們的生命），要用能接兩個受詞的 cost：cost + 人 + 東西，表示「使某人失去某物」。（A 是第 29 題的正解。）",
+  "say_v2": "possible 是形容詞「可能的」。which ___ some their lives 中，空格需要動詞，possible 不能直接填入。這裡的 which 最自然是承接前面的 their own mistakes（他們犯的錯誤），表示這些錯誤使部分人失去了生命。空格後的 some 是「部分人」，their lives 是「他們的生命」，需要 cost + 人 + 東西 的句型，表示「使某人失去某物」。（A 是第 29 題的正解。）"
+ },
+ {
+  "n": 25,
+  "L": "G",
+  "kind_v1": "文法不合",
+  "kind_v2": "文法不合",
+  "say_v1": "called for 是動詞片語 call for（需要、要求）的過去式，放在動詞的位置可以，但 call for 只接一個受詞，例如 call for help；空格後有 some 和 their lives 兩個受詞，which called for some their lives 接不上。意思上，「需要一些人的生命」也不是這裡要說的：後面說 almost all suffered light or severe injuries（幾乎所有人都受了傷），前面是說有些人因此喪命，所以用 cost + 人 + 東西（使某人失去某物）。（G 是第 26 題的正解。）",
+  "say_v2": "called for 是 call for（需要、要求）的過去式，雖然可以放在動詞位置，但不能直接使用本句的 cost + 人 + 東西 雙受詞結構。填入後變成 which called for some their lives，其中 some 和 their lives 不能這樣直接接在 called for 後面。文章說有些人因為錯誤而喪命，不是在說這些錯誤「要求」人的生命，因此應選 cost（使某人付出代價）。（G 是第 26 題的正解。）"
+ },
+ {
+  "n": 25,
+  "L": "H",
+  "kind_v1": "文法不合",
+  "kind_v2": "文法不合",
+  "say_v1": "tried out 是動詞片語 try out（試做）的過去式，放在動詞的位置可以，但它只接一個受詞，例如 try out a new skill；空格後有 some 和 their lives 兩個受詞，which tried out some their lives 接不上，「試做了一些人的生命」也說不通。這裡要說從錯誤中學習的代價是有些人喪命，用 cost + 人 + 東西（使某人失去某物）。（H 是第 24 題的正解。）",
+  "say_v2": "tried out 是 try out（試做、試驗）的過去式，雖然可以放在動詞位置，但不能直接套用 cost + 人 + 東西 的雙受詞句型。填入後變成 which tried out some their lives，句法無法成立，也不能表達「錯誤使一些人付出生命」的意思。這裡需要 cost + 人 + their lives，表示有些人因為所犯的錯誤而喪命。（H 是第 24 題的正解。）"
+ }
+]

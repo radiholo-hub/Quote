@@ -1,0 +1,80 @@
+{
+ "entries": 40,
+ "approved": false,
+ "dup": [],
+ "isAns": [],
+ "isTrap": [],
+ "tail": [],
+ "unchanged_vs_v1": 28,
+ "changed_vs_v1": [
+  "22B",
+  "22F",
+  "22J",
+  "23B",
+  "23C",
+  "23D",
+  "23I",
+  "24D",
+  "24E",
+  "25A",
+  "25G",
+  "25H"
+ ],
+ "kinds": {
+  "詞性不合": 26,
+  "語意不合": 7,
+  "文法不合": 4,
+  "搭配不當": 3
+ },
+ "quotes_not_in_passage": [
+  "21G：too called for",
+  "21H：too tried out",
+  "22A：out of possible",
+  "22B：out of sensation",
+  "22C：out of risky",
+  "22E：out of witnessed",
+  "22F：out of professional",
+  "22F：out of a professional",
+  "22G：out of called for",
+  "22H：out of tried out",
+  "22J：out of career",
+  "23A：no possible crew members",
+  "23B：sensation crew members",
+  "23C：risky crew members",
+  "23D：cost crew members",
+  "23E：witnessed crew members",
+  "23G：no called for crew members",
+  "23H：no tried out crew members",
+  "23I：necessity crew members",
+  "24A：they often possible things",
+  "24C：they often risky things",
+  "24D：they often cost things for the first time",
+  "24E：they often witnessed things for the first time",
+  "25G：which called for some their lives",
+  "25H：which tried out some their lives"
+ ],
+ "existing5_identical_to_v1_record": true,
+ "existing5_identical_to_1130_baseline": true,
+ "q25": {
+  "why": "他們只能從錯誤中學,這讓一些人「付出了生命」;cost + 人 + 東西是「使某人失去某物」,which 指前面從錯誤中學習這件事。",
+  "clues": [
+   {
+    "at": "p2",
+    "text": "learn from their own mistakes",
+    "say": "空格前:從錯誤中學習。"
+   },
+   {
+    "at": "p2",
+    "text": "some their lives",
+    "say": "cost 後接兩個受詞:some(有些人)和 their lives(生命)。"
+   }
+  ],
+  "traps": [
+   {
+    "opt": "E",
+    "kind": "文法不合",
+    "say": "witnessed 是「目睹」,不能接兩個受詞;witnessed some their lives 不合文法。"
+   }
+  ]
+ }
+}
