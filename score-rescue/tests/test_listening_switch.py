@@ -13,6 +13,10 @@ SWITCH = ROOT / 'tools' / 'listening_switch.py'
 sys.path.insert(0, str(ROOT / 'tools'))
 import listening_switch  # noqa: E402
 
+# 完整 checkout 才能實際執行 stage_site.sh（CI 的 Score Rescue 測試只取部分檔案）
+FULL_CHECKOUT = all((ROOT / f).exists() for f in ('index.html', 'style.css', 'app.js', 'quotes.js', 'audio', 'gsat/exam/exams.js', 'docs/gsat'))
+NEED_FULL = pytest.mark.skipif(not FULL_CHECKOUT, reason='CI 的 Score Rescue 測試只取部分檔案，無法執行完整整理；本機完整 checkout 執行，Deploy site 的 PR 乾跑也會實際套用停用狀態')
+
 PROMISES = ['聽力模考 33 題（Part 2、3）免費作答', '聽力模考 33 題（Part 2、3）的完整詳解', '聽力模考完整詳解', 'href="./listening/"']
 
 
@@ -129,7 +133,7 @@ def test_every_switch_text_exists_in_source():
         assert '聽力模考' not in off and 'listening' not in off
 
 
-@pytest.mark.skipif(not (ROOT / 'gsat').is_dir(), reason='CI 的 Score Rescue 測試只取部分檔案（沒有 gsat/），無法執行完整整理；本機完整 checkout 與 Deploy site 的 PR 乾跑會執行')
+@NEED_FULL
 def test_real_stage_site_is_disabled_by_default(tmp_path):
     """實際執行 tools/stage_site.sh（Cloudflare Pages 與本機整理都走這裡）：沒有聽力頁 → 聽力文案與連結都不出現。"""
     import os
@@ -224,7 +228,7 @@ def test_enabled_broken_content_stops_deploy(tmp_path, case):
     assert '::error::' in r.stdout + r.stderr
 
 
-@pytest.mark.skipif(not (ROOT / 'gsat').is_dir(), reason='需要完整 checkout（gsat/）才能執行 stage_site.sh')
+@NEED_FULL
 def test_stage_site_fails_when_switch_script_missing(tmp_path):
     """正式 repo（有 Score Rescue 課程頁）缺少 listening_switch.py 時，整理網站必須失敗，不能略過檢查。"""
     import os
