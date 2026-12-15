@@ -1,6 +1,7 @@
 """聽力模考開關（tools/listening_switch.py）：停用時首頁沒有聽力連結、方案不承諾聽力；啟用時文案與連結完整保留。"""
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -22,42 +23,60 @@ PROMISES = ['聽力模考 33 題（Part 2、3）免費作答', '聽力模考 33 
 
 def make_site(tmp_path, enabled):
     site = tmp_path / '_site'
-    shutil.copytree(ROOT / 'score-rescue', site / 'score-rescue', ignore=shutil.ignore_patterns('tests', 'private', '.test-*'))
+    shutil.copytree(ROOT / 'score-rescue', site / 'score-rescue', ignore=shutil.ignore_patterns('tests', 'private', '.test-*', '*.mp3', '*.mp4', '*.png', '*.jpg', '*.webp', '*.zip'))   # 檢查只需要頁面，媒體檔不複製
     if enabled:
         make_listening(site / 'score-rescue' / 'listening')
     return site
 
 
 def fake_mp3(seed: int) -> bytes:
-    """合成的最小 MP3（ID3 標頭＋MPEG 音框標頭＋填充），不是真的音檔內容。"""
+    """只有 ID3 標頭＋一個 MPEG 音框標頭＋填充的假檔：看起來像 MP3，實際無法解碼。"""
     return b'ID3\x04\x00\x00\x00\x00\x00\x00' + b'\xff\xfb\x90\x64' + bytes([seed % 256]) * 400
 
 
+AUDIO_KEYS = ['sys/soundcheck.mp3', 'p2/dir.mp3', 'p3/dir.mp3'] + [f'p2/q{n:02d}.mp3' for n in range(1, 16)] \
+    + [f'p3/s{i}_conv.mp3' for i in range(1, 7)] + [f'p3/q{n}.mp3' for n in range(16, 34)]
+_MP3_CACHE = {}
+
+
+def real_mp3(i: int):
+    """用 FFmpeg 產生的合成測試音（正弦波，每段長度不同），可實際解碼。不是課程音檔。"""
+    if i not in _MP3_CACHE:
+        ff = listening_switch.find_ffmpeg()
+        assert ff, '測試需要 FFmpeg（requirements.txt 的 imageio-ffmpeg）'
+        sec = round(0.5 + 0.05 * i, 2)
+        r = subprocess.run([ff, '-v', 'error', '-f', 'lavfi', '-i', f'sine=frequency={300 + 10 * i}:duration={sec}',
+                            '-ac', '1', '-ar', '22050', '-b:a', '32k', '-f', 'mp3', '-'], capture_output=True, check=True)
+        _MP3_CACHE[i] = (r.stdout, sec)
+    return _MP3_CACHE[i]
+
+
 def make_listening(lis: Path):
-    """依正式結構產生的「合成」聽力資料夾（33 題、6 題組、42 段音檔），只用來測檢查程式。"""
-    keys = ['sys/soundcheck.mp3', 'p2/dir.mp3', 'p3/dir.mp3'] + [f'p2/q{n:02d}.mp3' for n in range(1, 16)] \
-        + [f'p3/s{i}_conv.mp3' for i in range(1, 7)] + [f'p3/q{n}.mp3' for n in range(16, 34)]
-    assert len(keys) == 42
-    audio = {}
-    for i, k in enumerate(keys):
-        b = fake_mp3(i)
+    """依正式結構產生的「合成」聽力資料夾（33 題、6 題組、24 段播放流程、42 段可解碼音檔），只用來測檢查程式。
+    同時在旁邊寫一份對應的固定紀錄（pins），測試時以 --pins 指定。"""
+    audio, pins = {}, {}
+    for i, k in enumerate(AUDIO_KEYS):
+        b, sec = real_mp3(i)
         (lis / 'audio' / k).parent.mkdir(parents=True, exist_ok=True)
         (lis / 'audio' / k).write_bytes(b)
-        audio[k] = {'sec': 1.0, 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()}
-    items, sets, flow = {}, {}, [{'type': 'soundcheck', 'audio': 'sys/soundcheck.mp3'}, {'type': 'directions', 'part': 2, 'audio': 'p2/dir.mp3'}]
+        audio[k] = {'sec': sec, 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()}
+        pins[k] = dict(audio[k])
+    items, sets = {}, {}
+    flow = [{'type': 'soundcheck', 'audio': 'sys/soundcheck.mp3'}, {'type': 'directions', 'part': 2, 'audio': 'p2/dir.mp3'}]
     for n in range(1, 16):
-        items[str(n)] = {'no': n, 'part': 2, 'set': None, 'answer': 'B', 'audio': f'p2/q{n:02d}.mp3', 'letters': ['A', 'B', 'C']}
+        items[str(n)] = {'no': n, 'part': 2, 'set': None, 'answer': 'B', 'audio': f'p2/q{n:02d}.mp3', 'letters': ['A', 'B', 'C'], 'question': None}
         flow.append({'type': 'p2', 'no': n})
     flow.append({'type': 'directions', 'part': 3, 'audio': 'p3/dir.mp3'})
     for i in range(1, 7):
         qs = [13 + 3 * i, 14 + 3 * i, 15 + 3 * i]
         sets[f's{i}'] = {'set': f's{i}', 'questions': qs, 'graphic': None}
-        flow.append({'type': 'p3_set', 'set': f's{i}', 'audio': f'p3/s{i}_conv.mp3'})
+        flow.append({'type': 'p3set', 'set': f's{i}', 'questions': qs, 'audio': f'p3/s{i}_conv.mp3', 'preview_sec': 5})
         for n in qs:
             items[str(n)] = {'no': n, 'part': 3, 'set': f's{i}', 'answer': 'D', 'audio': f'p3/q{n}.mp3', 'letters': ['A', 'B', 'C', 'D'],
-                             'question': 'Q?', 'options': {x: x for x in 'ABCD'}}
+                             'question': f'Question {n}?', 'options': {x: f'Option {x}{n}' for x in 'ABCD'}}
     pub = {'version': 1, 'audio_base': 'audio/', 'audio': audio, 'flow': flow, 'items': items, 'sets': sets}
     (lis / 'listening-public.json').write_text(json.dumps(pub, ensure_ascii=False), encoding='utf-8')
+    (lis.parent.parent.parent / 'pins.json').write_text(json.dumps({'files': pins}), encoding='utf-8')
     html = ('<!doctype html><html lang="zh-Hant"><head><title>多益聽力模考｜Score Rescue</title></head><body>'
             f"<script>var SB_URL='{listening_switch.PROD_URL}',SB_KEY='{listening_switch.PROD_KEY}';"
             f"{listening_switch.PLAN_LINE}var CFG={{data:'listening-public.json',paidFn:'paid-content'}};</script>"
@@ -66,8 +85,10 @@ def make_listening(lis: Path):
     return pub
 
 
-def run(site):
-    return subprocess.run([sys.executable, str(SWITCH), str(site)], capture_output=True, text=True)
+def run(site, switch=SWITCH):
+    pins = site.parent / 'pins.json'
+    extra = ['--pins', str(pins)] if pins.exists() and switch == SWITCH else []
+    return subprocess.run([sys.executable, str(switch), str(site)] + extra, capture_output=True, text=True)
 
 
 def read(site, rel):
@@ -174,43 +195,114 @@ def _html(lis, f):
     p.write_text(f(p.read_text(encoding='utf-8')), encoding='utf-8')
 
 
-def _replace_audio(lis, key, b):
+def _pins(lis):
+    return lis.parent.parent.parent / 'pins.json'
+
+
+def _replace_audio(lis, key, b, pins=True):
+    """換掉一段音檔，並同步更新題庫紀錄（和固定紀錄），讓檢查只剩下要測的那一項。"""
     (lis / 'audio' / key).write_bytes(b)
+    meta = {'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()}
     p = _pub(lis)
-    p['audio'][key].update(bytes=len(b), sha256=hashlib.sha256(b).hexdigest())
+    p['audio'][key].update(meta)
+    _save(lis, p)
+    if pins:
+        pf = json.loads(_pins(lis).read_text(encoding='utf-8'))
+        pf['files'][key].update(meta)
+        _pins(lis).write_text(json.dumps(pf), encoding='utf-8')
+
+
+def _edit(lis, f):
+    p = _pub(lis)
+    f(p)
     _save(lis, p)
 
 
+def _swap_files_and_records(lis, a, b):
+    """兩段音檔連同題庫紀錄一起互換（檔案與 JSON 彼此一致），只有固定紀錄能發現。"""
+    fa, fb = lis / 'audio' / a, lis / 'audio' / b
+    ba, bb = fa.read_bytes(), fb.read_bytes()
+    fa.write_bytes(bb), fb.write_bytes(ba)
+    _edit(lis, lambda p: p['audio'].update({a: p['audio'][b], b: p['audio'][a]}))
+
+
+def _p2_flow_removed(p):
+    p['flow'] = [f for f in p['flow'] if f['type'] != 'p2']
+
+
+def _flow_dup(p):
+    p['flow'] = [({'type': 'p2', 'no': 5} if f.get('no') == 6 and f['type'] == 'p2' else f) for f in p['flow']]
+
+
+def _flow_swap(p):
+    i = next(i for i, f in enumerate(p['flow']) if f.get('no') == 3)
+    p['flow'][i], p['flow'][i + 1] = p['flow'][i + 1], p['flow'][i]
+
+
+def _set_order_swap(p):
+    i = next(i for i, f in enumerate(p['flow']) if f.get('set') == 's1')
+    p['flow'][i], p['flow'][i + 1] = p['flow'][i + 1], p['flow'][i]
+
+
+def _conv_audio_swap(p):
+    s1, s2 = (next(f for f in p['flow'] if f.get('set') == k) for k in ('s1', 's2'))
+    s1['audio'], s2['audio'] = s2['audio'], s1['audio']
+
+
+def _item_audio_swap(p):
+    p['items']['3']['audio'], p['items']['4']['audio'] = p['items']['4']['audio'], p['items']['3']['audio']
+
+
+# 每個情境：（破壞方式, 應該出現的錯誤訊息片段）— 確認是被「該項檢查」擋下，而不是被其他檢查碰巧擋下
 BROKEN = {
-    'empty_index': lambda l: (l / 'index.html').write_text('', encoding='utf-8'),
-    'blank_whitespace_index': lambda l: (l / 'index.html').write_text(' \n' * 4000, encoding='utf-8'),
-    'missing_index': lambda l: (l / 'index.html').unlink(),
-    'not_listening_page': lambda l: _html(l, lambda h: h.replace('多益聽力模考', '首頁')),
-    'test_supabase': lambda l: _html(l, lambda h: h.replace(listening_switch.PROD_URL, 'https://qxjrhqylsfuvdayazcfy.supabase.co')),
-    'test_checkout_link': lambda l: _html(l, lambda h: h.replace(listening_switch.PLAN_LINE, "var PLAN_URL='/pay-test/',HOME_URL='/';")),
-    'missing_json': lambda l: (l / 'listening-public.json').unlink(),
-    'invalid_json': lambda l: (l / 'listening-public.json').write_text('{"items": [', encoding='utf-8'),
-    'empty_json': lambda l: (l / 'listening-public.json').write_text('', encoding='utf-8'),
-    'only_32_items': lambda l: _save(l, {**_pub(l), 'items': {k: v for k, v in _pub(l)['items'].items() if k != '33'}}),
-    'bad_answer_letter': lambda l: _save(l, (lambda p: (p['items']['3'].update(answer='D'), p)[1])(_pub(l))),
-    'p3_missing_options': lambda l: _save(l, (lambda p: (p['items']['20'].pop('options'), p)[1])(_pub(l))),
-    'broken_set': lambda l: _save(l, (lambda p: (p['sets']['s2'].update(questions=[19, 20]), p)[1])(_pub(l))),
-    'paid_field_in_public': lambda l: _save(l, (lambda p: (p['items']['5'].update(explanation='付費'), p)[1])(_pub(l))),
-    'paid_file_present': lambda l: (l / 'listening-paid.json').write_text('{}', encoding='utf-8'),
-    'paid_file_elsewhere': lambda l: (l.parent / 'listening-paid.json').write_text('{}', encoding='utf-8'),
-    'missing_audio_file': lambda l: (l / 'audio' / 'p2' / 'q07.mp3').unlink(),
-    'zero_byte_audio': lambda l: (l / 'audio' / 'p3' / 'q20.mp3').write_bytes(b''),
-    'not_mp3': lambda l: _replace_audio(l, 'sys/soundcheck.mp3', b'<html>' + b'x' * 408),   # 大小與 SHA 都更新，只剩「不是 MP3」
-    'audio_sha_mismatch': lambda l: (l / 'audio' / 'p3' / 's3_conv.mp3').write_bytes(fake_mp3(999)),
-    'only_41_audio': lambda l: _save(l, (lambda p: (p['audio'].pop('p2/dir.mp3'), p)[1])(_pub(l))),
-    'item_points_to_missing_audio': lambda l: _save(l, (lambda p: (p['items']['9'].update(audio='p2/q99.mp3'), p)[1])(_pub(l))),
-    'path_traversal': lambda l: _save(l, (lambda p: (p['audio'].update({'../x.mp3': p['audio'].pop('p2/q01.mp3')}),
-                                                  p['items']['1'].update(audio='../x.mp3'), p)[2])(_pub(l))),
-    'extra_file': lambda l: (l / 'notes.txt').write_text('x', encoding='utf-8'),
-    'home_link_copy_missing': lambda l: (lambda p: p.write_text(p.read_text(encoding='utf-8').replace(
-        '聽力請做<a href="./listening/">聽力模考</a>', '聽力請做聽力模考'), encoding='utf-8'))(l.parent / 'index.html'),
-    'empty_listening_dir': lambda l: shutil.rmtree(l) or l.mkdir(),
+    'empty_index': (lambda l: (l / 'index.html').write_text('', encoding='utf-8'), '聽力首頁不存在、空白'),
+    'blank_whitespace_index': (lambda l: (l / 'index.html').write_text(' \n' * 4000, encoding='utf-8'), '聽力首頁不存在、空白'),
+    'missing_index': (lambda l: (l / 'index.html').unlink(), '聽力首頁不存在、空白'),
+    'not_listening_page': (lambda l: _html(l, lambda h: h.replace('多益聽力模考', '首頁')), '標題不符'),
+    'test_supabase': (lambda l: _html(l, lambda h: h.replace(listening_switch.PROD_URL, 'https://qxjrhqylsfuvdayazcfy.supabase.co')), '沒有使用正式 Supabase'),
+    'test_checkout_link': (lambda l: _html(l, lambda h: h.replace(listening_switch.PLAN_LINE, "var PLAN_URL='/pay-test/',HOME_URL='/';")), '測試環境設定'),
+    'missing_json': (lambda l: (l / 'listening-public.json').unlink(), '缺少 listening-public.json'),
+    'invalid_json': (lambda l: (l / 'listening-public.json').write_text('{"items": [', encoding='utf-8'), '無法解析'),
+    'empty_json': (lambda l: (l / 'listening-public.json').write_text('', encoding='utf-8'), '無法解析'),
+    'only_32_items': (lambda l: _edit(l, lambda p: p['items'].pop('33')), '題庫應為第 1～33 題'),
+    'bad_answer_letter': (lambda l: _edit(l, lambda p: p['items']['3'].update(answer='D')), '選項或答案不符'),
+    'p3_missing_options': (lambda l: _edit(l, lambda p: p['items']['20'].pop('options')), '選項缺少或空白'),
+    'broken_set': (lambda l: _edit(l, lambda p: p['sets']['s2'].update(questions=[19, 20])), '題組 s2 應包含'),
+    'paid_field_in_public': (lambda l: _edit(l, lambda p: p['items']['5'].update(explanation='付費')), '付費欄位 explanation'),
+    'paid_file_present': (lambda l: (l / 'listening-paid.json').write_text('{}', encoding='utf-8'), 'listening-paid.json'),
+    'paid_file_elsewhere': (lambda l: (l.parent / 'listening-paid.json').write_text('{}', encoding='utf-8'), 'listening-paid.json'),
+    'missing_audio_file': (lambda l: (l / 'audio' / 'p2' / 'q07.mp3').unlink(), '缺少音檔 p2/q07.mp3'),
+    'zero_byte_audio': (lambda l: (l / 'audio' / 'p3' / 'q20.mp3').write_bytes(b''), '是空的或大小與紀錄不同'),
+    'not_mp3': (lambda l: _replace_audio(l, 'sys/soundcheck.mp3', b'<html>' + b'x' * 408), '不是有效的 MP3'),
+    'audio_sha_mismatch': (lambda l: (l / 'audio' / 'p3' / 's3_conv.mp3').write_bytes(real_mp3(40)[0]), None),
+    'only_41_audio': (lambda l: _edit(l, lambda p: p['audio'].pop('p2/dir.mp3')), '音檔應為 42 段'),
+    'item_points_to_missing_audio': (lambda l: _edit(l, lambda p: p['items']['9'].update(audio='p2/q99.mp3')), '第 9 題的音檔應為'),
+    'path_traversal': (lambda l: _edit(l, lambda p: (p['audio'].update({'../x.mp3': p['audio'].pop('p2/q01.mp3')}), p['items']['1'].update(audio='../x.mp3'))), '第 1 題的音檔應為'),
+    'extra_file': (lambda l: (l / 'notes.txt').write_text('x', encoding='utf-8'), '多餘檔案'),
+    'home_link_copy_missing': (lambda l: (lambda p: p.write_text(p.read_text(encoding='utf-8').replace(
+        '聽力請做<a href="./listening/">聽力模考</a>', '聽力請做聽力模考'), encoding='utf-8'))(l.parent / 'index.html'), '找不到聽力文案'),
+    'empty_listening_dir': (lambda l: shutil.rmtree(l) or l.mkdir(), '聽力首頁不存在、空白'),
+    # ---- 第三輪審查新增 ----
+    'p2_flow_removed': (lambda l: _edit(l, _p2_flow_removed), '播放流程應有 24 段'),
+    'flow_missing_one': (lambda l: _edit(l, lambda p: p.update(flow=[f for f in p['flow'] if f.get('no') != 7])), '播放流程應有 24 段'),
+    'flow_duplicate_question': (lambda l: _edit(l, _flow_dup), '應為第 6 題，實際第 5 題'),
+    'flow_order_swapped': (lambda l: _edit(l, _flow_swap), '應為第 3 題，實際第 4 題'),
+    'p3set_order_swapped': (lambda l: _edit(l, _set_order_swap), '應為題組 s1'),
+    'flow_set_questions_wrong': (lambda l: _edit(l, lambda p: next(f for f in p['flow'] if f.get('set') == 's4').update(questions=[25, 26, 28])), '應為題組 s4'),
+    'item_in_wrong_set': (lambda l: _edit(l, lambda p: p['items']['20'].update(set='s3')), '第 20 題應屬於題組 s2'),
+    'p2_item_with_set': (lambda l: _edit(l, lambda p: p['items']['4'].update(set='s1')), '不應屬於題組'),
+    'empty_question_text': (lambda l: _edit(l, lambda p: p['items']['18'].update(question='  ')), '題目空白'),
+    'empty_option_text': (lambda l: _edit(l, lambda p: p['items']['25']['options'].update(B='')), '選項缺少或空白'),
+    'item_audio_swapped': (lambda l: _edit(l, _item_audio_swap), '第 3 題的音檔應為 p2/q03.mp3'),
+    'conv_audio_swapped': (lambda l: _edit(l, _conv_audio_swap), '音檔應為 p3/s1_conv.mp3'),
+    'audio_files_and_records_swapped': (lambda l: _swap_files_and_records(l, 'p2/q03.mp3', 'p2/q04.mp3'), '與固定紀錄不同'),
+    'header_only_mp3': (lambda l: _replace_audio(l, 'p3/q22.mp3', fake_mp3(7)), '無法完整解碼'),
+    'truncated_mp3': (lambda l: _replace_audio(l, 'p3/s5_conv.mp3', real_mp3(36)[0][:len(real_mp3(36)[0]) // 2]), None),
 }
+# 第三輪審查新增、舊版（12/15 1de9f41～12a5d09）會錯誤通過的情境
+NEW_IN_ROUND3 = ['p2_flow_removed', 'flow_missing_one', 'flow_duplicate_question', 'flow_order_swapped', 'p3set_order_swapped',
+                 'flow_set_questions_wrong', 'item_in_wrong_set', 'p2_item_with_set', 'empty_question_text', 'empty_option_text',
+                 'item_audio_swapped', 'conv_audio_swapped', 'audio_files_and_records_swapped', 'header_only_mp3', 'truncated_mp3']
 
 
 def test_valid_fixture_passes(tmp_path):
@@ -222,10 +314,41 @@ def test_valid_fixture_passes(tmp_path):
 @pytest.mark.parametrize('case', sorted(BROKEN))
 def test_enabled_broken_content_stops_deploy(tmp_path, case):
     site = make_site(tmp_path, enabled=True)
-    BROKEN[case](site / 'score-rescue' / 'listening')
+    mutate, expect = BROKEN[case]
+    mutate(site / 'score-rescue' / 'listening')
     r = run(site)
-    assert r.returncode != 0, f'{case} 應該停止部署：' + r.stdout
-    assert '::error::' in r.stdout + r.stderr
+    out = r.stdout + r.stderr
+    assert r.returncode != 0, f'{case} 應該停止部署：' + out
+    assert '::error::' in out
+    if expect:
+        assert expect in out, f'{case} 應由「{expect}」擋下，實際：{out.strip()}'
+
+
+def test_truncated_and_sha_cases_caught_by_expected_check(tmp_path):
+    """截斷的 MP3：大小與 SHA 都已同步更新，只能靠實際解碼的長度發現；SHA 不符：在解碼前就被擋下。"""
+    site = make_site(tmp_path, enabled=True)
+    BROKEN['truncated_mp3'][0](site / 'score-rescue' / 'listening')
+    out = run(site).stderr
+    assert '無法完整解碼' in out or '解碼長度' in out, out
+    site2 = make_site(tmp_path / 'b', enabled=True)
+    BROKEN['audio_sha_mismatch'][0](site2 / 'score-rescue' / 'listening')
+    out2 = run(site2).stderr
+    assert 'SHA-256 不同' in out2 or '大小與紀錄不同' in out2, out2
+
+
+def test_real_pins_match_42_production_files():
+    pins = json.loads((ROOT / 'tools' / 'listening_audio_pins.json').read_text(encoding='utf-8'))['files']
+    assert sorted(pins) == sorted(AUDIO_KEYS)
+    assert all(len(v['sha256']) == 64 and v['bytes'] > 10000 and v['sec'] > 1 for v in pins.values())
+
+
+def test_missing_ffmpeg_fails_closed(tmp_path, monkeypatch):
+    """找不到 FFmpeg 時不能略過解碼檢查，必須停止。"""
+    site = make_site(tmp_path, enabled=True)
+    monkeypatch.setattr(listening_switch, 'find_ffmpeg', lambda: None)
+    with pytest.raises(SystemExit) as e:
+        listening_switch.verify_listening(site, site.parent / 'pins.json')
+    assert '找不到 FFmpeg' in str(e.value)
 
 
 @NEED_FULL

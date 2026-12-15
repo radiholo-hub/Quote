@@ -14,7 +14,10 @@
 """
 import hashlib
 import json
+import os
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -25,6 +28,45 @@ TEST_REF = 'qxjrhqylsfuvdayazcfy'
 PLAN_LINE = "var PLAN_URL='../#pricing',HOME_URL='../';"
 PAID_FIELDS = ('explanation', 'conversation', 'conversation_zh', 'transcript', 'evidence', 'explanation_zh', 'tips')
 N_ITEMS, N_P2, N_AUDIO, N_SETS = 33, 15, 42, 6
+PINS_FILE = Path(__file__).resolve().parent / 'listening_audio_pins.json'
+DUR_TOL = 0.25            # 解碼長度與紀錄長度允許的誤差（秒）
+
+
+def expected_flow():
+    """正式播放流程：聲音測試 → Part 2 說明 → 第 1～15 題 → Part 3 說明 → 6 個題組（每組 3 題、各自的對話音檔）。"""
+    f = [('soundcheck', None, 'sys/soundcheck.mp3'), ('directions', 2, 'p2/dir.mp3')]
+    f += [('p2', n, None) for n in range(1, N_P2 + 1)]
+    f += [('directions', 3, 'p3/dir.mp3')]
+    f += [('p3set', f's{i}', f'p3/s{i}_conv.mp3') for i in range(1, N_SETS + 1)]
+    return f
+
+
+def set_questions(i):
+    return [N_P2 + 3 * i - 2, N_P2 + 3 * i - 1, N_P2 + 3 * i]
+
+
+def item_audio(n):
+    return f'p2/q{n:02d}.mp3' if n <= N_P2 else f'p3/q{n}.mp3'
+
+
+def find_ffmpeg():
+    exe = os.environ.get('LISTENING_FFMPEG') or shutil.which('ffmpeg')
+    if not exe:
+        try:
+            import imageio_ffmpeg  # 測試環境可用 pip 安裝的 FFmpeg
+            exe = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            exe = None
+    return exe
+
+
+def decoded_seconds(ffmpeg, path):
+    """用 FFmpeg 實際解碼整個檔案（-xerror：遇到任何解碼錯誤就失敗），回傳解碼出的秒數；無法解碼回傳 None。"""
+    r = subprocess.run([ffmpeg, '-v', 'error', '-xerror', '-i', str(path), '-vn', '-ac', '1', '-ar', '8000', '-f', 's16le', '-'],
+                       capture_output=True)
+    if r.returncode != 0 or r.stderr.strip() or not r.stdout:
+        return None
+    return len(r.stdout) / 16000.0
 
 LESSON = ('完整方案包含詞性小課第 4～7 課、30 天個人化路線、3 回閱讀模考完整詳解和聽力模考完整詳解。',
           '完整方案包含詞性小課第 4～7 課、30 天個人化路線和 3 份模擬試題。')
@@ -49,7 +91,7 @@ def _is_mp3(b: bytes) -> bool:
     return len(b) > 4 and b[0] == 0xFF and (b[1] & 0xE0) == 0xE0 and (b[1] & 0x06) != 0
 
 
-def verify_listening(site: Path):
+def verify_listening(site: Path, pins_file: Path = PINS_FILE):
     """聽力啟用時的部署前完整性檢查；任何一項不符合就停止。"""
     lis = site / 'score-rescue' / 'listening'
     # 1) 聽力首頁：有內容、是聽力模考頁、使用正式環境設定
@@ -88,14 +130,45 @@ def verify_listening(site: Path):
             fail(f'第 {k} 題題號或 Part 不符')
         if it.get('letters') != letters or it.get('answer') not in letters:
             fail(f'第 {k} 題選項或答案不符')
-        if not isinstance(it.get('audio'), str) or not it['audio']:
-            fail(f'第 {k} 題沒有音檔')
-        if part == 3 and (it.get('set') not in sets or not it.get('question') or
-                          sorted((it.get('options') or {}).keys()) != letters):
-            fail(f'第 {k} 題（Part 3）題組、題目或選項不完整')
-    covered = sorted(q for s_ in sets.values() for q in (s_.get('questions') or []))
-    if len(sets) != N_SETS or covered != list(range(N_P2 + 1, N_ITEMS + 1)):
-        fail('Part 3 題組不完整')
+        if it.get('audio') != item_audio(n):
+            fail(f'第 {k} 題的音檔應為 {item_audio(n)}，實際 {it.get("audio")!r}（缺少或互換）')
+        if part == 3:
+            opts = it.get('options') or {}
+            if not isinstance(it.get('question'), str) or not it['question'].strip():
+                fail(f'第 {k} 題（Part 3）題目空白')
+            if sorted(opts) != letters or any(not isinstance(v, str) or not v.strip() for v in opts.values()):
+                fail(f'第 {k} 題（Part 3）選項缺少或空白')
+            want_set = f's{(n - N_P2 - 1) // 3 + 1}'
+            if it.get('set') != want_set:
+                fail(f'第 {k} 題應屬於題組 {want_set}，實際 {it.get("set")!r}')
+        elif it.get('set') is not None:
+            fail(f'第 {k} 題（Part 2）不應屬於題組')
+    # 6 個題組：s1～s6，各自正好是連續的 3 題
+    if sorted(sets) != [f's{i}' for i in range(1, N_SETS + 1)]:
+        fail(f'Part 3 題組應為 s1～s{N_SETS}，實際 {sorted(sets)}')
+    for i in range(1, N_SETS + 1):
+        if sets[f's{i}'].get('questions') != set_questions(i):
+            fail(f'題組 s{i} 應包含第 {set_questions(i)} 題，實際 {sets[f"s{i}"].get("questions")}')
+    # 播放流程：33 題完整、依序、不重複，題組與對話音檔對應正確
+    flow = pub['flow']
+    want = expected_flow()
+    if len(flow) != len(want):
+        fail(f'播放流程應有 {len(want)} 段，實際 {len(flow)} 段（缺少或重複）')
+    for i, (f, (typ, key, aud)) in enumerate(zip(flow, want), 1):
+        if not isinstance(f, dict) or f.get('type') != typ:
+            fail(f'播放流程第 {i} 段應為 {typ}，實際 {f.get("type") if isinstance(f, dict) else f!r}（順序錯誤或缺少）')
+        if typ == 'p2' and f.get('no') != key:
+            fail(f'播放流程第 {i} 段應為第 {key} 題，實際第 {f.get("no")} 題（順序錯誤、重複或缺少）')
+        if typ == 'directions' and f.get('part') != key:
+            fail(f'播放流程第 {i} 段應為 Part {key} 說明')
+        if typ == 'p3set':
+            n_set = int(key[1:])
+            if f.get('set') != key or f.get('questions') != set_questions(n_set):
+                fail(f'播放流程第 {i} 段應為題組 {key}（第 {set_questions(n_set)} 題），實際 {f.get("set")} {f.get("questions")}')
+            if not isinstance(f.get('preview_sec'), (int, float)) or f['preview_sec'] <= 0:
+                fail(f'播放流程第 {i} 段（題組 {key}）缺少預覽秒數')
+        if aud is not None and f.get('audio') != aud:
+            fail(f'播放流程第 {i} 段音檔應為 {aud}，實際 {f.get("audio")!r}（缺少或互換）')
     # 3) 不含付費內容
     pub_text = json.dumps(pub, ensure_ascii=False)
     for f in PAID_FIELDS:
@@ -123,8 +196,21 @@ def verify_listening(site: Path):
         fail(f'題庫引用了沒有紀錄的音檔：{sorted(refs - set(audio))[:3]}')
     if set(audio) - refs:
         fail(f'有音檔沒有被題庫使用：{sorted(set(audio) - refs)[:3]}')
+    # 與固定紀錄（42 段正式 S0 音檔的 SHA-256）逐一比對：題庫紀錄或檔案被換掉、互換都會被發現
+    try:
+        pins = json.loads(Path(pins_file).read_text(encoding='utf-8'))['files']
+    except (OSError, ValueError, KeyError) as e:
+        fail(f'無法讀取音檔固定紀錄 {Path(pins_file).name}（{e.__class__.__name__}）')
+    if sorted(pins) != sorted(audio):
+        fail('題庫的音檔清單與固定紀錄不同')
+    ffmpeg = find_ffmpeg()
+    if not ffmpeg:
+        fail('找不到 FFmpeg，無法確認音檔能實際解碼（部署流程會先安裝）')
     base = lis / pub.get('audio_base', 'audio/')
     for k, meta in audio.items():
+        pin = pins[k]
+        if meta.get('sha256') != pin['sha256'] or meta.get('bytes') != pin['bytes']:
+            fail(f'題庫紀錄的音檔 {k} 與固定紀錄不同（音檔被換掉或互換）')
         if '..' in k or k.startswith('/') or not k.endswith('.mp3'):
             fail(f'音檔路徑不正確：{k}')
         p = base / k
@@ -137,6 +223,11 @@ def verify_listening(site: Path):
             fail(f'音檔 {k} 不是有效的 MP3')
         if hashlib.sha256(b).hexdigest() != meta.get('sha256'):
             fail(f'音檔 {k} 內容與題庫紀錄的 SHA-256 不同')
+        sec = decoded_seconds(ffmpeg, p)
+        if sec is None:
+            fail(f'音檔 {k} 無法完整解碼（只有標頭或內容損壞）')
+        if abs(sec - float(pin['sec'])) > DUR_TOL or abs(sec - float(meta.get('sec', -1))) > DUR_TOL:
+            fail(f'音檔 {k} 解碼長度 {sec:.2f} 秒，與紀錄 {pin["sec"]} 秒不符')
     # 5) 沒有多餘檔案（只允許首頁、公開題庫、42 段音檔）
     allowed = {page.resolve(), (lis / 'listening-public.json').resolve()} | {(base / k).resolve() for k in audio}
     extra = [str(p.relative_to(lis)) for p in lis.rglob('*') if p.is_file() and p.resolve() not in allowed]
@@ -144,10 +235,10 @@ def verify_listening(site: Path):
         fail(f'聽力資料夾有多餘檔案：{extra[:3]}')
 
 
-def apply(site: Path) -> str:
+def apply(site: Path, pins_file: Path = PINS_FILE) -> str:
     enabled = (site / 'score-rescue' / 'listening').exists()
     if enabled:
-        verify_listening(site)
+        verify_listening(site, pins_file)
     texts = {}
     for rel, on, off, n in PAIRS:
         p = site / rel
@@ -168,5 +259,11 @@ def apply(site: Path) -> str:
 
 
 if __name__ == '__main__':
-    mode = apply(Path(sys.argv[1] if len(sys.argv) > 1 else '_site'))
+    args = sys.argv[1:]
+    pins = PINS_FILE
+    if '--pins' in args:                       # 只給測試用的合成資料夾指定固定紀錄；部署流程不帶此參數
+        i = args.index('--pins')
+        pins = Path(args[i + 1])
+        del args[i:i + 2]
+    mode = apply(Path(args[0] if args else '_site'), pins)
     print(f'聽力模考：{"啟用（文案與連結保留）" if mode == "enabled" else "停用（聽力文案已換回上線前文字、沒有聽力連結）"}')

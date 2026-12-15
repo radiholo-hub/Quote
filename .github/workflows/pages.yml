@@ -58,6 +58,8 @@ jobs:
       - name: Stage listening mock
         if: github.event_name != 'pull_request' && vars.LISTENING_REF != ''
         run: |
+          # 聽力開關要用 FFmpeg 實際解碼 42 段音檔（只解碼檢查，不產生或修改音檔）
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg; }
           python3 _listening_src/site/tools/export_listening.py --out _site/score-rescue/listening
           rm -rf _listening_src
           test ! -e _site/score-rescue/listening/listening-paid.json
