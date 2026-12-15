@@ -1,0 +1,354 @@
+{
+ "batch": "114 第 23 題正解理由單欄修訂",
+ "base": "b900b08caf9033520094bcef9df8a57960901c67",
+ "field": "exam-en/detail/114.json q.23.why",
+ "old": "The 10 bells vary in size, each ___ a name:逗號後是分詞構句,each bearing a name 是「每一口各有一個名字」;bear a name 是「帶有名字」。",
+ "new": "The 10 bells vary in size, each ___ a name:逗號後是獨立主格結構,each 是明示的主詞,bearing 是現在分詞,each bearing a name 是「每一口各有一個名字」;bear a name 是「帶有名字」。",
+ "leafdiff": {
+  "changed": 1,
+  "files": [
+   "detail/114.json"
+  ]
+ },
+ "detail114": {
+  "before": "7fe0415ab5a8dfbec800eb477a19a7b838a1600ffe3905e622b42ba2289fdb14",
+  "after": "800ca012778ddc781709069c6ec2218a6990842e167df8b1991504a8a62e7008"
+ },
+ "builds_identical": true,
+ "build_changed": [
+  "exam-en/detail.js"
+ ],
+ "detail_js": {
+  "before": "fb84a3098dda7bdb912587d169e08a670036a5afdffa1f55017282ee92804fb6",
+  "after": "38e451a330e166109e447893b1b568bff4d5b465cf89d795fd1700c9a281eb87"
+ },
+ "explain_js": "d4242cf724464eaea394a828f019b009c4e2bf31c7d3c6c8806bb4cafcacda4a",
+ "app_js": "66416f92fce65a1871951877827d61c5e64f0632b1b316285b6f7f69917b2c58",
+ "sweep": {
+  "phone": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [
+    "114-23A",
+    "114-23C",
+    "114-23D",
+    "114-23E",
+    "114-23F",
+    "114-23G",
+    "114-23H",
+    "114-23I",
+    "114-23J"
+   ],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  },
+  "desktop": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [
+    "114-23A",
+    "114-23C",
+    "114-23D",
+    "114-23E",
+    "114-23F",
+    "114-23G",
+    "114-23H",
+    "114-23I",
+    "114-23J"
+   ],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  }
+ },
+ "q23cards": {
+  "phone": {
+   "vp": "phone",
+   "errsBefore": [],
+   "errsAfter": [],
+   "hscroll": false,
+   "checks": [
+    {
+     "opt": "A",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "C",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "D",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "E",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "F",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "G",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "H",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "I",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "J",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    }
+   ]
+  },
+  "desktop": {
+   "vp": "desktop",
+   "errsBefore": [],
+   "errsAfter": [],
+   "hscroll": false,
+   "checks": [
+    {
+     "opt": "A",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "C",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "D",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "E",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "F",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "G",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "H",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "I",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    },
+    {
+     "opt": "J",
+     "newWhyShown": true,
+     "oldWhyGone": true,
+     "onlyWhyDiffers": true,
+     "optsSame": true,
+     "optCount": 10,
+     "cluesSame": true,
+     "clues": [
+      "The 10 bells vary in size, each",
+      "a name."
+     ]
+    }
+   ]
+  }
+ },
+ "expected_changed_cards": "114-23 的 9 個錯選項卡片（正解理由一句）"
+}
