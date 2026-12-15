@@ -181,8 +181,9 @@ def test_stage_script_fails_when_an_extra_image_is_in_the_source_tree(tmp_path):
     shutil.copytree(ROOT, r / 'gsat', ignore=shutil.ignore_patterns('__pycache__', '.pytest_cache', 'tests'))
     (r / 'tools').mkdir()
     (r / 'docs' / 'gsat').mkdir(parents=True)
-    for t in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py'):
+    for t in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py', 'gsat_vocab_signoff.py', 'gsat_public_vocab.py'):
         shutil.copy(REPO / 'tools' / t, r / 'tools')
+    shutil.copytree(REPO / 'docs' / 'gsat' / 'vocab-legacy', r / 'docs' / 'gsat' / 'vocab-legacy')      # 單字資料投影需要 legacy 基準快照（缺少時整理必須失敗，不可跳過）
     shutil.copy(REPO / 'docs' / 'gsat' / 'audio-provenance.json', r / 'docs' / 'gsat')
     for f in ['index.html', 'style.css', 'app.js', 'quotes.js', 'audio/1.mp3', 'score-rescue/index.html']:
         (r / f).parent.mkdir(parents=True, exist_ok=True)

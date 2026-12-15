@@ -20,8 +20,9 @@ def stage(tmp_path, official_audio=False, extra_env=None, name='repo', exams=Non
     shutil.copytree(ROOT, r / 'gsat', ignore=shutil.ignore_patterns('__pycache__', '.pytest_cache', 'tests'))
     (r / 'tools').mkdir()
     (r / 'docs' / 'gsat').mkdir(parents=True)
-    for t in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py'):
+    for t in ('stage_site.sh', 'gsat_audio_provenance.py', 'gsat_public_exams.py', 'gsat_vocab_signoff.py', 'gsat_public_vocab.py'):
         shutil.copy(REPO / 'tools' / t, r / 'tools')
+    shutil.copytree(REPO / 'docs' / 'gsat' / 'vocab-legacy', r / 'docs' / 'gsat' / 'vocab-legacy')      # 單字資料投影需要 legacy 基準快照（缺少時整理必須失敗，不可跳過）
     shutil.copy(REPO / 'docs' / 'gsat' / 'audio-provenance.json', r / 'docs' / 'gsat')
     if official_audio:
         prov = json.loads((r / 'docs' / 'gsat' / 'audio-provenance.json').read_text(encoding='utf8'))
