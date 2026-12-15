@@ -540,7 +540,15 @@
   "key": "系列動作電影的流行「需要」專職的特技演員,called for。",
   "opts": {
    "G": "called for 需要,正確",
-   "H": "tried out 試用,不合"
+   "H": "tried out 試用,不合",
+   "A": "possible 是形容詞「可能的」。which ___ the use of dedicated stunt people 中，which 承接前面的 serial action movies（系列動作片），空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people，possible 不能當動詞。下一句說 Such demand increased（這樣的需求增加了），可見前一句是在說「需要」專職特技演員，所以用 called for。（A 是第 29 題的正解。）",
+   "B": "sensation 是名詞「感覺、轟動」，不能當動詞。空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people。下一句用 Such demand（這樣的需求）承接，表示前一句說的是系列動作片「需要」專職特技演員，所以用 called for。（B 是第 30 題的正解。）",
+   "C": "risky 是形容詞「有風險的」，不能當動詞。空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people。下一句用 Such demand（這樣的需求）承接，表示前一句說的是「需要」專職特技演員，所以用 called for。（C 是第 21 題的正解。）",
+   "D": "cost 可以當動詞，過去式也是 cost。填入 which cost the use of dedicated stunt people，動詞位置本身沒有問題，但 cost 主要表達花費、付出代價或使人失去某物，不能自然地表達動作片「需要」特技演員的意思。下一句 Such demand increased（這樣的需求增加了）明確承接前一句的「需求」，可見當時系列動作片需要專職特技演員，所以應選 called for（需要、要求）。（D 是第 25 題的正解。）",
+   "E": "witnessed 是 witness（目睹、見證）的過去式，which witnessed the use of dedicated stunt people 在文法上可以成立，意思是「系列動作片見證了專職特技演員的使用」。但下一句用 Such demand increased with the rise of western movies（這樣的需求隨著西部片興起而增加）承接，可見前一句要表達的是「需求」，而 witness 只是看到、見證，沒有「需要」的意思。所以用 called for（需要、要求）。（E 是第 28 題的正解。）",
+   "F": "professional 是形容詞「專業的」，也可當名詞「專業人士」，但不能當動詞。空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people。下一句用 Such demand（這樣的需求）承接，所以這裡要說系列動作片「需要」專職特技演員，用 called for。（F 是第 23 題的正解。）",
+   "I": "necessity 是名詞「必要、需要」，意思雖然和「需要」有關，但不能當動詞。空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people，所以要用動詞片語 called for（需要、要求）。下一句的 Such demand（這樣的需求）正好承接。（I 是第 22 題的正解。）",
+   "J": "career 是名詞「職業、生涯」，這裡不能當動詞。空格是 which 子句的動詞，要能接受詞 the use of dedicated stunt people。下一句用 Such demand（這樣的需求）承接，所以用 called for（需要、要求）。（J 是第 27 題的正解。）"
   },
   "vocab": [
    [
@@ -557,7 +565,15 @@
   "key": "牛仔轉行當特技演員,找到新的「職業」。",
   "opts": {
    "J": "career 職業,正確",
-   "I": "necessity 必需品,不合"
+   "I": "necessity 必需品,不合",
+   "A": "possible 是形容詞「可能的」。found a new ___ 中，a new 後面要接名詞，found a new possible 缺少名詞，不合文法。空格後的 as a stunt person（當特技演員）說的是工作身分，牛仔擅長騎馬，轉行當特技演員，是找到了新的「職業」，所以用 career。（A 是第 29 題的正解。）",
+   "B": "sensation 是名詞「感覺、轟動」，接在 a new 後面，文法上可以成立。但空格後的 as a stunt person（當特技演員）說的是工作身分；found a new sensation as a stunt person 會變成「以特技演員的身分找到新的感覺」，和本段在說牛仔憑騎術轉行不符。find a new career as …（以……為新職業）才符合句意。（B 是第 30 題的正解。）",
+   "C": "risky 是形容詞「有風險的」。a new 後面要接名詞，found a new risky 缺少名詞，不合文法。空格後的 as a stunt person 說的是工作身分，牛仔轉行當特技演員，是找到了新的「職業」，所以用 career。（C 是第 21 題的正解。）",
+   "D": "cost 可以當名詞「成本、代價」，接在 a new 後面，文法上可以成立。但「以特技演員的身分找到新的成本」說不通。空格後的 as a stunt person（當特技演員）說的是工作身分，前面又說這些牛仔 with masterful skills on horseback（騎術精湛），是憑本事轉行，所以用 career（職業）。（D 是第 25 題的正解。）",
+   "E": "witnessed 是動詞 witness（目睹、見證）的過去式或過去分詞，不能接在 a new 後面當名詞，found a new witnessed 不合文法。空格要放名詞；後面的 as a stunt person 說的是工作身分，所以用 career（職業）。（E 是第 28 題的正解。）",
+   "F": "professional 可以當名詞「專業人士」，a new professional 文法上可以成立，但意思是「一位新的專業人士」，found a new professional as a stunt person 會變成「找到一位新的專業人士來當特技演員」，好像牛仔去找別人。本句說的是牛仔自己轉行當特技演員，find a new career as …（以……為新職業）才符合。（F 是第 23 題的正解。）",
+   "G": "called for 是動詞片語 call for（需要、要求）的過去式或過去分詞，不能接在 a new 後面當名詞，found a new called for 不合文法。空格要放名詞；後面的 as a stunt person 說的是工作身分，所以用 career（職業）。（G 是第 26 題的正解。）",
+   "H": "tried out 是動詞片語 try out（試做、試驗）的過去式或過去分詞，不能接在 a new 後面當名詞，found a new tried out 不合文法。空格要放名詞；後面的 as a stunt person 說的是工作身分，所以用 career（職業）。（H 是第 24 題的正解。）"
   },
   "vocab": [
    [
@@ -570,7 +586,15 @@
   "key": "1960、70 年代「見證」現代特技科技的發展,時代作主詞用 witness。",
   "opts": {
    "E": "witnessed 見證,正確",
-   "A": "possible 為形容詞,詞性不合"
+   "A": "possible 為形容詞,詞性不合",
+   "B": "sensation 是名詞「感覺、轟動」，不能當動詞。The 1960s and ’70s ___ the development of … 中，空格是整句的動詞，要能接受詞 the development of most modern stunt technology。年代當主詞、表示「這段時期出現了某事」時，常用 witness，所以用 witnessed（見證）。（B 是第 30 題的正解。）",
+   "C": "risky 是形容詞「有風險的」，不能當動詞。空格是整句的動詞，要能接受詞 the development of most modern stunt technology。年代當主詞、表示「這段時期出現了某事」時，常用 witness，所以用 witnessed。（C 是第 21 題的正解。）",
+   "D": "cost 可以當動詞，過去式也是 cost，放在動詞位置文法上可以。但 cost 表示「花費（多少錢）」或「使某人失去某物」，主詞通常是造成花費或損失的事物；The 1960s and ’70s cost the development of … 說不出合理的意思。這句在說那個年代出現了大多數現代特技技術，下一句又說 That technology has continued to evolve into the present，年代當主詞時用 witnessed（見證）。（D 是第 25 題的正解。）",
+   "F": "professional 是形容詞「專業的」，也可當名詞，但不能當動詞。空格是整句的動詞，要能接受詞 the development of most modern stunt technology。年代當主詞、表示「這段時期出現了某事」時，常用 witness，所以用 witnessed。（F 是第 23 題的正解。）",
+   "G": "called for 是 call for（需要、要求）的過去式。The 1960s and ’70s called for the development of most modern stunt technology 在文法上可以成立，表示「1960、1970 年代需要發展大部分現代特技技術」。但「當時有發展需求」不等於「那些技術確實在當時發展出來」。下一句 That technology has continued to evolve into the present 把前一句的技術當作已出現、並持續演進的成果。作者是在回顧特技技術發展的歷史，所以用 witnessed（見證），表示那段時期見證了大部分現代特技技術的發展。（G 是第 26 題的正解。）",
+   "H": "tried out 是 try out（試做、試用）的過去式，放在動詞位置本身可以，但 try out 通常表示試用某種技術、產品或方法；The 1960s and ’70s tried out the development of most modern stunt technology 把「技術的發展」當成試用對象，搭配不自然，而且讓年代成為試用者，表達也很牽強。本文是在說那個時期出現了大部分現代特技技術，後一句又說這些技術持續演進至今，因此選 witnessed（見證）。（H 是第 24 題的正解。）",
+   "I": "necessity 是名詞「必要、需要」，不能當動詞。空格是整句的動詞，要能接受詞 the development of most modern stunt technology。年代當主詞、表示「這段時期出現了某事」時，常用 witness，所以用 witnessed。（I 是第 22 題的正解。）",
+   "J": "career 是名詞「職業、生涯」，這裡不能當動詞。空格是整句的動詞，要能接受詞 the development of most modern stunt technology。年代當主詞、表示「這段時期出現了某事」時，常用 witness，所以用 witnessed。（J 是第 27 題的正解。）"
   },
   "vocab": [
    [
@@ -587,7 +611,15 @@
   "key": "it is now possible to + V,CGI 使逼真場景成為可能。",
   "opts": {
    "A": "possible 可能的,正確",
-   "C": "risky 與 to create 語意不合"
+   "C": "risky 與 to create 語意不合",
+   "B": "sensation 是名詞「感覺、轟動」。it is now ___ to create … 是「it is + 形容詞 + to V」的句型，空格要放形容詞，sensation 不能直接放進來。前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（B 是第 30 題的正解。）",
+   "D": "cost 是動詞或名詞「成本」，不是形容詞。it is now ___ to create … 是「it is + 形容詞 + to V」的句型，it is now cost to create 不合文法。前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（D 是第 25 題的正解。）",
+   "E": "witnessed 是 witness（目睹、見證）的過去式或過去分詞。it is now ___ to create … 是「it is + 形容詞 + to V」的句型，it is now witnessed to create 不合文法。前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（E 是第 28 題的正解。）",
+   "F": "professional 是形容詞「專業的」。it is now professional to create very lifelike scenes without using real stunt people 在文法結構上可以成立，但意思會變成「現在不使用真人特技演員製作逼真場景，是符合專業的做法」。這是在評價做法是否專業，而本文並沒有討論這件事。前半句說 CGI 已廣泛應用於電影製作，接著是在說它帶來的新能力：現在「可以」不使用真人特技演員，就製作出非常逼真的場景。因此應選 possible（可能的、可以做到的）。（F 是第 23 題的正解。）",
+   "G": "called for 是動詞片語 call for（需要、要求）的過去式或過去分詞，it is now called for to create … 不是本句的句型。it is + 形容詞 + to V 要放形容詞；前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（G 是第 26 題的正解。）",
+   "H": "tried out 是動詞片語 try out（試做、試驗）的過去式或過去分詞，it is now tried out to create … 不合文法。it is + 形容詞 + to V 要放形容詞；前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（H 是第 24 題的正解。）",
+   "I": "necessity 是名詞「必要、需要」，不能直接填入 it is now ___ to create … 這個需要形容詞的句型，it is now necessity to create 不合文法。即使另外加上冠詞，改寫成 it is now a necessity to create …，意思也會變成「現在必須不使用真人特技演員來製作場景」。但文章只是說 CGI 已廣泛用於電影製作，讓不依靠真人特技演員製作逼真場景成為可能，並沒有說這是必要條件。因此應選 possible（可能的）。（I 是第 22 題的正解。）",
+   "J": "career 是名詞「職業、生涯」。it is + 形容詞 + to V 要放形容詞，it is now career to create 不合文法。前半句說 CGI 已廣泛用於拍片，所以現在「可以」不用真人特技演員就做出逼真場景，用 possible。（J 是第 27 題的正解。）"
   },
   "vocab": [
    [
@@ -604,7 +636,15 @@
   "key": "the realism and thrilling sensation:並列名詞,指真實特技的刺激感。",
   "opts": {
    "B": "sensation 感受,正確",
-   "D": "cost 為名詞,語法上可受 thrilling 修飾,但「刺激的代價」與 realism 並列、描述觀眾想要的特技效果,語意不合"
+   "D": "cost 為名詞,語法上可受 thrilling 修飾,但「刺激的代價」與 realism 並列、描述觀眾想要的特技效果,語意不合",
+   "A": "possible 是形容詞「可能的」。the realism and thrilling ___ of an actual stunt 中，空格和 realism 並列，前面又有形容詞 thrilling 修飾，要放名詞，thrilling possible 不合文法。觀眾想要的是真實特技帶來的真實感和刺激「感受」，所以用 sensation。（A 是第 29 題的正解。）",
+   "C": "risky 是形容詞「有風險的」。空格和 realism 並列，前面有形容詞 thrilling 修飾，要放名詞，thrilling risky 不合文法。觀眾想要的是真實特技帶來的真實感和刺激「感受」，所以用 sensation。（C 是第 21 題的正解。）",
+   "E": "witnessed 是動詞 witness（目睹、見證）的過去式或過去分詞，不能放在 thrilling 後面當名詞，thrilling witnessed 不合文法。空格和 realism 並列，要放名詞；觀眾想要的是真實特技的刺激「感受」，所以用 sensation。（E 是第 28 題的正解。）",
+   "F": "professional 可以當形容詞「專業的」，也可以當名詞「專業人士」。當名詞使用時，thrilling professional 在形式上可以組成名詞片語，但 the realism and thrilling professional of an actual stunt 會把「專業人士」和 realism（真實感）並列，還把它連到一場特技動作，無法表達本文要說的觀眾體驗。這句是在說觀眾仍然渴望真實特技帶來的真實感和刺激感受，所以應選 sensation（感受）。（F 是第 23 題的正解。）",
+   "G": "called for 是動詞片語 call for（需要、要求）的過去式或過去分詞，不能放在 thrilling 後面當名詞，thrilling called for 不合文法。空格和 realism 並列，要放名詞；觀眾想要的是真實特技的刺激「感受」，所以用 sensation。（G 是第 26 題的正解。）",
+   "H": "tried out 是動詞片語 try out（試做、試驗）的過去式或過去分詞，不能放在 thrilling 後面當名詞，thrilling tried out 不合文法。空格和 realism 並列，要放名詞；觀眾想要的是真實特技的刺激「感受」，所以用 sensation。（H 是第 24 題的正解。）",
+   "I": "necessity 是名詞「必要、需要」，接在 thrilling 後面，文法上可以成立。但 the realism and thrilling necessity of an actual stunt（真實特技的真實感與刺激的必要性）說不通：前面說的是觀眾 demand（想要）的東西，和 realism 並列的應該是特技帶給觀眾的體驗。觀眾想要的是真實特技的刺激「感受」，所以用 sensation。（I 是第 22 題的正解。）",
+   "J": "career 是名詞「職業、生涯」，接在 thrilling 後面，文法上可以成立。但 thrilling career of an actual stunt 會變成「真實特技的刺激職業」：職業屬於人，不屬於一個特技動作，而且和 realism 並列的應該是特技帶給觀眾的體驗。觀眾想要的是真實特技的刺激「感受」，所以用 sensation。（J 是第 27 題的正解。）"
   },
   "vocab": [
    [

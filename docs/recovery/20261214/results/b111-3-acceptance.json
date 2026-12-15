@@ -1,0 +1,142 @@
+{
+ "sweep": {
+  "desktop": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 197,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1237,
+   "multi": 0,
+   "ok": 40,
+   "bad": [],
+   "changed": 40,
+   "unexpected": [],
+   "q35C": {
+    "before": [],
+    "after": []
+   }
+  },
+  "phone": {
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 197,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1237,
+   "multi": 0,
+   "ok": 40,
+   "bad": [],
+   "changed": 40,
+   "unexpected": [],
+   "q35C": {
+    "before": [],
+    "after": []
+   }
+  }
+ },
+ "regression": {
+  "desktop": {
+   "diff": [
+    "review-all-111",
+    "review-wrong-111"
+   ],
+   "pass": 51
+  },
+  "phone": {
+   "diff": [
+    "review-all-111",
+    "review-wrong-111"
+   ],
+   "pass": 51
+  }
+ },
+ "view": {
+  "desktop": {
+   "vp": "desktop",
+   "errs": [],
+   "checks": [
+    {
+     "k": "111-26D",
+     "ok": true
+    },
+    {
+     "k": "111-28G",
+     "ok": true
+    },
+    {
+     "k": "111-29F",
+     "ok": true
+    },
+    {
+     "k": "111-30F",
+     "ok": true
+    },
+    {
+     "k": "111-35C",
+     "mineLines": 0,
+     "ok": true
+    },
+    {
+     "k": "111-28H",
+     "ok": true
+    },
+    {
+     "k": "111-29I",
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  },
+  "phone": {
+   "vp": "phone",
+   "errs": [],
+   "checks": [
+    {
+     "k": "111-26D",
+     "ok": true
+    },
+    {
+     "k": "111-28G",
+     "ok": true
+    },
+    {
+     "k": "111-29F",
+     "ok": true
+    },
+    {
+     "k": "111-30F",
+     "ok": true
+    },
+    {
+     "k": "111-35C",
+     "mineLines": 0,
+     "ok": true
+    },
+    {
+     "k": "111-28H",
+     "ok": true
+    },
+    {
+     "k": "111-29I",
+     "ok": true
+    }
+   ],
+   "hscroll": false
+  }
+ }
+}
