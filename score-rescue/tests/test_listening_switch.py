@@ -89,6 +89,7 @@ def test_every_switch_text_exists_in_source():
         assert '聽力模考' not in off and 'listening' not in off
 
 
+@pytest.mark.skipif(not (ROOT / 'gsat').is_dir(), reason='CI 的 Score Rescue 測試只取部分檔案（沒有 gsat/），無法執行完整整理；本機完整 checkout 與 Deploy site 的 PR 乾跑會執行')
 def test_real_stage_site_is_disabled_by_default(tmp_path):
     """實際執行 tools/stage_site.sh（Cloudflare Pages 與本機整理都走這裡）：沒有聽力頁 → 聽力文案與連結都不出現。"""
     import os
