@@ -40,6 +40,8 @@ jobs:
       # 和 Cloudflare Pages 共用同一支整理腳本，兩邊部署的內容相同
       - name: Stage site files
         run: bash tools/stage_site.sh _site
+        env:
+          LISTENING_DEFER: '1'
       # 聽力模考：教材在私有倉庫 score-rescue-audio，只在正式部署（push／手動）且設定了 LISTENING_REF 時，
       # 建置當下取出並放進 _site/score-rescue/listening/；不會寫進這個公開倉庫，PR 乾跑也不會取用。
       # 開關：Settings → Variables → LISTENING_REF（私有倉庫的 commit SHA 或 tag；留空＝不部署聽力）。
@@ -59,6 +61,9 @@ jobs:
           python3 _listening_src/site/tools/export_listening.py --out _site/score-rescue/listening
           rm -rf _listening_src
           test ! -e _site/score-rescue/listening/listening-paid.json
+      # 一律執行：有聽力頁才保留聽力文案與連結；沒有（未設定 LISTENING_REF、PR 乾跑）就換回上線前文字
+      - name: Apply listening switch
+        run: python3 tools/listening_switch.py _site
       - id: meta
         run: |
           echo "artifact_name=github-pages-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"

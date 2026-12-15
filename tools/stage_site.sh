@@ -57,4 +57,10 @@ https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 HEADERS
 fi
+# 聽力模考開關：沒有聽力頁就把聽力文案換回上線前文字（見 tools/listening_switch.py）。
+# GitHub Pages 正式部署會先設 LISTENING_DEFER=1，等聽力頁（可能）放進來之後再由 pages.yml 執行同一支腳本。
+# （GSAT 部署測試使用不含 Score Rescue 的縮小版 repo，沒有這支腳本，所以只在腳本存在時執行；正式 repo 一定有，由 Score Rescue 測試把關。）
+if [ "${LISTENING_DEFER:-}" != 1 ] && [ -f tools/listening_switch.py ]; then
+  python3 tools/listening_switch.py "$OUT"
+fi
 echo "已整理 $(find "$OUT" -type f | wc -l) 個檔案到 $OUT"

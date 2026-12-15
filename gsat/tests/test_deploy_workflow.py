@@ -68,6 +68,11 @@ def test_workflow_keeps_name_triggers_and_only_official_action_versions():
     assert re.findall(r'secrets\.(\w+)', t) == ['LISTENING_READ_TOKEN']
     lis = t.split('- name: Checkout listening mock (private)')[1].split('- name: Stage listening mock')[0]
     assert "if: github.event_name != 'pull_request' && vars.LISTENING_REF != ''" in lis and 'persist-credentials: false' in lis
+    # 聽力開關：整理網站時先延後，等聽力頁（可能）放進來之後一律執行開關（沒有聽力頁就換回上線前文案）
+    b = job_text('build')
+    assert "        run: bash tools/stage_site.sh _site\n        env:\n          LISTENING_DEFER: '1'\n" in b
+    sw = b.index('- name: Apply listening switch\n        run: python3 tools/listening_switch.py _site\n')
+    assert b.index('- name: Stage listening mock') < sw < b.index('actions/upload-pages-artifact')
     uses = sorted(re.findall(r'uses: (\S+)', t))
     assert uses == sorted(['actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/configure-pages@v5', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'])   # 版本不變、只用官方 actions
 
