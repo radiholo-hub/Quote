@@ -1,0 +1,549 @@
+{
+ "checks": [
+  [
+   "Q11 答案 B",
+   true
+  ],
+  [
+   "Q12 答案 B",
+   true
+  ],
+  [
+   "Q13 答案 A",
+   true
+  ],
+  [
+   "Q14 答案 C",
+   true
+  ],
+  [
+   "Q15 答案 D",
+   true
+  ],
+  [
+   "Q16 答案 D",
+   true
+  ],
+  [
+   "Q17 答案 C",
+   true
+  ],
+  [
+   "Q18 答案 C",
+   true
+  ],
+  [
+   "Q19 答案 B",
+   true
+  ],
+  [
+   "Q20 答案 A",
+   true
+  ],
+  [
+   "涵蓋 20 則非易錯錯選項（20）",
+   true
+  ],
+  [
+   "114-11C 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-11C 線索逐字在原文：None of them had any idea they were about to create a social innovation",
+   true
+  ],
+  [
+   "114-11C 線索逐字在原文：rapidly around the world",
+   true
+  ],
+  [
+   "114-11C 說明提到選項 had been spreading",
+   true
+  ],
+  [
+   "114-11C 說明提到正解 would spread",
+   true
+  ],
+  [
+   "114-11D 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-11D 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-11D 盤點等級 A",
+   true
+  ],
+  [
+   "114-12C 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-12C 線索逐字在原文：Unfortunately, it started pouring.",
+   true
+  ],
+  [
+   "114-12C 線索逐字在原文：squeezed into the living room",
+   true
+  ],
+  [
+   "114-12C 說明提到選項 disclosed",
+   true
+  ],
+  [
+   "114-12C 說明提到正解 disrupted",
+   true
+  ],
+  [
+   "114-12D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-12D 線索逐字在原文：The group was supposed to have a large-circle discussion in their beautiful garden.",
+   true
+  ],
+  [
+   "114-12D 線索逐字在原文：Unfortunately, it started pouring.",
+   true
+  ],
+  [
+   "114-12D 說明提到選項 fulfilled",
+   true
+  ],
+  [
+   "114-12D 說明提到正解 disrupted",
+   true
+  ],
+  [
+   "114-13B 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-13B 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-13B 盤點等級 A",
+   true
+  ],
+  [
+   "114-13C 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-13C 線索逐字在原文：periodically stopped their conversations to switch tables",
+   true
+  ],
+  [
+   "114-13C 線索逐字在原文：and deepen",
+   true
+  ],
+  [
+   "114-13C 說明提到選項 recover",
+   true
+  ],
+  [
+   "114-13C 說明提到正解 circulate",
+   true
+  ],
+  [
+   "114-14B 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-14B 線索逐字在原文：recording their insights on paper tablecloths",
+   true
+  ],
+  [
+   "114-14B 線索逐字在原文：the innovative discussion process",
+   true
+  ],
+  [
+   "114-14B 線索逐字在原文：a new form of collective effort",
+   true
+  ],
+  [
+   "114-14B 說明提到選項 kept track of",
+   true
+  ],
+  [
+   "114-14B 說明提到正解 gave rise to",
+   true
+  ],
+  [
+   "114-14D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-14D 線索逐字在原文：the innovative discussion process",
+   true
+  ],
+  [
+   "114-14D 線索逐字在原文：a new form of collective effort that transformed the depth, scope, and quality of their discussion",
+   true
+  ],
+  [
+   "114-14D 說明提到選項 looked out for",
+   true
+  ],
+  [
+   "114-14D 說明提到正解 gave rise to",
+   true
+  ],
+  [
+   "114-15A 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-15A 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-15A 盤點等級 A",
+   true
+  ],
+  [
+   "114-15C 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-15C 線索逐字在原文：None of them had any idea they were about to create a social innovation",
+   true
+  ],
+  [
+   "114-15C 線索逐字在原文：Since that rainy morning in Mill Valley",
+   true
+  ],
+  [
+   "114-15C 說明提到選項 further",
+   true
+  ],
+  [
+   "114-15C 說明提到正解 thus",
+   true
+  ],
+  [
+   "114-16A 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-16A 線索逐字在原文：sick to your stomach on a rocking boat or a bumpy car ride",
+   true
+  ],
+  [
+   "114-16A 線索逐字在原文：suddenly, progressing from a feeling of uneasiness to a cold sweat",
+   true
+  ],
+  [
+   "114-16A 說明提到選項 crash",
+   true
+  ],
+  [
+   "114-16A 說明提到正解 strike",
+   true
+  ],
+  [
+   "114-16B 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-16B 線索逐字在原文：suddenly, progressing from a feeling of uneasiness to a cold sweat",
+   true
+  ],
+  [
+   "114-16B 說明提到選項 flush",
+   true
+  ],
+  [
+   "114-16B 說明提到正解 strike",
+   true
+  ],
+  [
+   "114-17B 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-17B 線索逐字在原文：whether you are stationary or moving",
+   true
+  ],
+  [
+   "114-17B 線索逐字在原文：when these parts send conflicting information",
+   true
+  ],
+  [
+   "114-17B 說明提到選項 can hardly move",
+   true
+  ],
+  [
+   "114-17B 說明提到正解 do not match",
+   true
+  ],
+  [
+   "114-17D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-17D 線索逐字在原文：when these parts send conflicting information",
+   true
+  ],
+  [
+   "114-17D 線索逐字在原文：Your brain doesn’t know whether you are stationary or moving",
+   true
+  ],
+  [
+   "114-17D 說明提到選項 are rarely cued",
+   true
+  ],
+  [
+   "114-17D 說明提到正解 do not match",
+   true
+  ],
+  [
+   "114-18B 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-18B 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-18B 盤點等級 A",
+   true
+  ],
+  [
+   "114-18D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-18D 線索逐字在原文：One part of your balance-sensing system detects that your body is moving",
+   true
+  ],
+  [
+   "114-18D 線索逐字在原文：send conflicting information",
+   true
+  ],
+  [
+   "114-18D 說明提到選項 haven’t",
+   true
+  ],
+  [
+   "114-18D 說明提到正解 don’t",
+   true
+  ],
+  [
+   "114-19A 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-19A 線索逐字在原文：to help avoid the discomfort",
+   true
+  ],
+  [
+   "114-19A 線索逐字在原文：reserve seats where motion is felt the least",
+   true
+  ],
+  [
+   "114-19A 線索逐字在原文：You can also take medicine before your ride",
+   true
+  ],
+  [
+   "114-19A 說明提到選項 special opportunities",
+   true
+  ],
+  [
+   "114-19A 說明提到正解 preventive measures",
+   true
+  ],
+  [
+   "114-19D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-19D 線索逐字在原文：to help avoid the discomfort",
+   true
+  ],
+  [
+   "114-19D 線索逐字在原文：reserve seats where motion is felt the least",
+   true
+  ],
+  [
+   "114-19D 說明提到選項 significant advantages",
+   true
+  ],
+  [
+   "114-19D 說明提到正解 preventive measures",
+   true
+  ],
+  [
+   "114-20B 定稿與題庫現值相同",
+   true
+  ],
+  [
+   "114-20B 定稿與 12/13 學生頁逐字相同",
+   true
+  ],
+  [
+   "114-20B 盤點等級 A",
+   true
+  ],
+  [
+   "114-20D 目前為 C 未審舊稿（C 未審舊稿）",
+   true
+  ],
+  [
+   "114-20D 線索逐字在原文：reserve seats where motion is felt the least",
+   true
+  ],
+  [
+   "114-20D 線索逐字在原文：You can also take medicine before your ride",
+   true
+  ],
+  [
+   "114-20D 說明提到選項 after all",
+   true
+  ],
+  [
+   "114-20D 說明提到正解 as well",
+   true
+  ],
+  [
+   "引用片語逐字在原文：were about to create",
+   true
+  ],
+  [
+   "引用片語逐字在原文：Unfortunately, it started pouring",
+   true
+  ],
+  [
+   "引用片語逐字在原文：squeezed into the living room",
+   true
+  ],
+  [
+   "引用片語逐字在原文：was supposed to have a large-circle discussion in their beautiful garden",
+   true
+  ],
+  [
+   "引用片語逐字在原文：periodically stopped their conversations to switch tables",
+   true
+  ],
+  [
+   "引用片語逐字在原文：and deepen",
+   true
+  ],
+  [
+   "引用片語逐字在原文：recording their insights on paper tablecloths",
+   true
+  ],
+  [
+   "引用片語逐字在原文：the innovative discussion process",
+   true
+  ],
+  [
+   "引用片語逐字在原文：a new form of collective effort",
+   true
+  ],
+  [
+   "引用片語逐字在原文：Since that rainy morning in Mill Valley",
+   true
+  ],
+  [
+   "引用片語逐字在原文：progressing from a feeling of uneasiness to a cold sweat",
+   true
+  ],
+  [
+   "引用片語逐字在原文：the signals your brain receives",
+   true
+  ],
+  [
+   "引用片語逐字在原文：whether you are stationary or moving",
+   true
+  ],
+  [
+   "引用片語逐字在原文：send conflicting information",
+   true
+  ],
+  [
+   "引用片語逐字在原文：conflicting information",
+   true
+  ],
+  [
+   "引用片語逐字在原文：to help avoid the discomfort",
+   true
+  ],
+  [
+   "引用片語逐字在原文：detects",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：were about to create",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：Unfortunately, it started pouring",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：squeezed into the living room",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：was supposed to have a large-circle discussion in their beautiful garden",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：periodically stopped their conversations to switch tables",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：and deepen",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：recording their insights on paper tablecloths",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：the innovative discussion process",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：a new form of collective effort",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：Since that rainy morning in Mill Valley",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：progressing from a feeling of uneasiness to a cold sweat",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：the signals your brain receives",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：whether you are stationary or moving",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：send conflicting information",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：conflicting information",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：to help avoid the discomfort",
+   true
+  ],
+  [
+   "引用片語確實出現在說明中：detects",
+   true
+  ]
+ ],
+ "fail": []
+}
