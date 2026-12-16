@@ -1,0 +1,861 @@
+{
+ "batch": "114 第 38 題（detail 易錯 A、why；explain 38D）",
+ "source": "582bd2eaed40f62cd497549a3accf77b6fc6dd11:docs/recovery/20261214/proposals/114-31-34-38/v2/b114-4-proposal-v2.json",
+ "source_sha256": "ee55f7988596bc6ee0da3684b1c6a9316f57110429ec6bab39c846ff4c9aa8c7",
+ "base": "c3b43a8b0588778cc883f506e55ceec953e0005d",
+ "leafdiff": {
+  "detail_added": 3,
+  "detail_modified": 1,
+  "explain_added": 1,
+  "other": 0
+ },
+ "detail114": {
+  "before": "800ca012778ddc781709069c6ec2218a6990842e167df8b1991504a8a62e7008",
+  "after": "5ce5bfbc5a25a0d38b9604c108344f0d940bbd2fc4ddd34b621e5fbc29f010ae"
+ },
+ "explain114": {
+  "before": "60e91dbdb7e15529db7f6cdd298199e26dcfe21194211282c266d0bf1d5f075b",
+  "after": "c98eec80db7ccc163e283b57fd37c7774f88410f0d272a406918bede67b13454"
+ },
+ "builds_identical": true,
+ "build_changed": [
+  "exam-en/detail.js",
+  "exam-en/explain.js"
+ ],
+ "detail_js": {
+  "before": "38e451a330e166109e447893b1b568bff4d5b465cf89d795fd1700c9a281eb87",
+  "after": "1a891d9c942d944268fc27d64f891a9831532e7e6e73c0274178d1d89028fd60"
+ },
+ "explain_js": {
+  "before": "cda0dcf67d6f7b629d4d315f9f8886db2431b2211556d939d207398539f0ae35",
+  "after": "6886825c6216d5624e122e40dcd7ed9063a7f5b5bb494c8b0d939b324655b7d5"
+ },
+ "app_js": "66416f92fce65a1871951877827d61c5e64f0632b1b316285b6f7f69917b2c58",
+ "sweep": {
+  "phone": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 90,
+    "115": 202
+   },
+   "total": 1240,
+   "changedCards": [
+    "114-38A",
+    "114-38B",
+    "114-38D"
+   ],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  },
+  "desktop": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 90,
+    "115": 202
+   },
+   "total": 1240,
+   "changedCards": [
+    "114-38A",
+    "114-38B",
+    "114-38D"
+   ],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  }
+ },
+ "q38screens": {
+  "phone": {
+   "passed": "74/74",
+   "errors": 0,
+   "hscroll": false,
+   "checks": [
+    {
+     "name": "A review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "A review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 易錯清單 B",
+     "ok": true,
+     "info": "[\"B\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "A review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "A review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 A,正確答案 C"
+    },
+    {
+     "name": "A review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (A):第 1 段最後一句說的是「一名警察站在旁邊操作這個系統」。接在後面，This design 會指 Knight 提出的號誌。但下一段說這套裝"
+    },
+    {
+     "name": "A review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "A review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 易錯清單 B",
+     "ok": true,
+     "info": "[\"B\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "A review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "A review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 A,正確答案 C"
+    },
+    {
+     "name": "A review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (A):第 1 段最後一句說的是「一名警察站在旁邊操作這個系統」。接在後面，This design 會指 Knight 提出的號誌。但下一段說這套裝"
+    },
+    {
+     "name": "A 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "B review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 易錯清單 A",
+     "ok": true,
+     "info": "[\"A\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "B review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "B review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 B,正確答案 C"
+    },
+    {
+     "name": "B review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (B):第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。\"]"
+    },
+    {
+     "name": "B review-wrong 你選擇與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "B review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 易錯清單 A",
+     "ok": true,
+     "info": "[\"A\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "B review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "B review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 B,正確答案 C"
+    },
+    {
+     "name": "B review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (B):第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。\"]"
+    },
+    {
+     "name": "B review-all 你選擇與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C 答對時不出現在 review-wrong",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "C review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "C review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "C review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 作答回饋不變",
+     "ok": true,
+     "info": "✔ 答對了"
+    },
+    {
+     "name": "C review-all 你選擇",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "C 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "D review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "D review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "D review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 D,正確答案 C"
+    },
+    {
+     "name": "D review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (D):第 4 段討論的是自駕車可能讓傳統交通號誌不再必要，並提出未來車輛自行調整速度通過路口的新構想。若把 This design was ado"
+    },
+    {
+     "name": "D review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "D review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "D review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "D review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 D,正確答案 C"
+    },
+    {
+     "name": "D review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (D):第 4 段討論的是自駕車可能讓傳統交通號誌不再必要，並提出未來車輛自行調整速度通過路口的新構想。若把 This design was ado"
+    },
+    {
+     "name": "D 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    }
+   ]
+  },
+  "desktop": {
+   "passed": "74/74",
+   "errors": 0,
+   "hscroll": false,
+   "checks": [
+    {
+     "name": "A review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "A review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 易錯清單 B",
+     "ok": true,
+     "info": "[\"B\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "A review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "A review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 A,正確答案 C"
+    },
+    {
+     "name": "A review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (A):第 1 段最後一句說的是「一名警察站在旁邊操作這個系統」。接在後面，This design 會指 Knight 提出的號誌。但下一段說這套裝"
+    },
+    {
+     "name": "A review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "A review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 易錯清單 B",
+     "ok": true,
+     "info": "[\"B\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "A review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "A review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 A,正確答案 C"
+    },
+    {
+     "name": "A review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (A):第 1 段最後一句說的是「一名警察站在旁邊操作這個系統」。接在後面，This design 會指 Knight 提出的號誌。但下一段說這套裝"
+    },
+    {
+     "name": "A 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "A 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "B review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 易錯清單 A",
+     "ok": true,
+     "info": "[\"A\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "B review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "B review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 B,正確答案 C"
+    },
+    {
+     "name": "B review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (B):第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。\"]"
+    },
+    {
+     "name": "B review-wrong 你選擇與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "B review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 易錯清單 A",
+     "ok": true,
+     "info": "[\"A\"] [\"其他易錯選項\"]"
+    },
+    {
+     "name": "B review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "B review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 B,正確答案 C"
+    },
+    {
+     "name": "B review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (B):第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。\"]"
+    },
+    {
+     "name": "B review-all 你選擇與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "B 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C 答對時不出現在 review-wrong",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "C review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "C review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "C review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C review-all 作答回饋不變",
+     "ok": true,
+     "info": "✔ 答對了"
+    },
+    {
+     "name": "C review-all 你選擇",
+     "ok": true,
+     "info": "[]"
+    },
+    {
+     "name": "C 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "C 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "D review-wrong 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "D review-wrong 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "D review-wrong 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-wrong 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 D,正確答案 C"
+    },
+    {
+     "name": "D review-wrong 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (D):第 4 段討論的是自駕車可能讓傳統交通號誌不再必要，並提出未來車輛自行調整速度通過路口的新構想。若把 This design was ado"
+    },
+    {
+     "name": "D review-all 正解理由為新文字",
+     "ok": true,
+     "info": "正解 (C) This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。"
+    },
+    {
+     "name": "D review-all 寫入前為舊文字",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 整頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 易錯清單 B、A",
+     "ok": true,
+     "info": "[\"B\",\"A\"] [\"易錯選項\"]"
+    },
+    {
+     "name": "D review-all 寫入前易錯清單",
+     "ok": true,
+     "info": "[\"B\"]"
+    },
+    {
+     "name": "D review-all 原文線索不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 選項不變",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D review-all 作答回饋不變",
+     "ok": true,
+     "info": "✘ 你選 D,正確答案 C"
+    },
+    {
+     "name": "D review-all 你選擇",
+     "ok": true,
+     "info": "[\"你選擇 (D):第 4 段討論的是自駕車可能讓傳統交通號誌不再必要，並提出未來車輛自行調整速度通過路口的新構想。若把 This design was ado"
+    },
+    {
+     "name": "D 成績頁無舊正解理由",
+     "ok": true,
+     "info": ""
+    },
+    {
+     "name": "D 成績頁與寫入前相同",
+     "ok": true,
+     "info": ""
+    }
+   ]
+  }
+ },
+ "old_why_residual": "exam-en 全部 .js/.json/.html 搜尋舊正解理由與「紅黃綠三色燈至今各地都在用」：0 筆",
+ "a_level": {
+  "114": "108 → 110",
+  "D": "2 → 0"
+ },
+ "coverage": {
+  "y114": "90/198",
+  "all": "1240/2134"
+ }
+}
