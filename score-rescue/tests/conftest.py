@@ -43,12 +43,20 @@ STUB = """window.supabase={createClient:()=>{
     const p=d?new Promise(ok=>setTimeout(()=>ok(v),d)):Promise.resolve(v);p.eq=function(){return this};
     p.maybeSingle=async()=>fail(t)?{data:null,error:{message:'fail'}}:{data:null,error:null};return p};
   let cb=null;
-  return{auth:{getSession:async()=>{const u=user();cur=u;if(u)localStorage.setItem('%s',JSON.stringify({user:u}));return {data:{session:u?{user:u}:null}}},
+  return{auth:{getSession:async()=>{const u=user();cur=u;if(u)localStorage.setItem('%s',JSON.stringify({user:u}));return {data:{session:u?{user:u,access_token:'test-token'}:null}}},
     onAuthStateChange:f=>{cb=f;window.__sbEmit=(ev,s)=>{cur=(s&&s.user)||null;cb&&cb(ev,s)};return {data:{subscription:{unsubscribe(){}}}}},
     signInWithOtp:async()=>({}),signOut:async()=>{localStorage.removeItem('%s');cur=null;cb&&cb('SIGNED_OUT',null);return {}}},
     storage:{from:b=>({download:async p=>{const f=(K().files||{})[p];console.log('__dl:'+b+'/'+p);
       return (cur&&paid()&&b==='lessons'&&f!=null)?{data:new Blob([f]),error:null}:{data:null,error:{message:'not allowed'}}}})},
-    from:t=>({select:()=>q(t),insert:async row=>{console.log('__ins:'+(row&&row.name));return {error:null}},upsert:async()=>fail(t)?{error:{message:'fail'}}:{error:null}})}}};""" % (SB_TOKEN_KEY, SB_TOKEN_KEY)
+    from:t=>({select:()=>q(t),insert:async row=>{console.log('__ins:'+(row&&row.name));return {error:null}},upsert:async()=>fail(t)?{error:{message:'fail'}}:{error:null}})}}};
+(function(){const of=window.fetch.bind(window);window.fetch=async(u,o)=>{const m=String(u).match(/[/]functions[/]v1[/]paid-content[?]f=([^&]+)/);if(!m)return of(u,o);
+  const K=()=>window.__SBK||{};const f=decodeURIComponent(m[1]);console.log('__dl:paid-content/'+f);
+  const auth=((o||{}).headers||{}).Authorization||'';const k=K();const u0='user' in k?k.user:{email:'a@b.c',id:'1'};
+  const paid='paidUsers' in k?k.paidUsers.indexOf(u0&&u0.id)>=0:'paid' in k?k.paid:!!window.__SB_PAID;
+  const h={'Content-Type':'application/json','Cache-Control':'private, no-store'};
+  if(!u0||!/^Bearer /.test(auth))return new Response('{"error":"login_required"}',{status:401,headers:h});
+  if(!paid)return new Response('{"error":"not_paid"}',{status:403,headers:h});
+  const body=(k.files||{})[f];return body==null?new Response('{"error":"unavailable"}',{status:404,headers:h}):new Response(body,{status:200,headers:h})}})();""" % (SB_TOKEN_KEY, SB_TOKEN_KEY)
 
 
 
@@ -175,7 +183,7 @@ GATE_STUB = r"""window.__ins=window.__ins||[];window.__gateLog=[];window.supabas
       select:function(){window.__gateLog.push('select:'+t);var u=user();
         return Promise.resolve({data:(t==='paid_users'&&u&&G().paid)?[{email:u.email}]:[],error:null})}}},
     auth:{
-      getSession:function(){var u=user();return Promise.resolve({data:{session:u?{user:u}:null}})},
+      getSession:function(){var u=user();return Promise.resolve({data:{session:u?{user:u,access_token:'test-token'}:null}})},
       onAuthStateChange:function(f){cb=f;window.__gateEmit=function(ev,s){if(s)window.__GATE.user=s.user;cb&&cb(ev,s)};return {data:{subscription:{unsubscribe:function(){}}}}},
       signInWithOtp:function(o){window.__gateLog.push('otp:'+o.email+'>'+o.options.emailRedirectTo);return Promise.resolve({error:null})},
       signOut:function(){window.__GATE.user=null;window.__gateLog.push('signout');return Promise.resolve({error:null})}},
@@ -188,7 +196,18 @@ GATE_STUB = r"""window.__ins=window.__ins||[];window.__gateLog=[];window.supabas
         if(!u||!G().paid)return Promise.resolve({data:null,error:{message:'not allowed'}});
         return Promise.resolve({data:{signedUrl:'https://signed.test/'+b+'/'+p+'?token=t'},error:null})}}}}
   };
-}};"""
+}};
+/* 付費內容改由 Edge Function paid-content 提供：伺服器每次即時判定（沒登入 401、沒付費 403） */
+(function(){var of=window.fetch.bind(window);window.fetch=function(u,o){var m=String(u).match(/[/]functions[/]v1[/]paid-content[?]f=([^&]+)(&mode=ticket)?/);if(!m)return of(u,o);
+  var G=window.__GATE||{},f=decodeURIComponent(m[1]),ticket=!!m[2],u0='user' in G?G.user:{email:'paid@example.com',id:'u1'};
+  window.__gateLog.push((ticket?'ticket:':'download:')+'paid-content/'+f);
+  var h={'Content-Type':'application/json','Cache-Control':'private, no-store'};
+  var auth=((o||{}).headers||{}).Authorization||'';
+  if(!u0||!/^Bearer /.test(auth))return Promise.resolve(new Response('{"error":"login_required"}',{status:401,headers:h}));
+  if(!G.paid)return Promise.resolve(new Response('{"error":"not_paid"}',{status:403,headers:h}));
+  if(ticket)return Promise.resolve(new Response(JSON.stringify({url:'https://fn.test/paid-content?f='+f+'&t=x'}),{status:200,headers:h}));
+  var body=(G.files||{})[f];
+  return Promise.resolve(body==null?new Response('{"error":"unavailable"}',{status:404,headers:h}):new Response(body,{status:200,headers:h}))}})();"""
 
 
 def private_files():

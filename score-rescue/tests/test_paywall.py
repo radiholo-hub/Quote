@@ -117,8 +117,8 @@ def test_unpaid_cannot_download_even_if_forced(open_lesson):
 def test_paid_account_loads_private_content_and_signed_video(open_lesson, n):
     p = open_lesson(n, paid=True)
     p.wait_for_selector('#fakeLesson')
-    assert p.get_attribute('#l1video', 'src') == 'https://signed.test/lessons/lesson%d.mp4?token=t' % n
-    assert 'download:lessons/l%d.js' % n in log(p) and 'sign:lessons/lesson%d.mp4' % n in log(p)
+    assert p.get_attribute('#l1video', 'src') == 'https://fn.test/paid-content?f=lesson%d.mp4&t=x' % n
+    assert 'download:paid-content/l%d.js' % n in log(p) and 'ticket:paid-content/lesson%d.mp4' % n in log(p)
     assert p.evaluate('__pos.PR[0].id') == 'FAKE-PR'
 
 
