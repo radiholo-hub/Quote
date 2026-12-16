@@ -1,0 +1,270 @@
+{
+ "batch": "114 第 31–34 題 8 欄（新增 6、替換 2）",
+ "source": "582bd2eaed40f62cd497549a3accf77b6fc6dd11:docs/recovery/20261214/proposals/114-31-34-38/v2/b114-4-proposal-v2.json",
+ "source_sha256": "ee55f7988596bc6ee0da3684b1c6a9316f57110429ec6bab39c846ff4c9aa8c7",
+ "base": "582bd2eaed40f62cd497549a3accf77b6fc6dd11",
+ "explain114": {
+  "before": "93466a36c74ec04f6f9ab3e53e8686120bd0963a99a913f4def975811880d631",
+  "after": "60e91dbdb7e15529db7f6cdd298199e26dcfe21194211282c266d0bf1d5f075b"
+ },
+ "leafdiff": {
+  "added": 6,
+  "modified": 2,
+  "deleted": 0,
+  "verbatim": true
+ },
+ "builds_identical": true,
+ "build_changed": [
+  "exam-en/explain.js"
+ ],
+ "explain_js": {
+  "before": "d4242cf724464eaea394a828f019b009c4e2bf31c7d3c6c8806bb4cafcacda4a",
+  "after": "cda0dcf67d6f7b629d4d315f9f8886db2431b2211556d939d207398539f0ae35"
+ },
+ "app_js": "66416f92fce65a1871951877827d61c5e64f0632b1b316285b6f7f69917b2c58",
+ "sweep": {
+  "phone": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  },
+  "desktop": {
+   "checked": 2134,
+   "errors": 0,
+   "hscroll": 0,
+   "vis": {
+    "106": 86,
+    "107": 86,
+    "108": 86,
+    "109": 86,
+    "110": 228,
+    "111": 198,
+    "112": 88,
+    "113": 90,
+    "114": 88,
+    "115": 202
+   },
+   "total": 1238,
+   "changedCards": [],
+   "unexpectedCards": [],
+   "reg": {
+    "pass_": 51,
+    "fail": [],
+    "errors": [],
+    "textDiff": []
+   }
+  }
+ },
+ "tempview": {
+  "phone": {
+   "approved": "8/8",
+   "traps": "4/4",
+   "errors": 0,
+   "hscroll": false,
+   "checks": [
+    {
+     "k": "114-31A",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32A",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33B",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34A",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-31B",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32B",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33C",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34C",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-31C",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32D",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33D",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34D",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    }
+   ]
+  },
+  "desktop": {
+   "approved": "8/8",
+   "traps": "4/4",
+   "errors": 0,
+   "hscroll": false,
+   "checks": [
+    {
+     "k": "114-31A",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32A",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33B",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34A",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-31B",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32B",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33C",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34C",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-31C",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-32D",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-33D",
+     "type": "既有易錯",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    },
+    {
+     "k": "114-34D",
+     "type": "核准詳解",
+     "lines": 1,
+     "ok": true,
+     "noDraft": true
+    }
+   ]
+  }
+ },
+ "a_level": {
+  "114": "100 → 108",
+  "D": "8 → 2",
+  "C": "23 → 21"
+ }
+}

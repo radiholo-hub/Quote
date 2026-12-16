@@ -1,0 +1,104 @@
+{
+ "group1": {
+  "31": {
+   "existing": [
+    "D",
+    "A"
+   ],
+   "add": [
+    "B",
+    "C"
+   ],
+   "replace": [],
+   "trap": [
+    {
+     "opt": "A",
+     "kind": "表面同主題但接不起來",
+     "say": "A 也說這些旅館在改變,但 innovation 指設計上的創新,要到第三段 new chains now feature interior design 才展開;第一段還在介紹定義和起源。"
+    }
+   ]
+  },
+  "32": {
+   "existing": [
+    "C",
+    "B"
+   ],
+   "add": [
+    "A",
+    "D"
+   ],
+   "replace": [],
+   "trap": [
+    {
+     "opt": "B",
+     "kind": "表面同主題但接不起來",
+     "say": "前一句剛好講到牆壁是 plastic,很容易接 B 的 thin plastic walls。但 B 在講「缺點」(會聽到打鼾聲),這段卻是中性描述構造,段末還用正面語氣總結;B 屬於第四段的缺點清單。"
+    }
+   ]
+  },
+  "33": {
+   "existing": [
+    "A",
+    "C"
+   ],
+   "add": [
+    "B"
+   ],
+   "replace": [
+    "C"
+   ],
+   "trap": [
+    {
+     "opt": "D",
+     "kind": "表面同主題但接不起來",
+     "say": "D 也提到全球大城市,看似延續「擴散」,但後一句 Instead of the traditional… 要先有「改變、創新」的主題句才接得上;D 只描述現況,沒有提到改變。"
+    }
+   ]
+  },
+  "34": {
+   "existing": [
+    "B",
+    "D"
+   ],
+   "add": [
+    "A"
+   ],
+   "replace": [
+    "D"
+   ],
+   "trap": [
+    {
+     "opt": "C",
+     "kind": "表面同主題但接不起來",
+     "say": "C 也在講房間構造,但這段開頭已說 may not be suitable for everyone,後面列的都是缺點;中性的構造描述放這裡不合段落語氣。"
+    }
+   ]
+  }
+ },
+ "group2": {
+  "traps": [
+   {
+    "opt": "B",
+    "kind": "指涉對不上",
+    "say": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。"
+   }
+  ],
+  "why": "This design 要回指一種被全世界沿用的設計;第 3 段最後講 Potts 發明的三色燈系統,接上這句最順,紅黃綠三色燈至今各地都在用。",
+  "opts38": [
+   "C",
+   "B"
+  ],
+  "clues": [
+   {
+    "at": "p3",
+    "text": "A major breakthrough was the yellow light",
+    "say": "第 3 段:重大突破是黃燈。"
+   },
+   {
+    "at": "p3",
+    "text": "Potts’ three-color system",
+    "say": "第 3 段:段尾正是這個三色設計,This design 回指它。"
+   }
+  ]
+ }
+}
