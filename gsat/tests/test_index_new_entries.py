@@ -52,8 +52,20 @@ def keys(idx, eid):
     return {r['k']: r for r in idx['entries'][eid]['review']}
 
 
-def ruling(rec, eid, entry_pos, ctx_text, by='審核者'):
-    return {'by': by, 'verdict': 'confirmed', 'entry': eid, 'pos': entry_pos, 'form': rec['f'][0].lower(), 'c': rec['c'], 'ctx': VS.ctx_hash(ctx_text)}
+PARAS = [PASSAGE, 'A known fact.']
+OPTS = ['communicate', 'x', 'y', 'z']
+CTX_P1 = {'t': 'passage', 'i': 0, 'p': PASSAGE}
+CTX_STEM = {'t': 'stem', 'n': 1, 'stem': STEM, 'passage': PARAS}
+CTX_OPT_A = {'t': 'opt', 'n': 1, 'L': 'A', 'opt': 'communicate', 'stem': STEM, 'opts': OPTS, 'passage': PARAS}
+
+
+def ruling(rec, eid, entry_pos, ctx, by='審核者', verdict='confirmed'):
+    return {'by': by, 'verdict': verdict, 'entry': eid, 'pos': entry_pos, 'form': rec['k'].split('|')[-2], 'c': rec['c'], 'ctx': VS.ctx_hash(ctx)}
+
+
+def pend(data, eid, loc_part, form, nth=0):
+    e = build(data)['entries'][eid]['review']
+    return [r for r in e if loc_part in r['loc'] and r['k'].split('|')[-2] == form][nth]
 
 
 def test_default_build_without_legacy_ids_keeps_old_behaviour():
@@ -65,35 +77,30 @@ def test_new_entry_unconfirmed_has_zero_confirmed_and_all_hits_pending():
     idx = build(corpus())
     e = idx['entries']['communicate-v']
     assert e['total'] == 0 and e['records'] == [] and e['years'] == [] and e['questions'] == 0
-    assert len(e['review']) == 4 and all(r['r'] in ('pos', 'compound') for r in e['review'])        # 沿用 pos 欄位，不新增 amb
+    assert len(e['review']) == 4 and all(r['r'] in ('pos', 'compound') and r['c'] == 1 for r in e['review'])        # 沿用 pos 欄位，不新增 amb；每筆 c=1
     assert idx['entries']['known-adj']['total'] == 2                                                # legacy 不受影響
+    assert not any(k.startswith('_') for r in e['review'] for k in r)                                # 內部語境欄位不進公開索引
     assert 'amb' not in json.dumps(idx['meta'])
 
 
-def test_each_form_in_one_segment_is_its_own_pending_record():
-    ks = keys(build(corpus()), 'communicate-v')
-    assert any(k.endswith('|communicate') for k in ks) and any(k.endswith('|communicated') for k in ks)
-
-
-def one(idx_data, eid, loc_part, form):
-    e = build(idx_data)['entries'][eid]['review']
-    return [r for r in e if loc_part in r['loc'] and r['k'].endswith('|' + form)][0]
+def test_every_new_entry_hit_has_a_unique_stable_key_and_rebuild_is_reproducible():
+    a = build(corpus()); b = build(corpus())
+    ks = [r['k'] for e in a['entries'].values() for r in e['records'] + e['review'] + e['rejected'] if r['k'].split('|')[0] == 'communicate-v']
+    assert len(ks) == len(set(ks)) == 4
+    assert json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True)
 
 
 def test_valid_human_ruling_takes_effect_and_is_not_applied_to_siblings():
-    base = corpus(); rec = one(base, 'communicate-v', '第 1 段', 'communicate')
-    rv = {rec['k']: ruling(rec, 'communicate-v', 'v.', PASSAGE)}
-    probs = []; idx = build(corpus(rv), probs); e = idx['entries']['communicate-v']
+    rec = pend(corpus(), 'communicate-v', '第 1 段', 'communicate')
+    probs = []; e = build(corpus({rec['k']: ruling(rec, 'communicate-v', 'v.', CTX_P1)}), probs)['entries']['communicate-v']
     assert probs == [] and e['total'] == 1 and [r['k'] for r in e['records']] == [rec['k']] and e['records'][0]['reviewed'] == '審核者'
-    assert len(e['review']) == 3                                                                    # 同段的 communicated 與其他位置仍待審核
-    assert any(r['k'].endswith('|communicated') and '第 1 段' in r['loc'] for r in e['review'])
+    assert len(e['review']) == 3 and any(r['k'].split('|')[-2] == 'communicated' for r in e['review'])
 
 
-def test_rejected_ruling_moves_to_rejected_only_when_bound():
-    base = corpus(); rec = one(base, 'communicate-v', '題幹', 'communicate')
-    v = ruling(rec, 'communicate-v', 'v.', STEM); v['verdict'] = 'rejected'
-    e = build(corpus({rec['k']: v}))['entries']['communicate-v']
-    assert len(e['rejected']) == 1 and e['total'] == 0
+def test_rejected_ruling_moves_one_hit_only():
+    rec = pend(corpus(), 'communicate-v', '題幹', 'communicate')
+    e = build(corpus({rec['k']: ruling(rec, 'communicate-v', 'v.', CTX_STEM, verdict='rejected')}))['entries']['communicate-v']
+    assert len(e['rejected']) == 1 and e['total'] == 0 and len(e['review']) == 3
 
 
 @pytest.mark.parametrize('mut,why', [
@@ -101,32 +108,93 @@ def test_rejected_ruling_moves_to_rejected_only_when_bound():
     (lambda v: v.update(pos='n.'), '詞性'), (lambda v: v.update(form='communicated'), '詞形'), (lambda v: v.update(entry='express-v'), '詞條'),
     (lambda v: v.update(c=2), '次數'), (lambda v: v.update(c=True), '次數'), (lambda v: v.update(verdict='maybe'), 'verdict'), (lambda v: v.pop('ctx'), '語境')])
 def test_mismatched_or_incomplete_ruling_never_confirms(mut, why):
-    base = corpus(); rec = one(base, 'communicate-v', '第 1 段', 'communicate')
-    v = ruling(rec, 'communicate-v', 'v.', PASSAGE); mut(v)
+    rec = pend(corpus(), 'communicate-v', '第 1 段', 'communicate')
+    v = ruling(rec, 'communicate-v', 'v.', CTX_P1); mut(v)
     probs = []; e = build(corpus({rec['k']: v}), probs)['entries']['communicate-v']
     assert e['total'] == 0 and len(e['review']) == 4 and any(why in p for p in probs), probs
 
 
-def test_source_location_mismatch_leaves_pending():
-    base = corpus(); rec = one(base, 'communicate-v', '第 1 段', 'communicate')
-    v = ruling(rec, 'communicate-v', 'v.', PASSAGE)
-    wrong = rec['k'].replace('第 1 段', '第 2 段')                                                    # 裁定掛在別的位置
-    e = build(corpus({wrong: v}))['entries']['communicate-v']
-    assert e['total'] == 0 and len(e['review']) == 4
+def test_source_location_or_hit_id_mismatch_leaves_pending():
+    rec = pend(corpus(), 'communicate-v', '第 1 段', 'communicate')
+    v = ruling(rec, 'communicate-v', 'v.', CTX_P1)
+    for wrong in (rec['k'].replace('第 1 段', '第 2 段'), rec['k'].rsplit('|', 1)[0] + '|99', rec['k'].replace('|communicate|', '|communicated|')):
+        e = build(corpus({wrong: v}))['entries']['communicate-v']
+        assert e['total'] == 0 and len(e['review']) == 4, wrong
 
 
-def test_ruling_goes_stale_when_source_context_changes():
-    base = corpus(); rec = one(base, 'communicate-v', '第 1 段', 'communicate')
-    v = ruling(rec, 'communicate-v', 'v.', PASSAGE)
-    changed = PASSAGE.replace('here', 'there')
-    probs = []; e = build(corpus({rec['k']: v}, extra_text=changed), probs)['entries']['communicate-v']
+def test_ruling_goes_stale_when_source_paragraph_changes():
+    rec = pend(corpus(), 'communicate-v', '第 1 段', 'communicate')
+    v = ruling(rec, 'communicate-v', 'v.', CTX_P1)
+    probs = []; e = build(corpus({rec['k']: v}, extra_text=PASSAGE.replace('here', 'there')), probs)['entries']['communicate-v']
     assert e['total'] == 0 and any('語境' in p for p in probs)
 
 
+def test_option_ruling_goes_stale_when_stem_options_or_passage_change():
+    rec = pend(corpus(), 'communicate-v', '選項 (A)', 'communicate')
+    v = ruling(rec, 'communicate-v', 'v.', CTX_OPT_A)
+    assert build(corpus({rec['k']: v}))['entries']['communicate-v']['total'] == 1                    # 未變動：生效
+
+    def changed(mut):
+        d = corpus({rec['k']: v}); mut(d['exams'][0]['sections'][0]['groups'][0]); return build(d)['entries']['communicate-v']['total']
+    assert changed(lambda g: g['questions'][0].update(stem='Why must they not communicate?')) == 0       # 選項不變、題幹改變
+    assert changed(lambda g: g['questions'][0]['opts'].__setitem__(1, 'changed')) == 0              # 其他選項改變
+    assert changed(lambda g: g['passage'].__setitem__(1, 'Another sentence.')) == 0                 # 文章改變
+
+
+def test_bank_item_ruling_goes_stale_when_passage_or_bank_changes():
+    def data(passage='A ___ man and a ___ boy.', bank=('communicate', 'little'), reviews=None):
+        d = corpus(reviews)
+        d['exams'][0]['sections'] = [{'type': 'bank', 'groups': [{'passage': [passage], 'bank': list(bank), 'questions': [{'n': 1}, {'n': 2}]}]}]
+        return d
+    rec = [r for r in build(data())['entries']['communicate-v']['review'] if '字庫' in r['loc']][0]
+    ctx = {'t': 'item', 'kind': 'bank', 'L': 'A', 'blank': 2, 'item': 'communicate', 'bank': ['communicate', 'little'], 'passage': ['A ___ man and a ___ boy.']}
+    v = ruling(rec, 'communicate-v', 'v.', ctx)
+    assert build(data(reviews={rec['k']: v}))['entries']['communicate-v']['total'] == 1
+    assert build(data(passage='A ___ woman and a ___ boy.', reviews={rec['k']: v}))['entries']['communicate-v']['total'] == 0
+    assert build(data(bank=('communicate', 'tiny'), reviews={rec['k']: v}))['entries']['communicate-v']['total'] == 0
+
+
 def test_legacy_style_review_value_cannot_confirm_a_new_entry():
-    base = corpus(); rec = one(base, 'communicate-v', '第 1 段', 'communicate')
-    e = build(corpus({rec['k']: {'by': 'x', 'verdict': 'confirmed'}}))['entries']['communicate-v']
-    assert e['total'] == 0
+    rec = pend(corpus(), 'communicate-v', '第 1 段', 'communicate')
+    assert build(corpus({rec['k']: {'by': 'x', 'verdict': 'confirmed'}}))['entries']['communicate-v']['total'] == 0
+
+
+def para_corpus(text, reviews=None):
+    d = corpus(reviews)
+    d['exams'][0]['sections'] = [{'type': 'reading', 'groups': [{'passage': [text], 'questions': [{'n': 1, 'stem': 'Q?', 'opts': ['a', 'b', 'c', 'd']}]}]}]
+    return d
+
+
+def test_known_and_well_known_in_one_paragraph_are_separate_hits():
+    text = 'A known fact is well-known.'
+    new = {'express-v', 'communicate-v'}
+    e = bvi.build(para_corpus(text), legacy_ids=new)['entries']['known-adj']
+    revs = e['review']; assert len(revs) == 2 and len({r['k'] for r in revs}) == 2 and {r['r'] for r in revs} == {'pos', 'compound'}
+    first = [r for r in revs if r['r'] == 'pos'][0]
+    ctx = {'t': 'passage', 'i': 0, 'p': text}
+    e2 = bvi.build(para_corpus(text, {first['k']: ruling(first, 'known-adj', 'adj.', ctx)}), legacy_ids=new)['entries']['known-adj']
+    assert e2['total'] == 1 and len(e2['review']) == 1 and e2['review'][0]['r'] == 'compound'
+
+
+def test_same_form_twice_in_one_paragraph_is_ruled_independently():
+    text = 'We communicate, and we communicate again.'
+    revs = build(para_corpus(text))['entries']['communicate-v']['review']
+    assert len(revs) == 2 and len({r['k'] for r in revs}) == 2 and all(r['c'] == 1 for r in revs)
+    ctx = {'t': 'passage', 'i': 0, 'p': text}
+    one_ = revs[0]
+    e = build(para_corpus(text, {one_['k']: ruling(one_, 'communicate-v', 'v.', ctx)}))['entries']['communicate-v']
+    assert e['total'] == 1 and len(e['review']) == 1
+    e = build(para_corpus(text, {one_['k']: ruling(one_, 'communicate-v', 'v.', ctx, verdict='rejected')}))['entries']['communicate-v']
+    assert len(e['rejected']) == 1 and len(e['review']) == 1 and e['total'] == 0                      # 只排除其中一次，其他不受影響
+
+
+def test_two_different_forms_in_one_paragraph_are_independent():
+    text = 'They communicate and communicated.'
+    revs = build(para_corpus(text))['entries']['communicate-v']['review']
+    forms = {r['k'].split('|')[-2]: r for r in revs}; assert set(forms) == {'communicate', 'communicated'}
+    ctx = {'t': 'passage', 'i': 0, 'p': text}
+    e = build(para_corpus(text, {forms['communicated']['k']: ruling(forms['communicated'], 'communicate-v', 'v.', ctx)}))['entries']['communicate-v']
+    assert e['total'] == 1 and e['records'][0]['f'] == ['communicated'] and len(e['review']) == 1
 
 
 def test_legacy_entry_still_uses_old_ruling_format():

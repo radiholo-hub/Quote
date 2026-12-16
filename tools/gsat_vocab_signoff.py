@@ -199,10 +199,15 @@ def legacy_entry_ids(root=ROOT, pin=None):
     return frozenset(snap['entries']), frozenset(snap['phrases'])
 
 
-def ctx_hash(text):
-    """人工裁定綁定的「語境雜湊」：對實際來源語境（命中所在的題幹／選項／字庫項目／文章段落全文，空白正規化）算 SHA-256。
-    不是對題號、位置或詞形算，所以來源文字一變，雜湊就不同；雜湊本身不含也不洩漏原文。"""
-    return hashlib.sha256(('ctx\n' + ' '.join(str(text).split())).encode('utf8')).hexdigest()
+def ctx_hash(ctx):
+    """人工裁定綁定的「語境雜湊」：對明確的 canonical 結構（命中所在的題幹＋選項＋文章，或字庫項目＋字庫＋文章，或文章段落；
+    欄位名稱固定、字串空白正規化）算 SHA-256。結構化而非拼接字串，所以欄位邊界不會產生歧義；原文不存入裁定或公開索引。"""
+    def norm(x):
+        if isinstance(x, str): return ' '.join(x.split())
+        if isinstance(x, (list, tuple)): return [norm(i) for i in x]
+        if isinstance(x, dict): return {str(k): norm(v) for k, v in x.items()}
+        return x
+    return hashlib.sha256(('ctx/2\n' + canonical(norm(ctx))).encode('utf8')).hexdigest()
 
 
 def index_row_sha(row):

@@ -71,11 +71,11 @@ def build(data, legacy_ids=None, problems=None):
     def hit(text, base):
         """比對一段文字，回傳 {(entry, 小寫詞形): [原始詞形, ...]}，以及各比對是否需要待審核"""
         found = []
-        for low, raw, comp in tokens(text):
+        for ix, (low, raw, comp) in enumerate(tokens(text)):
             for eid in form_map.get(low, []):
                 amb = low in vocab['entries'][eid]['amb']
                 reason = 'compound' if comp else ('pos' if (amb or (new_ids and eid in new_ids)) else None)     # 連字號複合詞優先於詞性疑義:複合詞的原因(整體是另一個詞)比「也可能是別的詞性」更根本
-                found.append((eid, low, raw, reason))
+                found.append((eid, low, raw, reason, ix))
         return found
 
     n_questions = 0
@@ -93,10 +93,10 @@ def build(data, legacy_ids=None, problems=None):
                 # 1) 文章（每個題組只算一次，逐段記錄）
                 for pi, para in enumerate(g.get('passage') or []):
                     per = defaultdict(list)
-                    for eid, low, raw, reason in hit(para, None):
-                        per[(eid, reason, low if new_ids and eid in new_ids else None)].append(raw)
-                    for (eid, reason, fl), raws in per.items():
-                        recs[eid].append({'y': y, 'u': unit, 't': t, 'role': 'passage', 'qs': nums, 'loc': f'文章第 {pi + 1} 段', 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ctx': para})
+                    for eid, low, raw, reason, ix in hit(para, None):
+                        per[(eid, reason, low, ix) if new_ids and eid in new_ids else (eid, reason, None, None)].append(raw)
+                    for (eid, reason, fl, ix), raws in per.items():
+                        recs[eid].append({'y': y, 'u': unit, 't': t, 'role': 'passage', 'qs': nums, 'loc': f'文章第 {pi + 1} 段', 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ix': ix, '_ctx': {'t': 'passage', 'i': pi, 'p': para}})
                 # 2) 文意選填字庫／篇章結構選項句子（整個題組共用，每個選項只算一次）
                 if t in ('bank', 'structure'):
                     letter_to_blank = {L: n for n, L in correct.items()}
@@ -104,41 +104,43 @@ def build(data, legacy_ids=None, problems=None):
                         L = 'ABCDEFGHIJ'[i]
                         blank = letter_to_blank.get(L)
                         per = defaultdict(list)
-                        for eid, low, raw, reason in hit(item, None):
-                            per[(eid, reason, low if new_ids and eid in new_ids else None)].append(raw)
-                        for (eid, reason, fl), raws in per.items():
+                        for eid, low, raw, reason, ix in hit(item, None):
+                            per[(eid, reason, low, ix) if new_ids and eid in new_ids else (eid, reason, None, None)].append(raw)
+                        for (eid, reason, fl, ix), raws in per.items():
                             recs[eid].append({'y': y, 'u': unit, 't': t, 'n': blank, 'qs': nums, 'role': 'answer' if blank else 'distractor', 'loc': f'{"字庫" if t == "bank" else "選項句子"} ({L})',
-                                              'exact': t == 'bank' and len(tokens(item)) == 1, 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ctx': item})
+                                              'exact': t == 'bank' and len(tokens(item)) == 1, 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ix': ix, '_ctx': {'t': 'item', 'kind': t, 'L': L, 'blank': blank, 'item': item, 'bank': g['bank'], 'passage': g.get('passage')}})
                     continue
                 # 3) 一般題：題幹與每個選項
                 for q in g['questions']:
                     stem = q.get('stem') or ''
                     per = defaultdict(list)
-                    for eid, low, raw, reason in hit(stem, None):
-                        per[(eid, reason, low if new_ids and eid in new_ids else None)].append(raw)
-                    for (eid, reason, fl), raws in per.items():
-                        recs[eid].append({'y': y, 'u': unit, 't': t, 'n': q['n'], 'role': 'stem', 'loc': '題幹', 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ctx': stem})
+                    for eid, low, raw, reason, ix in hit(stem, None):
+                        per[(eid, reason, low, ix) if new_ids and eid in new_ids else (eid, reason, None, None)].append(raw)
+                    for (eid, reason, fl, ix), raws in per.items():
+                        recs[eid].append({'y': y, 'u': unit, 't': t, 'n': q['n'], 'role': 'stem', 'loc': '題幹', 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ix': ix, '_ctx': {'t': 'stem', 'n': q['n'], 'stem': stem, 'passage': g.get('passage')}})
                     for i, opt in enumerate(q.get('opts') or []):
                         L = 'ABCD'[i]
                         toks = tokens(opt)
                         per = defaultdict(list)
-                        for eid, low, raw, reason in hit(opt, None):
-                            per[(eid, reason, low if new_ids and eid in new_ids else None)].append(raw)
-                        for (eid, reason, fl), raws in per.items():
+                        for eid, low, raw, reason, ix in hit(opt, None):
+                            per[(eid, reason, low, ix) if new_ids and eid in new_ids else (eid, reason, None, None)].append(raw)
+                        for (eid, reason, fl, ix), raws in per.items():
                             recs[eid].append({'y': y, 'u': unit, 't': t, 'n': q['n'], 'role': 'answer' if correct[q['n']] == L else 'distractor', 'loc': f'選項 ({L})',
-                                              'exact': len(toks) == 1, 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ctx': opt})
+                                              'exact': len(toks) == 1, 'c': len(raws), 'f': sorted(set(raws)), 'r': reason, '_fl': fl, '_ix': ix, '_ctx': {'t': 'opt', 'n': q['n'], 'L': L, 'opt': opt, 'stem': stem, 'opts': q.get('opts'), 'passage': g.get('passage')}})
 
     # 人工審核結果（exam/vocab_reviews.js）：只有審核者（by 不可空白）確認或排除的比對才會改變統計；AI 不會自行決定
     reviews = data.get('reviews') or {}
-    entries = {}
+    entries = {}; seen_new = set()
     for eid in vocab['entries']:
         rs = recs.get(eid, [])
         for r in rs:
             r['k'] = '|'.join([eid, r['y'], r['u'], str(r.get('n') or ''), r['role'], r['loc']])
-            fl, ctx = r.pop('_fl'), r.pop('_ctx')
+            fl, ix, ctx = r.pop('_fl'), r.pop('_ix'), r.pop('_ctx')
             v = None
             if new_ids and eid in new_ids:
-                r['k'] += '|' + fl                       # 新詞條：每個詞形各自一筆，裁定不會一次確認同一段落內的其他命中
+                r['k'] += f'|{fl}|{ix}'                  # 新詞條：每一次實際命中各自一筆（詞形＋該段 token 序號），裁定不會確認其他命中
+                if r['k'] in seen_new: raise ValueError('新詞條裁定識別碼重複：' + r['k'])
+                seen_new.add(r['k'])
                 v = reviews.get(r['k'])
                 if v is not None:
                     bad = ruling_mismatch(v, dict(r, _ctx=ctx), eid, vocab['entries'][eid], fl)
