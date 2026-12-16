@@ -1,0 +1,691 @@
+{
+ "total": 135,
+ "passed": 135,
+ "kinds": {
+  "段落主題不合": 7,
+  "銜接線索不足": 1
+ },
+ "proposal_sha256": "ee55f7988596bc6ee0da3684b1c6a9316f57110429ec6bab39c846ff4c9aa8c7",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "選項庫 A 與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "選項庫 B 與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "選項庫 C 與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "選項庫 D 與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31 既有易錯為 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32 既有易錯為 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33 既有易錯為 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34 既有易錯為 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 既有易錯為 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "涵蓋 10 則",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "31B 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "31B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "31C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "32A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "32D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "33B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "33C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 目前值為 11/15 舊簡解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "34A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "34D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 結尾標示正解題號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 目前值為 11/15 舊簡解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "38A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 非正解非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "38D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 與 12/13 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 目前不在 traps",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 目前無文字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 現行 why 記錄正確",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 why v2 不同於現行",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 現行易錯 B 記錄正確",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 why v2 不引用文章外常識",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "工作區無修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 version",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 分類為教師指定",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 分類為教師指定",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 分類為教師指定",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 分類為教師指定",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "分類變更只有 34A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34A 由與上下文相反改為段落主題不合",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38A 與 12/13 逐字相同、U-8 結案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 why v2 = 教師核准全文 = v1 提案",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 易錯 B 維持",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32A、34A 提到替代正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33C 結論用 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "指涉詞：33C 含 Instead of the traditional、38D 含 This design 與 was adopted",
+   "ok": true,
+   "info": ""
+  }
+ ],
+ "v1_sha256": "4be4567bf48991c480a8a1277867486e5101dc8abc7e5c8f553b22fcf8eb8f7a",
+ "kinds_v2": {
+  "段落主題不合": 7,
+  "銜接線索不足": 1
+ }
+}

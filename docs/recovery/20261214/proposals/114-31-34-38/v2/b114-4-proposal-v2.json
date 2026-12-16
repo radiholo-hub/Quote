@@ -1,0 +1,224 @@
+{
+ "notice": "教師審查提案，尚未核准，禁止直接套用題庫",
+ "year": "114",
+ "questions": [
+  31,
+  32,
+  33,
+  34,
+  38
+ ],
+ "version": "v2",
+ "approved": false,
+ "status": "v2 教師確認稿：Q31–34 五則核准 v1 原文、32A／33C／34A 採教師修訂全文；38A 沿用 12/13 逐字、38D 採教師修訂全文；Q38 正解理由改用原文證據版；易錯 B 不變。文字已核准，尚未寫入",
+ "bank": {
+  "A": "In response to rising demands, these hotels are embracing a wave of innovation.",
+  "B": "The room’s thin plastic walls easily transmit the sound of snoring made by neighboring guests.",
+  "C": "The chambers are stacked side-by-side, two units high, with the upper rooms reached by a ladder.",
+  "D": "Today, they provide low-budget, overnight lodging in commerce centers in large cities worldwide."
+ },
+ "answers": {
+  "31": "D",
+  "32": "C",
+  "33": "A",
+  "34": "B",
+  "38": "C"
+ },
+ "existing_traps": {
+  "31": [
+   {
+    "opt": "A",
+    "kind": "表面同主題但接不起來",
+    "say": "A 也說這些旅館在改變,但 innovation 指設計上的創新,要到第三段 new chains now feature interior design 才展開;第一段還在介紹定義和起源。"
+   }
+  ],
+  "32": [
+   {
+    "opt": "B",
+    "kind": "表面同主題但接不起來",
+    "say": "前一句剛好講到牆壁是 plastic,很容易接 B 的 thin plastic walls。但 B 在講「缺點」(會聽到打鼾聲),這段卻是中性描述構造,段末還用正面語氣總結;B 屬於第四段的缺點清單。"
+   }
+  ],
+  "33": [
+   {
+    "opt": "D",
+    "kind": "表面同主題但接不起來",
+    "say": "D 也提到全球大城市,看似延續「擴散」,但後一句 Instead of the traditional… 要先有「改變、創新」的主題句才接得上;D 只描述現況,沒有提到改變。"
+   }
+  ],
+  "34": [
+   {
+    "opt": "C",
+    "kind": "表面同主題但接不起來",
+    "say": "C 也在講房間構造,但這段開頭已說 may not be suitable for everyone,後面列的都是缺點;中性的構造描述放這裡不合段落語氣。"
+   }
+  ],
+  "38": [
+   {
+    "opt": "B",
+    "kind": "指涉對不上",
+    "say": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。"
+   }
+  ]
+ },
+ "q38_decisions": {
+  "why_current": "This design 要回指一種被全世界沿用的設計;第 3 段最後講 Potts 發明的三色燈系統,接上這句最順,紅黃綠三色燈至今各地都在用。",
+  "why_v2": "This design 要回指一個具體、後來被世界各地沿用的設計。第 3 段最後一句介紹 Potts 的三色號誌系統，前一句還稱他發明的黃燈是「重大突破」（A major breakthrough）；把這句放在第 3 段最後，This design 就是 Potts 的三色系統，「後來被各地的紅綠燈設計採用」也和「重大突破」相呼應。",
+  "why_decision": "改用原文證據版，取代含「紅黃綠三色燈至今各地都在用」的 11/30 版本",
+  "trapB_current": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。",
+  "trapB_decision": "維持目前原文，不修改"
+ },
+ "display_note": "114 年第 31–34 題不在學生顯示規則內，寫入後要到第五批才顯示；第 38 題在 111–115 年閱讀第 35–46 題的既有顯示範圍內，38A 易錯與 38D 寫入後學生頁會立即顯示。",
+ "entries": [
+  {
+   "n": 31,
+   "L": "B",
+   "kind": "段落主題不合",
+   "clues": [
+    "initially meant for business professionals",
+    "A typical room of a capsule hotel",
+    "may not be suitable for everyone"
+   ],
+   "say": "B 說房間的薄塑膠牆會傳來隔壁房客的打鼾聲，講的是住膠囊旅館的缺點。但第 1 段還在介紹膠囊旅館是什麼、最初為誰設計（initially meant for business professionals），還沒開始談房間的構造，The room’s 也還沒有房間可以指；缺點要到第 4 段 may not be suitable for everyone 之後才列出。這裡用 D 的 Today 接前一句的 initially，說明膠囊旅館從「最初」給日本商務人士住，到「現在」遍及全球大城市的商業中心，最能收束第 1 段。（B 是第 34 題的正解。）",
+   "target": "explain/114.json /31/opts/B",
+   "current": "",
+   "status": "教師核准 v1 原文（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 31,
+   "L": "C",
+   "kind": "段落主題不合",
+   "clues": [
+    "initially meant for business professionals",
+    "A typical room of a capsule hotel"
+   ],
+   "say": "C 說膠囊房並排、上下兩層、上層要爬梯子，描述的是房間怎麼排列。但第 1 段在介紹膠囊旅館的定義和起源，還沒談到房間構造；第 2 段才用 A typical room of a capsule hotel 開始描述房間，C 放在第 1 段結尾，等於在介紹房間之前就先講房間怎麼堆疊。這裡用 D 的 Today 接前一句的 initially，從「最初」的用途接到「現在」遍及全球大城市，最能收束第 1 段。（C 是第 32 題的正解。）",
+   "target": "explain/114.json /31/opts/C",
+   "current": "",
+   "status": "教師核准 v1 原文（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 32,
+   "L": "A",
+   "kind": "段落主題不合",
+   "clues": [
+    "often fiberglass or plastic",
+    "Each capsule is equipped with",
+    "Such minimalist design"
+   ],
+   "say": "A 說需求增加促使膠囊旅館創新，這個方向在文章後面確實會談到，因此不能說「創新」必然與「極簡」矛盾。但第 2 段此處前一句正在描述艙壁材質，後一句接著介紹床墊、照明等室內設備，再以 Such minimalist design 總結房間構造。插入談市場需求和新設計的 A，會打斷連續的構造描寫。C 描述膠囊如何排列、上層如何進出，和前後都在講房間構造更連貫；A 則屬第 3 段引出新連鎖旅館設計的主題句。（A 是第 33 題的正解。）",
+   "target": "explain/114.json /32/opts/A",
+   "current": "",
+   "status": "教師修訂定稿（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 32,
+   "L": "D",
+   "kind": "段落主題不合",
+   "clues": [
+    "often fiberglass or plastic",
+    "Each capsule is equipped with"
+   ],
+   "say": "D 用 Today 說膠囊旅館現在遍及全球大城市的商業中心，談的是分布和用途。但第 32 題前一句講膠囊的牆用什麼材料，後一句講每個膠囊配有床墊和燈，前後都在描述房間構造；中間插入「現在開在哪裡」，會打斷描述。D 的 Today 也是要和第 1 段的 initially 對照，所以放在第 1 段結尾。（D 是第 31 題的正解。）",
+   "target": "explain/114.json /32/opts/D",
+   "current": "",
+   "status": "教師核准 v1 原文（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 33,
+   "L": "B",
+   "kind": "段落主題不合",
+   "clues": [
+    "New York, London, and Paris",
+    "Instead of the traditional bare pod-sized style, new chains now feature",
+    "may not be suitable for everyone"
+   ],
+   "say": "B 說薄塑膠牆會傳來鄰居的打鼾聲，是膠囊旅館的缺點。但第 3 段前面在講膠囊旅館擴散到世界各地的大城市，後一句 Instead of the traditional bare pod-sized style, new chains now feature … 說新的連鎖店改用新設計；中間需要一句帶出「改變、創新」，B 只講缺點，接不上後一句。缺點要到第 4 段 may not be suitable for everyone 之後才列出。（B 是第 34 題的正解。）",
+   "target": "explain/114.json /33/opts/B",
+   "current": "",
+   "status": "教師核准 v1 原文（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 33,
+   "L": "C",
+   "kind": "銜接線索不足",
+   "clues": [
+    "New York, London, and Paris",
+    "Instead of the traditional bare pod-sized style, new chains now feature",
+    "A typical room of a capsule hotel"
+   ],
+   "say": "C 說膠囊房並排、上下兩層、上層要爬梯子，屬於傳統膠囊房的構造。它確實能讓人想到後一句 Instead of the traditional bare pod-sized style，因此不能說 C 與後一句矛盾。但空格前一句談的是膠囊旅館已擴展到紐約、倫敦、巴黎等城市，後一句轉而介紹新連鎖旅館的創新設計。C 只是補充舊式房間的排列方式，沒有帶出新舊設計的轉變。A 的 embracing a wave of innovation 能承接旅館的發展並引出後一句的新設計，整段銜接更完整，所以用 A。（C 是第 32 題的正解。）",
+   "target": "explain/114.json /33/opts/C",
+   "current": "描述傳統艙房,與 Instead of 矛盾",
+   "status": "教師修訂定稿（2026-12-16），待寫入",
+   "current_note": "舊簡解（與 11/15 草稿相同，學生頁目前看不到），將被取代"
+  },
+  {
+   "n": 34,
+   "L": "A",
+   "kind": "段落主題不合",
+   "clues": [
+    "may not be suitable for everyone",
+    "leading to poor air flow",
+    "Also, you may have to share common facilities"
+   ],
+   "say": "A 說這些旅館因需求增加而開始創新，內容本身不一定與旅館存在缺點矛盾。但第 4 段的主題是膠囊旅館 may not be suitable for everyone（不一定適合每個人）的原因：前一句提到通風不良，後一句用 Also 補充需要共用浴室等設施，中間應該繼續列舉住宿缺點。A 突然轉到正面的創新趨勢，無法延續這份缺點清單。B 描述薄塑膠牆容易傳出隔壁房客的打鼾聲，才能與前後兩項缺點並列。（A 是第 33 題的正解。）",
+   "target": "explain/114.json /34/opts/A",
+   "current": "",
+   "status": "教師修訂定稿（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  },
+  {
+   "n": 34,
+   "L": "D",
+   "kind": "段落主題不合",
+   "clues": [
+    "may not be suitable for everyone",
+    "leading to poor air flow",
+    "Also, you may have to share common facilities"
+   ],
+   "say": "D 說膠囊旅館現在遍及全球大城市的商業中心，是中性的現況介紹，不是缺點。第 4 段在列舉膠囊旅館不適合某些人的原因：前一句講通風差，後一句用 Also 再補充要共用浴室，中間需要另一項缺點；D 放進來，Also 前面就不是缺點了。D 的 Today 是要和第 1 段的 initially 對照。（D 是第 31 題的正解。）",
+   "target": "explain/114.json /34/opts/D",
+   "current": "談現今優點用途,與缺點段不合",
+   "status": "教師核准 v1 原文（2026-12-16），待寫入",
+   "current_note": "舊簡解（與 11/15 草稿相同，學生頁目前看不到），將被取代"
+  },
+  {
+   "n": 38,
+   "L": "A",
+   "kind": "銜接線索不足",
+   "clues": [
+    "A police officer was stationed by the side to operate the system.",
+    "the project was immediately dropped",
+    "A major breakthrough was the yellow light"
+   ],
+   "say": "第 1 段最後一句說的是「一名警察站在旁邊操作這個系統」。接在後面，This design 會指 Knight 提出的號誌。但下一段說這套裝置裝設一個月後就發生爆炸，計畫立刻被放棄；文章雖然在第 3 段提到美國後來出現以英國號誌為基礎的各種版本，卻沒有說 Knight 的設計被世界各地採用，所以這一句接在第 1 段後面，銜接比較弱。相較之下，第 3 段最後一句直接介紹 Potts 的三色系統，前面還稱他發明的黃燈是「重大突破」，和「這個設計後來被各地採用」對應得更直接。",
+   "target": "detail/114.json q.38.traps 新增 opt A",
+   "current": "",
+   "status": "12/13 學生頁逐字救回，教師核准沿用（2026-12-16），待寫入",
+   "current_note": "目前無；U-8 已於 2026-12-16 由教師結案"
+  },
+  {
+   "n": 38,
+   "L": "D",
+   "kind": "語意不合",
+   "clues": [
+    "self-driving cars",
+    "traffic signals are no longer necessary",
+    "In the near future, we may experience a brand new form of traffic management!"
+   ],
+   "say": "第 4 段討論的是自駕車可能讓傳統交通號誌不再必要，並提出未來車輛自行調整速度通過路口的新構想。若把 This design was adopted in later traffic light designs across the world 放在這段最後，This design 缺少一個已經實施、且能合理連接「後來各地紅綠燈採用」的具體號誌設計；文末仍在推測未來，與 was adopted 表示的既成事實不合。相較之下，第 3 段最後明確介紹 Potts 的 three-color system，前面還稱黃燈是 A major breakthrough，放在第 3 段最後，指涉與時間關係都更自然。",
+   "target": "explain/114.json /38/opts/D",
+   "current": "",
+   "status": "教師修訂定稿（2026-12-16），待寫入",
+   "current_note": "目前無文字"
+  }
+ ],
+ "based_on": "v1 commit 3e58bc3e0bc7d85bb6f9f812df62c4062a90eef0",
+ "u8": "closed"
+}
