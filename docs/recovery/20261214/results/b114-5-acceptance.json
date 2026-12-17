@@ -1,0 +1,77 @@
+{
+ "batch": "第五批：114 年 Q11–34 學生顯示開放（app.js 一行）",
+ "base": "3598097c6ffe33575736112ec6d313b77bf4b32b",
+ "app_js": {
+  "before": "66416f92fce65a1871951877827d61c5e64f0632b1b316285b6f7f69917b2c58",
+  "after": "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e"
+ },
+ "builds_identical": true,
+ "build_changed": [
+  "exam-en/app.js"
+ ],
+ "json_leaf_changes": 0,
+ "app_diff": "@@ -266 +266 @@ function mineWhy(p,q,x){\n-  if(!t&&((y>=111&&y<=115&&n>=35&&n<=46)||(y===115&&n>=11&&n<=34)||(y===110&&n>=16&&n<=56)||(y===111&&((n>=11&&n<=30)||(n>=31&&n<=34))))&&x&&x.opts&&x.opts[a])t=x.opts[a];\n+  if(!t&&((y>=111&&y<=115&&n>=35&&n<=46)||(y===115&&n>=11&&n<=34)||(y===114&&n>=11&&n<=34)||(y===110&&n>=16&&n<=56)||(y===111&&((n>=11&&n<=30)||(n>=31&&n<=34))))&&x&&x.opts&&x.opts[a])t=x.opts[a];\n",
+ "cards": {
+  "phone": {
+   "changed": 108,
+   "changed_eq_108": true,
+   "approved_ok": 108,
+   "hidden_before": 108,
+   "traps_unchanged": 24,
+   "old_draft": [],
+   "draft_label": [],
+   "duplicates": [],
+   "q35_46_changed": [],
+   "other_changed": [],
+   "errors": 0,
+   "hscroll": 0,
+   "total": 1348,
+   "vis114": 198,
+   "reg": 51,
+   "textDiff": []
+  },
+  "desktop": {
+   "changed": 108,
+   "changed_eq_108": true,
+   "approved_ok": 108,
+   "hidden_before": 108,
+   "traps_unchanged": 24,
+   "old_draft": [],
+   "draft_label": [],
+   "duplicates": [],
+   "q35_46_changed": [],
+   "other_changed": [],
+   "errors": 0,
+   "hscroll": 0,
+   "total": 1348,
+   "vis114": 198,
+   "reg": 51,
+   "textDiff": []
+  }
+ },
+ "levels": {
+  "y114": {
+   "B": 67,
+   "A": 110,
+   "C": 21
+  },
+  "vis114": 198,
+  "vis114_levels": {
+   "B": 67,
+   "A": 110,
+   "C": 21
+  },
+  "all": {
+   "B": 816,
+   "C": 400,
+   "D": 480,
+   "A": 438
+  },
+  "visall": 1348
+ },
+ "coverage": {
+  "y114": "90/198 → 198/198",
+  "all": "1,240/2,134 → 1,348/2,134"
+ },
+ "note": "驗收比對基準：第 38 題寫入後（3598097）的全站點選結果"
+}
