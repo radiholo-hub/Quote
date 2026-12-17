@@ -1,0 +1,2023 @@
+{
+ "total": 401,
+ "passed": 401,
+ "proposal_sha256": "682f9391859ffc4ff445ec252498cad6db6d148c71a2dd170af2bd3d7db864fb",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "C 級 21 則全部列入",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "B 級 13 則全部列入",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "35D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "35D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "35D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37A 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41A 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "其他 B 級 54 則",
+   "ok": true,
+   "info": "{'Q1–10 詞彙': 30, 'Q11–34 易錯': 24}"
+  },
+  {
+   "check": "v2 version",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 notice 不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v1 檔案 SHA-256 與 v1 SHA256SUMS 相符",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 分類為教師指定（指涉對不上）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 狀態為教師修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 線索為教師全文所引用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 結論指 the state monopoly（D）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 分類為教師指定（指涉對不上）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 與 v1 不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 狀態為教師修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 線索為教師全文所引用",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 結論指 the state monopoly（D）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 與 v1 逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 線索與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 狀態為核准 v1 原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 目前值與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 寫入位置不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "C 級分類變更 0 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "C 級文字變更只有 45A、45B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "C 級核准 v1 原文 19 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35B 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35B 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 分類 範圍太小 → 與原文不符",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 說明全文不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37A 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37A 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38B 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38B 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39D 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39D 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40D 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40D 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41A 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41A 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42C 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42C 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43B 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43B 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44B 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44B 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 分類維持偷換概念",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 說明與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 現行文字為題庫易錯原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 引用英文皆在原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46D 現行文字與 v1 記錄相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46D 保留原文（文字、分類不變）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 已正式核准、不再等待確認",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "B 級保留 11 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "寫入範圍：explain 21、detail kind 36B、detail say 45C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v1→v2 差異只有 4 項",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "教師文字無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "exam-en 未修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 資料夾以外無修改",
+   "ok": true,
+   "info": ""
+  }
+ ],
+ "v1_sha256": "5cf6ef8197b11381ced89bf39da524a35acf9347f82fab761a4ec92ce9898c55",
+ "kinds_c_v2": {
+  "範圍太大": 2,
+  "與原文不符": 2,
+  "與原文相反": 2,
+  "偷換概念": 5,
+  "原文沒提": 4,
+  "語意不合": 3,
+  "範圍太小": 1,
+  "指涉對不上": 2
+ }
+}

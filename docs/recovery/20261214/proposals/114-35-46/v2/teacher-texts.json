@@ -1,0 +1,26 @@
+{
+ "_source": "教師 2026-12-17 第六批 v1 審查決定；以下文字與分類逐字採用",
+ "45A": {
+  "target": "explain/114.json /45/opts/A",
+  "kind": "指涉對不上",
+  "say": "This 後面說它很快讓國庫獲得大筆收入（filled the state treasury with huge revenues），同時也助長了伏特加的消費。前文先說皇帝建立了國家專賣制度（a state monopoly），接著規定只有政府可以生產伏特加，因此這兩項結果是在說明專賣制度帶來的影響。A 的 the alcohol 雖然出現在前一句，但只是被生產的酒類本身，不是這裡造成收入與消費變化的制度安排。所以 This 指的是 the state monopoly（D）。"
+ },
+ "45B": {
+  "target": "explain/114.json /45/opts/B",
+  "kind": "指涉對不上",
+  "say": "前一句的 the government 出現在 only the government was permitted to produce the alcohol（只有政府獲准生產這種酒）之中，因此 B 看起來有可能是 This 的指涉對象。但整段先介紹皇帝建立國家專賣制度（a state monopoly），再說明政府取得獨家生產權，後面則交代這項制度如何增加國庫收入並助長伏特加消費。This 承接的是前面這整項專賣安排，而不是單純指執行政策的政府，所以選 the state monopoly（D）。"
+ },
+ "36B": {
+  "target": "detail/114.json q.36.traps[opt=B].kind",
+  "kind_v1": "範圍太小",
+  "kind": "與原文不符",
+  "say_change": "不修改（原文全文不變）",
+  "reason": "圖 B 只有手臂，缺少原文描述的紅綠瓦斯燈，屬於缺少關鍵特徵，不是主旨題的範圍問題。"
+ },
+ "45C": {
+  "target": "detail/114.json q.45.traps[opt=C].say",
+  "kind": "偷換概念",
+  "kind_change": "不修改（維持偷換概念）",
+  "say": "第 4 段說，由於非法生產的劣質伏特加增加（the rise of illegal production of low-quality vodka），皇帝開始建立國家專賣制度（a state monopoly），並規定只有政府可以生產。可見 illegal production 是促使政府建立專賣制度的原因；後面 This soon filled the state treasury with huge revenues 說的是這項專賣制度帶來的結果，不是指非法製酒本身。所以 This 指 the state monopoly（D）。"
+ }
+}
