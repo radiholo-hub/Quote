@@ -63,7 +63,7 @@ def test_111_has_46_text_signed_explanations_that_state_the_ai_assisted_review_a
     assert [k for k in Y111 if k not in ex] == []
     for k in Y111:
         e = ex[k]
-        assert e['status'] == 'reviewed' and e['reviewer'] == '教師（負責人）' and e['reviewedAt'] == '2026-12-09', k
+        assert e['status'] == 'reviewed' and e['reviewer'] == '教師（負責人）' and e['reviewedAt'] == ('2026-12-14' if k == '111-37' else '2026-12-09'), k      # 111-37 於 2026-12-14 做過單題最小文字修訂簽核,其他 45 題仍是 2026-12-09
         n = e['reviewNotes']
         assert 'AI 輔助內容審查' in n and '負責人最終核准' in n and '並非逐項人工審閱' in n, k                # 如實記錄審核方式，不宣稱逐項人工審閱
         assert '音檔、完整詞條與延伸練習未經教師審核' in n and '音檔狀態以 signoff 的 audio 區塊為準' in n, k

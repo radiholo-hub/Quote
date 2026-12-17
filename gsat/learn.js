@@ -141,7 +141,7 @@ window.GSATLearn = (function () {
     const signed = e.status === 'reviewed';
     const s4 = h('div', {}, e.words.map(w => wordCard(w, { noLink: false, signedScope: signed })));
     if (e.phrases.length) s4.append(h('div', { class: 'sub' }, '這題用到的片語'), h('ul', { class: 'colls' }, e.phrases.map(p => { const x = V.phrases[p]; return h('li', {}, spk(x.t, x.t), h('b', {}, ' ' + x.t), h('span', { class: 'fine' }, '　' + x.zh)); })));
-    if (e.notes && e.notes.length) s4.append(h('div', { class: 'sub' }, '重點字詞(尚未建立詞條,草稿)'), h('ul', { class: 'colls', 'data-role': 'notes' }, e.notes.map(n => h('li', {}, h('b', {}, n.t), h('span', { class: 'fine' }, (n.pos ? ' ' + n.pos : '') + (n.zh ? '　' + n.zh : '')),
+    if (e.notes && e.notes.length) s4.append(h('div', { class: 'sub', 'data-role': 'notes-label' }, signed ? '重點字詞（文字已審核；完整單字詞條尚未建立）' : '重點字詞（草稿，待審核；完整單字詞條尚未建立）'), h('ul', { class: 'colls', 'data-role': 'notes' }, e.notes.map(n => h('li', {}, h('b', {}, n.t), h('span', { class: 'fine' }, (n.pos ? ' ' + n.pos : '') + (n.zh ? '　' + n.zh : '')),
       n.note ? h('div', { class: 'fine' }, n.note) : null, n.coll && n.coll.length ? h('div', { class: 'fine' }, '搭配:' + n.coll.join(' / ')) : null))));
     if (e.grammar) s4.append(h('div', { class: 'sub' }, '文法補充'), h('p', { 'data-role': 'grammar' }, e.grammar));
     // 5 衍生字與延伸

@@ -1,0 +1,3248 @@
+{
+ "audioManifest": {
+  "cores": {
+   "00ef3362a9769a537ad6ac32e283a52cfecab522533bfc547724554a124a28db": [
+    "communicator-n"
+   ],
+   "010b70c780026815f4c7c452b021d8ad4bb6aad1bcd0d8a8a0d28b80742b97f7": [
+    "phrase:a-dozen"
+   ],
+   "05888d5c1dc758b83ea495e1668d46952572b8105762097a3ebbb384e13a1508": [
+    "tight-adj"
+   ],
+   "063c29ba099b3cc26991ea984d51c19ede9a3ded81bc19f487a58a02f691ef5a": [
+    "grave-adj"
+   ],
+   "0656e7e57ba9297e1138da0f27cadb1af80d3766f79d6166c5c312bb49ca1b8a": [
+    "communicate-v"
+   ],
+   "065c713185ed474c77b0d8ac0463e1df33e70d94b63dfe55c2bd902a85cec84a": [
+    "phrase:such-a-that"
+   ],
+   "06ba4ecfb09476e04db75b55ea5339e4c710295ce8447d7d7d5a1b76b7abac0b": [
+    "passionately-adv"
+   ],
+   "0b3863daccdfc3686c237886f850e745798a2d1f1023a3f9c3d65c884dcf5f4d": [
+    "official-adj"
+   ],
+   "0cc240a7c3b0098558cc5ef2f65401b8a0cca37d213cb565277fee4297cbdc9a": [
+    "passion-n"
+   ],
+   "0eec4fdc0c45d7e5c3dbc0e6a6ab794115890dce25cee00f845c1d5f8680ce7f": [
+    "mock:s0"
+   ],
+   "10e7647b33a207ce83386f5fbe1c043fbfe0c2967ef7c10f8066ab590522a537": [
+    "dread-v"
+   ],
+   "1116040b18e1b91f53278d772188b6313be864dbbcc272f1fde1217f80d497d6": [
+    "initiate-v"
+   ],
+   "124f2061b14cbc3962cf8834017673df106fe2f2a29b390f236b373c1d8dc61b": [
+    "grave-adj"
+   ],
+   "1257e502ab64007c2038b2143fe11c85dc0144b721e877f9564062fded8d39de": [
+    "official-adj"
+   ],
+   "132f4bf10cf4aa6d7e8dc446a64201af666adf8d4b099f55a25060a80516ba5d": [
+    "initial-adj"
+   ],
+   "13656f7e9dd5ffb375c3c743be3175f3804e4166a7d69c8936d42d152c5ea8cb": [
+    "vacant-adj"
+   ],
+   "13d7c7c7e670df6c76c657ee0bdf792342611603705da3c597b06da1b5116588": [
+    "communication-n"
+   ],
+   "13e565d6140a6c0db373afd452183bfccaca1b6941c89764379557cb88277179": [
+    "struggle-v"
+   ],
+   "1491cb2a61fb49fbf310f2ae0637e945023548f93c9e5363dac63af66a01b243": [
+    "alternatively-adv"
+   ],
+   "14c076466fe88ec9832f67b6ae509b46e9125acadb790e710ee2d7f19ad25865": [
+    "condemn-v"
+   ],
+   "15f879a09a1b48376b7b5ab68d6805273c178a7c0c488e8637a295ebfbf5a88c": [
+    "instant-adj"
+   ],
+   "165e640e0f818afbf73d0e22042cf367292e248c156115b68200a4554ee46a91": [
+    "tighten-v"
+   ],
+   "1837d773dce31f6d71b016b683cb882958dd18a14905c29f3c9bbf8f03e1030c": [
+    "tight-adj"
+   ],
+   "1b054e31bfbbf7dacb102af4ae8669b2e05c5a6921f7901d411a4f1880f25a66": [
+    "amateurish-adj"
+   ],
+   "1b938cf9a652922db3ddaf77c066dbb82e9152585ab2e80e842091701d25191d": [
+    "dread-v"
+   ],
+   "1bdbef2014179eb6782bb34e66e2b1a716857d3c85121f422fbc915fb24d5bd7": [
+    "tightness-n"
+   ],
+   "1cbcb1f7d15a4a423b0f22b87f6ad887578139956771d24abecacb0ab9fe5371": [
+    "integration-n"
+   ],
+   "1d0cb7594e98c5d13f489c30f73ff2a7f03962ac253230b77fe06f82074e3f64": [
+    "vacant-adj"
+   ],
+   "1e0bfa08ad1a2aef357f8d103e5ac08c47fac580495d75e6fb867cb5cf8dea02": [
+    "vacancy-n"
+   ],
+   "1e3f2679df5574e28822c691d2a5d9e37009e3656f10d54bd71f0fc889643412": [
+    "phrase:board-the-bus"
+   ],
+   "1ef2daf74a4a8a30d0bf38d1813c0dee71e5ecac0b9fb38827f07c1c5b58dbdf": [
+    "mock:r1"
+   ],
+   "208398db7549f73b3047a6aebec2a712c0fa51b1745f4855cc5ad0e1b15c9e0e": [
+    "harsh-adj"
+   ],
+   "223826e19caafada9ab3095d82aa84d720afd5bc7cd9d8081532996a3df15c3c": [
+    "instant-adj"
+   ],
+   "258d275017038932284ff4e35f72abeea4b33c300e858880b443dec360f9163f": [
+    "tightly-adv"
+   ],
+   "26100c66dfdc729926642b58be376479910fab111243679e4c5322f57a51fad6": [
+    "provision-n"
+   ],
+   "26698f1e71078e09ef153fe0b81aa35b07ebf8a38b8732b87294be4a310d5fae": [
+    "tighten-v"
+   ],
+   "277bdd73fde6c942e0cc4bad4f04e2118d0587160d750a0e74a5567662f2b840": [
+    "shatter-v"
+   ],
+   "289e123809db91401101463b708fca85b92b74d04254b913cfeca85ad1eff8b0": [
+    "impact-n"
+   ],
+   "28f99afadf2e898cf9e32fd78c19c929f07a83180df4671a5bab033144c4a647": [
+    "overturn-v"
+   ],
+   "28ff3215d932fd1493a3b414e604ba74ca669af256a15ef6bc112c932f114f85": [
+    "mock:s0"
+   ],
+   "29d430f14e9e0dd067838d50bc3b3204a1128684f3b91b806fbdce1aba89ad7a": [
+    "assault-v"
+   ],
+   "2ccbd9edf44f15cdab14a70f03fd9c9218b5766f088dec52687e3c9a878f0439": [
+    "amateur-adj"
+   ],
+   "30ce1f56a59f4722c4a6936dd83af15fe6db797bad9329fc8c1804cf3e67a213": [
+    "tightness-n"
+   ],
+   "31f5d2315e1b40b9147c251369829bacf89e921b5ffbed3dbb17f6cf21805480": [
+    "communicative-adj"
+   ],
+   "32d30eda35051c0f5afa4d3279da5a161db9c52e9e44154a63ca901deeb7ffeb": [
+    "tightly-adv"
+   ],
+   "337cf47ce866c29d5e2d72fb64a31c2d885f122c848dffc0ac6b0341b61a4f23": [
+    "crash-v"
+   ],
+   "36771a0e7e30e292fe8c8055714b5079409ab659881e1d79546970514dab4fc7": [
+    "hasty-adj"
+   ],
+   "3aaee59b5d0757f530ffc944ae82c6028074be70ff528fc446ea783734bb69cc": [
+    "consumption-n"
+   ],
+   "3d4706c8c77820d9eeb9962d899b70a05cc5330ccd5123fc52b2c31ba5243225": [
+    "mock:c1"
+   ],
+   "40d6d23264b23a005799027a44367cde4a2214e4b3c9e8bc2245f9bd9d029369": [
+    "phrase:raise-concerns"
+   ],
+   "42a34d688a4affb3c352bab173f8eac83592be74467e8f49609b4e5b03fc4887": [
+    "consume-v"
+   ],
+   "42fa7fd5772f2f2007a47905cb8263b8519fcb64e5eceaa5526185980d4d7228": [
+    "phrase:of-her-own"
+   ],
+   "430606fea863db79c9e188c037b20ce40fdbc75dc86dddf372e3225c8b753261": [
+    "communicator-n"
+   ],
+   "435a02fe6b438f838dcae2eaa8ea679ab703720e2b5938edf237aac0b506ef1b": [
+    "passionate-adj"
+   ],
+   "46e6885f425b01d98e16e5a708457b8b0d2f0b7a438517eb9ac9f32858d501c6": [
+    "vacate-v"
+   ],
+   "47dfc23257388a207f98bbae9022e5c1a59b8746f3a9f53b2467c6f795facbac": [
+    "assault-v"
+   ],
+   "485c793c8b654fd1d19f1f9e5f72a8432832f272a6c0829f8f09521e0014f309": [
+    "vacant-adj"
+   ],
+   "496208cc2ce575159c84c4966893932dd77ee3b47b5698d7bdfe08e455d89c07": [
+    "vacancy-n"
+   ],
+   "4b75c31954516adc6684b2063ca9ae7622d1b30950c5e8d8881aba72bd40f9b0": [
+    "elbow-v"
+   ],
+   "4d0da59c4344d534d29c7c729aed33a5049cacf920c1d0472ac12c80509f798a": [
+    "passionately-adv"
+   ],
+   "4f38dc3f01da6223c4351a4fb0c5ca40d2650ed00ef0dcbbd5f32a3a83ec81ed": [
+    "initially-adv"
+   ],
+   "4fb6d23d579fbf20d45e2844c5073c24395e719d2c97cbf658bf4a9f3c6fe6f3": [
+    "brutal-adj"
+   ],
+   "4fed197c2af4f0b96be7dc8e3c56630a9cb7513ee0bbddea66f2aad94ff2956d": [
+    "swift-adj"
+   ],
+   "52cbf5ac7ea0b2b561d9d67acb3d396fc7f0e9889494fe12fdca5014b1c04a72": [
+    "tighten-v"
+   ],
+   "52eebc99235f78bcf382fe1bec39fbf66c002e29dfe82152c1638b8f0be5986d": [
+    "fundamentally-adv"
+   ],
+   "55d635300799f1b1c869a3844c1b20bcaf12522e9296d8ca082c67ddac3993bf": [
+    "diligent-adj"
+   ],
+   "56adce09f180e72d836c48519f5a5fbcddf9db6fcc6c66da8706422edb19782b": [
+    "impact-n"
+   ],
+   "571294787b4187c2a6bc100b1035531974f74dbc928e04cf1c2bf017b58a2b62": [
+    "communicate-v"
+   ],
+   "59ef7525fce9f4bb20068a19a6bd2c836edfe94e166e96427c522afe6dc86cd0": [
+    "consumption-n"
+   ],
+   "5bfb817cd36e9c2ab67aea59d904734550139168d0360e1e9eb8282468e69aa0": [
+    "vacate-v"
+   ],
+   "5e8fb2d6e4dd333df530466b86bafc275eebcb9aaa70c60567f4792037c6d07d": [
+    "tight-adj"
+   ],
+   "5ea56831e9c50b285d31e8de17fa93f24053dc4fbf6a8ddedda9d16ec6297191": [
+    "dreadful-adj"
+   ],
+   "62476f3d276b668660318f70b905d132d54c44bafcf5481196d3d1185bcbcb0b": [
+    "dimension-n"
+   ],
+   "62e9089ecda02a0cc3f70991985e456c19562a7ac71e02f0cab4122a668b8f76": [
+    "integration-n"
+   ],
+   "6793989fb9b0eabf2a5c9a57de479f49c9cc6310ed9e1e9aed071e2d69f01bc3": [
+    "tight-adj"
+   ],
+   "69d81ed58c608a4f6c1d558613c6a671fb78ff7166c3c4cf6da479053f27a1f7": [
+    "consumer-n"
+   ],
+   "6a9ef6d809ffaacc34a25b80fdc0d3cb3eff2932077256e262dc3f152f5290cf": [
+    "consumer-n"
+   ],
+   "6ae7e2fc9980b1e663342778424421c2a864a0a6befff14d66483f4020c8465c": [
+    "amateur-adj"
+   ],
+   "6e2ff209e26813191959b62236b217bbb4a58b61ec283a91e7a0699c80837588": [
+    "elementary-adj"
+   ],
+   "6e981d64baccc7d3bae42ae4d02e4ab8b8a64592835cc21b6f60d16740e36f25": [
+    "mock:c1"
+   ],
+   "6f66787e5462679d915cec1f8e26c5e787a7638c6f7c3e1d6b133cec355a0ae2": [
+    "phrase:devote-oneself"
+   ],
+   "6fa311ec01f26f0eaf426d2de87ed32ceaaac8d4f2d929381327f13e9fad9d90": [
+    "inspiration-n"
+   ],
+   "7093b4c33eca60c709af06828448a310afe0dfa91ee8dbecbdc23f74a2a7de06": [
+    "escape-v"
+   ],
+   "71e435aad14dab0f9e243938bc62bb494956ca072bd100379948f41b731d3c37": [
+    "initially-adv"
+   ],
+   "74d0f036f79664a3f31544e8ef5b9fb987d4e28b34b6c78d0a334181b8e0a5ac": [
+    "communication-n"
+   ],
+   "75cdf7b51f083173bc06dcd65c38b0a15b6f80fe4463fb23e2c2cc3541c45791": [
+    "consumption-n"
+   ],
+   "788048995f7ad68398f3e22579e4e6057127d98c5cdb59e7ed14a83352b19a1c": [
+    "dread-v"
+   ],
+   "78a9221d2f7fc011ad5be0d7f9e406974d39030af2c1b29b93e8b21ff57f2806": [
+    "mock:r0"
+   ],
+   "78aa501d71a684e010baf73c87441d7685d4d0fc1ab3ba12b455e395769a5686": [
+    "resource-n"
+   ],
+   "78ddc014f7bdf31ce6599597aa4415746e108db5d4e16b465a51d0f30b04110b": [
+    "dread-v"
+   ],
+   "78eab565b212799d1ab35cd4ede364bf96d5d7ce1814ff36d8ae4f0c073aa1d6": [
+    "passion-n"
+   ],
+   "795f6dca00b508496ea74a416a44adb1efbc80e8b29b663050e0c37f0be103d0": [
+    "communicative-adj"
+   ],
+   "797b6973322a166fde952570a464742d334874cbf40db60dbd271e072ca38191": [
+    "elbow-v"
+   ],
+   "79cc50e9ae70f28680c926d4e2aca7fd847ab1569b5dc38fd61d8ce9a4106a8f": [
+    "tightly-adv"
+   ],
+   "7be17403c97ec0084e7d8072e0256d11c52d86ae422ad165abf32dd8a2176e42": [
+    "communication-n"
+   ],
+   "7d8ebf68777fa9497c7a1bc2b8728518e91e104eefc374b6a91462a561b48082": [
+    "dimension-n"
+   ],
+   "7e0f8897492418521e9e66cb230d00924ebd3816dc8fecac8e642bc7941b9438": [
+    "vacancy-n"
+   ],
+   "7f496e649de4ef44518fcc367c241e908db430df71de38df65912ca61614cb5d": [
+    "communication-n"
+   ],
+   "7fac98019ef7737f178e3734030865c0454ffe192e3bba043cf932441caf1f78": [
+    "emphasis-n"
+   ],
+   "80c8675c25c4842bdcacfa6a93c414cb65ff9e6fc7c3f36ce02b9799d1b901fa": [
+    "genuinely-adv"
+   ],
+   "8191aad33e3f1b0c03ecf7f2973284de669722179e0ee00f44e080b9d6b6bbb1": [
+    "gravity-n"
+   ],
+   "8369135b2c9737888d0a1e894c4c4661e2c1c1afdacacdaa8be40d48f7d5ce95": [
+    "genuinely-adv"
+   ],
+   "848bc066f456f39689aa7c7f08e5ad615cc1aba40a21f89fe7fb0f02d43fb2fb": [
+    "instant-adj"
+   ],
+   "84d802ad5cf0c17124a9b1f5b809f4fd54c5c6d148664199e6c4d995ffd490cb": [
+    "mock:r1"
+   ],
+   "84f9e914492fe179421ae459da362bf56f0e673c7ca2207f76781d503f534176": [
+    "struggle-v"
+   ],
+   "8688b4c0547dadf4ad0d6251de1c7a93b3603b9a902b39e9eb060219cd889836": [
+    "initial-adj"
+   ],
+   "88559cd6f73532537a2e8fcbdf90505e3c4617311dd1cce223ccc45ab19287e0": [
+    "initiate-v"
+   ],
+   "8a6ed548a3429dd5ab4837af7f1dc7d56b4c244e3e90af3df557ab90eb746329": [
+    "initiate-v"
+   ],
+   "8c74d8ab47ae9197ca988ced7a334944e4e5fdda2a6d6dfb7f38cc34394f6caa": [
+    "dreadful-adj"
+   ],
+   "8d52a188c9f3aec39e7720c5768224437a4b79c43942fcf030b273be62e3ee88": [
+    "harsh-adj"
+   ],
+   "8fc416aac1e48578a58235d123d3cbb3da54e7506f052cda3026fc202ea2f0d9": [
+    "elbow-v"
+   ],
+   "91815ff4ac249e11c6e15417fb67bbc23ce3be9603733988be145eb6bf7dfdda": [
+    "assault-v"
+   ],
+   "9367cb6cddcf6d485e9115b72433cefc3ce6c8e8b484955236cb4533dffb0893": [
+    "emphasis-n"
+   ],
+   "963cea39da92730015d11cc6f31bc83d79f36b395efbbb86f208c4821edf472b": [
+    "grave-adj"
+   ],
+   "970030db158ca2985202a11db62b07fa411a8a2d28006323270e2896913af7d7": [
+    "amateurish-adj"
+   ],
+   "9b0b9bf22c3aaf5089718329fffb35bf27f875056616bc65a66298467935d1c2": [
+    "tight-adj"
+   ],
+   "9ee3e7f002cfd82abe7644b17f35d12e1ffccabeb099ee4ec3884a2ed99ba9ca": [
+    "harsh-adj"
+   ],
+   "9f2dd05a0a355988e305b2c3b6488c6e40d663f4246963049ec63b3d6e9e95a2": [
+    "elementary-adj"
+   ],
+   "9fceb979085bcfc28660ea8185e2ba70c93cc6f7c98a50c8da0d5a2195444f0e": [
+    "consumption-n"
+   ],
+   "a2c13fc512dc25e48ae8399ef4537f244ccd1f7ebfec2b48e1e0783c3fec05c6": [
+    "shatter-v"
+   ],
+   "a405c0f03598a2b7c290c104a46372bae51433e36168fb6608b963c3b01ac551": [
+    "communicative-adj"
+   ],
+   "a447209db62d4c69e88f5b05dcf64327264a18ce51bc469678954acc5c4c1c24": [
+    "passion-n"
+   ],
+   "a67d0fd06cec65d2780a8ae5fd6ea99f686ac581a3ed37905fb3626362cd8449": [
+    "brutal-adj"
+   ],
+   "a8c646a351f66607d10f3792fab7de5a9b224f18b2c556e025bdf65afa4b12a1": [
+    "communicate-v"
+   ],
+   "a91dee548843b22d90b8a8da1ecbc89a2a010f3e7ef49243f6c325d9d4d13b54": [
+    "mock:c0"
+   ],
+   "aad630f9299df92c063c8e608de395f27afaa4c62baf8881164dae51445fdba8": [
+    "wander-v"
+   ],
+   "abdbfdcd4799ec07ea21a47663c532b091e2205bcbbb5d6cede598623e259f20": [
+    "expectation-n"
+   ],
+   "afd59b7548983af83661fd14a3b94b3755d68d20474b83b1b5681e7379cf5372": [
+    "vacancy-n"
+   ],
+   "afd6aeb8835dc46c00a32875c58339356225b7b50af34fd1a45d70368e315fc6": [
+    "mock:r0"
+   ],
+   "b0e23f460de2f07b1b825403fe56163dc6289c2df0ebcd46e67a592ba38426e6": [
+    "passionate-adj"
+   ],
+   "b1d17fa1d371f6438622b32f6136027d2fef81f7396f2144929852a17e18fca9": [
+    "communication-n"
+   ],
+   "b39af01a69db4e592ba74f0bb2dccb3e8f54f048033e80f549f675698ea3defa": [
+    "mock:c0"
+   ],
+   "b5e59fd904612105d33c5d987a106c08c23eab9f848798db61956bcf84fb8e88": [
+    "passionate-adj"
+   ],
+   "ba2d98326bc3518019ce9992a58335ff826009d0ea41cd6a8bfcbb278288e549": [
+    "career-n"
+   ],
+   "ba30518cd2700f9cb26ffa1dcafee5afdae6e6b3c19600d8455af6f5f0c5087b": [
+    "tumble-v"
+   ],
+   "ba4f32ece24acbd3a85480e5e0d697678c92c6b29dea09be1ced5b8e3b11e17d": [
+    "overturn-v"
+   ],
+   "ba5400c7d20061c576e309d2386e0bf81c37457f719e046a68aa36ea226177ae": [
+    "expectation-n"
+   ],
+   "ba61ae1c240ccf1210e315d22e09a1be517891c232c6c19d27aa22c5e13d5db8": [
+    "communicate-v"
+   ],
+   "baede92cfb62e383e371fafdc5a3c8ee6414f77b3a6be0e3453302d480835599": [
+    "career-n"
+   ],
+   "bd2f60cde3a194301841ba1ca4b2a0dc5dfb8f1efa6c9a8c85c20a4c5bac89e6": [
+    "wander-v"
+   ],
+   "bec4e426eb6297eaca3f09826697911ab42a722d4b917c1d02780f894bdb4f28": [
+    "initial-adj"
+   ],
+   "c036143390825190a163aafca2a7072830a41d1d4d84fb8d9573b06f761d86d4": [
+    "initial-adj"
+   ],
+   "c26e507f815f222ef885e68d54a7f0231a7e40e7f5a1f41ff050aeb7a9173837": [
+    "gravity-n"
+   ],
+   "c329d3693cf145609210caa5cac2ade6d5d1cd29e461c0ade55efb8d5d59db2c": [
+    "stress-v"
+   ],
+   "c352af16b3f300389d7460240d8bb3d36cf1ca5fca2c9ae6a613b2a03e9fc898": [
+    "vacancy-n"
+   ],
+   "c4af4e6875e0b35aee751471b62d69bb94bb3556147ad5872a35abdf86176aa5": [
+    "fundamentally-adv"
+   ],
+   "c82ba2da0e9056b957d634d3dfb3ee5c256ed99a6bbaaadd4ffe4532715d5f53": [
+    "gravely-adv"
+   ],
+   "c99b7c7c2ec89f109a8437108bc801373ee2582f0bb4a0e0e01765958d6459d4": [
+    "provision-n"
+   ],
+   "cab5dae25eb1a9995bb68ac3eed40b7f81477a378992e52caa567be3e9570de0": [
+    "consumer-n"
+   ],
+   "cd4f8c9c575c7fa2e8ace2cbb3ceb668a327277c60cbc1bb9cec77e80cca9ffc": [
+    "hasty-adj"
+   ],
+   "ce214dd110339787e047ceee0e34883745361d8cc00c009c663f8161244d880c": [
+    "swift-adj"
+   ],
+   "d179513f4a5663247639eb689a252d1741842108baa52a251f72bb8949aefab6": [
+    "initially-adv"
+   ],
+   "d217b41cdfdecda3d873aa6c912618b24eb578f9d5c5d4871c62a262c39d3013": [
+    "communicate-v"
+   ],
+   "d24023533e8aca225cf5b01d683baf74a02b7e995db4b7ccd4a46aad54fcb2a9": [
+    "escape-v"
+   ],
+   "d326e0b0537b468ea30ebaebb39e8109789328375a4b987edb43824616b13bb7": [
+    "elbow-v"
+   ],
+   "d39ac74138c80b89997aab682cea9d06e6f898c2d093a5a5fcb40d40735cd0b1": [
+    "gravity-n"
+   ],
+   "d3d213f0daace14d1573564dbb701038ad87a29b6800b77a248bcec5a9acf52c": [
+    "routine-adj"
+   ],
+   "d5aba17ec0a6e972888b7c42fb3714bf49e0f3fcfe4009e7a9ab749f7331076c": [
+    "communicate-v"
+   ],
+   "d64f66ca943c4793bda908a3cdd091b18c20641f9e18bf361799c18397c42dbb": [
+    "resource-n"
+   ],
+   "d6ba5b2f0f85060b707448306847678a418b0c0e7c070b05c997ec63ade2e320": [
+    "consume-v"
+   ],
+   "d758e545cc927aca0f1c07eb7a77895637d088ada280522beaaebbf187dcc8ee": [
+    "phrase:public-appearance"
+   ],
+   "d836187b27287499ecdff3f283ff6059ae4e3182e2b30533f095b53c2bb866be": [
+    "phrase:drunk-driver"
+   ],
+   "da3b3ccebc1905ab0cacce7237583e76db7f526d8c0dc221e91b650706008601": [
+    "consumption-n"
+   ],
+   "e078b9eb6e17908455135445153757f9c4e7627a00c034ef644ffa6bc32f7ea5": [
+    "amateur-adj"
+   ],
+   "e1f00eb92c552dd5c920a1d1205e49b326f63cc3def1e297d7d2f9da009a1413": [
+    "passion-n"
+   ],
+   "e206460b17b8549cc54d29f998baeaaaa38dbd316828b90ab62e368328104635": [
+    "stress-v"
+   ],
+   "e2c115ce329f065fcaef5ef9442e2b0bf40bfb50d7dfa6eeea05afc18c6cbe1d": [
+    "amateur-adj"
+   ],
+   "e370a2810643e0448d32e878a02d13be5892f5cbd3ad7b287658aceaf340fc06": [
+    "gravely-adv"
+   ],
+   "e3d718eff82f1c28568833a690f4d7a769450a2f768be67676ce58b25158f4f1": [
+    "vacant-adj"
+   ],
+   "e3f7af71168221e755cbd6b5ea746520a547aa722d317897d52ff6a4c26cadee": [
+    "phrase:well-qualified"
+   ],
+   "e411efb46768f63bb8a14c670eac6362ea096399e42e485c9b8e2bf59ac7678a": [
+    "tightness-n"
+   ],
+   "e592245fdce9c3b25b277e9458f0df328643ca8576b5af01fa40d86b2f023ec7": [
+    "consume-v"
+   ],
+   "e6823bf0efd1045e31787c94dd7205f24059541590de3c1339ea7aadb72eeafe": [
+    "diligent-adj"
+   ],
+   "e6e56c3134b580d8e34a0e6122c9eff44cc5fb9e907cb7b7d2a1f8ea5b6f0106": [
+    "communicator-n"
+   ],
+   "e6ef36d58c7f6e2642d9930db913e6b0fc67c3bc57d056b2a6fcdfd57016fb45": [
+    "crash-v"
+   ],
+   "e8caabcf8e272d7c3bc8ffea403968f92532c282887ae4e1d66934e13be10984": [
+    "initially-adv"
+   ],
+   "e9d14c9e3a08002aba154687d5d69506ffd24ef3021c01255d315f6a86dd156e": [
+    "tight-adj"
+   ],
+   "e9d2ad7dfc7c5ac35cb232236b7e46df456d863a8ff28dd1bcaede5862bd6858": [
+    "tumble-v"
+   ],
+   "eb5125b97f4e1f7b52cecf374d1105feb78836756efdc8263e1e1fda5ff71fcf": [
+    "phrase:arrange-an-interview"
+   ],
+   "efb174d5d066e94dfd274d9abef596ab1f638f3cc8db2c114100b1c7bc147768": [
+    "grave-adj"
+   ],
+   "f215d1fd11bfd2267bbb10743df86441112dacc9032df1662c4f18048bbe8efa": [
+    "tighten-v"
+   ],
+   "f5735ec0e87b8c0377faa8e1b3f33958162935416913e7befd361bf341c8d3f8": [
+    "assault-v"
+   ],
+   "f8a1f0dc275c3f861cfa79784bcd49b3fc7910202dd9ae2a8e2559930af8f51c": [
+    "condemn-v"
+   ],
+   "fa4812d01e2b34230f15788b6c2a3cce7b7e3aa6b77713f83d794746ccffb9f0": [
+    "vacate-v"
+   ],
+   "fb7a63caee4c79e395bf7e10f85abb6232a63350f18e1b17f3479ee7657e2710": [
+    "routine-adj"
+   ],
+   "fbd39cc971e0943706692588c1c92dfd731768038f562841155897fa3527a52e": [
+    "inspiration-n"
+   ],
+   "fc365f8a0fc64abbdd09ab2f098d866e8df2720f6f6a9f0376fa9bed241dec7f": [
+    "grave-adj"
+   ]
+  },
+  "itemSha256": [
+   "d98fed08d07e461a1189f06edb03b69e26834ad9023e962c937b4128fb8fe0e5",
+   "bee0fc17983124370e195bf7aaa36d709c74e685b64ed3844280dc6ea3089bc3",
+   "8fdc2d4f5d69f80a79a200f8de09cb1ca148b86e01fe1517f34384e1450b2da4",
+   "6552ffbe1be66077ffb7ad23d26a493d87859ddea870983520519c72bee5b60e",
+   "384d795f846bad4578154f990a577caa93cdffffca19fe3b7f8d13a2fe991d5b",
+   "a2cd4a10dfcc867fc0391bec49db8f02a6ff523388a34a08f25f6230e4d90308",
+   "b2ce80d534eeb0b07bbac68dffdb3aa1f0472fc7b1e725e5e3babbd15b7666f7",
+   "031fa9639f55f217ae4f83d6bffeeb79d6268ae35a74a15352c5088eb3cb6df3",
+   "15af58d39a451649560c14850837d89df9595c1e49897e1f60c8a7eb7e740caa",
+   "ff6200ff2164bebf7f2afe59f23e5587c30ccc3f3632840b1226a5397f017316",
+   "8567b42f78c0a1f8b28d273c34c4c583dacd3ce7049cd5ea1699ac51f4467b42",
+   "d2819d8f0389d4e088ebe1f484f2b477b59f7d36906df8d7096b40904f683b21",
+   "2c0fc2cd4cb07cecbebe5653b6465990cfd32bea6be7dac6ccb558a1763e8cf5",
+   "eea58180aa10be89e6d909cbfa8f4290611dc58be40717b29330c163431d188e",
+   "fd4a9f2a41a997a5b4aabd0496eabee5d866a0501a29b7f7804d81b054bc9a5f",
+   "2a9ed4aa492990f65aa5faa847d3d30c264be3282feb2e9a0e0f804741f922d4",
+   "825f1e47e0756005dedbfd60b12c21544a8b7beb8d3a53fa0719a620dad969c1",
+   "e73cf2af2ee50a27f2e669a16373e07e77448abeffd5a894f10f41defda24573",
+   "41c5017f6fa5ae9bd7f0bee70c9ed2e6003770c3f7881c7657d3af5e10dcc41b",
+   "ea94e45f90e78ce4fcfb0e04347d4a25d14b939a9c9015928d6c4fd5fac034a5",
+   "a4ababa1e8c89655993b1d3ed69e468c1fc50aba3d85fc905c0199dcc8a0c715",
+   "34ef4f27eef458d52afe933c3d25762ee72ca5feb3a4dce1e4544cf721344ec5",
+   "d07b3a1886e94d1c7b6e91067964fb3b4fa471767ad9abfa883e2b50a17dc87e",
+   "05cf2456adc173203206b6a0519f224b70d02c953990a976fa37ffebd744ede2",
+   "0c0bcd587e076a05ab9720933754859875660460345a2e5c8a32a2b761164a21",
+   "50945f80870c380b8c3b8e44260c6f295c82afb0dad9bea8264581d2dfbbf34a",
+   "aeaef0e118d900ff134c570a716acf73f7870fc7d8ab11c60df39d6b44098787",
+   "7bcb9780a145df745ff4a8dba61266153f324aab46cd8b3023220e2457495734",
+   "cb09be6a6412dc7e0c87cafc2bdd3205bfa7a2d6299715fb1b534bb7c5158b80",
+   "9e5a912862fb9a46e4fded159518c569fc6569a1c6c0934ffba781a79448d0aa",
+   "13eb3840b8a0cc673b9801996426cefa5a4b6d61ed08c8f48a608cdf330866ae",
+   "600be6190c3faf2235f123c2f72936a25e3ad7d0dd2f254e2166e6879db52704",
+   "d112e53e1854a9c6f7b0211412001ba682dafbf5e7be68d1db7c25f3e67abfe2",
+   "d3b9392ecb5dde52ab416f06e9219c6985e6f36833205fee1180ff17dae78df4",
+   "b72cec5d3036fff2c9f89923309135c255553b743ccca02b2563adba98536e92",
+   "bcbd45be54b0d8a0771b02da1ffabc21335c39eb0d6f6869b2c59ac1676f3344",
+   "372c82f68c1c23d5aa9354bd0c9009ac1253d3cd23f5edb1a72e00d8faca8952",
+   "9af5f9038a975cca75139c4e4510ba08545b31bd4560dcb44fcd8244f71116b4",
+   "dcd12afd1b05e15931080ebb2bc9240fb2c6cf978e3657b4cd449441c83aa65b",
+   "9bbbe982cd34ff409b935dd4996f715f555889af761a789549844a5b7bab1f66",
+   "96ea082dea1c737771ca8eb08d1a477855f632801836900420ededb97c8afc52",
+   "fd178aecb7d70169e064fad940bebbe70b304ac7bfc4194ae1c66a47b1f27a2c",
+   "37c3f91e90332d90c054f53cc3f576adb698846b1306d54684bc8cfebf6b4f8a",
+   "be595b19eb1a72ab5bbfff0a05e86d17ef644406c8cc154a90e5edac4eb090c5",
+   "9aa3d4a2378611a78e6b0d9bcb6d9680a8a0476525dda0d686fb795edfbdd651",
+   "4f4aef2ae8ad17903b0df2a77d1daa116780bd8c2de8eff228790c8515ca1230",
+   "3acea23212304ab25728e307c2583d6a673a1c3901f86880841d9ed18d8a2f96",
+   "b8f1fafdd0e97d2a6763fed4b326666cc6d0580e3e21d4925c8cb3900d69e293",
+   "b0ce00f8ed1c2ee9b9348601ca08ae7a1e806eed6a3d7b37d8d714adb58a5376",
+   "c9aa274440be1f67e20951842f9678da77fff27e441ac21fc17c5bbab9fd86e9",
+   "f87962eb83b785ba1efc95f12bee14e2e53e3a59cfe35e19c7ee2534fba40b8a",
+   "5ae2f1d5efdd3c0a823ce7dd672e4f965dfbc916c52b442d12ab99b802a12d71",
+   "14ae2b98af5603dfecd0f7a51db244763760e831baed94348eb55e317d944b06",
+   "8d8b54f7470d213e8be68d08008b9e6bd03a862f1b40fe82872cde2e8d0e02c4",
+   "53e068559d705f0a3ecdad03dd1aff98f05bb82994f5670137a6f2c9baec6e1e",
+   "cb92ea6eaf8d7a582bc0e83576046a3e9b01d078e9a757e44d672fe4d5678837",
+   "31a27b5aeb6ca25075c6d713f78c64e79091d181d1cf2712ae45efa38a7d17ea",
+   "da125fb6c860daf127024f8af1c505ac8fe2e2e5eb74009768dcc4d9e9b37676",
+   "c9756218a382b34f2193d6ac684f427fbb6a5e12d5992988db13f55cbb3b507b",
+   "2bd206a84e3597c21ec8692893ce25db3c525efa7fd842cf41800fcdf9fe9d32",
+   "5e3b16e9801ffab7465c26772f2af685aea98e9d69c042f5fb54f1a674f22bc4",
+   "d497727f63dc6dbe42686dc328bd5e2f5438efc2b4a597ce1f78d6e9ab698202",
+   "9d36ddc8108e576ef02404b6e1bb5a4e371d4b76dcd0af921b5ee2d750acca0d",
+   "d4b0e8cc97dce974c418ed582b30a7a92db9a0b9cc58b5c00d3d63608388598b",
+   "df7360d692b277bfa6c325524f1d093c2cf37d123c065e7ef55181e0203ccd83",
+   "e4549666fea7eb1810e9f78afec82d7a43406d4d0e28272001608cbb018ded39",
+   "1d2d16fcfed639b4b586beec4e85194d5dec59737f9fd5176a2c67c07af7ccb4",
+   "c804048c75b2d4b2e44d9c7ad1c94bee523945543204a96e7c176db867d87d2d",
+   "a56a74be9e85dfe202638e0f09b724968475ddd52d910e2d5b1a67ba5a6d0ef5",
+   "b69df373eab63febdfd8decedb65917533d2e77e564541726dd9b4f0ab9c06e6",
+   "cc92b607a8962d07991bd2f4ade1b32243e54f665bc198a33df5ffa036c57803",
+   "62aeedfe27c47bc233d8cfff896c9e508826b5cd058cbfd09dbabedb72722a35",
+   "38a14b73bcf5fa66a736044bc0216449a4efc04a2c209f62ea32cd600e9632df",
+   "76def4dc62d5652c643b70ccf81cf05e8899f90390bc99f2fe4896d5a190203b",
+   "463c9409a91c7c8a8f5bb0e4c5ea426729ed9c969777a0d85e29bb86f8e0b04e",
+   "191dc800570f3ed5427dc2e3d3c690856ee0f16f31cc2ccb825126ca790f0105",
+   "1bfc03367e67c1acacd324bde71e77c82526349b255a47de4abc60f490766fd0",
+   "079379e1e217b00d3028675ca7e0351c17031435a470e2a75c2ff8c22b98cfa5",
+   "73f2f8554cdc7bfac02736ab5765d70e384c8d20c2aa1d5f5aa2670f4e1e6730",
+   "4ddc153c1d454f348c3fa8387bfe01323b167331e1d74da2e04ec587bc389a7f",
+   "b5a0a3a3d372046c76346bed667ea6df5b9ad600572040ca4712e5ce3d12e774",
+   "fe97118156f3def0b4eb8f1e1f595f8c5474c8bb48d8e035cd9f142d192827c3",
+   "4d6dfde7e56fdcc43624a33d3f4a5642e5beb87891f4e4d03693b62e54f0a947",
+   "1c13131d4dc2eb9afda68855dc7c022c2b0040873ed36b234448b380e5bc9452",
+   "25ccd1ee5bf4783f79f102e41cf6496711c7111a8335447a2e987dbe2750a7ab",
+   "5a272c17a41a15125f2ddcdceddc1a1c1d27974da335c71ca7c145b1cfe7deb0",
+   "ddf894a58afe0cae6bdb1ad56e32659b224943e06ff2518cabf830e37d28fe45",
+   "c645cd36af0216af5b0e93aaf21b4ba9487904b778886627ce2d5dadf901534d",
+   "2948f3dea2819f067868e0c12b9e93850e106cf846ba23933674e26d18f02a96",
+   "b46311c3d1d3910bdf9bf0d36bf477eb922ff0eea00af36eb044d3ba9af38fd9",
+   "e7eb69bbe8443df9fff28a03bd6650f0200a2190d2ac33068bcab3b1149e940e",
+   "f959cde4a22a35aeeacadb5bc57c0330c2545fef5a35d6bdebbb67cd007de144",
+   "7cb8fb2feeff6a6ee0d7cbda0bc9a4663acd99cbaa82b945bb827c618351fae0",
+   "dffb7dbce62510157bf2cfb2552e10377b02519354622fc4df58ed076e3f08a8",
+   "c9bcb97ef787b60427a645ce1efe33d0feb5f4777bdbd21cf59b75be041de18b",
+   "540d2544eeb3a9b0b0e93590b56052a079c0ef36b28b023f8d0a2eb0dabff1b0",
+   "19cf9493270bc532470ffc6cfe1cad01ff77358011b9b082e6197b55962f6cf6",
+   "31ea00924d1d04638e907f6615ba2a0476bffaae263a1ead57f9018ce9c07516",
+   "b731f42f24ffbdec1c92cc97d08f6d8fe66f77cceb2ea0b527e283e6869239bd",
+   "eef958398e8ce05a7e57b87fefb325cd041c5ca323fa92d584569282494c0009",
+   "1c51a9ea2bc43ea940d98e21aaee1a4acf577071d3f1e75b4ce60e42eade588d",
+   "7964f6699b5a97d5c3e327270af04c7bf6286f3250357420f8d9cb28e190f1b2",
+   "69a11fa9fda3a43ea8cd5ab54a0c83adf85b9a5a07037916a0a7f8d53be7c5b2",
+   "5f385343e52348736420e6fa7b13c97768e2cffeb8dea2b4261a164495fa763b",
+   "ac9102f6ebb4ae59ff8fc4dd12e9eff59435c1e295766fa5bf3c594014a2caa4",
+   "7f656b921627238c4f346d9ce6a991d0cad2fd3ffa6226244a6624fba996a055",
+   "9acba5c9221311736338b0f80db3193ac666190c89d00673a9321f645dba5972",
+   "b1499c58e54dda00fcc63426f36214baf7450f2ba026bb5ae7a5dbe560b6599a",
+   "5ee94f0da68d5d2896e673715c52441c80af1619da3f7e588f103c9930e632d9",
+   "b26eac70b12e632627ff9640f7de86528c02688e0d55571101ec84b3292ed450",
+   "fb6312288ccfc66fd0c37ce8e193db97080f508f739298be43331a3d107d6dd6",
+   "b158d911b61a33d08c4f9f2f33edc2536d0066c4c254b8f7204ca719b5ae4a97",
+   "f661b2cc71df918d9c7b2faaac09bc66e5c0a629eba2c424c0a09729e3894684",
+   "155a5f469ab845e478c154aabb42b189815aeeaa8652e4109482dfd735d2f07e",
+   "2397d706aff0f0885e3c473b4e80f95610a7c90f29d05d4bfba6156752e1e348",
+   "ce8ea6ddeeea2d41e7d4c75d02a376959edbc981ffd1021ee6c2e65fa31b2091",
+   "3391c3e28b03ec21d51ac282908df488762ceadf73b81cc46087e43d1d1be0ba",
+   "defc78e0eddba4e503e2cc47f37aacd85e726f70c9ca0b62ef3d841d70a604f0",
+   "0eefa57b07a795388c0207fc9d1a5ce27d8c51a97f7ab57ceabaf15098a2f3ec",
+   "4daa7eaa296078b2168ad2e6160810d3f45c9e9fd92b6b5d5f23c1084ea0916d",
+   "caa8908d4b3a2d0f0c2025c699ba52c355c222f5ab0174b2dd0e878166a2988c",
+   "3ad394b37d13c6816de987110d214f2dce70b5151cd003817ce22486a0725511",
+   "95d2648b005a04218bcf6b4a373e516b48d20b48825da02362181b21f7b8a2a3",
+   "3430d8ec084d7963d131b262f5552bbea398ff8f0725cc81189428c1dd12ca89",
+   "b586aafbf6b2ba6b0c89c90378703b28feb9aecd3376cbab150f9040339ba859",
+   "a6d79fc9bed255125baa4df3e7a1fc1aff17bfd6ac0bb63f350bd47b41e92282",
+   "0fa009ae65dde848927298eaedd7ec4be9a37faba89e67d9eddb539238b9acde",
+   "ea4bfeb99acdd1c97265b73f0dfda742cbe5cc2653e703264cf3de21e971d41c",
+   "128d123838899a7b226755c14d9ccefaa05434fc4663c815c0f7b0777ccff34c",
+   "925d128da0415f03711e08b6898269f7e845dfbfaa827e07637a6347062671b2",
+   "71090265cf35fca3daac85d3e65ecb857bd51ba3b7682510fa02908f24ad0640",
+   "63b26b3903ef615ee89cda6c8829850ac74f9ec27227d837c9d3aba9503dd9c8",
+   "8daae026ecb2bed0fc61c9e81fb96ca8034e2ec7c3189c0129e87fe6fc59f34e",
+   "1f7824e7572adad86515ac655b3bee6bc2fbde9dd27c3b9d4d2c8b8012fa4bc0",
+   "f58bf082fb6ad11711c095927095738764404243630e0c56ba2fda3f34018aca",
+   "0c323af01613ad5b6693c80094f084b1678401a8f17d9ffc851c4805bb875e12",
+   "92c03a929e174065964eed8d158e49fbc81c87252838ddd791752665093a695b",
+   "7099f766a472baf34586f64d8213cbc6ec2e57b3451d6889ef6ac537334f1350",
+   "b03fa8d91f5933ece7655d541e757683a0721e852b4821cd21097517f3eaeda7",
+   "d7d8674d26505bbb353dcd748d78eeb0e67c31b749d2728fce10e61e2da12157",
+   "daef6c2dc1d7695db693453572ed5d5be9476c2214ce616d467a6b6de9b624fe",
+   "40797787f527a564c984be01e5bd1cc8dcc2cb0513636c8086b400c7ae8cb179",
+   "f1b11de1c9f4e092088427163a856ef999cbb943a432acfde6dfed996fc6dffa",
+   "12fa7d01299d5f443e55810abd36858ebd0113de02ee424b4579c92af19954b4",
+   "f14fe6227ac632fe6f29c15365ca47cd07586d47319fb8159a0a4e4e23ebf4f5",
+   "27e84b8d7496a27325e6e5e9d235617365978c35ee6c00e5296310dbc04bb250",
+   "b62fd41a16b13927932d475a10184e4669e949490df12fdcf9ea97deb0da2392",
+   "041488ced3b2b0d94b65c27403cb866ff9417a0948cd33f092a74ed803a73719",
+   "c9604f976ec52c0b2534766fe9c23b5182f11cdcdf34f68a6ab79d3098f5e7f5",
+   "515a82b4cc472a91f88cbb8e5b7da88b1656a6c4ddd438e64ccdd263eb8c4eec",
+   "bb8708e63857bfa37c14f21feaf5cc4cd8402e6b4ac5523e0bbd56578aa8968b",
+   "323a4e9c6c32d86a3b9f532a9f81a6b25b43903d048fcf68e3b870838068061a",
+   "15b295e5819e80690f7cf0644a0606dfdf36891ae3448effe3f25838b6677c6e",
+   "dff5066bd35f0fbec156c5a984068863938f1183d7bf4ff9861f3fb06f06efe9",
+   "574b6215f787a256b10e2d45c33a5846d4b56d069d7b6c0b304e0a06080b9838",
+   "8ccb0488f6dde3323efd3dbf6fbcd71e7ca196be5334d0f38b95e41abcf059b4",
+   "3d548f62fd31ac23d322320a7cdce81e9fe23c5666d8aa28acf09fb03ca49ca5",
+   "5e13df2846fe966d0ed5e0f052e79fbce5622b96f3763f7799a21d2a711bbb8b",
+   "36443bb9c9d057f43e86f032a15d4f6dad9601f08de1024caac64e4011337d20",
+   "8c8130169209182e3d18be5b51e05b3d964921ff5407d13104b1b016611c1ccb",
+   "154ff99097a615c341ca714a2445789e051ec4a35bfd26a1760dde935fbdffda",
+   "e82154428e25f078eb869195f23a2c650fc32bc020a32049da805b8ffe116fd2",
+   "26d27074cd26f8a6e23206661bd9ffd6729dad298154ae742cacfc1695e631b4",
+   "359916097115412506fd5cfdb2a91d13f2feab2f1dad6e56a3d6b69e34365d68",
+   "acb6ec890c6ca755bbac589b9bdb253bb11d01c332576c6b15b8a3f648d9c24f",
+   "53533d9888f0a30806454b241a606f586f7486ed22003b9a9e09a5c0ac452333",
+   "34d9ab48301e52d4d94c089f6070607807f475f5de8a5875bf666715d2a311fb",
+   "1a5c699de36002ec0d24848fd010a7a6ee4ef20fb07fd1bb0f2aa7121af96ca5",
+   "b7b849f6096dc25997b2c734a413557c9fb9019243a5d0dca4c8e25869366e42",
+   "348a3cee5cb9b313b37a81c73ca7ee016629dde319bd700a62d006a9cd0a03fc",
+   "dabad922e3fae3c46aa749719acabbf35cf29d0991bd861a3394fe7b7ad92336",
+   "706cd40d2ebff0ba86c15a99864dde11275c6d9745499ba46c0d321e9d805fc0",
+   "535583def3a06d0854f81ddb77b3b61140596d9e035c5699312bfdbda2ed4516",
+   "99198af06e280a8723a339b093c431b69131ee5f0a58da132661e13835dda403",
+   "6bcef390ee83d6cb69f17db66a83e14b4d0c46fa03e8572ae8c739093b7d5559",
+   "8e0cb41ee2ab724b066952d7f391253985810605a0c609dbe7e3a438cd382205",
+   "661ef040fca26bc1f167fad2e5e9ed0cac66a27e311d919c42c38a821b4db40f",
+   "a466f604fc514ee4b035f772bb8990ba7897a8d1455060aa1809d348abe5e8a8",
+   "ac490ef077f74e9e6c0257c192222a169c14b98adcc391b4e4b349987e4f4ee0",
+   "15420c1d8de8a7c9e864f9968cea5f41b563a74a2bab82da3b086988070e9bc6",
+   "2fcdab7bddd004a6e1d2f6e8a369b4d926b46d9caf0b85a6aaa1f0128f9d47f2",
+   "603b854751d23d27542eefc4d499790f61d548567ad0730e2aa74908f1a0d493",
+   "18411873b7240e384fdbb99c98d8b8f200325ad4f0898a1ebe71adbb442b04ef",
+   "72b5d5f40ab4187b01f2800bf6a2357463d53627ae5701e16b6bcf1b4985caa2",
+   "e1c41806e786334eb808064e43835672277dca1e23bc94c439e5d7dc7152b487",
+   "4a9565fb714d7ad0df27898c0cd87993226597d9f4111addd3a3beced5d90dc8",
+   "bcbe9c13928e442c0fa3f732684c710b4202a1254b7b401287c2a355e6915384"
+  ],
+  "voice": "en-US-AriaNeural"
+ },
+ "audioManifestJsSha256": "9dbf8b5d41bf701eb292a46cc933ee22e8fa060faa7692bc0a09d60aef5caa8e",
+ "baseCommit": "dd95c20e7c9e8ca05ef22a529aadcd9a844005c0",
+ "entries": {
+  "alternatively-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [],
+   "ex": [],
+   "family": "alternatively",
+   "forms": [
+    "alternatively"
+   ],
+   "full": false,
+   "hw": "alternatively",
+   "id": "alternatively-adv",
+   "key": "adv",
+   "note": "常放句首,引出另一個選項。",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "或者;另一個選擇是"
+  },
+  "amateur-adj": {
+   "alsoPos": "n. 業餘愛好者",
+   "amb": {
+    "amateur": "也可作名詞(業餘愛好者)"
+   },
+   "coll": [
+    {
+     "t": "amateur photographer",
+     "zh": "業餘攝影師"
+    },
+    {
+     "t": "amateur player",
+     "zh": "業餘選手"
+    }
+   ],
+   "ex": [
+    {
+     "en": "He is an amateur photographer who takes pictures on weekends.",
+     "zh": "他是週末拍照的業餘攝影師。"
+    }
+   ],
+   "family": "amateur",
+   "forms": [
+    "amateur"
+   ],
+   "full": true,
+   "hw": "amateur",
+   "id": "amateur-adj",
+   "key": "adj",
+   "note": "amateur 以母音音素開頭，因此前面使用 an：an amateur。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [
+     {
+      "w": "professional",
+      "zh": "專業的"
+     }
+    ],
+    "confusable": [
+     {
+      "note": "novice 指「新手、經驗不足的人」;amateur 指「非專業、不以此為業的人」,不一定是新手,有些業餘者技術很高。",
+      "w": "novice"
+     }
+    ],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "業餘的"
+  },
+  "amateurish-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [],
+   "ex": [
+    {
+     "en": "The video looked amateurish.",
+     "zh": "這支影片看起來很不專業。"
+    }
+   ],
+   "family": "amateur",
+   "forms": [
+    "amateurish"
+   ],
+   "full": false,
+   "hw": "amateurish",
+   "id": "amateurish-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "業餘水準的;不夠專業的(帶貶意)"
+  },
+  "assault-v": {
+   "alsoPos": "n. 攻擊;襲擊",
+   "amb": {
+    "assault": "也可作名詞(攻擊、襲擊罪)",
+    "assaults": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "assault sb. with sth.",
+     "zh": "用…攻擊某人"
+    },
+    {
+     "t": "be assaulted",
+     "zh": "遭到攻擊"
+    }
+   ],
+   "ex": [
+    {
+     "en": "The man was arrested for assaulting a police officer.",
+     "zh": "那名男子因攻擊警察而被逮捕。"
+    }
+   ],
+   "family": "assault",
+   "forms": [
+    "assault",
+    "assaults",
+    "assaulted",
+    "assaulting"
+   ],
+   "full": true,
+   "hw": "assault",
+   "id": "assault-v",
+   "key": "v",
+   "note": "assault sb. with sth.＝用……攻擊某人,是本句成立的自然用法,但不是唯一結構;assault 也可以直接接人,例如 assault someone。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "attack 是較廣泛的「攻擊」,可用於人、動物、疾病、言語批評等多種情境;assault 常指對人的暴力攻擊,也常出現在新聞或法律語境。兩者有重疊,但不能假設所有句子都能直接互換。",
+      "w": "attack"
+     }
+    ],
+    "syn": [
+     {
+      "w": "attack",
+      "zh": "攻擊"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "攻擊;襲擊"
+  },
+  "brutal-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a brutal attack",
+     "zh": "殘暴的攻擊"
+    }
+   ],
+   "ex": [],
+   "family": "brutal",
+   "forms": [
+    "brutal"
+   ],
+   "full": false,
+   "hw": "brutal",
+   "id": "brutal-adj",
+   "key": "adj",
+   "note": "brutal 常表示殘暴、殘酷,也可形容非常嚴酷或毫不留情的事物,例如 a brutal attack、brutal honesty。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "殘暴的;嚴酷的"
+  },
+  "career-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a career in medicine",
+     "zh": "醫學方面的職業生涯"
+    }
+   ],
+   "ex": [],
+   "family": "career",
+   "forms": [
+    "career",
+    "careers"
+   ],
+   "full": false,
+   "hw": "career",
+   "id": "career-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "職業生涯;事業"
+  },
+  "communicate-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "communicate with someone",
+     "zh": "與某人溝通"
+    },
+    {
+     "t": "communicate ideas",
+     "zh": "傳達想法"
+    },
+    {
+     "t": "communicate in English",
+     "zh": "用英語溝通"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Good friends communicate honestly with each other.",
+     "zh": "好朋友之間會誠實溝通。"
+    },
+    {
+     "en": "Dolphins communicate by making different sounds.",
+     "zh": "海豚用不同的聲音來溝通。"
+    }
+   ],
+   "family": "communicate",
+   "forms": [
+    "communicate",
+    "communicates",
+    "communicated",
+    "communicating"
+   ],
+   "full": true,
+   "hw": "communicate",
+   "id": "communicate-v",
+   "key": "v",
+   "note": "communicate 是不及物動詞時用 communicate with sb.;也可及物,表示「傳達」想法、訊息。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "interact 強調「彼此互動、互相影響」;communicate 強調「把訊息或想法傳給對方」。",
+      "w": "interact"
+     }
+    ],
+    "syn": [
+     {
+      "w": "express",
+      "zh": "表達(想法、感受)"
+     },
+     {
+      "w": "convey",
+      "zh": "傳達(訊息、感受)"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "溝通;傳達"
+  },
+  "communication-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "effective communication",
+     "zh": "有效溝通"
+    },
+    {
+     "t": "communication skills",
+     "zh": "溝通技巧"
+    },
+    {
+     "t": "means of communication",
+     "zh": "溝通工具"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Clear communication helps a team work well.",
+     "zh": "清楚的溝通能讓團隊運作順暢。"
+    }
+   ],
+   "family": "communicate",
+   "forms": [
+    "communication",
+    "communications"
+   ],
+   "full": false,
+   "hw": "communication",
+   "id": "communication-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "溝通;通訊"
+  },
+  "communicative-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a communicative person",
+     "zh": "善於表達的人"
+    }
+   ],
+   "ex": [
+    {
+     "en": "She is a communicative and friendly teacher.",
+     "zh": "她是一位善於溝通又親切的老師。"
+    }
+   ],
+   "family": "communicate",
+   "forms": [
+    "communicative"
+   ],
+   "full": false,
+   "hw": "communicative",
+   "id": "communicative-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "善於溝通的;愛說話的"
+  },
+  "communicator-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a good communicator",
+     "zh": "善於溝通的人"
+    }
+   ],
+   "ex": [
+    {
+     "en": "A good leader is also a good communicator.",
+     "zh": "好的領導者也是善於溝通的人。"
+    }
+   ],
+   "family": "communicate",
+   "forms": [
+    "communicator",
+    "communicators"
+   ],
+   "full": false,
+   "hw": "communicator",
+   "id": "communicator-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "溝通者;傳達者"
+  },
+  "condemn-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "condemn violence",
+     "zh": "譴責暴力"
+    }
+   ],
+   "ex": [],
+   "family": "condemn",
+   "forms": [
+    "condemn",
+    "condemns",
+    "condemned",
+    "condemning"
+   ],
+   "full": false,
+   "hw": "condemn",
+   "id": "condemn-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "譴責;判刑"
+  },
+  "consume-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "consume energy",
+     "zh": "消耗能源"
+    }
+   ],
+   "ex": [
+    {
+     "en": "This old fridge consumes a lot of electricity.",
+     "zh": "這台舊冰箱很耗電。"
+    }
+   ],
+   "family": "consume",
+   "forms": [
+    "consume",
+    "consumes",
+    "consumed",
+    "consuming"
+   ],
+   "full": false,
+   "hw": "consume",
+   "id": "consume-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "吃;喝;消耗"
+  },
+  "consumer-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "consumer goods",
+     "zh": "消費性商品"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Consumers are paying more for food this year.",
+     "zh": "今年消費者買食物要多花錢。"
+    }
+   ],
+   "family": "consume",
+   "forms": [
+    "consumer",
+    "consumers"
+   ],
+   "full": false,
+   "hw": "consumer",
+   "id": "consumer-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "消費者"
+  },
+  "consumption-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "water consumption",
+     "zh": "用水量"
+    },
+    {
+     "t": "energy consumption",
+     "zh": "能源消耗"
+    },
+    {
+     "t": "the consumption of sugar",
+     "zh": "糖分的攝取／攝取量"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Too much sugar consumption can harm your health.",
+     "zh": "攝取過多糖分可能有害健康。"
+    }
+   ],
+   "family": "consume",
+   "forms": [
+    "consumption"
+   ],
+   "full": true,
+   "hw": "consumption",
+   "id": "consumption-n",
+   "key": "n",
+   "note": "consumption 可指使用、食用或飲用某物的行為，也可依語境表示其用量或攝取量。談食物時可翻成『食用、攝取(量)』；談能源、水等時常翻成『消耗(量)』。中文翻譯會隨受詞改變，例如 food consumption 可譯為食用／攝取，energy consumption 是能源消耗。",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "在飲食與營養語境中，intake 常著重某種食物、飲料或物質『攝入的量』，如 daily calorie intake；consumption 可表示食用／飲用的行為或數量，而且使用範圍更廣，也常指能源、水、燃料等的消耗。",
+      "w": "intake"
+     }
+    ],
+    "syn": [
+     {
+      "w": "intake",
+      "zh": "攝取量"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "攝取(量);消耗(量);消費"
+  },
+  "crash-v": {
+   "alsoPos": "n. 撞擊",
+   "amb": {
+    "crash": "也可作名詞(撞擊、當機)",
+    "crashes": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "crash into a wall",
+     "zh": "撞上牆"
+    }
+   ],
+   "ex": [],
+   "family": "crash",
+   "forms": [
+    "crash",
+    "crashes",
+    "crashed",
+    "crashing"
+   ],
+   "full": false,
+   "hw": "crash",
+   "id": "crash-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "撞毀;猛撞;(電腦)當機"
+  },
+  "diligent-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a diligent student",
+     "zh": "勤奮的學生"
+    }
+   ],
+   "ex": [],
+   "family": "diligent",
+   "forms": [
+    "diligent"
+   ],
+   "full": false,
+   "hw": "diligent",
+   "id": "diligent-adj",
+   "key": "adj",
+   "note": "形容「人」的工作或學習態度。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "勤勉的;用功的"
+  },
+  "dimension-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a new dimension",
+     "zh": "新的層面"
+    }
+   ],
+   "ex": [],
+   "family": "dimension",
+   "forms": [
+    "dimension",
+    "dimensions"
+   ],
+   "full": false,
+   "hw": "dimension",
+   "id": "dimension-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "層面;面向;尺寸"
+  },
+  "dread-v": {
+   "alsoPos": "n. 恐懼",
+   "amb": {
+    "dread": "也可作名詞(恐懼)",
+    "dreads": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "dread the thought of",
+     "zh": "一想到…就害怕"
+    },
+    {
+     "t": "dread doing sth.",
+     "zh": "害怕做某事"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Many students dread the thought of taking an oral test.",
+     "zh": "很多學生一想到要考口試就害怕。"
+    }
+   ],
+   "family": "dread",
+   "forms": [
+    "dread",
+    "dreads",
+    "dreaded",
+    "dreading"
+   ],
+   "full": true,
+   "hw": "dread",
+   "id": "dread-v",
+   "key": "v",
+   "note": "dread 常直接接名詞或 V-ing,表示『害怕／很不想面對某事』,例如 dread the exam、dread speaking in public。英文也有 dread to think 等 to-infinitive 用法,因此不要把『dread 絕對不能接 to V』當成一般文法規則。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "fear 是較廣義的『害怕』;dread 常帶有對即將發生或預期會發生的不愉快事情感到強烈不安、畏懼的意味。兩者意思相近,但不能假設所有語境都可直接互換。",
+      "w": "fear"
+     }
+    ],
+    "syn": [
+     {
+      "w": "fear",
+      "zh": "害怕"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "害怕;畏懼(對即將發生的事)"
+  },
+  "dreadful-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [],
+   "ex": [
+    {
+     "en": "The weather was dreadful.",
+     "zh": "天氣糟透了。"
+    }
+   ],
+   "family": "dread",
+   "forms": [
+    "dreadful"
+   ],
+   "full": false,
+   "hw": "dreadful",
+   "id": "dreadful-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "可怕的;很糟的"
+  },
+  "elbow-v": {
+   "alsoPos": "n. 手肘",
+   "amb": {
+    "elbow": "也可作名詞(手肘)",
+    "elbows": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "elbow one’s way through the crowd",
+     "zh": "用手肘擠過人群"
+    },
+    {
+     "t": "elbow sb. aside",
+     "zh": "用手肘把某人擠到一旁"
+    }
+   ],
+   "ex": [
+    {
+     "en": "He elbowed his way to the front of the line.",
+     "zh": "他用手肘擠到隊伍最前面。"
+    }
+   ],
+   "family": "elbow",
+   "forms": [
+    "elbow",
+    "elbows",
+    "elbowed",
+    "elbowing"
+   ],
+   "full": true,
+   "hw": "elbow",
+   "id": "elbow-v",
+   "key": "v",
+   "note": "V + one’s way + 路徑可表示「以某種方式一路前進／設法前進」;前面的動詞通常補充前進的方式或困難,例如 elbow one’s way、push one’s way、force one’s way、struggle one’s way。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "push 是一般的「推」;shove 常帶較用力、粗魯地推的意味;elbow 特別指出使用手肘推擠。",
+      "w": "push"
+     }
+    ],
+    "syn": [
+     {
+      "w": "push",
+      "zh": "推擠"
+     },
+     {
+      "w": "shove",
+      "zh": "推擠"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "用手肘推擠;用手肘擠開"
+  },
+  "elementary-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "elementary school",
+     "zh": "小學"
+    }
+   ],
+   "ex": [],
+   "family": "elementary",
+   "forms": [
+    "elementary"
+   ],
+   "full": false,
+   "hw": "elementary",
+   "id": "elementary-adj",
+   "key": "adj",
+   "note": "用在程度或教育階段。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "初級的;基本的"
+  },
+  "emphasis-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "put emphasis on",
+     "zh": "重視…"
+    }
+   ],
+   "ex": [],
+   "family": "emphasis",
+   "forms": [
+    "emphasis",
+    "emphases"
+   ],
+   "full": false,
+   "hw": "emphasis",
+   "id": "emphasis-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "強調;重點"
+  },
+  "escape-v": {
+   "alsoPos": "n. 逃脫",
+   "amb": {
+    "escape": "也可作名詞(逃脫)",
+    "escapes": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "escape from prison",
+     "zh": "逃出監獄"
+    }
+   ],
+   "ex": [],
+   "family": "escape",
+   "forms": [
+    "escape",
+    "escapes",
+    "escaped",
+    "escaping"
+   ],
+   "full": false,
+   "hw": "escape",
+   "id": "escape-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "逃脫;逃離"
+  },
+  "expectation-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "meet expectations",
+     "zh": "達到期望"
+    }
+   ],
+   "ex": [],
+   "family": "expectation",
+   "forms": [
+    "expectation",
+    "expectations"
+   ],
+   "full": false,
+   "hw": "expectation",
+   "id": "expectation-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "期待;預期"
+  },
+  "fundamentally-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "fundamentally different",
+     "zh": "根本上不同"
+    }
+   ],
+   "ex": [],
+   "family": "fundamentally",
+   "forms": [
+    "fundamentally"
+   ],
+   "full": false,
+   "hw": "fundamentally",
+   "id": "fundamentally-adv",
+   "key": "adv",
+   "note": "",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "根本上;基本上"
+  },
+  "genuinely-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "genuinely interested",
+     "zh": "真心感興趣"
+    }
+   ],
+   "ex": [],
+   "family": "genuinely",
+   "forms": [
+    "genuinely"
+   ],
+   "full": false,
+   "hw": "genuinely",
+   "id": "genuinely-adv",
+   "key": "adv",
+   "note": "",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "真誠地;確實地"
+  },
+  "grave-adj": {
+   "alsoPos": "n. 墳墓",
+   "amb": {
+    "grave": "也可作名詞(墳墓),字義不同"
+   },
+   "coll": [
+    {
+     "t": "grave concern",
+     "zh": "深切的憂慮"
+    },
+    {
+     "t": "grave danger",
+     "zh": "嚴重的危險"
+    },
+    {
+     "t": "a grave mistake",
+     "zh": "嚴重的錯誤"
+    }
+   ],
+   "ex": [
+    {
+     "en": "The doctor said the patient was in grave danger.",
+     "zh": "醫生說病人處於嚴重的危險中。"
+    }
+   ],
+   "family": "grave",
+   "forms": [
+    "grave",
+    "graver",
+    "gravest"
+   ],
+   "full": true,
+   "hw": "grave",
+   "id": "grave-adj",
+   "key": "adj",
+   "note": "grave 作「嚴重的、重大的」時語氣較正式,常見於 concern(s)、danger、mistake 等;作「嚴肅的」時也可形容 expression、face、tone 等。grave concern 與 grave concerns 都可使用;本題使用複數 grave concerns。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [
+     {
+      "w": "minor",
+      "zh": "輕微的。minor 可在「嚴重程度」上與 grave 相對;trivial 偏向「不重要、瑣碎」,不是完全對等的反義字"
+     }
+    ],
+    "confusable": [
+     {
+      "note": "serious 使用範圍最廣;grave 較正式,常強調情況重大、令人憂慮;severe 常強調程度強烈或嚴苛,例如 severe pain、weather、punishment。三者意思有重疊,但不能假設所有搭配都可以直接互換。",
+      "w": "serious / severe"
+     }
+    ],
+    "syn": [
+     {
+      "w": "serious",
+      "zh": "嚴重的"
+     },
+     {
+      "w": "severe",
+      "zh": "嚴重的"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "嚴重的;嚴肅的"
+  },
+  "gravely-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [],
+   "ex": [
+    {
+     "en": "She nodded gravely.",
+     "zh": "她嚴肅地點了點頭。"
+    }
+   ],
+   "family": "grave",
+   "forms": [
+    "gravely"
+   ],
+   "full": false,
+   "hw": "gravely",
+   "id": "gravely-adv",
+   "key": "adv",
+   "note": "",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "嚴重地;嚴肅地"
+  },
+  "gravity-n": {
+   "alsoPos": "n. 重力(不同字義)",
+   "amb": {
+    "gravity": "有「嚴重性」與「重力」兩種字義"
+   },
+   "coll": [
+    {
+     "t": "the gravity of the situation",
+     "zh": "情況的嚴重性"
+    }
+   ],
+   "ex": [
+    {
+     "en": "He did not understand the gravity of the problem.",
+     "zh": "他不了解這個問題的嚴重性。"
+    }
+   ],
+   "family": "grave",
+   "forms": [
+    "gravity"
+   ],
+   "full": false,
+   "hw": "gravity",
+   "id": "gravity-n",
+   "key": "n",
+   "note": "另一個常見意思是物理的「重力」。",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "嚴重性;重力。the gravity of a situation 中 gravity 表示「事情的嚴重性」;物理學中的 gravity 表示「重力」,是另一個字義"
+  },
+  "harsh-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "harsh criticism",
+     "zh": "嚴厲的批評"
+    },
+    {
+     "t": "harsh weather",
+     "zh": "惡劣的天氣"
+    }
+   ],
+   "ex": [],
+   "family": "harsh",
+   "forms": [
+    "harsh",
+    "harsher",
+    "harshest"
+   ],
+   "full": false,
+   "hw": "harsh",
+   "id": "harsh-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "嚴厲的;嚴酷的"
+  },
+  "hasty-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a hasty decision",
+     "zh": "倉促的決定"
+    }
+   ],
+   "ex": [],
+   "family": "hasty",
+   "forms": [
+    "hasty",
+    "hastier",
+    "hastiest"
+   ],
+   "full": false,
+   "hw": "hasty",
+   "id": "hasty-adj",
+   "key": "adj",
+   "note": "形容「決定、行動」做得太快、欠考慮。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "倉促的;草率的"
+  },
+  "impact-n": {
+   "alsoPos": "v. 衝擊",
+   "amb": {
+    "impact": "也可作動詞(衝擊)",
+    "impacts": "也可作動詞第三人稱單數"
+   },
+   "coll": [
+    {
+     "t": "have an impact on",
+     "zh": "對…有影響"
+    }
+   ],
+   "ex": [],
+   "family": "impact",
+   "forms": [
+    "impact",
+    "impacts"
+   ],
+   "full": false,
+   "hw": "impact",
+   "id": "impact-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "衝擊;影響"
+  },
+  "initial-adj": {
+   "alsoPos": "n. 姓名縮寫字母",
+   "amb": {
+    "initial": "也可作名詞(姓名的第一個字母)"
+   },
+   "coll": [
+    {
+     "t": "initial stage",
+     "zh": "初期"
+    },
+    {
+     "t": "initial reaction",
+     "zh": "最初的反應"
+    }
+   ],
+   "ex": [
+    {
+     "en": "My initial reaction was surprise.",
+     "zh": "我最初的反應是驚訝。"
+    }
+   ],
+   "family": "initial",
+   "forms": [
+    "initial"
+   ],
+   "full": false,
+   "hw": "initial",
+   "id": "initial-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "最初的;開始的"
+  },
+  "initially-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "initially planned",
+     "zh": "起初計畫的"
+    },
+    {
+     "t": "initially expected",
+     "zh": "原先預期的"
+    }
+   ],
+   "ex": [
+    {
+     "en": "The plan seemed difficult initially, but it became easier over time.",
+     "zh": "這個計畫一開始看起來很難,但後來越來越容易。"
+    }
+   ],
+   "family": "initial",
+   "forms": [
+    "initially"
+   ],
+   "full": true,
+   "hw": "initially",
+   "id": "initially-adv",
+   "key": "adv",
+   "note": "than initially expected＝比最初預期的……，是比較結構中的省略形式，可理解為 than was initially expected。",
+   "pos": "adv.",
+   "rel": {
+    "ant": [
+     {
+      "w": "eventually",
+      "zh": "最後"
+     },
+     {
+      "w": "finally",
+      "zh": "終於"
+     }
+    ],
+    "confusable": [
+     {
+      "note": "兩者都可表示『起初』，有些情況可以互換。initially 常著重某個過程或情況的開始階段；originally 常表示『原本、最初』，尤其常用於最初的計畫、用途、身分或來源。實際使用仍要依搭配與語境判斷。",
+      "w": "originally"
+     }
+    ],
+    "syn": [
+     {
+      "w": "at first",
+      "zh": "起初"
+     },
+     {
+      "w": "originally",
+      "zh": "原本"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "起初;最初"
+  },
+  "initiate-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "initiate a conversation",
+     "zh": "主動開啟對話"
+    }
+   ],
+   "ex": [
+    {
+     "en": "She initiated a project to clean the beach.",
+     "zh": "她發起了一項淨灘計畫。"
+    }
+   ],
+   "family": "initial",
+   "forms": [
+    "initiate",
+    "initiates",
+    "initiated",
+    "initiating"
+   ],
+   "full": false,
+   "hw": "initiate",
+   "id": "initiate-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "開始;發起"
+  },
+  "inspiration-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a source of inspiration",
+     "zh": "靈感來源"
+    }
+   ],
+   "ex": [],
+   "family": "inspiration",
+   "forms": [
+    "inspiration",
+    "inspirations"
+   ],
+   "full": false,
+   "hw": "inspiration",
+   "id": "inspiration-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "靈感;啟發"
+  },
+  "instant-adj": {
+   "alsoPos": "n. 片刻",
+   "amb": {
+    "instant": "也可作名詞(片刻)"
+   },
+   "coll": [
+    {
+     "t": "instant noodles",
+     "zh": "泡麵"
+    },
+    {
+     "t": "instant coffee",
+     "zh": "即溶咖啡"
+    }
+   ],
+   "ex": [],
+   "family": "instant",
+   "forms": [
+    "instant"
+   ],
+   "full": false,
+   "hw": "instant",
+   "id": "instant-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "立即的;即溶的"
+  },
+  "integration-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "social integration",
+     "zh": "社會融合"
+    }
+   ],
+   "ex": [],
+   "family": "integration",
+   "forms": [
+    "integration"
+   ],
+   "full": false,
+   "hw": "integration",
+   "id": "integration-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "整合;融合"
+  },
+  "official-adj": {
+   "alsoPos": "n. 官員",
+   "amb": {
+    "official": "也可作名詞(官員)"
+   },
+   "coll": [
+    {
+     "t": "official language",
+     "zh": "官方語言"
+    }
+   ],
+   "ex": [],
+   "family": "official",
+   "forms": [
+    "official"
+   ],
+   "full": false,
+   "hw": "official",
+   "id": "official-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "官方的;正式的"
+  },
+  "overturn-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "overturn a decision",
+     "zh": "推翻決定"
+    }
+   ],
+   "ex": [],
+   "family": "overturn",
+   "forms": [
+    "overturn",
+    "overturns",
+    "overturned",
+    "overturning"
+   ],
+   "full": false,
+   "hw": "overturn",
+   "id": "overturn-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "翻轉;推翻"
+  },
+  "passion-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "have a passion for",
+     "zh": "熱愛…"
+    },
+    {
+     "t": "follow one’s passion",
+     "zh": "追隨自己的熱情"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Cooking is his passion, and he practices every day.",
+     "zh": "烹飪是他的熱愛,他每天都練習。"
+    }
+   ],
+   "family": "passion",
+   "forms": [
+    "passion",
+    "passions"
+   ],
+   "full": true,
+   "hw": "passion",
+   "id": "passion-n",
+   "key": "n",
+   "note": "passion 可表示強烈的熱情,也可表示一個人非常熱愛並願意投入大量時間、心力的活動、事物或領域。life’s passion＝畢生熱愛的事物(這是常見說法,但不是唯一固定搭配)。",
+   "pos": "n.",
+   "rel": {
+    "ant": [
+     {
+      "w": "indifference",
+      "zh": "冷漠、不在意。可視為 passion 表示「強烈熱情」時的相反概念;當 passion 表示「熱愛的事物」時,並沒有完全對等的單一反義字"
+     }
+    ],
+    "confusable": [
+     {
+      "note": "hobby 通常指休閒時間從事的嗜好;passion 強調強烈的熱愛與投入。兩者可能重疊:一項 hobby 也可能同時是某人的 passion。",
+      "w": "hobby"
+     },
+     {
+      "note": "enthusiasm 表示「熱忱、熱情」,在 passion 表示強烈熱情時意思相近;但 enthusiasm 通常不表示「某人熱愛的事物」本身,因此在 music is his passion 這種用法中不能直接互換。",
+      "w": "enthusiasm"
+     }
+    ],
+    "syn": [
+     {
+      "w": "enthusiasm",
+      "zh": "熱忱"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "熱情;熱愛的事物"
+  },
+  "passionate-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "be passionate about",
+     "zh": "對…很熱衷"
+    }
+   ],
+   "ex": [
+    {
+     "en": "She is passionate about protecting the ocean.",
+     "zh": "她熱衷於保護海洋。"
+    }
+   ],
+   "family": "passion",
+   "forms": [
+    "passionate"
+   ],
+   "full": false,
+   "hw": "passionate",
+   "id": "passionate-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "熱情的;熱衷的(be passionate about + N/V-ing＝對……非常熱衷)"
+  },
+  "passionately-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [],
+   "ex": [
+    {
+     "en": "He spoke passionately about his dream.",
+     "zh": "他熱切地談起他的夢想。"
+    }
+   ],
+   "family": "passion",
+   "forms": [
+    "passionately"
+   ],
+   "full": false,
+   "hw": "passionately",
+   "id": "passionately-adv",
+   "key": "adv",
+   "note": "",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "熱烈地;熱切地"
+  },
+  "provision-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "the provision of food",
+     "zh": "食物的供應"
+    }
+   ],
+   "ex": [],
+   "family": "provision",
+   "forms": [
+    "provision",
+    "provisions"
+   ],
+   "full": false,
+   "hw": "provision",
+   "id": "provision-n",
+   "key": "n",
+   "note": "provision 是『提供、供給』，指提供某物的行為或安排。",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "供應;提供;規定"
+  },
+  "resource-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "natural resources",
+     "zh": "天然資源"
+    }
+   ],
+   "ex": [],
+   "family": "resource",
+   "forms": [
+    "resource",
+    "resources"
+   ],
+   "full": false,
+   "hw": "resource",
+   "id": "resource-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "資源"
+  },
+  "routine-adj": {
+   "alsoPos": "n. 例行公事",
+   "amb": {
+    "routine": "也可作名詞(例行公事)"
+   },
+   "coll": [
+    {
+     "t": "a routine check",
+     "zh": "例行檢查"
+    }
+   ],
+   "ex": [],
+   "family": "routine",
+   "forms": [
+    "routine"
+   ],
+   "full": false,
+   "hw": "routine",
+   "id": "routine-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "例行的;日常的"
+  },
+  "shatter-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "shatter a window",
+     "zh": "打碎窗戶"
+    }
+   ],
+   "ex": [],
+   "family": "shatter",
+   "forms": [
+    "shatter",
+    "shatters",
+    "shattered",
+    "shattering"
+   ],
+   "full": false,
+   "hw": "shatter",
+   "id": "shatter-v",
+   "key": "v",
+   "note": "shatter 常表示把玻璃等物品打碎,也可比喻嚴重打擊 hopes、confidence、dreams 等抽象事物。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "打碎;粉碎"
+  },
+  "stress-v": {
+   "alsoPos": "n. 壓力",
+   "amb": {
+    "stress": "也可作名詞(壓力)",
+    "stresses": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "stress the importance of",
+     "zh": "強調…的重要性"
+    }
+   ],
+   "ex": [],
+   "family": "stress",
+   "forms": [
+    "stress",
+    "stresses",
+    "stressed",
+    "stressing"
+   ],
+   "full": false,
+   "hw": "stress",
+   "id": "stress-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "強調;(使)有壓力"
+  },
+  "struggle-v": {
+   "alsoPos": "n. 奮鬥",
+   "amb": {
+    "struggle": "也可作名詞(奮鬥)",
+    "struggles": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "struggle to do sth.",
+     "zh": "努力(艱難地)做某事"
+    }
+   ],
+   "ex": [],
+   "family": "struggle",
+   "forms": [
+    "struggle",
+    "struggles",
+    "struggled",
+    "struggling"
+   ],
+   "full": false,
+   "hw": "struggle",
+   "id": "struggle-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "掙扎;奮鬥"
+  },
+  "swift-adj": {
+   "alsoPos": "n. 雨燕(不同的字)",
+   "amb": {
+    "swift": "也可作名詞(雨燕,不同的字)"
+   },
+   "coll": [
+    {
+     "t": "a swift response",
+     "zh": "迅速的回應"
+    }
+   ],
+   "ex": [],
+   "family": "swift",
+   "forms": [
+    "swift",
+    "swifter",
+    "swiftest"
+   ],
+   "full": false,
+   "hw": "swift",
+   "id": "swift-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "迅速的"
+  },
+  "tight-adj": {
+   "alsoPos": "adv.(hold tight 緊緊抓住)",
+   "amb": {
+    "tight": "也可作副詞(hold on tight 緊緊抓住)"
+   },
+   "coll": [
+    {
+     "t": "tight schedule",
+     "zh": "行程緊湊"
+    },
+    {
+     "t": "tight budget",
+     "zh": "預算吃緊"
+    },
+    {
+     "t": "tight deadline",
+     "zh": "緊迫的截止期限"
+    }
+   ],
+   "ex": [
+    {
+     "en": "My schedule is so tight this week that I cannot meet you for lunch.",
+     "zh": "我這週行程太滿,沒辦法跟你吃午餐。"
+    },
+    {
+     "en": "We are on a tight budget, so we cannot buy a new car.",
+     "zh": "我們預算吃緊,所以買不起新車。"
+    }
+   ],
+   "family": "tight",
+   "forms": [
+    "tight",
+    "tighter",
+    "tightest"
+   ],
+   "full": true,
+   "hw": "tight",
+   "id": "tight-adj",
+   "key": "adj",
+   "note": "tight 表示「緊的、緊湊的、缺乏餘裕的」,實際意思會隨搭配詞改變:tight schedule(行程緊湊)、tight budget(預算有限、預算吃緊)、tight deadline(截止期限緊迫)。解題時應根據後面的名詞與上下文判斷字義。",
+   "pos": "adj.",
+   "rel": {
+    "ant": [
+     {
+      "w": "loose",
+      "zh": "鬆的；與 tight 相反"
+     },
+     {
+      "w": "a light schedule",
+      "zh": "行程較空閒；與 a tight schedule 相對"
+     }
+    ],
+    "confusable": [
+     {
+      "note": "busy schedule 和 tight schedule 都是自然的英文搭配。busy schedule 強調事情多、行程忙碌;tight schedule 更強調時間安排緊湊、缺乏餘裕。兩者意思相近且可能重疊,不能說 busy 只能形容人,或不能修飾 schedule。",
+      "w": "busy"
+     },
+     {
+      "note": "a flexible schedule 指時間安排具有彈性,可以調整時段,但不代表工作或行程一定不忙碌。因此 flexible schedule 不等於 light schedule。",
+      "w": "flexible"
+     }
+    ],
+    "syn": [
+     {
+      "w": "packed",
+      "zh": "adj. 排滿的、擁擠的；常見搭配：a packed schedule＝行程排得滿滿的"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "緊的;(行程)緊湊的;(時間、預算)吃緊的"
+  },
+  "tighten-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "tighten a screw",
+     "zh": "鎖緊螺絲"
+    },
+    {
+     "t": "tighten security",
+     "zh": "加強保安"
+    }
+   ],
+   "ex": [
+    {
+     "en": "The school decided to tighten its safety rules.",
+     "zh": "學校決定加強安全規定。"
+    }
+   ],
+   "family": "tight",
+   "forms": [
+    "tighten",
+    "tightens",
+    "tightened",
+    "tightening"
+   ],
+   "full": false,
+   "hw": "tighten",
+   "id": "tighten-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "使變緊;收緊;加強(規定)"
+  },
+  "tightly-adv": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "hold tightly",
+     "zh": "緊緊握住"
+    }
+   ],
+   "ex": [
+    {
+     "en": "She held the rope tightly.",
+     "zh": "她緊緊抓著繩子。"
+    }
+   ],
+   "family": "tight",
+   "forms": [
+    "tightly"
+   ],
+   "full": false,
+   "hw": "tightly",
+   "id": "tightly-adv",
+   "key": "adv",
+   "note": "",
+   "pos": "adv.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "緊緊地;嚴密地"
+  },
+  "tightness-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a tightness in the chest",
+     "zh": "胸口緊繃"
+    }
+   ],
+   "ex": [
+    {
+     "en": "He felt a tightness in his chest before the speech.",
+     "zh": "演講前他感到胸口一陣緊繃。"
+    }
+   ],
+   "family": "tight",
+   "forms": [
+    "tightness"
+   ],
+   "full": false,
+   "hw": "tightness",
+   "id": "tightness-n",
+   "key": "n",
+   "note": "",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "緊度;緊繃感;緊密程度"
+  },
+  "tumble-v": {
+   "alsoPos": "n. 跌倒",
+   "amb": {
+    "tumble": "也可作名詞(跌倒)",
+    "tumbles": "也可作名詞複數"
+   },
+   "coll": [
+    {
+     "t": "tumble down the stairs",
+     "zh": "從樓梯滾下去"
+    }
+   ],
+   "ex": [],
+   "family": "tumble",
+   "forms": [
+    "tumble",
+    "tumbles",
+    "tumbled",
+    "tumbling"
+   ],
+   "full": false,
+   "hw": "tumble",
+   "id": "tumble-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "跌倒;滾落"
+  },
+  "vacancy-n": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a job vacancy",
+     "zh": "職缺"
+    },
+    {
+     "t": "fill a vacancy",
+     "zh": "補缺"
+    },
+    {
+     "t": "No Vacancy",
+     "zh": "(旅館)客滿"
+    }
+   ],
+   "ex": [
+    {
+     "en": "The company has two vacancies for sales assistants.",
+     "zh": "這家公司有兩個業務助理的職缺。"
+    }
+   ],
+   "family": "vacancy",
+   "forms": [
+    "vacancy",
+    "vacancies"
+   ],
+   "full": true,
+   "hw": "vacancy",
+   "id": "vacancy-n",
+   "key": "n",
+   "note": "指「位子目前沒人」。teaching vacancy＝教職缺額。",
+   "pos": "n.",
+   "rel": {
+    "ant": [],
+    "confusable": [
+     {
+      "note": "position 是「職位」本身;vacancy 強調這個職位「現在沒人、需要補人」。",
+      "w": "position"
+     }
+    ],
+    "syn": [
+     {
+      "w": "opening",
+      "zh": "(職務的)空缺"
+     }
+    ]
+   },
+   "status": "draft",
+   "zh": "(職務的)空缺;空房"
+  },
+  "vacant-adj": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "a vacant seat",
+     "zh": "空位"
+    },
+    {
+     "t": "a vacant position",
+     "zh": "空缺的職位"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Is this seat vacant?",
+     "zh": "這個位子是空的嗎?"
+    }
+   ],
+   "family": "vacancy",
+   "forms": [
+    "vacant"
+   ],
+   "full": false,
+   "hw": "vacant",
+   "id": "vacant-adj",
+   "key": "adj",
+   "note": "",
+   "pos": "adj.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "空著的;無人的;(職位)空缺的"
+  },
+  "vacate-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "vacate a room",
+     "zh": "退房"
+    }
+   ],
+   "ex": [
+    {
+     "en": "Guests must vacate their rooms by noon.",
+     "zh": "房客必須在中午前退房。"
+    }
+   ],
+   "family": "vacancy",
+   "forms": [
+    "vacate",
+    "vacates",
+    "vacated",
+    "vacating"
+   ],
+   "full": false,
+   "hw": "vacate",
+   "id": "vacate-v",
+   "key": "v",
+   "note": "",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "搬離;空出;辭去(職位)"
+  },
+  "wander-v": {
+   "alsoPos": "",
+   "amb": {},
+   "coll": [
+    {
+     "t": "wander around the city",
+     "zh": "在城市裡閒逛"
+    }
+   ],
+   "ex": [],
+   "family": "wander",
+   "forms": [
+    "wander",
+    "wanders",
+    "wandered",
+    "wandering"
+   ],
+   "full": false,
+   "hw": "wander",
+   "id": "wander-v",
+   "key": "v",
+   "note": "wander 常表示漫無目的地走動,也可表示思緒飄移;它並非只能作不及物動詞,例如 wander the streets。判斷時要依實際語意與搭配。",
+   "pos": "v.",
+   "rel": {
+    "ant": [],
+    "confusable": [],
+    "syn": []
+   },
+   "status": "draft",
+   "zh": "漫步;閒逛;(思緒)飄移"
+  }
+ },
+ "extPracticeItems": {
+  "x115-1-a": "614578d3c22ec8b9b3a3c8ce0a51ad7c943d8adb18e5c4cbe9c458dd150c27fe",
+  "x115-1-b": "6a66ef4db5a53d3410026d5ec5bf65c887f616c6e87e5531251f985c523f5cf2",
+  "x115-10-a": "eec8677b07aec15400783f51c31c360f79ef4a95df8d036612b8e9da2e28bcaa",
+  "x115-10-b": "da1630bdb73bdb1ab6544e2610318de1dcddd9b3526b5c88a4d448ab4f01c076",
+  "x115-2-a": "73f4b5c0f3cffcad0a26359a1e98a72957f49dd8fa014af38721217514887039",
+  "x115-2-b": "d0b54e7f04a1ca532a7dc31b83823030d15368440db6e0ea65cc4fbe8704c4ff",
+  "x115-3-a": "841b2bca5b42d92e35bf15024d5de284b8f85d5455eabbff4565ba312518e11e",
+  "x115-3-b": "41428f6ad64eab06bafb5b6fcb2e2a388143bc330b9ec03b9fd75c4be907e188",
+  "x115-4-a": "534e55e18738c9cb07a4704ce60428b4c69d020ebdb10d40d95518162167410c",
+  "x115-4-b": "c77b1b3a4b56ee70691b6ecffa546672a33a7ecf6bef5fc0ef57735eb8a43656",
+  "x115-5-a": "c709604bef666533012bd1872d5fc94cdc38060cc03c615e55733cae34086501",
+  "x115-5-b": "34a2b43703fadba195c2527bf882819615481110fad28d0f77e03a63cbc06d32",
+  "x115-6-a": "4206d146eee61dee12952652d5ae2089d285d6800326b631f53fb9f4a970f7d6",
+  "x115-6-b": "76e8da0a38292d221c07f9d121ac97be72f4073214b9c3f2ca43078b389255c5",
+  "x115-7-a": "b31d5f98b8cd8114471e7b7552fe87c9ab4802168a9cc962d76d0fbaed6f3030",
+  "x115-7-b": "dd91dfff1f38c7f3a1caed3f42e0ac7142e2618812b205cb73d69a3bd2e482d1",
+  "x115-8-a": "347d217e68b9bba9fa5b1861d6cc0cf96b3b584e0e81e5e10deff24941f2e71d",
+  "x115-8-b": "35d138257c2a1e796c80e055b84e251f62a3a32efb9a96d0065e4222358dc8d9",
+  "x115-9-a": "b6c067e27a266418f03c6e906beafc98b38f7f04c3250c25ad1e17f780ef2d10",
+  "x115-9-b": "d7f6c6540aacd80fe725814469fd81ddc7adc34cb3a4e31c98d8181d31402e37"
+ },
+ "extPracticeJsSha256": "a02dd9fac0c5b01afda8f47e8384f3e97cbd3a77a7ebd4e33ea8e161f70fde22",
+ "families": {
+  "alternatively": {
+   "members": [
+    "alternatively-adv"
+   ],
+   "root": "alternatively"
+  },
+  "amateur": {
+   "members": [
+    "amateur-adj",
+    "amateurish-adj"
+   ],
+   "root": "amateur"
+  },
+  "assault": {
+   "members": [
+    "assault-v"
+   ],
+   "root": "assault"
+  },
+  "brutal": {
+   "members": [
+    "brutal-adj"
+   ],
+   "root": "brutal"
+  },
+  "career": {
+   "members": [
+    "career-n"
+   ],
+   "root": "career"
+  },
+  "communicate": {
+   "members": [
+    "communicate-v",
+    "communication-n",
+    "communicative-adj",
+    "communicator-n"
+   ],
+   "root": "communicate"
+  },
+  "condemn": {
+   "members": [
+    "condemn-v"
+   ],
+   "root": "condemn"
+  },
+  "consume": {
+   "members": [
+    "consumption-n",
+    "consume-v",
+    "consumer-n"
+   ],
+   "root": "consume"
+  },
+  "crash": {
+   "members": [
+    "crash-v"
+   ],
+   "root": "crash"
+  },
+  "diligent": {
+   "members": [
+    "diligent-adj"
+   ],
+   "root": "diligent"
+  },
+  "dimension": {
+   "members": [
+    "dimension-n"
+   ],
+   "root": "dimension"
+  },
+  "dread": {
+   "members": [
+    "dread-v",
+    "dreadful-adj"
+   ],
+   "root": "dread"
+  },
+  "elbow": {
+   "members": [
+    "elbow-v"
+   ],
+   "root": "elbow"
+  },
+  "elementary": {
+   "members": [
+    "elementary-adj"
+   ],
+   "root": "elementary"
+  },
+  "emphasis": {
+   "members": [
+    "emphasis-n"
+   ],
+   "root": "emphasis"
+  },
+  "escape": {
+   "members": [
+    "escape-v"
+   ],
+   "root": "escape"
+  },
+  "expectation": {
+   "members": [
+    "expectation-n"
+   ],
+   "root": "expectation"
+  },
+  "fundamentally": {
+   "members": [
+    "fundamentally-adv"
+   ],
+   "root": "fundamentally"
+  },
+  "genuinely": {
+   "members": [
+    "genuinely-adv"
+   ],
+   "root": "genuinely"
+  },
+  "grave": {
+   "members": [
+    "grave-adj",
+    "gravely-adv",
+    "gravity-n"
+   ],
+   "root": "grave"
+  },
+  "harsh": {
+   "members": [
+    "harsh-adj"
+   ],
+   "root": "harsh"
+  },
+  "hasty": {
+   "members": [
+    "hasty-adj"
+   ],
+   "root": "hasty"
+  },
+  "impact": {
+   "members": [
+    "impact-n"
+   ],
+   "root": "impact"
+  },
+  "initial": {
+   "members": [
+    "initially-adv",
+    "initial-adj",
+    "initiate-v"
+   ],
+   "root": "initial"
+  },
+  "inspiration": {
+   "members": [
+    "inspiration-n"
+   ],
+   "root": "inspiration"
+  },
+  "instant": {
+   "members": [
+    "instant-adj"
+   ],
+   "root": "instant"
+  },
+  "integration": {
+   "members": [
+    "integration-n"
+   ],
+   "root": "integration"
+  },
+  "official": {
+   "members": [
+    "official-adj"
+   ],
+   "root": "official"
+  },
+  "overturn": {
+   "members": [
+    "overturn-v"
+   ],
+   "root": "overturn"
+  },
+  "passion": {
+   "members": [
+    "passion-n",
+    "passionate-adj",
+    "passionately-adv"
+   ],
+   "root": "passion"
+  },
+  "provision": {
+   "members": [
+    "provision-n"
+   ],
+   "root": "provision"
+  },
+  "resource": {
+   "members": [
+    "resource-n"
+   ],
+   "root": "resource"
+  },
+  "routine": {
+   "members": [
+    "routine-adj"
+   ],
+   "root": "routine"
+  },
+  "shatter": {
+   "members": [
+    "shatter-v"
+   ],
+   "root": "shatter"
+  },
+  "stress": {
+   "members": [
+    "stress-v"
+   ],
+   "root": "stress"
+  },
+  "struggle": {
+   "members": [
+    "struggle-v"
+   ],
+   "root": "struggle"
+  },
+  "swift": {
+   "members": [
+    "swift-adj"
+   ],
+   "root": "swift"
+  },
+  "tight": {
+   "members": [
+    "tight-adj",
+    "tightly-adv",
+    "tighten-v",
+    "tightness-n"
+   ],
+   "root": "tight"
+  },
+  "tumble": {
+   "members": [
+    "tumble-v"
+   ],
+   "root": "tumble"
+  },
+  "vacancy": {
+   "members": [
+    "vacancy-n",
+    "vacant-adj",
+    "vacate-v"
+   ],
+   "root": "vacancy"
+  },
+  "wander": {
+   "members": [
+    "wander-v"
+   ],
+   "root": "wander"
+  }
+ },
+ "phrases": {
+  "a-dozen": {
+   "t": "more than a dozen",
+   "zh": "超過十二個"
+  },
+  "arrange-an-interview": {
+   "t": "arrange an interview",
+   "zh": "安排採訪／訪談"
+  },
+  "board-the-bus": {
+   "t": "board the bus",
+   "zh": "上公車。board 是及物動詞,可以直接接交通工具,如 board a bus / train / plane,不需要加 on。"
+  },
+  "devote-oneself": {
+   "t": "devote oneself to",
+   "zh": "全心投入…"
+  },
+  "drunk-driver": {
+   "t": "a drunk driver",
+   "zh": "酒醉駕駛;酒駕者"
+  },
+  "of-her-own": {
+   "t": "a studio of her own",
+   "zh": "她自己的工作室"
+  },
+  "public-appearance": {
+   "t": "make a public appearance",
+   "zh": "公開露面;在公開場合露面。可用單數(make a public appearance:一次公開露面)或複數(make public appearances:多次／泛指公開露面),原題用的是 making public appearances。"
+  },
+  "raise-concerns": {
+   "t": "raise concerns about",
+   "zh": "引發對…的憂慮;提出／表達對…的疑慮。raise concerns about 可依主詞理解:事件當主詞時常表示「引發憂慮」(The new policy raised concerns about privacy.＝新政策引發了對隱私的疑慮。);人或團體當主詞時可表示「提出疑慮、表達關切」(Several experts raised concerns about the plan.＝幾位專家對這項計畫提出了疑慮。)"
+  },
+  "such-a-that": {
+   "t": "such a tight schedule that",
+   "zh": "如此緊湊的行程,以致於…"
+  },
+  "well-qualified": {
+   "t": "well-qualified applicants",
+   "zh": "資格優良的應徵者"
+  }
+ },
+ "purpose": "legacy 基準：dd95c20 時已公開的單字資料庫內容（固定，不可修改；雜湊寫死在 tools/gsat_vocab_signoff.py 與測試）",
+ "schema": 1,
+ "vocabJsSha256": "bceec3d15787f1660458291356fec4d2e801a5db41866e1b8edef68ae49d18d9"
+}

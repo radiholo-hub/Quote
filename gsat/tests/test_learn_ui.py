@@ -440,3 +440,54 @@ def test_every_word_page_renders_without_errors_and_with_audio_buttons(make_page
         page.wait_for_selector('[data-view=word]', timeout=3000)
         assert page.locator('.wcard .hw').first.inner_text() == page.evaluate(f"VOCAB.entries['{eid}'].hw") and page.locator('.whead .spk').count() == 1, eid
     assert page.errors == []
+
+
+def review_yq(page, year, n):
+    run_exam(page, year, correct=lambda q: q['n'] != n)
+    page.locator('.nav a.bad').first.click()
+    page.wait_for_selector('.explain.v2')
+    page.evaluate("document.querySelectorAll('details.lsec').forEach(d=>d.open=true)")
+
+
+NOTES_SIGNED = '重點字詞（文字已審核；完整單字詞條尚未建立）'
+NOTES_DRAFT = '重點字詞（草稿，待審核；完整單字詞條尚未建立）'
+
+
+@needs_exam
+@pytest.mark.parametrize('year,n', [('111', 37), ('111', 12), ('114', 5), ('115', 11)])
+def test_notes_label_of_reviewed_explanations_says_text_reviewed_and_full_entries_not_built(make_page, year, n):
+    """已審核詳解:重點字詞標籤是「文字已審核;完整單字詞條尚未建立」,不再寫「草稿」。只檢查標籤本身(114-5 的 draft 中文釋義「草稿」是正常教學內容,不在檢查範圍)。"""
+    page = make_page('desktop')
+    review_yq(page, year, n)
+    lab = page.locator('[data-role=notes-label]')
+    assert lab.count() == 1 and lab.inner_text().strip() == NOTES_SIGNED
+    assert '草稿' not in lab.inner_text() and '尚未建立詞條' not in page.inner_text('.explain.v2')
+    assert page.locator('[data-role=notes] li').count() >= 1
+
+
+@needs_exam
+def test_notes_label_of_an_unreviewed_explanation_stays_draft(make_page):
+    """沒有教師簽核(用 init script 把 111-12 改回草稿模擬)的詳解:標籤維持「草稿,待審核」,不會被標成已審核。"""
+    page = make_page('desktop', init=["let _e; Object.defineProperty(window,'EXPLAIN',{configurable:true,get(){return _e},set(v){ if(v&&v['111-12']) v['111-12'].status='draft'; _e=v; }});"])
+    review_yq(page, '111', 12)
+    lab = page.locator('[data-role=notes-label]')
+    assert lab.count() == 1 and lab.inner_text().strip() == NOTES_DRAFT and '已審核' not in lab.inner_text()
+
+
+@needs_exam
+def test_114_5_draft_vocabulary_gloss_is_unchanged(make_page):
+    """114-5 的 draft 中文釋義「草稿、初稿、草案」是正常教學內容,必須原樣保留。"""
+    page = make_page('desktop')
+    review_yq(page, '114', 5)
+    assert '草稿、初稿、草案' in page.locator('[data-role=notes]').inner_text()
+
+
+@needs_exam
+def test_111_37_shows_no_internal_aiflags_wording_but_keeps_the_caveat(make_page):
+    """111-37 的解題關鍵、正確答案說明與選項解析都不再顯示「aiFlags」,但「時間表述不夠精確」的提醒與官方答案 (C) 都保留。"""
+    page = make_page('desktop')
+    review_yq(page, '111', 37)
+    txt = page.inner_text('.explain.v2')
+    assert 'aiFlags' not in txt and 'aiflags' not in txt.lower()
+    assert txt.count('選項的時間表述不夠精確') >= 2 and '所以官方答案是 (C)' in txt
+

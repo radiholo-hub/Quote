@@ -1180,10 +1180,12 @@ function mergePaidExams(d){
 function loadPaidExams(){
   if(!sb||!S.paid||paidExams==='ok'||paidExams==='loading')return Promise.resolve();
   paidExams='loading';refreshExamCards();
-  let p;try{p=sb.storage.from('lessons').download(EXAM_PRIVATE_FILE)}catch(e){p=Promise.reject(e)}
-  return Promise.resolve(p).then(r=>{
-    if(r.error||!r.data)throw r.error||new Error('no data');
-    return r.data.text();
+  // 經由 Edge Function paid-content 取得：每次即時驗證登入＋付費名單，回應不快取
+  const p=sb.auth.getSession().then(r=>{const s=r&&r.data&&r.data.session;if(!s)throw new Error('login');
+    return fetch(SB_URL+'/functions/v1/paid-content?f='+encodeURIComponent(EXAM_PRIVATE_FILE),{headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY},cache:'no-store'})});
+  return p.then(x=>{
+    if(!x.ok)throw new Error('http '+x.status);
+    return x.text();
   }).then(t=>{const d=JSON.parse(t);if(!d||!d.exam1||!d.rows)throw new Error('bad data');mergePaidExams(d);paidExams='ok'}).catch(()=>{paidExams='fail'}).then(()=>{
     refreshExamCards();
     if(!$('#view-exam-review').hidden&&lastReviewExam)examRenderReview(lastReviewExam);

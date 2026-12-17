@@ -5,6 +5,8 @@
 import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+import gsat_vocab_signoff as VS
 JS = """global.window={};for (const f of ['data/vocab.js','data/mock.js']) require(process.argv[1]+'/gsat/'+f);
 console.log(JSON.stringify({vocab:window.VOCAB,mock:window.GSAT}));"""
 
@@ -32,8 +34,12 @@ def fill_blanks(text, answers):
     return re.sub(r'\ba\(n\) (\w)', lambda m: ('an ' if m.group(1).lower() in 'aeiou' else 'a ') + m.group(1), out)
 
 
-def build():
-    d = json.loads(subprocess.run(['node', '-e', JS, str(ROOT)], capture_output=True, text=True, check=True).stdout)
+def build(d=None, legacy=None):
+    """d：已載入的 {vocab, mock}（測試用；預設用 node 讀正式資料）。legacy：(詞條 id 集合, 片語 id 集合)，預設讀 P2-A 固定快照
+    （缺少或損壞就丟例外，不退回寬鬆模式）。不在 legacy 內的新單字與新片語一律不進朗讀清單（本階段不產生音檔、也沒有選擇加入的欄位）。"""
+    if d is None:
+        d = json.loads(subprocess.run(['node', '-e', JS, str(ROOT)], capture_output=True, text=True, check=True).stdout)
+    legacy_e, legacy_p = VS.legacy_entry_ids(ROOT) if legacy is None else legacy
     h = sr_hash_fn()
     items, seen = [], {}
 
@@ -49,10 +55,12 @@ def build():
 
     V = d['vocab']
     for eid, e in V['entries'].items():
+        if eid not in legacy_e: continue
         add('word', e['hw'], eid)
         for c in e['coll']: add('phrase', c['t'], eid)
         for x in e['ex']: add('sentence', x['en'], eid)
-    for pid, p in V['phrases'].items(): add('phrase', p['t'], 'phrase:' + pid)
+    for pid, p in V['phrases'].items():
+        if pid in legacy_p: add('phrase', p['t'], 'phrase:' + pid)
     m = d['mock']
     for i, p in enumerate(m['reading']): add('passage', p['text'].replace('\n\n', '\n'), f'mock:r{i}'); add('passage', p['text'].replace('\n\n', '\n'), f'mock:r{i}', slow=True)
     for i, p in enumerate(m['cloze']):

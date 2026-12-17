@@ -29,14 +29,19 @@ def repo(tmp_path):
     shutil.copy(SCRIPT, r / 'tools' / 'stage_site.sh')
     shutil.copy(SCRIPT.parent / 'gsat_audio_provenance.py', r / 'tools' / 'gsat_audio_provenance.py')
     shutil.copy(SCRIPT.parent / 'gsat_public_exams.py', r / 'tools' / 'gsat_public_exams.py')
+    for t in ('gsat_vocab_signoff.py', 'gsat_public_vocab.py'):                                           # 單字資料投影（缺少時整理必須失敗，不可跳過）
+        shutil.copy(SCRIPT.parent / t, r / 'tools' / t)
     # 公開輸出工具會解析 gsat/exam 的資料格式，所以用最小的有效內容取代上面的佔位文字
     (r / 'gsat' / 'data' / 'figures').mkdir(parents=True)
     (r / 'gsat' / 'data' / 'figures' / '115-38.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"/>')       # 原創替代圖 allowlist 裡的檔案
     ex = r / 'gsat' / 'exam'
     (ex / 'exams.js').write_text('window.EXAMS = [{"year":"115","sections":[{"type":"vocab","name":"詞彙","groups":[{"questions":[{"n":1,"stem":"Q?","opts":["a","b"]},{"n":38,"stem":"Fig?","opts":["圖 A","圖 B"],"img":"exam/img/a.jpg"}]}]}]}];\n')
-    for f, v in (('answers.js', "window.ANSWERS = {'115': \"AB\"};\n"), ('explain.js', 'window.EXPLAIN = {};\n'), ('vocab_index.js', 'window.VOCAB_INDEX = {};\n')):
+    for f, v in (('answers.js', "window.ANSWERS = {'115': \"AB\"};\n"), ('explain.js', 'window.EXPLAIN = {};\n'), ('vocab_index.js', 'window.VOCAB_INDEX = {"meta":{"schema":1,"questions":0,"units":0,"years":["115"],"entriesIndexed":0,"scope":"s","notice":"n","rules":["r"]},"entries":{}};\n')):
         (ex / f).write_text('// 維護者註解\n' + v)
     (r / 'docs' / 'gsat').mkdir(parents=True)
+    shutil.copytree(SCRIPT.parent.parent / 'docs' / 'gsat' / 'vocab-legacy', r / 'docs' / 'gsat' / 'vocab-legacy')      # legacy 基準快照
+    for f in ('vocab.js', 'ext_practice.js', 'audio_manifest.js'):                                       # 投影工具檢查的三個單字資料檔（複製真實內容，與基準一致）
+        shutil.copy(SCRIPT.parent.parent / 'gsat' / 'data' / f, r / 'gsat' / 'data' / f)
     (r / 'docs' / 'gsat' / 'audio-provenance.json').write_text('{"schema":1,"productionEngines":["azure-paid"],"files":{}}')
     return r
 
@@ -97,7 +102,7 @@ def stage_gsat(repo, publish=None):
 def test_gsat_default_publishes_only_the_exam_allowlist(repo):
     """歷屆試題文字／答案／詳解／索引依 allowlist 公開；圖片、img/、測試檔不公開；非選擇題與混合題只有空殼。"""
     g = stage_gsat(repo)
-    assert files_under(g) == ['app.js', 'data/figures/115-38.svg', 'data/mock.js', 'exam/answers.js', 'exam/exams.js', 'exam/explain.js', 'exam/mixed.js', 'exam/nonmc.js', 'exam/vocab_index.js', 'index.html']
+    assert files_under(g) == ['app.js', 'data/audio_manifest.js', 'data/ext_practice.js', 'data/figures/115-38.svg', 'data/mock.js', 'data/vocab.js', 'exam/answers.js', 'exam/exams.js', 'exam/explain.js', 'exam/mixed.js', 'exam/nonmc.js', 'exam/vocab_index.js', 'index.html']
     exams = (g / 'exam' / 'exams.js').read_text(encoding='utf8')
     assert '"stem":"Q?"' in exams and 'exam/img' not in exams and '"img":"data/figures/115-38.svg"' in exams and '"imgSource":"original replacement illustration"' in exams   # 附圖題改用 allowlist 的原創替代圖
     assert (g / 'exam' / 'nonmc.js').read_text() == 'window.NONMC={};\n' and (g / 'exam' / 'mixed.js').read_text() == 'window.MIXED={};\n'
@@ -106,7 +111,7 @@ def test_gsat_default_publishes_only_the_exam_allowlist(repo):
 
 def test_gsat_emergency_off_switch_publishes_only_empty_shells(repo):
     g = stage_gsat(repo, publish='0')
-    assert files_under(g) == ['app.js', 'data/figures/115-38.svg', 'data/mock.js', 'exam/answers.js', 'exam/exams.js', 'exam/explain.js', 'exam/mixed.js', 'exam/nonmc.js', 'exam/vocab_index.js', 'index.html']
+    assert files_under(g) == ['app.js', 'data/audio_manifest.js', 'data/ext_practice.js', 'data/figures/115-38.svg', 'data/mock.js', 'data/vocab.js', 'exam/answers.js', 'exam/exams.js', 'exam/explain.js', 'exam/mixed.js', 'exam/nonmc.js', 'exam/vocab_index.js', 'index.html']
     assert (g / 'exam' / 'exams.js').read_text() == 'window.EXAMS=[];\n'
     assert (g / 'exam' / 'answers.js').read_text() == 'window.ANSWERS={};\n'
     assert (g / 'exam' / 'nonmc.js').read_text() == 'window.NONMC={};\n'

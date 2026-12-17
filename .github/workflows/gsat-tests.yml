@@ -19,6 +19,8 @@ on:
       - 'tools/verify_gsat_audio.py'
       - 'tools/gsat_exam_freeze.py'
       - 'tools/gsat_signoff.py'
+      - 'tools/gsat_vocab_signoff.py'
+      - 'tools/gsat_public_vocab.py'
       - 'tools/gsat_audio_provenance.py'
       - 'tools/make_gsat_audio.py'
       - '.github/workflows/gsat-audio-preview.yml'
@@ -55,6 +57,8 @@ jobs:
             tools/verify_gsat_audio.py
             tools/gsat_exam_freeze.py
             tools/gsat_signoff.py
+            tools/gsat_vocab_signoff.py
+            tools/gsat_public_vocab.py
             tools/gsat_audio_provenance.py
             tools/make_gsat_audio.py
             .github/workflows/gsat-audio-preview.yml
