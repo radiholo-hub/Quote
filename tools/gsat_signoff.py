@@ -159,6 +159,21 @@ def validate(rec, data, explain_entry=None, audio_dir=AUDIO, prov_rec=None):
     return bad
 
 
+def _has_key(o, key):
+    if isinstance(o, dict): return key in o or any(_has_key(v, key) for v in o.values())
+    if isinstance(o, list): return any(_has_key(v, key) for v in o)
+    return False
+
+
+def audio_snapshot_notes(rec, data):
+    """只報告（不是錯誤）：pending 簽核的歷史音檔總數與現行 manifest 不同時，回傳說明文字；否則 None。"""
+    a = rec.get('audio') or {}
+    n = len(data['man']['items'])
+    if a.get('status') == 'pending' and type(a.get('totalAudioFiles')) is int and a['totalAudioFiles'] != n:
+        return f'{rec.get("question")}：簽核當時音檔總數 {a["totalAudioFiles"]}，現行清單 {n}（歷史快照，不影響有效性）'
+    return None
+
+
 def audio_problems(rec, data, rows, audio_dir=AUDIO, prov_rec=None):
     """試聽簽核（audio 區塊）與現行音檔是否一致。
     passed：每個已簽核的 mp3 都必須存在且 SHA-256 與簽核時相同；否則是錯誤（要先執行 sync-audio 作廢，或把檔案還原）。
@@ -168,8 +183,14 @@ def audio_problems(rec, data, rows, audio_dir=AUDIO, prov_rec=None):
     if st not in ('passed', 'invalidated', 'pending'): return ['audio.status 必須是 passed、invalidated 或 pending']
     total = len(data['man']['items'])
     if st == 'pending':
+        # pending 的 totalAudioFiles／notIncludedCount 是「簽核當時」的歷史快照：不再要求等於現行 manifest 的大小，
+        # 所以與這一題無關的音檔清單增加或減少，不會使既有的文字簽核失效。仍然必須：歷史計數合法且自洽、沒有任何通過的音檔、
+        # 沒有 production 核准標記；這一題實際用到的音檔對應與內容指紋由 validate() 的其他檢查負責（不放寬）。
         if a['approvedFiles']: bad.append('尚未進行試聽簽核(pending)的紀錄不得列有「已通過」的音檔')
-        if a['totalAudioFiles'] != total or a['notIncludedCount'] != total or a['distinctFileCount'] != 0: bad.append('pending 時，所有音檔都應是「不在簽核範圍」')
+        counts = [a.get('totalAudioFiles'), a.get('notIncludedCount'), a.get('distinctFileCount')]
+        if not all(type(x) is int and x >= 0 for x in counts): bad.append('pending 的歷史音檔計數必須是非負整數')
+        elif a['notIncludedCount'] != a['totalAudioFiles'] or a['distinctFileCount'] != 0: bad.append('pending 時，所有音檔都應是「不在簽核範圍」（歷史計數需自洽，且沒有任何通過的音檔）')
+        if _has_key(a, 'productionApproved'): bad.append('pending 的紀錄不得含有 productionApproved 標記')
         return bad
     if st == 'invalidated':
         if a['approvedFiles']: bad.append('試聽簽核已作廢，不得仍列有「已通過」的音檔')
@@ -326,12 +347,15 @@ def main():
         p.write_text(json.dumps(approve_audio(rec, data, a.key, a.reviewer, a.date), ensure_ascii=False, indent=1) + '\n', encoding='utf8'); print('已重新記錄試聽簽核'); return
     bad = []
     files = sorted(SIGNOFFS.glob('*.json')) if SIGNOFFS.exists() else []
-    signed = set()
+    signed = set(); notes = []
     for p in files:
         rec = json.loads(p.read_text(encoding='utf8')); signed.add(rec.get('question'))
         b = validate(rec, data)
         bad += [f'{p.name}: {x}' for x in b]
+        n = audio_snapshot_notes(rec, data)
+        if n: notes.append(n)
     bad += [f'{k} 標為 reviewed,但沒有簽核紀錄' for k in unsigned_reviewed(data, signed)]
+    if notes: print(f'提示：{len(notes)} 份 pending 簽核的歷史音檔總數與現行清單不同（只報告，不影響有效性）：' + '；'.join(notes[:3]) + ('…' if len(notes) > 3 else ''))
     print(f'檢查 {len(files)} 份簽核紀錄:' + ('全部有效' if not bad else f'{len(bad)} 個問題'))
     for b in bad: print('  ✗', b)
     sys.exit(1 if bad else 0)

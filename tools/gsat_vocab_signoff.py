@@ -24,6 +24,8 @@ LEGACY_VOCAB_JS_SHA256 = 'bceec3d15787f1660458291356fec4d2e801a5db41866e1b8edef6
 LEGACY_SNAPSHOT_SHA256 = '1f6f655938f666f6cb114e79415d0097be604bc0e4fb3a1f5c0d210fd99d7104'                                                     # 快照的標準化 JSON 雜湊（見 canonical）
 LEGACY_COUNTS = {'entries': 59, 'phrases': 10, 'families': 41}
 SNAPSHOT_PATH = 'docs/gsat/vocab-legacy/vocab-legacy-snapshot.json'
+INDEX_ROWS_PATH = 'docs/gsat/vocab-legacy/vocab-legacy-index-rows.json'
+LEGACY_INDEX_ROWS_SHA256 = '67de40734a37fcabbaeaeb8b374162bc7c19c9e1d92a3fc8d47d10d4cccc7fd3'                                                       # 59 個 legacy 詞條「完整索引資料列」雜湊檔的標準化雜湊（P2-B，獨立於 P2-A 的快照）
 SIGNOFF_DIR = 'docs/gsat/vocab-signoffs'
 
 WORD_PUBLIC = ('id', 'hw', 'key', 'pos', 'zh', 'forms', 'amb', 'alsoPos', 'family', 'coll', 'ex', 'note', 'rel', 'full', 'status')
@@ -188,6 +190,52 @@ def spoken(text):
     """朗讀用文字：sb. → somebody、sth. → something（和 tools/build_gsat_audio_manifest.py 的 spoken() 相同）。"""
     t = re.sub(r'\bsb\.?(?=\W|$)', 'somebody', text, flags=re.I)
     return re.sub(r'\bsth\.?(?=\W|$)', 'something', t, flags=re.I)
+
+
+# ------------------------------------------------------------------ P2-B：legacy 判定、索引資料列基準、語境雜湊（純函式；import 時不讀檔）
+def legacy_entry_ids(root=ROOT, pin=None):
+    """回傳 (legacy 詞條 id 集合, legacy 片語 id 集合)。快照缺少、損壞或雜湊不符就丟 ValueError／OSError，呼叫端必須停止（fail-closed，不退回寬鬆模式）。"""
+    snap = load_snapshot(root, pin)
+    return frozenset(snap['entries']), frozenset(snap['phrases'])
+
+
+def ctx_hash(ctx):
+    """人工裁定綁定的「語境雜湊」：對明確的 canonical 結構（命中所在的題幹＋選項＋文章，或字庫項目＋字庫＋文章，或文章段落；
+    欄位名稱固定、字串空白正規化）算 SHA-256；新詞條的裁定把「完整命中識別碼 k」與來源語境一起放進結構（{'hit': k, 'context': …}），裁定因此只對那一筆命中有效、複製或移置到別的 k 一律失效。結構化而非拼接字串，所以欄位邊界不會產生歧義；原文不存入裁定或公開索引。"""
+    def norm(x):
+        if isinstance(x, str): return ' '.join(x.split())
+        if isinstance(x, (list, tuple)): return [norm(i) for i in x]
+        if isinstance(x, dict): return {str(k): norm(v) for k, v in x.items()}
+        return x
+    return hashlib.sha256(('ctx/3\n' + canonical(norm(ctx))).encode('utf8')).hexdigest()
+
+
+def index_row_sha(row):
+    return sha(row)
+
+
+def load_index_rows(root=ROOT, pin=None):
+    """讀取 legacy 索引資料列基準並核對固定雜湊；不符丟 ValueError。"""
+    obj = strict_json((pathlib.Path(root) / INDEX_ROWS_PATH).read_text(encoding='utf8'))
+    want = LEGACY_INDEX_ROWS_SHA256 if pin is None else pin
+    if sha(obj) != want:
+        raise ValueError('legacy 索引資料列基準雜湊不符：基準被改動')
+    return obj
+
+
+def legacy_index_problems(index, rows_obj, legacy_ids):
+    """索引裡 legacy 詞條的完整資料列（不只是統計數字）必須與基準雜湊逐筆相同。"""
+    out = []
+    rows = rows_obj['rows']
+    if set(rows) != set(legacy_ids):
+        out.append('legacy 索引資料列基準的詞條集合與 legacy 快照不一致')
+    ents = index.get('entries', {}) if isinstance(index, dict) else {}
+    for eid in sorted(legacy_ids):
+        if eid not in ents:
+            out.append(f'legacy 詞條 {eid} 的索引資料列不見了')
+        elif index_row_sha(ents[eid]) != rows.get(eid):
+            out.append(f'legacy 詞條 {eid} 的索引資料列與基準不同（既有歷屆紀錄與統計不得改變）')
+    return out
 
 
 # ------------------------------------------------------------------ 內容指紋與簽核
