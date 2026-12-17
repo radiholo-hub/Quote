@@ -1,0 +1,1836 @@
+{
+ "total": 362,
+ "passed": 362,
+ "recommendations": {
+  "修訂": 21,
+  "保留": 9
+ },
+ "kinds": {
+  "語意不合": 25,
+  "搭配不當": 4,
+  "文法不合": 1
+ },
+ "kinds_by_recommendation": {
+  "修訂": {
+   "語意不合": 21
+  },
+  "保留": {
+   "語意不合": 4,
+   "搭配不當": 4,
+   "文法不合": 1
+  }
+ },
+ "proposal_sha256": "9e2e71a5707a50715d8dbcd3491b39e2e19a306edb785ae8e2c01c3301d8cabb",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "version v1",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "基準 commit 7ecfdf3",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "涵蓋 30 則錯選項",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "30 則目前皆為 B 級",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "1A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "1D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "2B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "2C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "2D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "3B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "3C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "3D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "4A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "4B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "4D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "5B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "5D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "6A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "6B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "7B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "8B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "8C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "9D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "10B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 保留＝原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 題幹、選項與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 建議為保留或修訂",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 分類在允許範圍",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 有排除理由摘要",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 修訂與原文不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 修訂提到選項字（或其原形）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 修訂無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 修訂說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 英文引用來自題幹或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "10D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.55"
+  },
+  {
+   "check": "2 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.48"
+  },
+  {
+   "check": "3 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.44"
+  },
+  {
+   "check": "4 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.50"
+  },
+  {
+   "check": "5 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.41"
+  },
+  {
+   "check": "6 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.51"
+  },
+  {
+   "check": "7 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.31"
+  },
+  {
+   "check": "8 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.56"
+  },
+  {
+   "check": "9 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.51"
+  },
+  {
+   "check": "10 三則錯選說明各不相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10 三則說明非籠統重複（字元集合相似度 < 0.85）",
+   "ok": true,
+   "info": "0.65"
+  },
+  {
+   "check": "exam-en 未修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "提案資料夾以外無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}
