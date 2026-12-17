@@ -60,7 +60,7 @@ CTX_OPT_A = {'t': 'opt', 'n': 1, 'L': 'A', 'opt': 'communicate', 'stem': STEM, '
 
 
 def ruling(rec, eid, entry_pos, ctx, by='審核者', verdict='confirmed'):
-    return {'by': by, 'verdict': verdict, 'entry': eid, 'pos': entry_pos, 'form': rec['k'].split('|')[-2], 'c': rec['c'], 'ctx': VS.ctx_hash(ctx)}
+    return {'by': by, 'verdict': verdict, 'entry': eid, 'pos': entry_pos, 'form': rec['k'].split('|')[-2], 'c': rec['c'], 'ctx': VS.ctx_hash({'hit': rec['k'], 'context': ctx})}
 
 
 def pend(data, eid, loc_part, form, nth=0):
@@ -268,3 +268,16 @@ def test_manifest_build_fails_closed_without_snapshot(tmp_path, monkeypatch):
     monkeypatch.setattr(bam, 'ROOT', tmp_path)
     d = {'vocab': {'entries': {}, 'phrases': {}}, 'mock': {'reading': [], 'cloze': [], 'structure': []}}
     with pytest.raises((OSError, ValueError)): bam.build(d)
+
+
+def test_ruling_is_bound_to_its_own_hit_id_and_cannot_be_moved_or_copied():
+    text = 'We communicate, and we communicate again.'
+    ctx = {'t': 'passage', 'i': 0, 'p': text}
+    r1, r2 = build(para_corpus(text))['entries']['communicate-v']['review']
+    v1 = ruling(r1, 'communicate-v', 'v.', ctx); v2 = ruling(r2, 'communicate-v', 'v.', ctx)
+    total = lambda rv: build(para_corpus(text, rv))['entries']['communicate-v']['total']
+    assert total({r1['k']: v1}) == 1                                  # 原始合法裁定
+    assert total({r2['k']: v1}) == 0                                  # 移置到另一個有效 k
+    assert total({r1['k']: v1, r2['k']: v1}) == 1                     # 同一份複製到兩個有效 k：只有原本那筆生效
+    assert total({r1['k']: v1, r2['k']: v2}) == 2                     # 各有獨立合法裁定
+    probs = []; build(para_corpus(text, {r2['k']: v1}), probs); assert any('語境' in p for p in probs)

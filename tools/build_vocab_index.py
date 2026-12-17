@@ -52,7 +52,7 @@ def ruling_mismatch(v, rec, eid, entry, low):
     if v.get('pos') != entry['pos']: return '詞性不符'
     if v.get('form') != low: return '詞形不符'
     if type(v.get('c')) is not int or v['c'] != rec['c']: return '出現次數不符'
-    if v.get('ctx') != VS.ctx_hash(rec['_ctx']): return '來源語境雜湊不符（語境文字已變動或裁定綁錯位置）'
+    if v.get('ctx') != VS.ctx_hash({'hit': rec['k'], 'context': rec['_ctx']}): return '來源語境雜湊不符（語境文字已變動、或裁定綁在別的命中識別碼上）'
     return None
 
 
