@@ -1,0 +1,255 @@
+{
+ "batch": "第六批 114 年 Q35–46 正式寫入",
+ "base_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+ "source": "docs/recovery/20261214/proposals/114-35-46/v2/b114-6-proposal-v2.json",
+ "source_sha256": "682f9391859ffc4ff445ec252498cad6db6d148c71a2dd170af2bd3d7db864fb",
+ "leaves": {
+  "changed": 23,
+  "added": 0,
+  "deleted": 0,
+  "exact_set": true,
+  "verbatim_v2": true,
+  "teacher_texts_45A_45B_45C": true,
+  "key_order_identical": true
+ },
+ "build": {
+  "twice_identical": true,
+  "changed_outputs": [
+   "detail.js",
+   "explain.js"
+  ],
+  "app_js_sha256": "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e",
+  "before": [
+   "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e app.js",
+   "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e data.js",
+   "1a891d9c942d944268fc27d64f891a9831532e7e6e73c0274178d1d89028fd60 detail.js",
+   "5a636d8f9b1adbe7408e7fe9308df2301af7271dae693b1784a54222d78349be evidence.js",
+   "6886825c6216d5624e122e40dcd7ed9063a7f5b5bb494c8b0d939b324655b7d5 explain.js",
+   "4989ba43c595d5c30660828c6c7ad80ebcd6b6c6a6acafc4cec5a22bce882ef3 format.js",
+   "77707a62d13fe3695f91ac2930414cb7e0d9fdb2a628d810e3fa6ba25d4071e3 fullpaper.js",
+   "5eddd6960b295501cbd81ce3121a795090083aab41b0670c66bc5a073d970404 translate.js",
+   "f072f192b8e7575f4e116ecc03c956939455221d8a1296f408d0b1ba02b09cdf writing.js",
+   "99917d1d2085af66a725742f2c2de1e196acac562f971706143f292d765e9632 style.css",
+   "f952171f1fba6205d31e00af0d9035e7d70261d4f62d48a9909316abcef19676 index.html"
+  ],
+  "after": [
+   "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e app.js",
+   "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e data.js",
+   "a05932a4996269d08d18fb9f7e91eb53a7a88d59ebf9d3f44455f455188ec4d1 detail.js",
+   "5a636d8f9b1adbe7408e7fe9308df2301af7271dae693b1784a54222d78349be evidence.js",
+   "44bd482149594fb105c8d9f062316547794b71a9b0bc7f962bc6062bfe53ec04 explain.js",
+   "4989ba43c595d5c30660828c6c7ad80ebcd6b6c6a6acafc4cec5a22bce882ef3 format.js",
+   "77707a62d13fe3695f91ac2930414cb7e0d9fdb2a628d810e3fa6ba25d4071e3 fullpaper.js",
+   "5eddd6960b295501cbd81ce3121a795090083aab41b0670c66bc5a073d970404 translate.js",
+   "f072f192b8e7575f4e116ecc03c956939455221d8a1296f408d0b1ba02b09cdf writing.js",
+   "99917d1d2085af66a725742f2c2de1e196acac562f971706143f292d765e9632 style.css",
+   "f952171f1fba6205d31e00af0d9035e7d70261d4f62d48a9909316abcef19676 index.html"
+  ]
+ },
+ "sweep": {
+  "phone": {
+   "checked": 2134,
+   "changed": 22,
+   "changed_eq_expected": true,
+   "mine_verbatim": true,
+   "card_36B_unchanged": true,
+   "errors": [],
+   "hscroll": []
+  },
+  "desktop": {
+   "checked": 2134,
+   "changed": 22,
+   "changed_eq_expected": true,
+   "mine_verbatim": true,
+   "card_36B_unchanged": true,
+   "errors": [],
+   "hscroll": []
+  }
+ },
+ "answer_states": {
+  "phone": {
+   "states": 48,
+   "changed": [
+    "35D",
+    "36A",
+    "36C",
+    "36D",
+    "37B",
+    "37C",
+    "39B",
+    "39C",
+    "40A",
+    "40C",
+    "41B",
+    "41C",
+    "42A",
+    "42D",
+    "43A",
+    "43D",
+    "44C",
+    "44D",
+    "45A",
+    "45B",
+    "45C",
+    "45D",
+    "46B",
+    "46C"
+   ],
+   "unchanged": [
+    "35A",
+    "35B",
+    "35C",
+    "36B",
+    "37A",
+    "37D",
+    "38A",
+    "38B",
+    "38C",
+    "38D",
+    "39A",
+    "39D",
+    "40B",
+    "40D",
+    "41A",
+    "41D",
+    "42B",
+    "42C",
+    "43B",
+    "43C",
+    "44A",
+    "44B",
+    "46A",
+    "46D"
+   ],
+   "inconsistent": [],
+   "view_instances": 96,
+   "changed_view_instances": 48,
+   "errors": [],
+   "hscroll": []
+  },
+  "desktop": {
+   "states": 48,
+   "changed": [
+    "35D",
+    "36A",
+    "36C",
+    "36D",
+    "37B",
+    "37C",
+    "39B",
+    "39C",
+    "40A",
+    "40C",
+    "41B",
+    "41C",
+    "42A",
+    "42D",
+    "43A",
+    "43D",
+    "44C",
+    "44D",
+    "45A",
+    "45B",
+    "45C",
+    "45D",
+    "46B",
+    "46C"
+   ],
+   "unchanged": [
+    "35A",
+    "35B",
+    "35C",
+    "36B",
+    "37A",
+    "37D",
+    "38A",
+    "38B",
+    "38C",
+    "38D",
+    "39A",
+    "39D",
+    "40B",
+    "40D",
+    "41A",
+    "41D",
+    "42B",
+    "42C",
+    "43B",
+    "43C",
+    "44A",
+    "44B",
+    "46A",
+    "46D"
+   ],
+   "inconsistent": [],
+   "view_instances": 96,
+   "changed_view_instances": 48,
+   "errors": [],
+   "hscroll": []
+  }
+ },
+ "regression": {
+  "phone": {
+   "pass_": 51,
+   "fail": [],
+   "errors": [],
+   "texts": 81,
+   "texts_changed": 0
+  },
+  "desktop": {
+   "pass_": 51,
+   "fail": [],
+   "errors": [],
+   "texts": 81,
+   "texts_changed": 0
+  }
+ },
+ "old_text_remaining": {
+  "explain_21": 0,
+  "trap_45C": false,
+  "trap_36B_kind": "與原文不符"
+ },
+ "coverage": {
+  "y114": "198/198",
+  "all": "1348/2134"
+ },
+ "levels": {
+  "y114": {
+   "A": 144,
+   "B": 54
+  },
+  "all": {
+   "A": 472,
+   "B": 803,
+   "C": 379,
+   "D": 480
+  },
+  "q35_46": {
+   "A 有明確教師核准保留紀錄且題庫逐字一致": 11,
+   "A 有明確教師核准與寫入紀錄": 25
+  },
+  "visible": 1348,
+  "retained": {
+   "retained_A": [
+    "114-35B",
+    "114-35C",
+    "114-37A",
+    "114-38B",
+    "114-39D",
+    "114-40D",
+    "114-41A",
+    "114-42C",
+    "114-43B",
+    "114-44B",
+    "114-46D"
+   ],
+   "failed": []
+  }
+ },
+ "retained_approval": {
+  "prewrite": "11/11 @ a3aeff9",
+  "postwrite_worktree": "11/11",
+  "evidence": "results/b114-6-retained-approval.json"
+ },
+ "screenshots": "暫存目錄保存（未入版）：114-36A、114-45A 手機與桌機，詳解展開"
+}

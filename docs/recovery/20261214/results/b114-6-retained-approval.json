@@ -1,0 +1,595 @@
+{
+ "check_mode": "worktree（寫入後、提交前；基準 commit a3aeff91c1535a2781713d084250f043f723540f）",
+ "bank_files_sha256": {
+  "detail/114.json": "960ef1b2054d197a4c3c7db4fb65fa033d928cc5cdef63e89869472d675b3d43",
+  "explain/114.json": "14d60dd9944dcd1d7037ab2a9cd715dc98bbf4d5f8db549aa597eea432b27dcb"
+ },
+ "rule": "A 級：具有明確教師核准紀錄，且目前題庫內容與教師核准版本逐字一致；不要求修改文字的 commit（教師 2026-12-17 決定方案甲）",
+ "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+ "v2_proposal": "docs/recovery/20261214/proposals/114-35-46/v2/b114-6-proposal-v2.json",
+ "v2_proposal_sha256": "682f9391859ffc4ff445ec252498cad6db6d148c71a2dd170af2bd3d7db864fb",
+ "decision_record": "docs/recovery/20261214/proposals/114-35-46/v2/教師決定紀錄-20261217-114第35-46題v1審查.md",
+ "total": 11,
+ "matched": 11,
+ "records": [
+  {
+   "key": "114-35B",
+   "year": 114,
+   "question": 35,
+   "option": "B",
+   "field_type": "trap",
+   "target": "detail/114.json q.35.traps[opt=B]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "文中雖然提到 Knight 和 Potts 兩位發明者,但只是演變過程中的例子;最後一段談自駕車,和發明者無關。",
+    "kind": "範圍太小"
+   },
+   "bank_value": {
+    "say": "文中雖然提到 Knight 和 Potts 兩位發明者,但只是演變過程中的例子;最後一段談自駕車,和發明者無關。",
+    "kind": "範圍太小"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "8308ff718710629a21b8ee41a905a12ca26d7f4a16d705c9014fa7391c2ed6e9",
+     "bank_sha256": "8308ff718710629a21b8ee41a905a12ca26d7f4a16d705c9014fa7391c2ed6e9",
+     "approved_len": 56,
+     "bank_len": 56
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1",
+     "bank_sha256": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-35C",
+   "year": 114,
+   "question": 35,
+   "option": "C",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /35/opts/C",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查正式核准保留原文（不再標記為等待教師確認）"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改；正式審查核准，不再標記為等待教師確認",
+   "approved": {
+    "say": "文中雖介紹部分號誌的意思(手臂角度、黃燈),但只是演變過程中的細節,全文重點是交通號誌系統的演變"
+   },
+   "bank_value": {
+    "say": "文中雖介紹部分號誌的意思(手臂角度、黃燈),但只是演變過程中的細節,全文重點是交通號誌系統的演變"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "9773cbfd7b0fb4c092c8a6a27e3317b0d6ad8c973cd14ab89dd15c8107693095",
+     "bank_sha256": "9773cbfd7b0fb4c092c8a6a27e3317b0d6ad8c973cd14ab89dd15c8107693095",
+     "approved_len": 48,
+     "bank_len": 48
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-37A",
+   "year": 114,
+   "question": 37,
+   "option": "A",
+   "field_type": "trap",
+   "target": "detail/114.json q.37.traps[opt=A]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "爆炸受傷的是操作號誌的警察(injuring the policeman operating it),不是 Knight 本人。",
+    "kind": "偷換概念"
+   },
+   "bank_value": {
+    "say": "爆炸受傷的是操作號誌的警察(injuring the policeman operating it),不是 Knight 本人。",
+    "kind": "偷換概念"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "4c82b2cfd327bec51f1a9959cc8b3cf3f2202f859bd1ef6f9480ef7e000dea5d",
+     "bank_sha256": "4c82b2cfd327bec51f1a9959cc8b3cf3f2202f859bd1ef6f9480ef7e000dea5d",
+     "approved_len": 64,
+     "bank_len": 64
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "bank_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-38B",
+   "year": 114,
+   "question": 38,
+   "option": "B",
+   "field_type": "trap",
+   "target": "detail/114.json q.38.traps[opt=B]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-16",
+     "decision": "第 38 題審查時決定易錯 B 維持目前原文，不修改"
+    },
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查再次核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改；2026-12-16 已決定不改，本次再確認",
+   "approved": {
+    "say": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。",
+    "kind": "指涉對不上"
+   },
+   "bank_value": {
+    "say": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。",
+    "kind": "指涉對不上"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "f464bd0b9ed168ffb889adf2f59d8ebfb16f1bc230003b9f8b9b7e6120c70dbc",
+     "bank_sha256": "f464bd0b9ed168ffb889adf2f59d8ebfb16f1bc230003b9f8b9b7e6120c70dbc",
+     "approved_len": 54,
+     "bank_len": 54
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "4290ff8f34eebb56da22c6d4ccee7ea2ac0d522e7666a10e24fd1f23e63f30f0",
+     "bank_sha256": "4290ff8f34eebb56da22c6d4ccee7ea2ac0d522e7666a10e24fd1f23e63f30f0",
+     "approved_len": 5,
+     "bank_len": 5
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-39D",
+   "year": 114,
+   "question": 39,
+   "option": "D",
+   "field_type": "trap",
+   "target": "detail/114.json q.39.traps[opt=D]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "電影是一種傳播媒介,但文中研究的不是電影怎麼傳遞訊息,而是觀眾的心理反應。",
+    "kind": "偷換概念"
+   },
+   "bank_value": {
+    "say": "電影是一種傳播媒介,但文中研究的不是電影怎麼傳遞訊息,而是觀眾的心理反應。",
+    "kind": "偷換概念"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "63551cc8513693da808d50c4e7ac1b864379f31ff1aef5021685e41b6516a7a7",
+     "bank_sha256": "63551cc8513693da808d50c4e7ac1b864379f31ff1aef5021685e41b6516a7a7",
+     "approved_len": 37,
+     "bank_len": 37
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "bank_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-40D",
+   "year": 114,
+   "question": 40,
+   "option": "D",
+   "field_type": "trap",
+   "target": "detail/114.json q.40.traps[opt=D]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "看電影時觀眾並沒有真的遇到危險(rather than under the threat of any real danger),所以不是從親身經驗學到的。",
+    "kind": "與原文相反"
+   },
+   "bank_value": {
+    "say": "看電影時觀眾並沒有真的遇到危險(rather than under the threat of any real danger),所以不是從親身經驗學到的。",
+    "kind": "與原文相反"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "ddcc91c0a43409de0a9bc3d9ab2123a2703d3d27f23733815b9fdbdc8c95f2dc",
+     "bank_sha256": "ddcc91c0a43409de0a9bc3d9ab2123a2703d3d27f23733815b9fdbdc8c95f2dc",
+     "approved_len": 78,
+     "bank_len": 78
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "05aaddb785447ed0e638551755fdf2bd15f6f60bd6b52bd81db9a135a4f69eb8",
+     "bank_sha256": "05aaddb785447ed0e638551755fdf2bd15f6f60bd6b52bd81db9a135a4f69eb8",
+     "approved_len": 5,
+     "bank_len": 5
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-41A",
+   "year": 114,
+   "question": 41,
+   "option": "A",
+   "field_type": "trap",
+   "target": "detail/114.json q.41.traps[opt=A]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "原文只說看暴力畫面的「兒童」可能更能接受攻擊行為,沒有說大多數恐怖片愛好者都有攻擊傾向。",
+    "kind": "範圍太大"
+   },
+   "bank_value": {
+    "say": "原文只說看暴力畫面的「兒童」可能更能接受攻擊行為,沒有說大多數恐怖片愛好者都有攻擊傾向。",
+    "kind": "範圍太大"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "04f4b2bbae61a1ee310044c0711111ced593fdb2b072e81d59ab00c7b698e119",
+     "bank_sha256": "04f4b2bbae61a1ee310044c0711111ced593fdb2b072e81d59ab00c7b698e119",
+     "approved_len": 44,
+     "bank_len": 44
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "ee47c7c8316b85d5d1365c0edf318f03baceecc8336c7027c0772811b45a1dd6",
+     "bank_sha256": "ee47c7c8316b85d5d1365c0edf318f03baceecc8336c7027c0772811b45a1dd6",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-42C",
+   "year": 114,
+   "question": 42,
+   "option": "C",
+   "field_type": "trap",
+   "target": "detail/114.json q.42.traps[opt=C]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "文中有說恐怖片會造成某些影響,但整體架構是正反並陳,不是先提出問題再分析原因和結果。",
+    "kind": "偷換概念"
+   },
+   "bank_value": {
+    "say": "文中有說恐怖片會造成某些影響,但整體架構是正反並陳,不是先提出問題再分析原因和結果。",
+    "kind": "偷換概念"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "8d6ff9d490e92b987d1fdc8db7ded3d60f015184147c4512fd3e0c4cd29e4cda",
+     "bank_sha256": "8d6ff9d490e92b987d1fdc8db7ded3d60f015184147c4512fd3e0c4cd29e4cda",
+     "approved_len": 42,
+     "bank_len": 42
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "bank_sha256": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-43B",
+   "year": 114,
+   "question": 43,
+   "option": "B",
+   "field_type": "trap",
+   "target": "detail/114.json q.43.traps[opt=B]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "第 2 段雖然提到這種酒最初是從法國傳入的葡萄酒精飲品,但沒談法國對俄國人飲酒習慣的影響;整段的目的是反駁「天生愛喝酒」。",
+    "kind": "範圍太小"
+   },
+   "bank_value": {
+    "say": "第 2 段雖然提到這種酒最初是從法國傳入的葡萄酒精飲品,但沒談法國對俄國人飲酒習慣的影響;整段的目的是反駁「天生愛喝酒」。",
+    "kind": "範圍太小"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "2cbcc84e8fecac86ddd7e218cb8b4f3bf52aa0d05622f0ca6037ad812f2febdc",
+     "bank_sha256": "2cbcc84e8fecac86ddd7e218cb8b4f3bf52aa0d05622f0ca6037ad812f2febdc",
+     "approved_len": 61,
+     "bank_len": 61
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1",
+     "bank_sha256": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-44B",
+   "year": 114,
+   "question": 44,
+   "option": "B",
+   "field_type": "trap",
+   "target": "detail/114.json q.44.traps[opt=B]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "原文說最早的伏特加是從法國傳來的「葡萄酒精」(grape alcohol),沒有提到小麥。",
+    "kind": "原文沒提"
+   },
+   "bank_value": {
+    "say": "原文說最早的伏特加是從法國傳來的「葡萄酒精」(grape alcohol),沒有提到小麥。",
+    "kind": "原文沒提"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "0b232c12a1d540b8df26063eecbca2b173839446766a41b7d700fa5bd73ab906",
+     "bank_sha256": "0b232c12a1d540b8df26063eecbca2b173839446766a41b7d700fa5bd73ab906",
+     "approved_len": 45,
+     "bank_len": 45
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb",
+     "bank_sha256": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-46D",
+   "year": 114,
+   "question": 46,
+   "option": "D",
+   "field_type": "trap",
+   "target": "detail/114.json q.46.traps[opt=D]",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第六批 v1 審查核准保留原文"
+    }
+   ],
+   "v2_decision_text": "教師核准保留原文（2026-12-17），不修改",
+   "approved": {
+    "say": "最後一段講的是過去和現在的情況,沒有對未來做任何預測。",
+    "kind": "原文沒提"
+   },
+   "bank_value": {
+    "say": "最後一段講的是過去和現在的情況,沒有對未來做任何預測。",
+    "kind": "原文沒提"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "fdc253eead24d1091e1ba56e7f48c69f8393d454dcd39f4abc2716ab8868be4e",
+     "bank_sha256": "fdc253eead24d1091e1ba56e7f48c69f8393d454dcd39f4abc2716ab8868be4e",
+     "approved_len": 27,
+     "bank_len": 27
+    },
+    "kind": {
+     "equal": true,
+     "approved_sha256": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb",
+     "bank_sha256": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb",
+     "approved_len": 4,
+     "bank_len": 4
+    }
+   },
+   "match": true,
+   "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "教師 2026-12-17 決定方案甲：明確教師核准紀錄（v2 決定紀錄）＋核對 commit 的題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  }
+ ],
+ "prewrite_check": {
+  "verified_commit": "a3aeff91c1535a2781713d084250f043f723540f",
+  "check_mode": "commit",
+  "matched": 11,
+  "total": 11,
+  "bank_files_sha256": {
+   "detail/114.json": "5ce5bfbc5a25a0d38b9604c108344f0d940bbd2fc4ddd34b621e5fbc29f010ae",
+   "explain/114.json": "c98eec80db7ccc163e283b57fd37c7774f88410f0d272a406918bede67b13454"
+  },
+  "per_record": [
+   {
+    "key": "114-35B",
+    "match": true,
+    "bank_sha256": {
+     "say": "8308ff718710629a21b8ee41a905a12ca26d7f4a16d705c9014fa7391c2ed6e9",
+     "kind": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1"
+    }
+   },
+   {
+    "key": "114-35C",
+    "match": true,
+    "bank_sha256": {
+     "say": "9773cbfd7b0fb4c092c8a6a27e3317b0d6ad8c973cd14ab89dd15c8107693095"
+    }
+   },
+   {
+    "key": "114-37A",
+    "match": true,
+    "bank_sha256": {
+     "say": "4c82b2cfd327bec51f1a9959cc8b3cf3f2202f859bd1ef6f9480ef7e000dea5d",
+     "kind": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a"
+    }
+   },
+   {
+    "key": "114-38B",
+    "match": true,
+    "bank_sha256": {
+     "say": "f464bd0b9ed168ffb889adf2f59d8ebfb16f1bc230003b9f8b9b7e6120c70dbc",
+     "kind": "4290ff8f34eebb56da22c6d4ccee7ea2ac0d522e7666a10e24fd1f23e63f30f0"
+    }
+   },
+   {
+    "key": "114-39D",
+    "match": true,
+    "bank_sha256": {
+     "say": "63551cc8513693da808d50c4e7ac1b864379f31ff1aef5021685e41b6516a7a7",
+     "kind": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a"
+    }
+   },
+   {
+    "key": "114-40D",
+    "match": true,
+    "bank_sha256": {
+     "say": "ddcc91c0a43409de0a9bc3d9ab2123a2703d3d27f23733815b9fdbdc8c95f2dc",
+     "kind": "05aaddb785447ed0e638551755fdf2bd15f6f60bd6b52bd81db9a135a4f69eb8"
+    }
+   },
+   {
+    "key": "114-41A",
+    "match": true,
+    "bank_sha256": {
+     "say": "04f4b2bbae61a1ee310044c0711111ced593fdb2b072e81d59ab00c7b698e119",
+     "kind": "ee47c7c8316b85d5d1365c0edf318f03baceecc8336c7027c0772811b45a1dd6"
+    }
+   },
+   {
+    "key": "114-42C",
+    "match": true,
+    "bank_sha256": {
+     "say": "8d6ff9d490e92b987d1fdc8db7ded3d60f015184147c4512fd3e0c4cd29e4cda",
+     "kind": "011ad841b6009b36a01a0f0b7102781c8a01ca872c9d5cd7ee79cba1c33a716a"
+    }
+   },
+   {
+    "key": "114-43B",
+    "match": true,
+    "bank_sha256": {
+     "say": "2cbcc84e8fecac86ddd7e218cb8b4f3bf52aa0d05622f0ca6037ad812f2febdc",
+     "kind": "1d0bd28aedf2dfcfc8ac5573fa20e369f8826ca7612e9393e877e2a69d8f73d1"
+    }
+   },
+   {
+    "key": "114-44B",
+    "match": true,
+    "bank_sha256": {
+     "say": "0b232c12a1d540b8df26063eecbca2b173839446766a41b7d700fa5bd73ab906",
+     "kind": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb"
+    }
+   },
+   {
+    "key": "114-46D",
+    "match": true,
+    "bank_sha256": {
+     "say": "fdc253eead24d1091e1ba56e7f48c69f8393d454dcd39f4abc2716ab8868be4e",
+     "kind": "ace1263b0f444c41c4e079ef4a915c139a99f3de1b67a1512e3b6a9b9952f8fb"
+    }
+   }
+  ]
+ },
+ "note": "寫入前以 a3aeff9 commit 核對、寫入後提交前以工作區題庫檔核對，兩次均 11/11 一致；推送後於重新 clone 版本再核對一次（見驗收報告）。這 11 則未重新寫入、未調整標點。"
+}

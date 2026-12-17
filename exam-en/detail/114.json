@@ -183,7 +183,7 @@
    "traps": [
     {
      "opt": "B",
-     "kind": "範圍太小",
+     "kind": "與原文不符",
      "say": "圖 B 只有兩支手臂,沒有燈;原文說 Knight 的號誌還加了紅綠瓦斯燈。"
     }
    ]
@@ -391,7 +391,7 @@
     {
      "opt": "C",
      "kind": "偷換概念",
-     "say": "illegal production 是建立專賣的「原因」,而且非法製酒不會讓國庫有收入。"
+     "say": "第 4 段說，由於非法生產的劣質伏特加增加（the rise of illegal production of low-quality vodka），皇帝開始建立國家專賣制度（a state monopoly），並規定只有政府可以生產。可見 illegal production 是促使政府建立專賣制度的原因；後面 This soon filled the state treasury with huge revenues 說的是這項專賣制度帶來的結果，不是指非法製酒本身。所以 This 指 the state monopoly（D）。"
     }
    ]
   },

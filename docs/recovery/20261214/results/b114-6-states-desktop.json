@@ -1,0 +1,906 @@
+{
+ "states": 48,
+ "changed": [
+  "35D",
+  "36A",
+  "36C",
+  "36D",
+  "37B",
+  "37C",
+  "39B",
+  "39C",
+  "40A",
+  "40C",
+  "41B",
+  "41C",
+  "42A",
+  "42D",
+  "43A",
+  "43D",
+  "44C",
+  "44D",
+  "45A",
+  "45B",
+  "45C",
+  "45D",
+  "46B",
+  "46C"
+ ],
+ "unchanged": [
+  "35A",
+  "35B",
+  "35C",
+  "36B",
+  "37A",
+  "37D",
+  "38A",
+  "38B",
+  "38C",
+  "38D",
+  "39A",
+  "39D",
+  "40B",
+  "40D",
+  "41A",
+  "41D",
+  "42B",
+  "42C",
+  "43B",
+  "43C",
+  "44A",
+  "44B",
+  "46A",
+  "46D"
+ ],
+ "inconsistent": [],
+ "view_instances": 96,
+ "changed_view_instances": 48,
+ "errors": [],
+ "hscroll": [],
+ "detail": {
+  "35A": {
+   "n": 35,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|35",
+    "correct|review-all|35"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "35B": {
+   "n": 35,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|35",
+    "B|review-wrong|35"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "35C": {
+   "n": 35,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|35",
+    "C|review-wrong|35"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "35D": {
+   "n": 35,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|35",
+    "D|review-wrong|35"
+   ],
+   "changed_in": [
+    "D|review-all|35",
+    "D|review-wrong|35"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "35D 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "36A": {
+   "n": 36,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|36",
+    "A|review-wrong|36"
+   ],
+   "changed_in": [
+    "A|review-all|36",
+    "A|review-wrong|36"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "36A 錯選說明（你選擇）",
+    "36B 分類（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "36B": {
+   "n": 36,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|36",
+    "B|review-wrong|36"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "36C": {
+   "n": 36,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|36",
+    "correct|review-all|36"
+   ],
+   "changed_in": [
+    "C|review-all|36",
+    "correct|review-all|36"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "36B 分類（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "36D": {
+   "n": 36,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|36",
+    "D|review-wrong|36"
+   ],
+   "changed_in": [
+    "D|review-all|36",
+    "D|review-wrong|36"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "36D 錯選說明（你選擇）",
+    "36B 分類（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "37A": {
+   "n": 37,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|37",
+    "A|review-wrong|37"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "37B": {
+   "n": 37,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|37",
+    "B|review-wrong|37"
+   ],
+   "changed_in": [
+    "B|review-all|37",
+    "B|review-wrong|37"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "37B 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "37C": {
+   "n": 37,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|37",
+    "C|review-wrong|37"
+   ],
+   "changed_in": [
+    "C|review-all|37",
+    "C|review-wrong|37"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "37C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "37D": {
+   "n": 37,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|37",
+    "correct|review-all|37"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "38A": {
+   "n": 38,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|38",
+    "A|review-wrong|38"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "38B": {
+   "n": 38,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|38",
+    "B|review-wrong|38"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "38C": {
+   "n": 38,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|38",
+    "correct|review-all|38"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "38D": {
+   "n": 38,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|38",
+    "D|review-wrong|38"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "39A": {
+   "n": 39,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|39",
+    "correct|review-all|39"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "39B": {
+   "n": 39,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|39",
+    "B|review-wrong|39"
+   ],
+   "changed_in": [
+    "B|review-all|39",
+    "B|review-wrong|39"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "39B 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "39C": {
+   "n": 39,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|39",
+    "C|review-wrong|39"
+   ],
+   "changed_in": [
+    "C|review-all|39",
+    "C|review-wrong|39"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "39C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "39D": {
+   "n": 39,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|39",
+    "D|review-wrong|39"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "40A": {
+   "n": 40,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|40",
+    "A|review-wrong|40"
+   ],
+   "changed_in": [
+    "A|review-all|40",
+    "A|review-wrong|40"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "40A 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "40B": {
+   "n": 40,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|40",
+    "correct|review-all|40"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "40C": {
+   "n": 40,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|40",
+    "C|review-wrong|40"
+   ],
+   "changed_in": [
+    "C|review-all|40",
+    "C|review-wrong|40"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "40C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "40D": {
+   "n": 40,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|40",
+    "D|review-wrong|40"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "41A": {
+   "n": 41,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|41",
+    "A|review-wrong|41"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "41B": {
+   "n": 41,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|41",
+    "B|review-wrong|41"
+   ],
+   "changed_in": [
+    "B|review-all|41",
+    "B|review-wrong|41"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "41B 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "41C": {
+   "n": 41,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|41",
+    "C|review-wrong|41"
+   ],
+   "changed_in": [
+    "C|review-all|41",
+    "C|review-wrong|41"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "41C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "41D": {
+   "n": 41,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|41",
+    "correct|review-all|41"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "42A": {
+   "n": 42,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|42",
+    "A|review-wrong|42"
+   ],
+   "changed_in": [
+    "A|review-all|42",
+    "A|review-wrong|42"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "42A 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "42B": {
+   "n": 42,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|42",
+    "correct|review-all|42"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "42C": {
+   "n": 42,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|42",
+    "C|review-wrong|42"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "42D": {
+   "n": 42,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|42",
+    "D|review-wrong|42"
+   ],
+   "changed_in": [
+    "D|review-all|42",
+    "D|review-wrong|42"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "42D 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "43A": {
+   "n": 43,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|43",
+    "A|review-wrong|43"
+   ],
+   "changed_in": [
+    "A|review-all|43",
+    "A|review-wrong|43"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "43A 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "43B": {
+   "n": 43,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|43",
+    "B|review-wrong|43"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "43C": {
+   "n": 43,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|43",
+    "correct|review-all|43"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "43D": {
+   "n": 43,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|43",
+    "D|review-wrong|43"
+   ],
+   "changed_in": [
+    "D|review-all|43",
+    "D|review-wrong|43"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "43D 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "44A": {
+   "n": 44,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|44",
+    "correct|review-all|44"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "44B": {
+   "n": 44,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|44",
+    "B|review-wrong|44"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "44C": {
+   "n": 44,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|44",
+    "C|review-wrong|44"
+   ],
+   "changed_in": [
+    "C|review-all|44",
+    "C|review-wrong|44"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "44C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "44D": {
+   "n": 44,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|44",
+    "D|review-wrong|44"
+   ],
+   "changed_in": [
+    "D|review-all|44",
+    "D|review-wrong|44"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "44D 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "45A": {
+   "n": 45,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|45",
+    "A|review-wrong|45"
+   ],
+   "changed_in": [
+    "A|review-all|45",
+    "A|review-wrong|45"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "45A 錯選說明（你選擇）",
+    "45C 說明（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "45B": {
+   "n": 45,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|45",
+    "B|review-wrong|45"
+   ],
+   "changed_in": [
+    "B|review-all|45",
+    "B|review-wrong|45"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "45B 錯選說明（你選擇）",
+    "45C 說明（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "45C": {
+   "n": 45,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|45",
+    "C|review-wrong|45"
+   ],
+   "changed_in": [
+    "C|review-all|45",
+    "C|review-wrong|45"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "45C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "45D": {
+   "n": 45,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|45",
+    "correct|review-all|45"
+   ],
+   "changed_in": [
+    "D|review-all|45",
+    "correct|review-all|45"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "45C 說明（易錯清單）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "46A": {
+   "n": 46,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|46",
+    "correct|review-all|46"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  },
+  "46B": {
+   "n": 46,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|46",
+    "B|review-wrong|46"
+   ],
+   "changed_in": [
+    "B|review-all|46",
+    "B|review-wrong|46"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "46B 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "46C": {
+   "n": 46,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|46",
+    "C|review-wrong|46"
+   ],
+   "changed_in": [
+    "C|review-all|46",
+    "C|review-wrong|46"
+   ],
+   "unexplained": [],
+   "expected_reasons": [
+    "46C 錯選說明（你選擇）"
+   ],
+   "expected_change": true,
+   "changed": true,
+   "consistent": true
+  },
+  "46D": {
+   "n": 46,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|46",
+    "D|review-wrong|46"
+   ],
+   "changed_in": [],
+   "unexplained": [],
+   "expected_reasons": [],
+   "expected_change": false,
+   "changed": false,
+   "consistent": true
+  }
+ }
+}
