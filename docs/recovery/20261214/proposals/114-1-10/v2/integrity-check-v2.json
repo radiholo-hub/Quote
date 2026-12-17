@@ -1,0 +1,1363 @@
+{
+ "total": 269,
+ "passed": 269,
+ "decisions": {
+  "採用 v1 新稿": 16,
+  "保留": 7,
+  "教師修訂": 7
+ },
+ "kinds": {
+  "語意不合": 25,
+  "搭配不當": 4,
+  "文法不合": 1
+ },
+ "proposal_sha256": "bd171d5c9ccef7ac9871f98317de64ddd83f640381da35c4abd1713094c30e2e",
+ "v1_sha256": "9e2e71a5707a50715d8dbcd3491b39e2e19a306edb785ae8e2c01c3301d8cabb",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "version v2",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v1 SHA256SUMS 相符",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 則、三類互斥且完整",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1 題幹、選項、正解與題庫相同（正解 C）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2 題幹、選項、正解與題庫相同（正解 A）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3 題幹、選項、正解與題庫相同（正解 A）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4 題幹、選項、正解與題庫相同（正解 C）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5 題幹、選項、正解與題庫相同（正解 C）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6 題幹、選項、正解與題庫相同（正解 D）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7 題幹、選項、正解與題庫相同（正解 D）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8 題幹、選項、正解與題庫相同（正解 A）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9 題幹、選項、正解與題庫相同（正解 B）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10 題幹、選項、正解與題庫相同（正解 A）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "1D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "3D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "4D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "5D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "6C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "7C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "8D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 保留＝題庫原文逐字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "9D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 教師指定分類＝v1 分類",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 與 v1 稿不同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 目前值等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 分類與 v1 相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 有教師決定紀錄",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 目標為 explain opts",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 與 v1 新稿逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "10D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "2C 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "3C 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "4B 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "5A 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "5D 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "9D 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "10C 引用片語存在於題幹（含填入選項）",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "9D 填入 credited 後的句子與教師引用一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "分類總數維持 語意不合 25、搭配不當 4、文法不合 1",
+   "ok": true,
+   "info": "{'語意不合': 25, '搭配不當': 4, '文法不合': 1}"
+  },
+  {
+   "check": "v1→v2 對照 7 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "寫入範圍：替換 23、保留 7",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "三則錯選說明各不相同（每題）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "exam-en 未修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 資料夾以外無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

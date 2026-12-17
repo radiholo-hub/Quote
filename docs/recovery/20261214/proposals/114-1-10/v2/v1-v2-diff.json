@@ -1,0 +1,72 @@
+[
+ {
+  "field": "2C",
+  "option": "brand",
+  "kind": "語意不合",
+  "recommendation_v1": "修訂",
+  "current": "brand 是「品牌」,fresh seasonal brands 語意不通。",
+  "v1": "brand 是「品牌」，指商品的名稱或標誌。品牌不像蔬果有新鮮度，也不會隨季節採收；農夫市集提供給社區居民的是新鮮的當季農產品（fresh seasonal produce），不是各種品牌，所以不能選。",
+  "v2": "brand 是「品牌」，指商品的品牌名稱或識別。品牌也可以有新舊之分，商家也可能推出季節性商品，因此不能只因為前面有 fresh seasonal 就斷言 brand 不能使用。但這句說的是農夫市集 offers a variety of fresh seasonal ___ to people in the community，強調提供給居民購買的新鮮當季商品，而不是介紹商品的品牌。農夫市集販售的當季農產品應用 produce，所以不能選 brand。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "3C",
+  "option": "draining",
+  "kind": "語意不合",
+  "recommendation_v1": "修訂",
+  "current": "draining 是「排乾、耗盡」,記憶不會被「排乾」。",
+  "v1": "drain 是「排乾、使流失、使筋疲力盡」，當不及物動詞時多指液體流掉，drain away 也可指逐漸消失。但分號後說的是 I can no longer recall clearly（想不清楚），重點在記憶變得「不清楚」，不是「流失、被耗盡」；能說明記憶變模糊、想不清楚的是 blurring，所以不能選 draining。",
+  "v2": "draining 來自 drain，可以表示液體流走、逐漸流失；當形容詞時，也可以表示「令人心力交瘁」。因此不能說 drain 完全不能用來描述抽象事物。但分號後的 I can no longer recall clearly what happened back then 強調的是童年記憶逐漸變得不清晰，而不是記憶令人疲憊，也不是在說記憶被排乾或耗盡。表示記憶漸漸模糊，用 blurring 更符合上下文，所以不能選 draining。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "4B",
+  "option": "furious",
+  "kind": "語意不合",
+  "recommendation_v1": "修訂",
+  "current": "furious 是「憤怒的」,通常形容人的情緒,不說言論本身 furious。",
+  "v1": "furious 是「狂怒的」，多半形容人的情緒（He was furious.），用在事物上則指「猛烈的」（a furious storm）。種族歧視言論會讓聽的人憤怒，但題目說的是言論 by nature（本質上）的性質，和 hurtful（傷人的）並列的應該是 offensive（冒犯人的），不是 furious，所以不能選。",
+  "v2": "furious 是「非常憤怒的、激烈的」，通常形容人的情緒，也可以形容帶有強烈怒氣的言論，例如 furious remarks，因此不能說它完全不能修飾 remarks。但題目用 by nature（本質上）描述 racist remarks（種族歧視言論）的性質，並和 hurtful（傷人的）並列；種族歧視言論不一定出自憤怒，卻具有冒犯、傷害他人的性質。這裡應選 offensive（冒犯人的），不是 furious。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "5A",
+  "option": "text",
+  "kind": "搭配不當",
+  "recommendation_v1": "保留",
+  "current": "text 是「文本、文字內容」,沒有「某一版稿子」的意思,the first text of her essay 不自然。",
+  "v1": "text 是「文本、文字內容」,沒有「某一版稿子」的意思,the first text of her essay 不自然。",
+  "v2": "text 可以指「文字、文本、書面作品」，並不是完全不能用來談文章。但 the first text of her essay 不是表達「作文初稿」的自然搭配。後面說 Mary 不滿意最早寫好的版本，因此在交給老師之前修改了好幾次（revised it several times before turning it in）。這裡要表達的是整篇作文尚未修改完成的第一版，英文通常說 first draft（初稿），所以應選 draft，不是 text。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "5D",
+  "option": "plot",
+  "kind": "語意不合",
+  "recommendation_v1": "修訂",
+  "current": "plot 是「情節」,用於小說、電影,作文沒有「第一個情節」需要一修再修。",
+  "v1": "plot 是「情節」，多用於小說、電影。就算作文有情節，情節也只是內容的一部分；後面 revised it several times before turning it in 的 it，指的是她要交給老師的整篇作文，所以 the first ___ of her essay 要說的是作文的「第一版」，也就是 first draft（初稿），不是情節，所以不能選。",
+  "v2": "plot 是「故事情節」，常用於小說、電影；敘事類作文也可能有情節，因此不能說作文一定沒有 plot。但 plot 指的是故事內容的情節安排，不等於整篇作文尚未修改完成的版本。本句說 Mary 不滿意最初寫好的稿子，於是交給老師之前又修改了好幾次（revised it several times before turning it in），重點在作文從初稿到修改稿的過程。first draft 是表示「初稿」的自然搭配，所以不能選 plot。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "9D",
+  "option": "credited",
+  "kind": "語意不合",
+  "recommendation_v1": "修訂",
+  "current": "credited 是「歸功於」,和出席典禮無關。",
+  "v1": "credit 常用 credit A with B（認為 B 是 A 的功勞、把 B 歸於 A），看起來也能接後面的 with。但這樣句子會變成「把他的出席和溫馨的演說歸功於畢業典禮」，意思說不通；題目要說的是總統儘管行程忙碌仍親自蒞臨、為典禮增光，這要用 grace…with one’s presence，所以不能選。",
+  "v2": "credit A with B 是成立的英文搭配，通常表示「認為 A 具有 B 這項功勞、成就或特質」，因此不能只因為後面接 with 就排除 credited。但如果填入 credited，the President credited the school’s graduation ceremony with his presence and a heartwarming speech 就變成把他的出席和演說當成歸於畢業典禮的事物，無法自然表達這裡的意思。題目說總統儘管行程忙碌，仍親自出席並發表溫馨演說，為典禮增光；grace A with B 可以表達「以 B 為 A 增光」，所以應選 graced。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ },
+ {
+  "field": "10C",
+  "option": "legitimately",
+  "kind": "語意不合",
+  "recommendation_v1": "保留",
+  "current": "legitimately 是「合法地」,和被告的情況矛盾。",
+  "v1": "legitimately 是「合法地」,和被告的情況矛盾。",
+  "v2": "legitimately 可以表示「合法地、正當地、合理地」，不能只因為題目出現 was sued for（遭到提告），就認為行為必然違法。真正的線索在後面 calling them “hopeless losers”（罵同事是「無可救藥的失敗者」）：這句明確指出經理是使用侮辱性的言語對待同事。空格需要說明 abusing his colleagues 的方式，而不是評價這種行為是否合法或正當。因此要選 verbally（以言語方式），不是 legitimately。",
+  "source": "教師 2026-12-17 修訂全文，逐字採用"
+ }
+]
