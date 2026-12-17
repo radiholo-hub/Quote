@@ -1,0 +1,466 @@
+{
+ "notice": "教師審查提案，尚未核准，禁止直接套用題庫",
+ "year": "114",
+ "questions": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "version": "v1",
+ "approved": false,
+ "status": "第六批 v1：C 級 21 則重寫提案；B 級 13 則審查意見（不改寫）",
+ "display_note": "114 年第 35–46 題在既有學生顯示範圍內；寫入後學生頁會立即顯示新文字。",
+ "kind_note": "錯選說明寫入 explain opts，不儲存分類；提案中的分類只供審查參考。",
+ "answers": {
+  "35": "A",
+  "36": "C",
+  "37": "D",
+  "38": "C",
+  "39": "A",
+  "40": "B",
+  "41": "D",
+  "42": "B",
+  "43": "C",
+  "44": "A",
+  "45": "D",
+  "46": "A"
+ },
+ "entries": [
+  {
+   "n": 35,
+   "L": "D",
+   "level": "C",
+   "kind": "範圍太大",
+   "clues": [
+    "the railway movable-arm signal",
+    "A major breakthrough was the yellow light",
+    "traffic signals are no longer necessary"
+   ],
+   "current": "範圍過大",
+   "say": "D 說的是「現代交通運輸的發展」，範圍比文章大。全文只談交通號誌：從 Knight 參考鐵路可動手臂設計的號誌、美國出現的各種版本和 Potts 的三色燈，一直到自駕車出現後號誌可能不再需要；文中沒有談汽車、鐵路等交通工具本身怎麼發展，自駕車也只是用來說明號誌未來可能消失。所以主旨是交通號誌系統的演變（A）。",
+   "target": "explain/114.json /35/opts/D",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 36,
+   "L": "A",
+   "level": "C",
+   "kind": "與原文不符",
+   "clues": [
+    "based on the railway movable-arm signal",
+    "Arms extending horizontally commanded drivers to stop",
+    "Red and green gas lamps were added to the signal for use at night"
+   ],
+   "current": "燈號箱加人像,為後來電燈式號誌",
+   "say": "圖 A 是頂端立著人像的燈箱，只有燈，看不到可以平舉或下垂的手臂。原文說 Knight 的號誌是依照鐵路的可動手臂設計的：手臂平舉表示停，下垂到 45 度表示可以走；紅綠瓦斯燈是另外加上去、晚上使用的。圖 A 少了最主要的手臂，不符合描述。四張圖中只有圖 C 同時有兩支手臂和燈。",
+   "target": "explain/114.json /36/opts/A",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 36,
+   "L": "D",
+   "level": "C",
+   "kind": "與原文不符",
+   "clues": [
+    "Arms extending horizontally commanded drivers to stop",
+    "arms lowered to a 45-degree angle told drivers to move on",
+    "Red and green gas lamps were added to the signal for use at night"
+   ],
+   "current": "STOP/GO 字樣方箱,非 Knight 設計",
+   "say": "圖 D 是寫著 STOP 和 GO 字樣的方形箱子，靠文字告訴駕駛停或走，看不到可以平舉或下垂的手臂，也看不到燈。原文說 Knight 的號誌用手臂的角度指揮：手臂平舉表示停，下垂到 45 度表示可以走，晚上再加上紅綠瓦斯燈。圖 D 和這些描述都對不上。四張圖中只有圖 C 同時有兩支手臂和燈。",
+   "target": "explain/114.json /36/opts/D",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 37,
+   "L": "B",
+   "level": "C",
+   "kind": "與原文相反",
+   "clues": [
+    "versions of the British traffic lights appeared in big cities in America",
+    "A major breakthrough was the yellow light",
+    "Installed in Detroit in 1920"
+   ],
+   "current": "Potts 的黃燈在底特律,非美國第一個",
+   "say": "第 3 段說，1900 年代初期，英國號誌的各種版本已經出現在美國大城市：芝加哥流行可動手臂式，舊金山採用紅綠燈。Potts 的三色燈到 1920 年才裝在底特律，是在這些號誌之後出現的「重大突破」（A major breakthrough），不是美國第一個紅綠燈。",
+   "target": "explain/114.json /37/opts/B",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 37,
+   "L": "C",
+   "level": "C",
+   "kind": "偷換概念",
+   "clues": [
+    "based on the railway movable-arm signal",
+    "resembling a traffic director’s gestures"
+   ],
+   "current": "源自鐵路信號,非交通指揮員",
+   "say": "第 1 段說 Knight 的號誌是根據鐵路的可動手臂信號設計的（based on the railway movable-arm signal）。resembling a traffic director’s gestures 只是說手臂的動作看起來像交通指揮員的手勢，是外觀上的相似，不是構想的來源。所以第一個號誌源自鐵路信號，不是交通指揮員。",
+   "target": "explain/114.json /37/opts/C",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 39,
+   "L": "B",
+   "level": "C",
+   "kind": "偷換概念",
+   "clues": [
+    "learning vicariously",
+    "release bottled-up emotions",
+    "People who are more sensitive to anxiety can panic"
+   ],
+   "current": "Education 教育,不合",
+   "say": "文中雖然提到觀眾會從劇情中「學到」應付威脅的方法（learning vicariously），但研究關心的是觀眾的恐懼、焦慮、情緒釋放、創傷和睡眠受影響，以及兒童成年後的焦慮，都是心理和情緒上的反應，不是教學或學校教育。所以最可能屬於心理學（A）。",
+   "target": "explain/114.json /39/opts/B",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 39,
+   "L": "C",
+   "level": "C",
+   "kind": "原文沒提",
+   "clues": [
+    "People who are more sensitive to anxiety can panic",
+    "Children under 14 who watch horror movies have a greater chance of developing anxiety"
+   ],
+   "current": "Philosophy 哲學,不合",
+   "say": "文中的研究用觀眾的反應說明恐怖片的影響，例如容易焦慮的人看完可能恐慌、14 歲以下的兒童成年後較容易焦慮，談的是心理和情緒反應；文中沒有探討存在、道德或知識本質等哲學問題。所以最可能屬於心理學（A）。",
+   "target": "explain/114.json /39/opts/C",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 40,
+   "L": "A",
+   "level": "C",
+   "kind": "原文沒提",
+   "clues": [
+    "take the perspective of the characters",
+    "rehearse the plot unconsciously",
+    "picking up tips on how to handle threats"
+   ],
+   "current": "沒有保留地發問,不合",
+   "say": "A 是「毫無保留地發問」。原文說觀眾把自己代入角色（take the perspective of the characters）、不知不覺在心裡預演劇情，從中學到應付威脅的方法，完全沒有提到發問。learning vicariously 是透過觀察別人的經歷來學習，所以選 B。",
+   "target": "explain/114.json /40/opts/A",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 40,
+   "L": "C",
+   "level": "C",
+   "kind": "語意不合",
+   "clues": [
+    "take the perspective of the characters",
+    "picking up tips on how to handle threats"
+   ],
+   "current": "面對面互動,與看電影不合",
+   "say": "C 是「透過面對面互動獲得見解」。但觀眾是在看電影時把自己代入角色、在心裡預演劇情，並沒有和任何人面對面互動。learning vicariously 是透過觀察劇中角色的經歷來學習，所以選 B。",
+   "target": "explain/114.json /40/opts/C",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 41,
+   "L": "B",
+   "level": "C",
+   "kind": "原文沒提",
+   "clues": [
+    "One benefit of horror movies",
+    "However, researchers also find that horror movies can have negative effects"
+   ],
+   "current": "優缺點並未比較孰多",
+   "say": "第 2 段列出恐怖片的好處，第 3 段用 However 列出壞處，兩邊都有說明，但作者沒有比較哪一邊比較多，更沒有說好處「遠多於」（far more）壞處。這個結論無法從文中推得。",
+   "target": "explain/114.json /41/opts/B",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 41,
+   "L": "C",
+   "level": "C",
+   "kind": "偷換概念",
+   "clues": [
+    "during the COVID-19 pandemic, horror and pandemic thrillers were the most-watched movies"
+   ],
+   "current": "COVID 只是觀影量增加,非靈感來源",
+   "say": "第 2 段說，COVID-19 疫情期間，恐怖片和疫情驚悚片是數位電影平台上觀看次數最多的電影，用來說明看恐怖片可以釋放情緒。這說的是疫情期間「看」恐怖片的人多，不是疫情成為拍攝恐怖片的靈感來源。",
+   "target": "explain/114.json /41/opts/C",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 42,
+   "L": "A",
+   "level": "C",
+   "kind": "範圍太小",
+   "clues": [
+    "the concept of so-called “safe fear.”",
+    "However, researchers also find that horror movies can have negative effects"
+   ],
+   "current": "沒有只定義一個概念",
+   "say": "第 2 段雖然解釋了 safe fear 這個概念，但那只是恐怖片的好處之一。全文第 2 段講好處，第 3 段用 However 轉到壞處，是把一件事的正反兩面並列，不是以定義並舉例說明一個概念為主軸。所以選 B。",
+   "target": "explain/114.json /42/opts/A",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 42,
+   "L": "D",
+   "level": "C",
+   "kind": "原文沒提",
+   "clues": [
+    "Given the variations in preferences",
+    "new studies have started to untangle the benefits and risks of horror movies"
+   ],
+   "current": "沒有解決步驟",
+   "say": "第 1 段雖然提到大家對恐怖片的喜好不同（variations in preferences），但這不是需要解決的爭議；作者也沒有提出任何解決分歧的步驟，只是分別說明恐怖片的好處和壞處。所以選 B。",
+   "target": "explain/114.json /42/opts/D",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 43,
+   "L": "A",
+   "level": "C",
+   "kind": "範圍太大",
+   "clues": [
+    "The consumption of alcoholic beverages was unusual in ancient Russia",
+    "drinking is almost an inherent trait of the Russian people"
+   ],
+   "current": "討論歐洲古代酒類含量,範圍不合",
+   "say": "第 2 段談的是古代「俄國」的飲酒情況：基督教傳入以前沒有葡萄園，人們只喝低酒精的飲料，伏特加也是從法國傳入的。段落中雖然提到酒精含量，但對象是俄國，不是古代歐洲；目的則是反駁第 1 段「俄國人天生愛喝酒」的說法。所以選 C。",
+   "target": "explain/114.json /43/opts/A",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 43,
+   "L": "D",
+   "level": "C",
+   "kind": "偷換概念",
+   "clues": [
+    "Before the adoption of Christianity in Russia (10th century), there were no vineyards and therefore no wine",
+    "introduced from France in the late 14th century"
+   ],
+   "current": "基督教只是背景,非連結目的",
+   "say": "第 2 段說，基督教傳入（10 世紀）以前，俄國沒有葡萄園，也就沒有葡萄酒；這裡說的是葡萄酒，不是伏特加，伏特加要到 14 世紀末才從法國傳入。提到基督教只是說明古代俄國很少喝酒的背景，不是要把伏特加的消費和基督教連結起來。整段的目的是反駁俄國人天生愛喝酒（C）。",
+   "target": "explain/114.json /43/opts/D",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 44,
+   "L": "C",
+   "level": "C",
+   "kind": "偷換概念",
+   "clues": [
+    "The heaviest drinkers in medieval Europe were actually Germans"
+   ],
+   "current": "德國人是最愛喝酒者,非最大生產者",
+   "say": "第 3 段說中世紀歐洲喝酒喝得最兇的其實是德國人（The heaviest drinkers in medieval Europe were actually Germans），講的是飲酒量，不是伏特加的生產；文中沒有提到德國生產伏特加。",
+   "target": "explain/114.json /44/opts/C",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 44,
+   "L": "D",
+   "level": "C",
+   "kind": "與原文相反",
+   "clues": [
+    "only the government was permitted to produce the alcohol",
+    "it also encouraged vodka consumption"
+   ],
+   "current": "19 世紀是國家壟斷",
+   "say": "第 4 段說，19 世紀皇帝建立國家專賣，只准政府生產（only the government was permitted to produce the alcohol），原因之一正是非法製造的劣質伏特加增加。人民不但沒有被鼓勵自己釀酒，反而被禁止生產。文中說受到鼓勵的是伏特加的「消費」（encouraged vodka consumption），不是生產。",
+   "target": "explain/114.json /44/opts/D",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 45,
+   "L": "A",
+   "level": "C",
+   "kind": "指涉對不上",
+   "clues": [
+    "establish a state monopoly",
+    "only the government was permitted to produce the alcohol",
+    "filled the state treasury with huge revenues"
+   ],
+   "current": "the alcohol 不是能填滿國庫的事件",
+   "say": "This 後面說它很快讓國庫有了大筆收入（filled the state treasury with huge revenues），也助長了伏特加的消費。前文能帶來這兩個結果的，是皇帝建立、只准政府生產的國家專賣制度；酒本身不會讓國庫充滿收入，要透過專賣才變成國家的收入。所以 This 指 the state monopoly（D）。",
+   "target": "explain/114.json /45/opts/A",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 45,
+   "L": "B",
+   "level": "C",
+   "kind": "指涉對不上",
+   "clues": [
+    "only the government was permitted to produce the alcohol",
+    "filled the state treasury with huge revenues"
+   ],
+   "current": "the government 語法上可作主詞,但使國庫充盈並助長伏特加消費的是「只准政府生產」這項專賣制度,不是政府本身",
+   "say": "前一句的主詞雖然是 the government（only the government was permitted to produce the alcohol），把 This 理解成政府，文法上可以；但「政府讓國庫有大筆收入、又鼓勵伏特加消費」說不通。帶來收入並助長消費的，是「只准政府生產」這項安排，也就是皇帝建立的國家專賣制度。所以 This 指 the state monopoly（D）。",
+   "target": "explain/114.json /45/opts/B",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 46,
+   "L": "B",
+   "level": "C",
+   "kind": "語意不合",
+   "clues": [
+    "a powerful anti-alcohol movement started in the 19th century",
+    "the problem remains",
+    "it is still close to the top"
+   ],
+   "current": "並非重述全文",
+   "say": "最後一段說 19 世紀開始有強大的反酒運動，政府制定政策、成立組織，但問題仍在，俄國的人均飲酒量至今仍接近前段班。這些都是新的事實，沒有回頭整理前面各段的重點（古代很少喝酒、伏特加的來源、國家專賣的影響）。所以是提供更多事實（A）。",
+   "target": "explain/114.json /46/opts/B",
+   "status": "新撰，待教師審查"
+  },
+  {
+   "n": 46,
+   "L": "C",
+   "level": "C",
+   "kind": "語意不合",
+   "clues": [
+    "the most alcohol-dependent country in the world",
+    "the problem remains"
+   ],
+   "current": "沒有提出新問題",
+   "say": "最後一段說的酗酒問題並不是新問題：第 1 段就說俄國被視為最依賴酒精的國家，第 4 段也講到伏特加消費增加。最後說 the problem remains，是指這個問題仍然存在，不是提出新的問題。作者是補充反酒運動和目前的飲酒量等事實，所以選 A。",
+   "target": "explain/114.json /46/opts/C",
+   "status": "新撰，待教師審查"
+  }
+ ],
+ "b_review": [
+  {
+   "key": "35B",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "範圍太小",
+   "current": "文中雖然提到 Knight 和 Potts 兩位發明者,但只是演變過程中的例子;最後一段談自駕車,和發明者無關。",
+   "suggestion": "建議維持",
+   "note": "分類「範圍太小」與說明一致。"
+  },
+  {
+   "key": "35C",
+   "level": "B",
+   "type": "錯選說明（explain opts）",
+   "kind": "",
+   "current": "文中雖介紹部分號誌的意思(手臂角度、黃燈),但只是演變過程中的細節,全文重點是交通號誌系統的演變",
+   "suggestion": "建議維持，請老師確認",
+   "note": "錯選說明（explain opts），文字比 11/15 草稿完整，但找不到核准紀錄。內容正確：承認文中有介紹號誌意思，排除理由是只屬細節。"
+  },
+  {
+   "key": "36B",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "範圍太小",
+   "current": "圖 B 只有兩支手臂,沒有燈;原文說 Knight 的號誌還加了紅綠瓦斯燈。",
+   "suggestion": "文字建議維持；分類請老師確認",
+   "note": "說明正確（圖 B 只有手臂、沒有燈）。分類「範圍太小」可理解為「只符合部分描述」，若老師認為「與原文不符」更貼切，可另行調整。"
+  },
+  {
+   "key": "37A",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "偷換概念",
+   "current": "爆炸受傷的是操作號誌的警察(injuring the policeman operating it),不是 Knight 本人。",
+   "suggestion": "建議維持",
+   "note": "引用 injuring the policeman operating it，正確。"
+  },
+  {
+   "key": "38B",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "指涉對不上",
+   "current": "第 2 段結尾講號誌因爆炸被禁止、直到 1929 年才回到英國街頭,沒有一個「被全世界採用的設計」可以回指。",
+   "suggestion": "建議維持",
+   "note": "第 38 題審查時已決定不修改（2026-12-16）。列在這裡只為完整。"
+  },
+  {
+   "key": "39D",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "偷換概念",
+   "current": "電影是一種傳播媒介,但文中研究的不是電影怎麼傳遞訊息,而是觀眾的心理反應。",
+   "suggestion": "建議維持",
+   "note": "「電影是傳播媒介」先承認誘因，再指出研究的是心理反應。"
+  },
+  {
+   "key": "40D",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "與原文相反",
+   "current": "看電影時觀眾並沒有真的遇到危險(rather than under the threat of any real danger),所以不是從親身經驗學到的。",
+   "suggestion": "建議維持",
+   "note": "引用 rather than under the threat of any real danger，正確。"
+  },
+  {
+   "key": "41A",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "範圍太大",
+   "current": "原文只說看暴力畫面的「兒童」可能更能接受攻擊行為,沒有說大多數恐怖片愛好者都有攻擊傾向。",
+   "suggestion": "建議維持",
+   "note": "指出原文只說「兒童」，分類「範圍太大」一致。"
+  },
+  {
+   "key": "42C",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "偷換概念",
+   "current": "文中有說恐怖片會造成某些影響,但整體架構是正反並陳,不是先提出問題再分析原因和結果。",
+   "suggestion": "建議維持",
+   "note": "說明清楚。"
+  },
+  {
+   "key": "43B",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "範圍太小",
+   "current": "第 2 段雖然提到這種酒最初是從法國傳入的葡萄酒精飲品,但沒談法國對俄國人飲酒習慣的影響;整段的目的是反駁「天生愛喝酒」。",
+   "suggestion": "建議維持",
+   "note": "承認段中提到法國，排除理由是段落目的。"
+  },
+  {
+   "key": "44B",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "原文沒提",
+   "current": "原文說最早的伏特加是從法國傳來的「葡萄酒精」(grape alcohol),沒有提到小麥。",
+   "suggestion": "建議維持",
+   "note": "引用 grape alcohol，正確。"
+  },
+  {
+   "key": "45C",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "偷換概念",
+   "current": "illegal production 是建立專賣的「原因」,而且非法製酒不會讓國庫有收入。",
+   "suggestion": "建議維持",
+   "note": "「非法製酒不會讓國庫有收入」屬合理推論；如老師希望只用原文，可改為「This 帶來國庫收入，前文能帶來收入的是專賣，不是非法製酒」。"
+  },
+  {
+   "key": "46D",
+   "level": "B",
+   "type": "易錯說明",
+   "kind": "原文沒提",
+   "current": "最後一段講的是過去和現在的情況,沒有對未來做任何預測。",
+   "suggestion": "建議維持",
+   "note": "說明正確。"
+  }
+ ],
+ "pending_b_other": {
+  "count": 54,
+  "breakdown": {
+   "Q1–10 詞彙": 30,
+   "Q11–34 易錯": 24
+  },
+  "note": "保留未決品質狀態，後續另行安排審查"
+ }
+}

@@ -1,0 +1,972 @@
+{
+ "total": 193,
+ "passed": 193,
+ "proposal_sha256": "5cf6ef8197b11381ced89bf39da524a35acf9347f82fab761a4ec92ce9898c55",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "C 級 21 則全部列入",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "B 級 13 則全部列入",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "35D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "35D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "35D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "36D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "37C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "39C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "40C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "41C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "42D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "43D 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44D 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "44D 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44D 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45A 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45A 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "45B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46B 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46B 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46B 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 非正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 非易錯",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 線索皆在原文",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46C 目前值核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46C 引用英文皆在原文或選項",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "46C 指出正解",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "35C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "36B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "37A 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "38B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "39D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "40D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "41A 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "42C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "43B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "44B 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "45C 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "46D 現行文字核對",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "其他 B 級 54 則",
+   "ok": true,
+   "info": "{'Q1–10 詞彙': 30, 'Q11–34 易錯': 24}"
+  },
+  {
+   "check": "工作區無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}
