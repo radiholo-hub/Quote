@@ -20,6 +20,8 @@ cp -r score-rescue "$OUT"/score-rescue
 # 完整方案教材（詞性小課第 4～7 課）只放在 Supabase 私有儲存桶。private/ 雖然不進 git，
 # 但在有教材的工作目錄執行這支腳本時仍會被複製，所以這裡一律刪掉，最後再檢查一次。
 rm -rf "$OUT"/score-rescue/private "$OUT"/score-rescue/tests
+# 本機測試暫存檔（.test-index*.html 等）不屬於網站，一律不放進部署包（不是只在檢查時略過）
+find "$OUT"/score-rescue -name '.test-*' -delete
 find "$OUT"/score-rescue \( -name 'lessons_upload*.zip' -o -name '*.full.html' -o -name 'lesson[4-7].mp4' -o -name 'audio-texts-paid.json' -o -name 'final.js' -o -name 'exams.json' \) -delete
 if grep -rlE 'L[4-7]-(DEMO|PR|CHK)-[0-9]|FINAL-[0-9][0-9]' "$OUT"/score-rescue >/dev/null 2>&1 || find "$OUT"/score-rescue -name 'l[4-7].js' | grep -q .; then
   echo "::error::公開輸出含有完整方案教材（第 4～7 課或結業測驗）"; exit 1
@@ -64,5 +66,16 @@ https://:project.pages.dev/*
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 HEADERS
+fi
+# 聽力模考開關：沒有聽力頁就把聽力文案換回上線前文字（見 tools/listening_switch.py）。
+# GitHub Pages 正式部署會先設 LISTENING_DEFER=1，等聽力頁（可能）放進來之後再由 pages.yml 執行同一支腳本。
+# 只要部署包裡有 Score Rescue 課程頁（pos/l4.html），就一定要有這支腳本，缺少就停止，不會略過檢查。
+# （GSAT 部署測試使用的縮小版 repo 沒有 Score Rescue 課程頁，才不需要。）
+if [ -f "$OUT"/score-rescue/pos/l4.html ] && [ ! -f tools/listening_switch.py ]; then
+  echo "::error::缺少 tools/listening_switch.py，無法確認聽力模考開關，停止部署。" >&2
+  exit 1
+fi
+if [ "${LISTENING_DEFER:-}" != 1 ] && [ -f tools/listening_switch.py ]; then
+  python3 tools/listening_switch.py "$OUT"
 fi
 echo "已整理 $(find "$OUT" -type f | wc -l) 個檔案到 $OUT"

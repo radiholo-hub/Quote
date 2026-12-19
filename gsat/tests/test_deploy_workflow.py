@@ -64,9 +64,17 @@ def test_workflow_keeps_name_triggers_and_only_official_action_versions():
     assert re.search(r'^  workflow_run:\n    workflows: \["Generate audio"\]\n    types: \[completed\]\n    branches: \[claude/daily-quotes-website-lbh2wi\]$', on, re.M)
     assert re.search(r'^  workflow_dispatch:$', on, re.M)
     assert 'pull_request_target' not in t                                                    # 不使用 pull_request_target
-    assert 'secrets.' not in t                                                               # 不新增 secrets
+    # 唯一允許的 secret：聽力模考私有倉庫的唯讀 token，而且只出現在「非 PR」才執行的步驟（PR 乾跑拿不到、也不會取用）
+    assert re.findall(r'secrets\.(\w+)', t) == ['LISTENING_READ_TOKEN']
+    lis = t.split('- name: Checkout listening mock (private)')[1].split('- name: Stage listening mock')[0]
+    assert "if: github.event_name != 'pull_request' && vars.LISTENING_REF != ''" in lis and 'persist-credentials: false' in lis
+    # 聽力開關：整理網站時先延後，等聽力頁（可能）放進來之後一律執行開關（沒有聽力頁就換回上線前文案）
+    b = job_text('build')
+    assert "        run: bash tools/stage_site.sh _site\n        env:\n          LISTENING_DEFER: '1'\n" in b
+    sw = b.index('- name: Apply listening switch\n        run: python3 tools/listening_switch.py _site\n')
+    assert b.index('- name: Stage listening mock') < sw < b.index('actions/upload-pages-artifact')
     uses = sorted(re.findall(r'uses: (\S+)', t))
-    assert uses == sorted(['actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/configure-pages@v5', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'])   # 版本不變、只用官方 actions
+    assert uses == sorted(['actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/checkout@v4', 'actions/configure-pages@v5', 'actions/upload-pages-artifact@v3', 'actions/deploy-pages@v4'])   # 版本不變、只用官方 actions
 
 
 def test_build_and_deploy_are_separate_jobs_and_deploy_needs_build():
@@ -109,7 +117,8 @@ def test_pull_request_dry_run_never_deploys_and_covers_the_four_files():
     assert m
     assert re.findall(r"'(.+)'", m.group(1)) == ['.github/workflows/pages.yml', 'tools/wait_for_pages_artifact.sh', 'gsat/tests/test_deploy_workflow.py', '.github/workflows/gsat-tests.yml']   # 本輪四個檔案
     assert re.search(r"^    if: github.event_name != 'pull_request'$", job_text('deploy'), re.M)   # PR 事件跳過 deploy，不會建立 github-pages deployment
-    assert 'if:' not in job_text('build')                                                          # build 在 PR 乾跑也要實際跑
+    # build 在 PR 乾跑也要實際跑；唯一的條件是聽力模考兩個步驟（PR 乾跑不取用私有教材）
+    assert re.findall(r'^\s+if: (.+)$', job_text('build'), re.M) == ["github.event_name != 'pull_request' && vars.LISTENING_REF != ''"] * 2
     assert 'environment:' not in job_text('build')
 
 

@@ -1,0 +1,217 @@
+{
+ "note": "聽力模考 42 段正式 S0 音檔的固定紀錄（只有雜湊值與長度，不含音檔內容）。部署前逐檔比對，防止音檔缺少、損壞或互換。音檔不會重新產生；若日後經核准更換音檔，需同步更新本檔。",
+ "source": "score-rescue-audio build/s0/manifest.json（S0）",
+ "count": 42,
+ "files": {
+  "p2/dir.mp3": {
+   "sha256": "f5a433e47e946f9b39f5e2972910ac0ef142cf07c876bb35c40db1102727710d",
+   "bytes": 259628,
+   "sec": 16.16
+  },
+  "p2/q01.mp3": {
+   "sha256": "0eb3d871f41cb218ee630475561864e9dedbb21979910a924ba4389fb950065c",
+   "bytes": 209324,
+   "sec": 13.025
+  },
+  "p2/q02.mp3": {
+   "sha256": "867dd87a7cfa1c528435b94d11cb50f7ccc15637a8a9c60ac54de5af8ef0c7db",
+   "bytes": 199724,
+   "sec": 12.41
+  },
+  "p2/q03.mp3": {
+   "sha256": "211642ead071f0644490a24a880eb4c5db7b5b013606eb2bc64ab05e3e6a46af",
+   "bytes": 222380,
+   "sec": 13.825
+  },
+  "p2/q04.mp3": {
+   "sha256": "649e153138145a6512250d975d7e91091e0274937cc187c316f04fe12f9044ee",
+   "bytes": 208556,
+   "sec": 12.965
+  },
+  "p2/q05.mp3": {
+   "sha256": "fec437124674e545492dea0982fefe1c8199884cecdf925a3e5fd30d24e0aafb",
+   "bytes": 218540,
+   "sec": 13.585
+  },
+  "p2/q06.mp3": {
+   "sha256": "557f25094073343c6da0fa3ba3df61876557de95474a587c083192e0f8c66dad",
+   "bytes": 227756,
+   "sec": 14.18
+  },
+  "p2/q07.mp3": {
+   "sha256": "149e4636fa072d1238fa694adfb2c6722aef9f4e9a401c2aaea96745fb13f2af",
+   "bytes": 210476,
+   "sec": 13.09
+  },
+  "p2/q08.mp3": {
+   "sha256": "c3c6d4043066c894b9012713fea9844bf359afdc4c83a3af372cc6673ce915a4",
+   "bytes": 240812,
+   "sec": 14.98
+  },
+  "p2/q09.mp3": {
+   "sha256": "e38cd27bbfa0ba175cbb825b6180d1be770409b4d09ab6d451259b5b8d2f7a89",
+   "bytes": 223916,
+   "sec": 13.93
+  },
+  "p2/q10.mp3": {
+   "sha256": "1bc2b5140061d737697591d81ef4379e38e1e286cc4e76d4ba44c377e5fbac21",
+   "bytes": 213548,
+   "sec": 13.29
+  },
+  "p2/q11.mp3": {
+   "sha256": "9459d5670a86c3b24eb106803a74a18752c490e9aaaffa18abfec4b6ccf49aba",
+   "bytes": 242348,
+   "sec": 15.095
+  },
+  "p2/q12.mp3": {
+   "sha256": "9c46198faba987ae4d78efaeff4c1d87f252eb79c174f9690fe5cc03452dd6e9",
+   "bytes": 208556,
+   "sec": 12.97
+  },
+  "p2/q13.mp3": {
+   "sha256": "492a3168b63b033f8059e6375b794306c1081b30cffb8329eff947a409d56a3a",
+   "bytes": 235820,
+   "sec": 14.685
+  },
+  "p2/q14.mp3": {
+   "sha256": "2b5afe45c3d209a6ab2fb6c3b46493ff7d2b4fcc1df15bd465b33e39be58cf89",
+   "bytes": 228524,
+   "sec": 14.21
+  },
+  "p2/q15.mp3": {
+   "sha256": "0a892f5632f8760422aa281bf4bbbedad1860d929ff22d5030d0c3ceab36310c",
+   "bytes": 258476,
+   "sec": 16.095
+  },
+  "p3/dir.mp3": {
+   "sha256": "7427ac01c9a106368ca62d2dbbfed2c5cefae99070307f02cc080aea3d8b420f",
+   "bytes": 322988,
+   "sec": 20.135
+  },
+  "p3/q16.mp3": {
+   "sha256": "49ac723e64bf5f99232454daf49251ed79b0c7c0dba3addba342365e420d629d",
+   "bytes": 62636,
+   "sec": 3.86
+  },
+  "p3/q17.mp3": {
+   "sha256": "2b4d9d1b32960695a59e99f76ab816cc3f8be78374946bea9b2d86566591d59a",
+   "bytes": 75692,
+   "sec": 4.68
+  },
+  "p3/q18.mp3": {
+   "sha256": "87ca981ce9d240a2a9e1e1d0d218c37ca1dc408463da4ff5905491fb1b85c658",
+   "bytes": 63788,
+   "sec": 3.92
+  },
+  "p3/q19.mp3": {
+   "sha256": "3a0ae931e56941c603e2d681e7acad62a89c3d2e2cd8669a4bbb70a349f513c9",
+   "bytes": 53804,
+   "sec": 3.29
+  },
+  "p3/q20.mp3": {
+   "sha256": "08a6930b4f43e7cf25ac9d20c6e999a1a29c4ae6b66ceea548dca28306919f64",
+   "bytes": 78764,
+   "sec": 4.855
+  },
+  "p3/q21.mp3": {
+   "sha256": "07b0c6eacb414e4cd2f5aa9748ad23f5033202a8e4025f754eb3d926ce78ded4",
+   "bytes": 55724,
+   "sec": 3.42
+  },
+  "p3/q22.mp3": {
+   "sha256": "ae6ec97687ffe21ef69e1205a6a18c38e977b9c7b96b800929d73c1ea800aa67",
+   "bytes": 59948,
+   "sec": 3.68
+  },
+  "p3/q23.mp3": {
+   "sha256": "2b46fffda1f712677f338e28fbb23f5c132bd38c3b32377c9d6363d0e30d76ff",
+   "bytes": 53804,
+   "sec": 3.31
+  },
+  "p3/q24.mp3": {
+   "sha256": "d97c8f5bcd9a8621c08d7e8139924cb9f804c98ef838e8bebca28c440d4f024d",
+   "bytes": 71084,
+   "sec": 4.39
+  },
+  "p3/q25.mp3": {
+   "sha256": "37f803a99fc09bf01cc8e4d44a002f02076c36894e4ff20db1193cb88d379192",
+   "bytes": 68012,
+   "sec": 4.195
+  },
+  "p3/q26.mp3": {
+   "sha256": "7a0136b742b091cfcb66b06402fbb21da8131d6c2f2a15e95d6ef4b1b93ddb35",
+   "bytes": 107180,
+   "sec": 6.625
+  },
+  "p3/q27.mp3": {
+   "sha256": "60238c3a4f7e6c7731059b42a1e758eb2df086d4091b65733f884a2b3c247cc4",
+   "bytes": 63404,
+   "sec": 3.89
+  },
+  "p3/q28.mp3": {
+   "sha256": "9314cf11dea9010e47ce7ff5b73500d9dbdf7442eefef251d4727e48f566f3ce",
+   "bytes": 59564,
+   "sec": 3.665
+  },
+  "p3/q29.mp3": {
+   "sha256": "b4f7806efcec6248b96f90aca08807eb94659c1f8343ef4cc1e0ae192eb93df4",
+   "bytes": 82604,
+   "sec": 5.11
+  },
+  "p3/q30.mp3": {
+   "sha256": "44f8b75a3b91421ed89299b8dfbf311bc7f52c7b7e236b75d726396395944e96",
+   "bytes": 53036,
+   "sec": 3.25
+  },
+  "p3/q31.mp3": {
+   "sha256": "9853b451d7507677b5294d41c7a605f1e4f0355984f1221785129d010043f638",
+   "bytes": 60716,
+   "sec": 3.725
+  },
+  "p3/q32.mp3": {
+   "sha256": "539c65b9f1724431b8f981b48b90c8e11be7637ddd5fc8a4be42cef04f0eafba",
+   "bytes": 100652,
+   "sec": 6.235
+  },
+  "p3/q33.mp3": {
+   "sha256": "927d80cf7b6fe6efe927795761e0031b1edd6403273ed0c55a0fbbddbf3f8b91",
+   "bytes": 58796,
+   "sec": 3.605
+  },
+  "p3/s1_conv.mp3": {
+   "sha256": "72024201cf4c753ba0fd82e4037bd2f6fbcedba4148375052a3c50630309fbbb",
+   "bytes": 639788,
+   "sec": 39.935
+  },
+  "p3/s2_conv.mp3": {
+   "sha256": "468a7c42975473e26d2e500ecb93008b307d98224f1f5b6a77aace945bab03a8",
+   "bytes": 733868,
+   "sec": 45.81
+  },
+  "p3/s3_conv.mp3": {
+   "sha256": "10ae2111726eaa302ba805304ca54c61da2e1b263e41665c8dd1c6e36740dc9e",
+   "bytes": 687020,
+   "sec": 42.865
+  },
+  "p3/s4_conv.mp3": {
+   "sha256": "85bb62db218ea635681b89f5bd7e473195b2dc6af2aa4d66b9c88e0a37ef1456",
+   "bytes": 721580,
+   "sec": 45.035
+  },
+  "p3/s5_conv.mp3": {
+   "sha256": "7ce36a4b64c21132445078ad8398c5591f47aa839780054b177b22c3f9103b59",
+   "bytes": 772268,
+   "sec": 48.21
+  },
+  "p3/s6_conv.mp3": {
+   "sha256": "3645e0c649cc784f49768934a7d5ecb41fb4659db32c500233f1f1e49faa268b",
+   "bytes": 678188,
+   "sec": 42.315
+  },
+  "sys/soundcheck.mp3": {
+   "sha256": "d59d89752b59e090372a35a2e05889492a75e17f0050507edaa3eaf97f0c47e8",
+   "bytes": 57260,
+   "sec": 3.505
+  }
+ }
+}
