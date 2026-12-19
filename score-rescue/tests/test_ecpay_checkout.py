@@ -59,9 +59,11 @@ def pages(browser):
         ON_PAGE.unlink()
 
 
-def open_buy(app):
+def open_buy(app, agree=True):
     app.page.click('#planBuyBtn')
     app.page.wait_for_selector('#modal:not([hidden])')
+    if agree and app.page.is_visible('#payAgree'):
+        app.page.check('#payAgree')
 
 
 def test_switch_off_by_default_only_transfer(pages):
@@ -118,3 +120,90 @@ def test_back_from_ecpay_only_hints_and_rechecks_server(pages):
     app.page.wait_for_function("document.body.innerText.includes('已回到網站')")
     assert 'pay=back' not in app.page.url
     assert app.page.evaluate('window.__t.S.paid') is False      # 不因為回到網站就當作已付款
+
+
+# ---- 12/18：同意條款、期間制方案選擇、續購／升級、到期提醒 ----
+PLANS = [{'code': 'toeic_90', 'kind': 'period', 'title': '英文助攻隊 多益 90 天衝刺版', 'price': 299, 'days': 90, 'sort': 10},
+         {'code': 'toeic_365', 'kind': 'period', 'title': '英文助攻隊 多益 365 天完整版', 'price': 499, 'days': 365, 'sort': 20}]
+
+
+def _in_days(n):
+    import datetime
+    return (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=n, hours=-1)).isoformat()
+
+
+def test_must_agree_terms_before_paying(pages):
+    app = pages(True)
+    open_buy(app, agree=False)
+    app.page.click('#payOnlineBtn')
+    app.page.wait_for_function("document.querySelector('#payOnlineMsg').textContent.includes('同意服務條款')")
+    assert app.calls == [] and app.posted == []
+
+
+def test_no_period_plans_keeps_single_plan_and_sends_no_product(pages):
+    app = pages(True)
+    open_buy(app)
+    assert app.page.is_hidden('#payPlans')
+    app.page.click('#payOnlineBtn')
+    app.page.wait_for_selector('#ecpay')
+    assert 'product' not in app.calls[0]['body'] and 'upgrade' not in app.calls[0]['body']   # 伺服器用預設永久方案
+
+
+def test_period_plans_listed_from_products_and_chosen_plan_sent(pages):
+    app = pages(True, sb={'products': PLANS})
+    app.page.wait_for_function("document.querySelector('[data-price]').textContent.includes('起')")
+    assert app.page.inner_text('[data-price]') == 'NT$299 起'
+    open_buy(app)
+    labels = app.page.locator('#payPlans .pay-plan').all_inner_texts()
+    assert len(labels) == 2 and '90 天' in labels[0] and 'NT$499' in labels[1]          # 未付費：沒有升級選項
+    assert app.page.is_checked('#payPlans input[value="toeic_365"]')
+    app.page.check('#payPlans input[value="toeic_90"]')
+    app.page.click('#payOnlineBtn')
+    app.page.wait_for_selector('#ecpay')
+    b = app.calls[0]['body']
+    assert b['product'] == 'toeic_90' and b['upgrade'] is False and 'amount' not in b
+
+
+def test_member_sees_days_left_banner_renew_and_upgrade(pages):
+    app = pages(True, sb={'paid': True, 'products': PLANS, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _in_days(5)}})
+    app.page.wait_for_selector('#entBanner:not([hidden])')
+    assert '剩 5 天' in app.page.inner_text('#entBanner') and '剩 5 天' in app.page.inner_text('#entNote')
+    assert '不會自動扣款' in app.page.inner_text('#entNote')
+    app.page.click('#entBanner button[data-modal="renew"]')
+    app.page.wait_for_selector('#modal:not([hidden])')
+    assert app.page.is_checked('#payPlans input[value="toeic_90"]:not([data-upgrade="1"])')   # 續購預設最短方案
+    assert app.page.is_visible('#payRenewNote') and '接在這天之後' in app.page.inner_text('#payRenewNote')
+    app.page.check('#payPlans input[data-upgrade="1"]')
+    app.page.check('#payAgree')
+    app.page.click('#payOnlineBtn')
+    app.page.wait_for_selector('#ecpay')
+    assert app.calls[0]['body']['product'] == 'toeic_365' and app.calls[0]['body']['upgrade'] is True
+
+
+def test_long_validity_no_banner_permanent_no_note(pages):
+    app = pages(True, sb={'paid': True, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _in_days(40)}})
+    app.page.wait_for_selector('#entNote:not([hidden])')
+    assert app.page.is_hidden('#entBanner')
+    perm = pages(True, sb={'paid': True, 'paidRow': {'email': 'a@b.c', 'permanent': True, 'ends_at': None}})
+    perm.page.wait_for_timeout(300)
+    assert perm.page.is_hidden('#entNote') and perm.page.is_hidden('#entBanner')
+
+
+def test_upgrade_not_available_message(pages):
+    app = pages(True, sb={'paid': True, 'products': PLANS, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _in_days(30)}},
+                create=(409, {'error': 'no_upgrade_base'}))
+    open_buy(app)
+    app.page.check('#payPlans input[data-upgrade="1"]')
+    app.page.click('#payOnlineBtn')
+    app.page.wait_for_function("document.querySelector('#payOnlineMsg').textContent.includes('沒有可以升級')")
+    assert app.posted == [] and not app.page.is_disabled('#payOnlineBtn')
+
+
+def test_offline_fallback_never_past_plan_end(pages):
+    """連不上伺服器時沿用付費資格最多 7 天，但期間制不會超過方案到期日。"""
+    app = pages(False, sb={'paid': True, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _in_days(2)}})
+    app.page.wait_for_function("window.__t.S.paid===true")
+    rec = app.page.evaluate("JSON.parse(localStorage.getItem('sr_paid_ok'))")
+    assert 1.9 * 864e5 < rec['until'] - rec['at'] < 2.2 * 864e5
+    end = app.page.evaluate('window.__t.fallbackUntil()')
+    assert abs(end - rec['until']) < 1000

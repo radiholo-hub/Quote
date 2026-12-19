@@ -1,7 +1,7 @@
 // node --test supabase/tests/ecpay.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkMac, verifyMac, handleNotify, handleCreate, buildOrderFields, priceFor, newTradeNo, tradeDate, IGNORE_PAYMENT } from '../functions/_shared/ecpay.js';
+import { checkMac, verifyMac, handleNotify, handleCreate, buildOrderFields, newTradeNo, tradeDate, IGNORE_PAYMENT } from '../functions/_shared/ecpay.js';
 
 // 綠界公開的測試環境金鑰（官方文件公開值，只能用於 payment-stage）
 const KEY = 'pwFHCqoQZGmho4w6', IV = 'EkRm7iFT261dpevs', MID = '3002607';
@@ -123,16 +123,12 @@ test('不明訂單、錯誤商店代號：拒絕', async () => {
 
 test('建單參數：金額由後端決定且檢查碼正確', async () => {
   const now = new Date('2026-12-13T01:00:00Z');
-  const f = await buildOrderFields({ merchantId: MID, hashKey: KEY, hashIV: IV, tradeNo: 'SR2612130900ABCD', amount: priceFor(now), now,
-    returnURL: 'https://example.supabase.co/functions/v1/ecpay-notify', clientBackURL: 'https://example.com/back' });
+  const f = await buildOrderFields({ merchantId: MID, hashKey: KEY, hashIV: IV, tradeNo: 'SR2612130900ABCD', amount: 499, now,
+    returnURL: 'https://example.supabase.co/functions/v1/ecpay-notify', clientBackURL: 'https://example.com/back', itemName: '英文助攻隊 多益#完整方案' });
+  assert.equal(f.ItemName, '英文助攻隊 多益 完整方案');   // # 是綠界多品項分隔，不可出現在單一品名
   assert.equal(f.TotalAmount, '499'); assert.equal(f.MerchantTradeDate, '2026/12/13 09:00:00');
   assert.equal(f.ChoosePayment, 'ALL'); assert.equal(f.IgnorePayment, 'CVS#BARCODE'); assert.equal(IGNORE_PAYMENT, 'CVS#BARCODE');   // 只開信用卡、ATM
   assert.equal(await verifyMac(f, KEY, IV), true);
-});
-
-test('售價：11/30 23:59 台灣時間為 399，12/1 00:00 為 499', () => {
-  assert.equal(priceFor(new Date('2026-11-30T15:59:59Z')), 399);
-  assert.equal(priceFor(new Date('2026-11-30T16:00:00Z')), 499);
 });
 
 test('訂單編號：18 碼英數、可重複產生不同值', () => {
@@ -176,26 +172,68 @@ test('已退款訂單：綠界重送付款通知也不會再開通', async () =>
 
 // handleCreate
 const CCFG = { mode: 'stage', merchantId: MID, hashKey: KEY, hashIV: IV, allowed: ['https://radiholo-hub.github.io'], returnURL: 'https://x.supabase.co/functions/v1/ecpay-notify' };
+// 模擬資料庫 order_quote（實際規則在 SQL，回歸測試見 entitlements.test.sql）
+const QUOTE = { ok: true, reason: 'ok', kind: 'new', amount: 499, family: 'toeic', base_order: null, item: '英文助攻隊 多益完整方案' };
 function cdeps(o = {}) {
-  const s = { inserted: [] };
+  const s = { inserted: [], quotes: [] };
   return { s, deps: {
     getUser: async (j) => (j === 'good' ? { id: 'u1', email: 'Buyer@Example.com ' } : null),
-    isPaid: o.isPaid || (async () => false),
+    quote: o.quote || (async (email, product, upgrade) => { s.quotes.push([email, product, upgrade]); return QUOTE; }),
     insertOrder: o.insertOrder || (async (row) => { s.inserted.push(row); }),
   } };
 }
 
-test('建單：付費名單查詢失敗 → 停止建單（503），不建立訂單', async () => {
-  const { s, deps } = cdeps({ isPaid: async () => { throw new Error('db down'); } });
+test('建單：資格／報價查詢失敗 → 停止建單（503），不建立訂單', async () => {
+  const { s, deps } = cdeps({ quote: async () => { throw new Error('db down'); } });
   const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
   assert.equal(r.status, 503); assert.equal(r.body.error, 'paid_check_failed'); assert.equal(s.inserted.length, 0);
   assert.equal(r.body.fields, undefined);
 });
 
-test('建單：已付費 → 不建單', async () => {
-  const { s, deps } = cdeps({ isPaid: async () => true });
+test('建單：已是永久會員（報價 already）→ 不建單', async () => {
+  const { s, deps } = cdeps({ quote: async () => ({ ok: false, reason: 'already' }) });
   const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
   assert.deepEqual(r.body, { already: true }); assert.equal(s.inserted.length, 0);
+});
+
+test('建單：未上架商品、沒有可升級的方案 → 409，不建單', async () => {
+  for (const reason of ['no_product', 'no_upgrade_base']) {
+    const { s, deps } = cdeps({ quote: async () => ({ ok: false, reason }) });
+    const r = await handleCreate({ jwt: 'good', body: { product: 'toeic_365', upgrade: true } }, CCFG, deps);
+    assert.equal(r.status, 409); assert.equal(r.body.error, reason); assert.equal(s.inserted.length, 0);
+  }
+});
+
+test('建單：商品代碼格式錯誤 → 400，不查資料庫', async () => {
+  const { s, deps } = cdeps();
+  const r = await handleCreate({ jwt: 'good', body: { product: "x'; drop table orders;--" } }, CCFG, deps);
+  assert.equal(r.status, 400); assert.equal(s.quotes.length, 0); assert.equal(s.inserted.length, 0);
+});
+
+test('建單：沒指定商品 → 現行永久方案；指定期間制與升級 → 依報價寫入商品、類型、原訂單', async () => {
+  const a = cdeps();
+  await handleCreate({ jwt: 'good', body: {} }, CCFG, a.deps);
+  assert.deepEqual(a.s.quotes[0], ['buyer@example.com', 'toeic_full', false]);
+  const up = { ok: true, reason: 'ok', kind: 'upgrade', amount: 200, family: 'toeic', base_order: 'SR1', item: '英文助攻隊 多益 365 天完整版（升級補差額）' };
+  const b = cdeps({ quote: async (e, p, u) => { b.s.quotes.push([e, p, u]); return up; } });
+  const r = await handleCreate({ jwt: 'good', body: { product: 'toeic_365', upgrade: true, amount: 1 } }, CCFG, b.deps);
+  assert.deepEqual(b.s.quotes[0], ['buyer@example.com', 'toeic_365', true]);
+  assert.equal(r.body.amount, 200); assert.equal(r.body.fields.TotalAmount, '200'); assert.equal(r.body.kind, 'upgrade');
+  assert.match(r.body.fields.ItemName, /升級補差額/);
+  const row = b.s.inserted[0];
+  assert.deepEqual([row.product_code, row.kind, row.base_order, row.family, row.amount], ['toeic_365', 'upgrade', 'SR1', 'toeic', 200]);
+  // upgrade 必須是布林 true，字串 "true" 不算
+  const c = cdeps();
+  await handleCreate({ jwt: 'good', body: { product: 'toeic_365', upgrade: 'true' } }, CCFG, c.deps);
+  assert.equal(c.s.quotes[0][2], false);
+});
+
+test('建單：報價金額異常（0 或非整數）→ 500，不建單', async () => {
+  for (const amount of [0, -1, 1.5, null]) {
+    const { s, deps } = cdeps({ quote: async () => ({ ...QUOTE, amount }) });
+    const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
+    assert.equal(r.status, 500); assert.equal(s.inserted.length, 0);
+  }
 });
 
 test('建單：未登入或憑證無效 → 401', async () => {
@@ -210,7 +248,7 @@ test('建單：金額由伺服器決定、Email 小寫、只開信用卡＋ATM�
   const now = new Date('2026-12-15T01:00:00Z');
   const { s, deps } = cdeps();
   const r = await handleCreate({ jwt: 'good', body: { amount: 1, back: 'https://radiholo-hub.github.io/Quote/score-rescue/?pay=back#pricing' }, now }, CCFG, deps);
-  assert.equal(r.status, 200); assert.equal(r.body.amount, 499); assert.equal(s.inserted[0].amount, 499);
+  assert.equal(r.status, 200); assert.equal(r.body.amount, 499); assert.equal(s.inserted[0].amount, 499);   // 前端傳的 amount: 1 不採用
   assert.equal(s.inserted[0].email, 'buyer@example.com'); assert.equal(r.body.fields.IgnorePayment, 'CVS#BARCODE');
   assert.match(r.body.fields.ClientBackURL, /^https:[/][/]radiholo-hub.github.io[/]/);
   assert.equal(await verifyMac(r.body.fields, KEY, IV), true);
@@ -271,4 +309,45 @@ test('開通由資料庫一次完成：notify 不再分開寫付費名單或開�
   assert.ok(sql.includes("'retained-after-refund:'"));                         // 指定保留會被記錄
   assert.ok(sql.includes("where p.email = o.email and p.note like 'ecpay:%';"),  // 不論來源訂單是否已退款，指定保留都生效
     '指定保留必須套用到任何線上付款來源');
+});
+
+
+// ---- 12/18：多產品與有效期限（資料庫規則在 20261218000000_entitlements.sql，回歸測試 entitlements.test.sql） ----
+test('付款通知：重複付款（同商品 30 分鐘內）、升級原單失效 → 回 1|OK 並記錄結果', async () => {
+  for (const [g, outcome] of [['granted_flagged', 'paid_flagged'], ['upgrade_invalid', 'paid_upgrade_invalid'], ['already_member', 'paid_duplicate']]) {
+    const { db } = fakeDb(ORDER);
+    db.grantPaid = async () => g;
+    const r = await handleNotify(NOTIFY, CFG, db);
+    assert.deepEqual([r.body, r.outcome], ['1|OK', outcome]);
+  }
+});
+
+test('付款通知：補開通結果為已標記待退款／重複付款，也算已處理', async () => {
+  for (const g of ['granted_flagged', 'upgrade_invalid']) {
+    const f = fakeDb({ ...ORDER, status: 'paid', granted_at: null });
+    f.db.grantPaid = async () => g;
+    assert.equal((await handleNotify(NOTIFY, CFG, f.db)).outcome, 'grant_recovered');
+  }
+});
+
+test('有效期限架構：關鍵保護條件仍在，且有對應的 SQL 回歸測試', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const sql = await readFile(new URL('../migrations/20261218000000_entitlements.sql', import.meta.url), 'utf8');
+  for (const s of [
+    'alter table public.paid_users rename to paid_users_legacy',            // 舊名單凍結保留
+    "'legacy:' || coalesce(p.note, '')",                                    // 既有永久會員轉入
+    'create view public.paid_users with (security_invoker = on)',           // 網站查詢不用改，只看得到自己
+    'refund the upgrade order first',                                       // 先退升級單
+    "and e.source not like 'retained-after-refund:%'",                      // 指定保留不撤銷
+    "pg_advisory_xact_lock(hashtext('ent:' || o.email))",                   // 開通與退款依序執行
+    'grant execute on function public.order_quote(text, text, boolean) to service_role',
+    'revoke execute on function public.orders_mark_refunded(text, boolean) from public, anon, authenticated, service_role',
+    "p_family text default 'toeic'",
+    "revoke insert, update, delete, truncate on public.entitlements from anon, authenticated",
+    'revoke execute on function public.ent_grant_manual(text, text, text) from public, anon, authenticated, service_role',
+    'revoke execute on function public.ent_start_trial(text) from public, anon, authenticated;',   // 學測體驗上線前不開放
+  ]) assert.ok(sql.includes(s), s);
+  const t = await readFile(new URL('./entitlements.test.sql', import.meta.url), 'utf8');
+  for (const c of ['A2', 'B2', 'B3', 'C2', 'C3', 'D1', 'D2', 'E1', 'F1', 'G1', 'G4', 'H1', 'I3', 'J1', 'K1', 'L2', 'M3', 'N2', 'N3', 'O2', 'P1', 'P2', 'ENT_TESTS_PASS'])
+    assert.ok(t.includes(c), c);
 });

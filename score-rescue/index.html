@@ -417,6 +417,12 @@ mark.kw{background:#FFF0AA;color:inherit;padding:0 .12em;border-radius:3px}
 .unlock-code-row input{flex:1;min-width:180px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:.95rem}
 .unlock-msg{margin-top:10px;font-size:.9rem}
 .pay-note{padding:10px 16px;background:#FFF4D6;color:#5A4300;font-size:.92rem;line-height:1.6;text-align:center}
+.pay-note .btn{margin-left:8px;padding:4px 12px;font-size:.85rem}
+.pay-plans{display:grid;gap:8px;margin:0 0 12px}
+.pay-plan{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer}
+.pay-plan:has(input:checked){border-color:var(--fire,#e8502a);background:#fff8f4}
+.pay-plan b{display:block}.pay-plan small{color:var(--muted)}
+.pay-agree{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px;font-size:.88rem;line-height:1.6;text-align:left}
 .unlock-msg.bad{color:#c0392b}
 .code-box{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line)}
 .code-label{font-size:.88rem;color:var(--muted);margin-bottom:8px}
@@ -712,6 +718,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 <a class="skip" href="#main">跳到主要內容</a>
 <noscript><p style="padding:20px">這個網站需要開啟 JavaScript 才能使用。</p></noscript>
 <div id="payNote" class="pay-note" role="status" hidden></div>
+<div id="entBanner" class="pay-note" role="status" hidden></div>
 
 <!-- ============ 首頁 ============ -->
 <div id="view-home" class="view">
@@ -769,6 +776,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
           <button class="btn fire" data-modal="30" id="planBuyBtn">轉帳購買完整方案</button>
         </article>
       </div>
+      <p class="plan-note" id="entNote" hidden></p>
       <p class="plan-note" id="planNote">目前採轉帳付款，轉帳後加官方 LINE 回報，並告訴我們你要用來登入的 Email；我們登記後，你用那個 Email 登入就會自動解鎖，通常數小時內處理。</p>
     </section>
 
@@ -952,6 +960,9 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
     <p class="plan-line" id="mPlan"></p>
 
     <div class="pay-online" id="payOnline" hidden>
+      <div class="pay-plans" id="payPlans" role="radiogroup" aria-label="選擇方案" hidden></div>
+      <p class="fine" id="payRenewNote" hidden></p>
+      <label class="pay-agree"><input type="checkbox" id="payAgree"><span>我已閱讀並同意服務條款與退款規範，了解本方案為數位內容，付款後立即開通，開通後不適用 7 天解除契約。</span></label>
       <button class="btn fire lg" type="button" id="payOnlineBtn">信用卡／ATM 線上付款</button>
       <p class="fine" id="payOnlineMsg">由綠界科技處理付款。信用卡付款成功後，你目前登入的帳號會自動開通；選 ATM 會取得轉帳帳號，完成轉帳後自動開通。</p>
       <p class="pay-h" style="margin-top:14px">或用轉帳付款</p>
@@ -1157,6 +1168,14 @@ function priceNow(){
 function promoDate(){const d=PRICE.promoEnd.split('-');return +d[1]+'/'+(+d[2])}
 function restoreDate(){const d=new Date(PRICE.promoEnd+'T12:00:00+08:00');d.setUTCDate(d.getUTCDate()+1);return (d.getUTCMonth()+1)+'/'+d.getUTCDate()}   // 優惠結束隔天（台灣時間）
 function refreshPrices(){
+  if(typeof periodOn==='function'&&periodOn()){   // 期間制方案已上架：價格、說明依資料庫商品
+    const lo=Math.min.apply(null,PLANS.map(p=>p.price));
+    $$('[data-price]').forEach(el=>{el.textContent='NT$'+lo+' 起'});
+    const d=$('#promoDesc'),g=$('#promoBadge');
+    if(d)d.textContent=PLANS.map(p=>p.days+' 天 NT$'+p.price).join('／')+'。功能完全相同，只差使用期限；不自動續訂。';
+    if(g)g.textContent='最適合第一次衝分';
+    return;
+  }
   const pr=priceNow();
   $$('[data-price]').forEach(el=>{el.textContent='NT$'+pr.now});
   const dsc=$('#promoDesc'),bdg=$('#promoBadge');
@@ -1196,18 +1215,21 @@ function loadPaidExams(){
 let paidSeq=0;
 async function fetchPaid(){
   const seq=++paidSeq,uid=sbUser?sbUser.id:null;
-  if(!sb||!uid){S.paid=false;paidVia='';renderPayNote();return true}
+  if(!sb||!uid){S.paid=false;paidVia='';paidUntil=0;renderPayNote();return true}
   const stale=()=>seq!==paidSeq||!sbUser||sbUser.id!==uid;
   let r;
-  try{r=await Promise.race([sb.from('paid_users').select('email'),
+  try{r=await Promise.race([sb.from('paid_users').select('email,permanent,ends_at'),
     new Promise((ok,bad)=>setTimeout(()=>bad(new Error('timeout')),PAID_TIMEOUT))])}
   catch(e){if(stale())return false;throw e}
   if(stale())return false;
   if(r.error)throw r.error;
-  S.paid=(r.data||[]).length>0;paidVia=S.paid?'server':'';
-  if(S.paid){try{localStorage.setItem(PAY_KEY,JSON.stringify({uid:uid,at:Date.now()}))}catch(e){}}
+  const row=(r.data||[])[0]||null;
+  S.paid=!!row;paidVia=S.paid?'server':'';
+  paidUntil=row&&row.ends_at&&row.permanent!==true?(Date.parse(row.ends_at)||0):0;   // 0：永久（或舊資料沒有到期日）
+  if(S.paid){try{localStorage.setItem(PAY_KEY,JSON.stringify({uid:uid,at:Date.now(),until:paidUntil}))}catch(e){}}
   else clearPayRecord();
   renderPayNote();
+  loadPlans();
   if(S.paid)loadPaidExams();
   return true;
 }
@@ -1227,7 +1249,9 @@ function savedAccountId(){
 function fallbackUntil(){
   const rec=payRecord(),uid=savedAccountId(),now=Date.now();
   if(!rec||!uid||rec.uid!==uid||now<rec.at)return 0;
-  return now<rec.at+PAY_GRACE?rec.at+PAY_GRACE:0;
+  // 期間制：沿用期限不超過方案到期日（until 為 0 或沒有＝永久）
+  const end=rec.until>0?Math.min(rec.at+PAY_GRACE,rec.until):rec.at+PAY_GRACE;
+  return now<end?end:0;
 }
 /* 連不上伺服器時呼叫：期限內沿用付費資格，否則停用 */
 function usePaidFallback(){
@@ -1240,9 +1264,22 @@ function fullTime(t){const d=new Date(t),p=n=>String(n).padStart(2,'0');return d
 function renderPayNote(failed){
   const el=$('#payNote');if(!el)return;
   const rec=payRecord();
-  if(paidVia==='fallback'&&rec){el.textContent=PAY_NOTE_FALLBACK.replace('{until}',fullTime(rec.at+PAY_GRACE));el.hidden=false}
+  if(paidVia==='fallback'&&rec){el.textContent=PAY_NOTE_FALLBACK.replace('{until}',fullTime(fallbackUntil()||rec.at+PAY_GRACE));el.hidden=false}
   else if(failed&&rec&&rec.uid===savedAccountId()){el.textContent=PAY_NOTE_EXPIRED;el.hidden=false}
   else el.hidden=true;
+  renderEntNote();
+}
+/* ---------- 期間制：到期日、剩餘天數、到期前提醒（不自動續訂） ---------- */
+var paidUntil=0;   // 期間制方案的到期時間（毫秒）；0＝永久或未付費
+function twDay(t){const d=new Date(t+8*3600e3);return d.getUTCFullYear()+' 年 '+(d.getUTCMonth()+1)+' 月 '+d.getUTCDate()+' 日'}
+function daysLeft(t){return Math.max(0,Math.ceil((t-Date.now())/864e5))}
+function renderEntNote(){
+  const n=$('#entNote'),b=$('#entBanner');
+  const on=S.paid&&paidVia==='server'&&paidUntil>Date.now();
+  if(n){n.hidden=!on;if(on)n.textContent='你的完整方案使用到 '+twDay(paidUntil)+'（剩 '+daysLeft(paidUntil)+' 天）。到期後恢復免費會員，學習紀錄都會保留；不會自動扣款，要續用再自己續購，天數會接在到期日之後。'}
+  if(b){const soon=on&&daysLeft(paidUntil)<=7;b.hidden=!soon;
+    if(soon){b.textContent='你的完整方案將在 '+twDay(paidUntil)+' 到期（剩 '+daysLeft(paidUntil)+' 天）。';
+      const k=document.createElement('button');k.className='btn';k.type='button';k.dataset.modal='renew';k.textContent='續購';b.appendChild(k)}}
 }
 const PAY_NOTE_FALLBACK='目前無法確認付費狀態，暫時沿用上次驗證結果，付費功能可使用至 {until}。恢復連線後會自動重新確認。';
 const PAY_NOTE_EXPIRED='上次付費驗證已超過 7 天，暫時無法使用付費功能。請確認網路連線後重新整理；驗證成功即可恢復。';
@@ -1276,6 +1313,7 @@ async function initCloud(){
     await loadScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');
     sb=window.supabase.createClient(SB_URL,SB_KEY);
     logEvent('home_view');watchPricing();   // 主站瀏覽（同一分頁一次）；方案區曝光要等 sb 好了才記得到
+    loadPlans();   // 未登入也要知道目前上架的方案
     const r=await sb.auth.getSession();
     await onSession(r.data&&r.data.session);
     if(!sbUser&&fallbackUntil()){usePaidFallback();afterPlansChanged()}
@@ -1302,7 +1340,7 @@ async function onSession(sess){
   const rec=payRecord();
   if(!uid||(rec&&rec.uid!==uid))clearPayRecord();   // 登出或換帳號
   // 帳號改變：先停用原本的資格、讓進行中的查詢失效，再確認新帳號
-  paidSeq++;S.paid=false;paidVia='';renderPayNote();
+  paidSeq++;S.paid=false;paidVia='';paidUntil=0;renderPayNote();
   sbUser=sess?sess.user:null;renderAccount();afterPlansChanged();
   try{await fetchPaid()}catch(e){usePaidFallback()}
   afterPlansChanged();
@@ -2918,11 +2956,12 @@ function copyText(text,btn){
 let lastFocus=null;
 function openModal(plan){
   lastFocus=document.activeElement;
-  logEvent('buy_modal_open');const pr=priceNow();$('#mPlan').textContent='完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'）':'');
+  logEvent('buy_modal_open');const pr=priceNow();$('#mPlan').textContent=periodOn()?'完整方案 · '+PLANS.map(p=>p.days+' 天 NT$'+p.price).join('／')+'，不自動續訂':'完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'）':'');
   $('#payBank').textContent=PAY_INFO.bank;
   $('#payAcct').textContent=PAY_INFO.acct;
   $('#lineBtn').href='https://line.me/R/ti/p/'+PAY_INFO.lineId;
   $('#payOnline').hidden=!ECPAY_ON;
+  if(ECPAY_ON){renderPayPlans(plan);$('#payAgree').checked=false}
   if(ECPAY_ON){$('#mTitle').textContent='購買完整方案';$('#mLead').textContent='線上付款完成後自動開通；也可以轉帳後加官方 LINE 回報。'}
   $('#modal').hidden=false;
   $('#mClose').focus();
@@ -2945,21 +2984,50 @@ $('#copyAcct').addEventListener('click',function(){copyText(PAY_INFO.acct,this)}
    上線開關：正式金流設定完成並驗收前維持 false（只顯示轉帳）。
    金額、品名由伺服器決定；開通只靠綠界付款通知（伺服器驗證檢查碼後自動加入付費名單），網頁不自行判定付款成功。 */
 const ECPAY_ON=false;
+/* 商品（價格、期限、是否上架）由資料庫 products 表決定；有上架的期間制方案才顯示方案選擇，
+   沒有時維持現行單一完整方案。金額一律由伺服器報價，網頁顯示的價格只是說明。 */
+var PLANS=[],plansLoaded=false;   // var：其他函式可能在這行執行前就被呼叫
+async function loadPlans(){
+  if(!sb||plansLoaded)return;
+  try{const r=await sb.from('products').select('code,kind,title,price,days,sort').eq('family','toeic');
+    if(!r.error&&Array.isArray(r.data)){PLANS=r.data.filter(p=>p.kind==='period'&&p.days>0).sort((a,b)=>(a.sort||0)-(b.sort||0));plansLoaded=true;refreshPrices()}}
+  catch(e){}
+}
+function periodOn(){return PLANS.length>0}
+function renderPayPlans(pref){
+  const box=$('#payPlans'),note=$('#payRenewNote');if(!box)return;
+  box.hidden=!periodOn();note.hidden=true;box.innerHTML='';
+  if(!periodOn())return;
+  const cur=paidUntil>Date.now();
+  const opts=[];
+  PLANS.forEach(p=>opts.push({code:p.code,upgrade:false,label:p.title.replace(/^英文助攻隊\s*/,''),sub:'NT$'+p.price+'・'+p.days+' 天'+(cur?'（續購，接在到期日之後）':'')}));
+  if(cur)PLANS.slice(1).forEach(p=>opts.push({code:p.code,upgrade:true,label:'升級為 '+p.days+' 天',sub:'有效期內補差額（以原方案實付金額計算，金額在付款頁顯示）'}));
+  opts.forEach((o,i)=>{const l=document.createElement('label');l.className='pay-plan';
+    l.innerHTML='<input type="radio" name="payPlan"><span><b></b><small></small></span>';
+    const inp=l.querySelector('input');inp.value=o.code;inp.dataset.upgrade=o.upgrade?'1':'';
+    inp.checked=pref==='renew'?i===0:(i===opts.length-1&&!o.upgrade)||(!cur&&i===opts.length-1);
+    l.querySelector('b').textContent=o.label;l.querySelector('small').textContent=o.sub;box.appendChild(l)});
+  if(!box.querySelector('input:checked'))box.querySelector('input').checked=true;
+  if(cur){note.hidden=false;note.textContent='目前方案使用到 '+twDay(paidUntil)+'。續購的天數會接在這天之後；升級會把目前這段改成較長的方案。'}
+}
+function chosenPlan(){const i=$('#payPlans input:checked');return periodOn()&&i?{product:i.value,upgrade:i.dataset.upgrade==='1'}:{}}
 const ECPAY_ACTION=/^https:\/\/payment(-stage)?\.ecpay\.com\.tw\//;
 function payOnlineMsg(t,ok){const m=$('#payOnlineMsg');m.textContent=t;m.style.color=ok?'var(--ok)':''}
 async function startOnlinePay(){
   const btn=$('#payOnlineBtn');
   if(!sb||!sbUser){closeModal();openAuth();toast('請先登入要開通的帳號，登入後再按一次購買。');return}
+  if(!$('#payAgree').checked){payOnlineMsg('請先勾選同意服務條款與退款規範。');$('#payAgree').focus();return}
   btn.disabled=true;payOnlineMsg('建立訂單中…',true);logEvent('ecpay_start');
   try{
     const s=(await sb.auth.getSession()).data.session;
     if(!s){btn.disabled=false;payOnlineMsg('登入已失效，請重新登入後再付款。');return}
     const back=location.origin+location.pathname+'?pay=back#pricing';
     const r=await fetch(SB_URL+'/functions/v1/ecpay-create',{method:'POST',
-      headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({back:back})});
+      headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify(Object.assign({back:back},chosenPlan()))});
     const j=await r.json().catch(()=>({}));
     if(j.already){btn.disabled=false;payOnlineMsg('這個帳號已經開通完整方案，不需要再付款。',true);fetchPaid().then(c=>{if(c)afterPlansChanged()},()=>{});return}
     if(r.status===401){btn.disabled=false;payOnlineMsg('登入已失效，請重新登入後再付款。');return}
+    if(r.status===409){btn.disabled=false;payOnlineMsg(j.error==='no_upgrade_base'?'目前沒有可以升級的方案（升級需在原方案有效期內，且每段只能升級一次）。可以改選續購。':'這個方案目前沒有開放購買，請重新整理後再試。');return}
     if(!r.ok||!j.fields||!ECPAY_ACTION.test(j.action||''))throw new Error('create '+r.status);
     const f=document.createElement('form');f.method='POST';f.action=j.action;f.hidden=true;
     Object.keys(j.fields).forEach(k=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=j.fields[k];f.appendChild(i)});

@@ -1,4 +1,4 @@
-// 建立綠界訂單：必須登入（Supabase 會員），金額由後端決定，訂單綁定登入帳號。
+// 建立綠界訂單：必須登入（Supabase 會員）。商品由前端指定（body.product、body.upgrade），金額由資料庫 order_quote 決定，訂單綁定登入帳號。
 // 回傳 {action, fields}，前端用表單 POST 到綠界付款頁。核心邏輯在 _shared/ecpay.js handleCreate（有單元測試）。
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { handleCreate } from '../_shared/ecpay.js';
@@ -35,10 +35,11 @@ Deno.serve(async (req) => {
       const { data, error } = await admin.auth.getUser(t);
       return error || !data?.user ? null : { id: data.user.id, email: data.user.email };
     },
-    isPaid: async (email: string) => {
-      const { data, error } = await admin.from('paid_users').select('email').eq('email', email).maybeSingle();
-      if (error) throw new Error('paid_users: ' + error.message);   // 查詢失敗 → 停止建單
-      return !!data;
+    // 報價（金額、訂單類型、是否已購買）一律由資料庫函式 order_quote 決定；查詢失敗 → 停止建單
+    quote: async (email: string, product: string, upgrade: boolean) => {
+      const { data, error } = await admin.rpc('order_quote', { p_email: email, p_product: product, p_upgrade: upgrade });
+      if (error) throw new Error('order_quote: ' + error.message);
+      return Array.isArray(data) ? data[0] : data;
     },
     insertOrder: async (row: Record<string, unknown>) => {
       const { error } = await admin.from('orders').insert(row);

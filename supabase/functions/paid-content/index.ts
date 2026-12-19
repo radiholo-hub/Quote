@@ -24,8 +24,8 @@ Deno.serve(async (req) => {
       const { data, error } = await admin.auth.getUser(jwt);
       return error || !data?.user ? null : { id: data.user.id };
     },
-    check: async (uid: string, sid: string) => {
-      const { data, error } = await admin.rpc('paid_access_check', { p_uid: uid, p_sid: sid });
+    check: async (uid: string, sid: string, family: string) => {
+      const { data, error } = await admin.rpc('paid_access_check', { p_uid: uid, p_sid: sid, p_family: family });
       if (error) throw new Error('check: ' + error.message);
       return Array.isArray(data) ? data[0] : data;
     },
