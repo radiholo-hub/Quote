@@ -766,10 +766,10 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
           <p class="desc" id="promoDesc">開賣優惠價，至 11/30 止；12/1 起恢復 NT$499。</p>
           <ul><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li>一次買斷、永久使用、不用月費，不自動續訂</li></ul>
           <details class="more plan-more"><summary>看方案完整內容</summary><ul><li>八大弱點全部輪一遍；一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。</li><li>錯題回顧、閱讀理解、限時混合、期中與總檢測</li><li>新題足夠時可繼續同類加練；符合條件時，可挑戰高一級題目</li><li>每題詳解＋中文翻譯＋發音</li><li>詞性小課結業測驗（製作中）</li></ul></details>
-          <button class="btn fire" data-modal="30">轉帳購買完整方案</button>
+          <button class="btn fire" data-modal="30" id="planBuyBtn">轉帳購買完整方案</button>
         </article>
       </div>
-      <p class="plan-note">目前採轉帳付款，轉帳後加官方 LINE 回報，並告訴我們你要用來登入的 Email；我們登記後，你用那個 Email 登入就會自動解鎖，通常數小時內處理。</p>
+      <p class="plan-note" id="planNote">目前採轉帳付款，轉帳後加官方 LINE 回報，並告訴我們你要用來登入的 Email；我們登記後，你用那個 Email 登入就會自動解鎖，通常數小時內處理。</p>
     </section>
 
     <section class="wrap sec" id="exams">
@@ -948,8 +948,14 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
   <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <button class="x" id="mClose" type="button" aria-label="關閉">×</button>
     <h2 id="mTitle">轉帳訂購</h2>
-    <p class="lead">轉帳後加官方 LINE 回報，我們確認到款即開通，通常數小時內處理完成。</p>
+    <p class="lead" id="mLead">轉帳後加官方 LINE 回報，我們確認到款即開通，通常數小時內處理完成。</p>
     <p class="plan-line" id="mPlan"></p>
+
+    <div class="pay-online" id="payOnline" hidden>
+      <button class="btn fire lg" type="button" id="payOnlineBtn">信用卡／ATM 線上付款</button>
+      <p class="fine" id="payOnlineMsg">由綠界科技處理付款。信用卡付款成功後，你目前登入的帳號會自動開通；選 ATM 會取得轉帳帳號，完成轉帳後自動開通。</p>
+      <p class="pay-h" style="margin-top:14px">或用轉帳付款</p>
+    </div>
 
     <div class="pay-box">
       <p class="pay-h">轉帳資訊</p>
@@ -2916,6 +2922,8 @@ function openModal(plan){
   $('#payBank').textContent=PAY_INFO.bank;
   $('#payAcct').textContent=PAY_INFO.acct;
   $('#lineBtn').href='https://line.me/R/ti/p/'+PAY_INFO.lineId;
+  $('#payOnline').hidden=!ECPAY_ON;
+  if(ECPAY_ON){$('#mTitle').textContent='購買完整方案';$('#mLead').textContent='線上付款完成後自動開通；也可以轉帳後加官方 LINE 回報。'}
   $('#modal').hidden=false;
   $('#mClose').focus();
 }
@@ -2932,6 +2940,43 @@ $('#modal').addEventListener('keydown',e=>{
   else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}
 });
 $('#copyAcct').addEventListener('click',function(){copyText(PAY_INFO.acct,this)});
+
+/* ---------- 線上付款（綠界）----------
+   上線開關：正式金流設定完成並驗收前維持 false（只顯示轉帳）。
+   金額、品名由伺服器決定；開通只靠綠界付款通知（伺服器驗證檢查碼後自動加入付費名單），網頁不自行判定付款成功。 */
+const ECPAY_ON=false;
+const ECPAY_ACTION=/^https:\/\/payment(-stage)?\.ecpay\.com\.tw\//;
+function payOnlineMsg(t,ok){const m=$('#payOnlineMsg');m.textContent=t;m.style.color=ok?'var(--ok)':''}
+async function startOnlinePay(){
+  const btn=$('#payOnlineBtn');
+  if(!sb||!sbUser){closeModal();openAuth();toast('請先登入要開通的帳號，登入後再按一次購買。');return}
+  btn.disabled=true;payOnlineMsg('建立訂單中…',true);logEvent('ecpay_start');
+  try{
+    const s=(await sb.auth.getSession()).data.session;
+    if(!s){btn.disabled=false;payOnlineMsg('登入已失效，請重新登入後再付款。');return}
+    const back=location.origin+location.pathname+'?pay=back#pricing';
+    const r=await fetch(SB_URL+'/functions/v1/ecpay-create',{method:'POST',
+      headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({back:back})});
+    const j=await r.json().catch(()=>({}));
+    if(j.already){btn.disabled=false;payOnlineMsg('這個帳號已經開通完整方案，不需要再付款。',true);fetchPaid().then(c=>{if(c)afterPlansChanged()},()=>{});return}
+    if(r.status===401){btn.disabled=false;payOnlineMsg('登入已失效，請重新登入後再付款。');return}
+    if(!r.ok||!j.fields||!ECPAY_ACTION.test(j.action||''))throw new Error('create '+r.status);
+    const f=document.createElement('form');f.method='POST';f.action=j.action;f.hidden=true;
+    Object.keys(j.fields).forEach(k=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=j.fields[k];f.appendChild(i)});
+    document.body.appendChild(f);payOnlineMsg('前往綠界付款頁…',true);f.submit();
+  }catch(e){btn.disabled=false;payOnlineMsg('目前無法建立訂單，請稍後再試，或改用下方轉帳付款。')}
+}
+$('#payOnlineBtn').addEventListener('click',startOnlinePay);
+if(ECPAY_ON){
+  $('#planBuyBtn').textContent='購買完整方案';
+  $('#planNote').textContent='可用信用卡或 ATM 線上付款，付款完成後，登入的帳號會自動開通；也可以轉帳後加官方 LINE 回報。';
+}
+/* 從綠界「返回商店」回來：只提示並重新向伺服器確認付費資格（是否開通以伺服器為準） */
+if(new URLSearchParams(location.search).get('pay')==='back'){
+  try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
+  logEvent('ecpay_back');
+  setTimeout(()=>toast('已回到網站。信用卡付款成功通常幾秒內就會開通；選 ATM 的話，完成轉帳後才會開通。還沒開通請稍等一下再重新整理。'),400);
+}
 
 /* ---------- 全域點擊 ---------- */
 document.addEventListener('click',e=>{

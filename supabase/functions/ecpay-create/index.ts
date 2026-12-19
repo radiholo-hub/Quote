@@ -1,0 +1,50 @@
+// 建立綠界訂單：必須登入（Supabase 會員），金額由後端決定，訂單綁定登入帳號。
+// 回傳 {action, fields}，前端用表單 POST 到綠界付款頁。核心邏輯在 _shared/ecpay.js handleCreate（有單元測試）。
+import { createClient } from 'npm:@supabase/supabase-js@2';
+import { handleCreate } from '../_shared/ecpay.js';
+
+const env = (k: string, d = '') => Deno.env.get(k) ?? d;
+// 允許呼叫的網站（不是秘密，直接寫在程式裡）
+const ALLOWED = ['https://radiholo-hub.github.io', 'https://sr-lis-test.pages.dev'];
+
+function cors(origin: string | null) {
+  const ok = origin && ALLOWED.includes(origin);
+  return { 'Access-Control-Allow-Origin': ok ? origin! : 'null', 'Vary': 'Origin',
+           'Access-Control-Allow-Headers': 'authorization, content-type, apikey, x-client-info',
+           'Access-Control-Allow-Methods': 'POST, OPTIONS' };
+}
+const json = (b: unknown, s: number, h: Record<string, string>) =>
+  new Response(JSON.stringify(b), { status: s, headers: { ...h, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+
+Deno.serve(async (req) => {
+  const h = cors(req.headers.get('Origin'));
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
+  if (req.method !== 'POST') return json({ error: 'method' }, 405, h);
+
+  const url = env('SUPABASE_URL');
+  const jwt = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
+  let body: Record<string, unknown> = {};
+  try { body = (await req.json()) || {}; } catch { /* 沒有內容 */ }
+  const admin = createClient(url, env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false } });
+
+  const r = await handleCreate({ jwt, body }, {
+    mode: env('ECPAY_ENV'), merchantId: env('ECPAY_MERCHANT_ID'), hashKey: env('ECPAY_HASH_KEY'), hashIV: env('ECPAY_HASH_IV'),
+    allowed: ALLOWED, returnURL: `${url}/functions/v1/ecpay-notify`,
+  }, {
+    getUser: async (t: string) => {
+      const { data, error } = await admin.auth.getUser(t);
+      return error || !data?.user ? null : { id: data.user.id, email: data.user.email };
+    },
+    isPaid: async (email: string) => {
+      const { data, error } = await admin.from('paid_users').select('email').eq('email', email).maybeSingle();
+      if (error) throw new Error('paid_users: ' + error.message);   // 查詢失敗 → 停止建單
+      return !!data;
+    },
+    insertOrder: async (row: Record<string, unknown>) => {
+      const { error } = await admin.from('orders').insert(row);
+      if (error) throw new Error('orders: ' + error.message);
+    },
+  });
+  console.log(JSON.stringify({ ecpay_create: (r as { outcome?: string }).outcome ?? r.status, error: (r as { error?: string }).error ?? null }));
+  return json(r.body, r.status, h);
+});
