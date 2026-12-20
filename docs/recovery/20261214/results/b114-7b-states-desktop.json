@@ -1,0 +1,2349 @@
+{
+ "states": 156,
+ "view_instances": 312,
+ "states_in_changed_questions": 46,
+ "changed_expanded": [
+  "13A",
+  "13B",
+  "13C",
+  "13D",
+  "16A",
+  "16B",
+  "16C",
+  "16D",
+  "18A",
+  "18B",
+  "18C",
+  "18D",
+  "19A",
+  "19B",
+  "19C",
+  "19D",
+  "22A",
+  "22B",
+  "22C",
+  "22D",
+  "22E",
+  "22F",
+  "22G",
+  "22H",
+  "22I",
+  "22J",
+  "23A",
+  "23B",
+  "23C",
+  "23D",
+  "23E",
+  "23F",
+  "23G",
+  "23H",
+  "23I",
+  "23J",
+  "27A",
+  "27B",
+  "27C",
+  "27D",
+  "27E",
+  "27F",
+  "27G",
+  "27H",
+  "27I",
+  "27J"
+ ],
+ "changed_default": [
+  "13A",
+  "13B",
+  "13C",
+  "13D",
+  "16A",
+  "16B",
+  "16C",
+  "16D",
+  "18A",
+  "18B",
+  "18C",
+  "18D",
+  "19A",
+  "19B",
+  "19C",
+  "19D",
+  "22A",
+  "22B",
+  "22C",
+  "22D",
+  "22E",
+  "22F",
+  "22G",
+  "22H",
+  "22I",
+  "22J",
+  "23A",
+  "23B",
+  "23C",
+  "23D",
+  "23E",
+  "23F",
+  "23G",
+  "23H",
+  "23I",
+  "23J",
+  "27A",
+  "27B",
+  "27C",
+  "27D",
+  "27E",
+  "27F",
+  "27G",
+  "27H",
+  "27I",
+  "27J"
+ ],
+ "changed_expanded_every_instance": true,
+ "changed_outside_7_questions": [],
+ "unchanged_in_7_questions": [],
+ "unexplained": [],
+ "errors": [],
+ "hscroll": [],
+ "detail": {
+  "11A": {
+   "n": 11,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|11",
+    "A|review-wrong|11"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "11B": {
+   "n": 11,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|11",
+    "correct|review-all|11"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "11C": {
+   "n": 11,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|11",
+    "C|review-wrong|11"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "11D": {
+   "n": 11,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|11",
+    "D|review-wrong|11"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "12A": {
+   "n": 12,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|12",
+    "A|review-wrong|12"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "12B": {
+   "n": 12,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|12",
+    "correct|review-all|12"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "12C": {
+   "n": 12,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|12",
+    "C|review-wrong|12"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "12D": {
+   "n": 12,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|12",
+    "D|review-wrong|12"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "13A": {
+   "n": 13,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|13",
+    "correct|review-all|13"
+   ],
+   "changed_default": [
+    "A|review-all|13",
+    "correct|review-all|13"
+   ],
+   "changed_expanded": [
+    "A|review-all|13",
+    "correct|review-all|13"
+   ],
+   "reasons": [
+    "13D 易錯清單（分類＋說明）"
+   ]
+  },
+  "13B": {
+   "n": 13,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|13",
+    "B|review-wrong|13"
+   ],
+   "changed_default": [
+    "B|review-all|13",
+    "B|review-wrong|13"
+   ],
+   "changed_expanded": [
+    "B|review-all|13",
+    "B|review-wrong|13"
+   ],
+   "reasons": [
+    "13D 易錯清單（分類＋說明）"
+   ]
+  },
+  "13C": {
+   "n": 13,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|13",
+    "C|review-wrong|13"
+   ],
+   "changed_default": [
+    "C|review-all|13",
+    "C|review-wrong|13"
+   ],
+   "changed_expanded": [
+    "C|review-all|13",
+    "C|review-wrong|13"
+   ],
+   "reasons": [
+    "13D 易錯清單（分類＋說明）"
+   ]
+  },
+  "13D": {
+   "n": 13,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|13",
+    "D|review-wrong|13"
+   ],
+   "changed_default": [
+    "D|review-all|13",
+    "D|review-wrong|13"
+   ],
+   "changed_expanded": [
+    "D|review-all|13",
+    "D|review-wrong|13"
+   ],
+   "reasons": [
+    "13D 你選擇（說明）"
+   ]
+  },
+  "14A": {
+   "n": 14,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|14",
+    "A|review-wrong|14"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "14B": {
+   "n": 14,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|14",
+    "B|review-wrong|14"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "14C": {
+   "n": 14,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|14",
+    "correct|review-all|14"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "14D": {
+   "n": 14,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|14",
+    "D|review-wrong|14"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "15A": {
+   "n": 15,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|15",
+    "A|review-wrong|15"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "15B": {
+   "n": 15,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|15",
+    "B|review-wrong|15"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "15C": {
+   "n": 15,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|15",
+    "C|review-wrong|15"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "15D": {
+   "n": 15,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|15",
+    "correct|review-all|15"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "16A": {
+   "n": 16,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|16",
+    "A|review-wrong|16"
+   ],
+   "changed_default": [
+    "A|review-all|16",
+    "A|review-wrong|16"
+   ],
+   "changed_expanded": [
+    "A|review-all|16",
+    "A|review-wrong|16"
+   ],
+   "reasons": [
+    "16C 易錯清單（說明）"
+   ]
+  },
+  "16B": {
+   "n": 16,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|16",
+    "B|review-wrong|16"
+   ],
+   "changed_default": [
+    "B|review-all|16",
+    "B|review-wrong|16"
+   ],
+   "changed_expanded": [
+    "B|review-all|16",
+    "B|review-wrong|16"
+   ],
+   "reasons": [
+    "16C 易錯清單（說明）"
+   ]
+  },
+  "16C": {
+   "n": 16,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|16",
+    "C|review-wrong|16"
+   ],
+   "changed_default": [
+    "C|review-all|16",
+    "C|review-wrong|16"
+   ],
+   "changed_expanded": [
+    "C|review-all|16",
+    "C|review-wrong|16"
+   ],
+   "reasons": [
+    "16C 你選擇（說明）"
+   ]
+  },
+  "16D": {
+   "n": 16,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|16",
+    "correct|review-all|16"
+   ],
+   "changed_default": [
+    "D|review-all|16",
+    "correct|review-all|16"
+   ],
+   "changed_expanded": [
+    "D|review-all|16",
+    "correct|review-all|16"
+   ],
+   "reasons": [
+    "16C 易錯清單（說明）"
+   ]
+  },
+  "17A": {
+   "n": 17,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|17",
+    "A|review-wrong|17"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "17B": {
+   "n": 17,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|17",
+    "B|review-wrong|17"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "17C": {
+   "n": 17,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|17",
+    "correct|review-all|17"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "17D": {
+   "n": 17,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|17",
+    "D|review-wrong|17"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "18A": {
+   "n": 18,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|18",
+    "A|review-wrong|18"
+   ],
+   "changed_default": [
+    "A|review-all|18",
+    "A|review-wrong|18"
+   ],
+   "changed_expanded": [
+    "A|review-all|18",
+    "A|review-wrong|18"
+   ],
+   "reasons": [
+    "18A 你選擇（說明）"
+   ]
+  },
+  "18B": {
+   "n": 18,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|18",
+    "B|review-wrong|18"
+   ],
+   "changed_default": [
+    "B|review-all|18",
+    "B|review-wrong|18"
+   ],
+   "changed_expanded": [
+    "B|review-all|18",
+    "B|review-wrong|18"
+   ],
+   "reasons": [
+    "18A 易錯清單（分類＋說明）"
+   ]
+  },
+  "18C": {
+   "n": 18,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|18",
+    "correct|review-all|18"
+   ],
+   "changed_default": [
+    "C|review-all|18",
+    "correct|review-all|18"
+   ],
+   "changed_expanded": [
+    "C|review-all|18",
+    "correct|review-all|18"
+   ],
+   "reasons": [
+    "18A 易錯清單（分類＋說明）"
+   ]
+  },
+  "18D": {
+   "n": 18,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|18",
+    "D|review-wrong|18"
+   ],
+   "changed_default": [
+    "D|review-all|18",
+    "D|review-wrong|18"
+   ],
+   "changed_expanded": [
+    "D|review-all|18",
+    "D|review-wrong|18"
+   ],
+   "reasons": [
+    "18A 易錯清單（分類＋說明）"
+   ]
+  },
+  "19A": {
+   "n": 19,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|19",
+    "A|review-wrong|19"
+   ],
+   "changed_default": [
+    "A|review-all|19",
+    "A|review-wrong|19"
+   ],
+   "changed_expanded": [
+    "A|review-all|19",
+    "A|review-wrong|19"
+   ],
+   "reasons": [
+    "19C 易錯清單（說明）"
+   ]
+  },
+  "19B": {
+   "n": 19,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|19",
+    "correct|review-all|19"
+   ],
+   "changed_default": [
+    "B|review-all|19",
+    "correct|review-all|19"
+   ],
+   "changed_expanded": [
+    "B|review-all|19",
+    "correct|review-all|19"
+   ],
+   "reasons": [
+    "19C 易錯清單（說明）"
+   ]
+  },
+  "19C": {
+   "n": 19,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|19",
+    "C|review-wrong|19"
+   ],
+   "changed_default": [
+    "C|review-all|19",
+    "C|review-wrong|19"
+   ],
+   "changed_expanded": [
+    "C|review-all|19",
+    "C|review-wrong|19"
+   ],
+   "reasons": [
+    "19C 你選擇（說明）"
+   ]
+  },
+  "19D": {
+   "n": 19,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|19",
+    "D|review-wrong|19"
+   ],
+   "changed_default": [
+    "D|review-all|19",
+    "D|review-wrong|19"
+   ],
+   "changed_expanded": [
+    "D|review-all|19",
+    "D|review-wrong|19"
+   ],
+   "reasons": [
+    "19C 易錯清單（說明）"
+   ]
+  },
+  "20A": {
+   "n": 20,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|20",
+    "correct|review-all|20"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "20B": {
+   "n": 20,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|20",
+    "B|review-wrong|20"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "20C": {
+   "n": 20,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|20",
+    "C|review-wrong|20"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "20D": {
+   "n": 20,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|20",
+    "D|review-wrong|20"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21A": {
+   "n": 21,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|21",
+    "A|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21B": {
+   "n": 21,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|21",
+    "B|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21C": {
+   "n": 21,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|21",
+    "C|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21D": {
+   "n": 21,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|21",
+    "D|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21E": {
+   "n": 21,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|21",
+    "E|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21F": {
+   "n": 21,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|21",
+    "F|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21G": {
+   "n": 21,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|21",
+    "G|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21H": {
+   "n": 21,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|21",
+    "H|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21I": {
+   "n": 21,
+   "opt": "I",
+   "correct": true,
+   "seen": [
+    "I|review-all|21",
+    "correct|review-all|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "21J": {
+   "n": 21,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|21",
+    "J|review-wrong|21"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "22A": {
+   "n": 22,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|22",
+    "correct|review-all|22"
+   ],
+   "changed_default": [
+    "A|review-all|22",
+    "correct|review-all|22"
+   ],
+   "changed_expanded": [
+    "A|review-all|22",
+    "correct|review-all|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22B": {
+   "n": 22,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|22",
+    "B|review-wrong|22"
+   ],
+   "changed_default": [
+    "B|review-all|22",
+    "B|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "B|review-all|22",
+    "B|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 你選擇（說明）"
+   ]
+  },
+  "22C": {
+   "n": 22,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|22",
+    "C|review-wrong|22"
+   ],
+   "changed_default": [
+    "C|review-all|22",
+    "C|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "C|review-all|22",
+    "C|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22D": {
+   "n": 22,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|22",
+    "D|review-wrong|22"
+   ],
+   "changed_default": [
+    "D|review-all|22",
+    "D|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "D|review-all|22",
+    "D|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22E": {
+   "n": 22,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|22",
+    "E|review-wrong|22"
+   ],
+   "changed_default": [
+    "E|review-all|22",
+    "E|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "E|review-all|22",
+    "E|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22F": {
+   "n": 22,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|22",
+    "F|review-wrong|22"
+   ],
+   "changed_default": [
+    "F|review-all|22",
+    "F|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "F|review-all|22",
+    "F|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22G": {
+   "n": 22,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|22",
+    "G|review-wrong|22"
+   ],
+   "changed_default": [
+    "G|review-all|22",
+    "G|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "G|review-all|22",
+    "G|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22H": {
+   "n": 22,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|22",
+    "H|review-wrong|22"
+   ],
+   "changed_default": [
+    "H|review-all|22",
+    "H|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "H|review-all|22",
+    "H|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22I": {
+   "n": 22,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|22",
+    "I|review-wrong|22"
+   ],
+   "changed_default": [
+    "I|review-all|22",
+    "I|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "I|review-all|22",
+    "I|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "22J": {
+   "n": 22,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|22",
+    "J|review-wrong|22"
+   ],
+   "changed_default": [
+    "J|review-all|22",
+    "J|review-wrong|22"
+   ],
+   "changed_expanded": [
+    "J|review-all|22",
+    "J|review-wrong|22"
+   ],
+   "reasons": [
+    "22B 易錯清單（說明）"
+   ]
+  },
+  "23A": {
+   "n": 23,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|23",
+    "A|review-wrong|23"
+   ],
+   "changed_default": [
+    "A|review-all|23",
+    "A|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "A|review-all|23",
+    "A|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23B": {
+   "n": 23,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|23",
+    "correct|review-all|23"
+   ],
+   "changed_default": [
+    "B|review-all|23",
+    "correct|review-all|23"
+   ],
+   "changed_expanded": [
+    "B|review-all|23",
+    "correct|review-all|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23C": {
+   "n": 23,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|23",
+    "C|review-wrong|23"
+   ],
+   "changed_default": [
+    "C|review-all|23",
+    "C|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "C|review-all|23",
+    "C|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23D": {
+   "n": 23,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|23",
+    "D|review-wrong|23"
+   ],
+   "changed_default": [
+    "D|review-all|23",
+    "D|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "D|review-all|23",
+    "D|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 你選擇（說明）"
+   ]
+  },
+  "23E": {
+   "n": 23,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|23",
+    "E|review-wrong|23"
+   ],
+   "changed_default": [
+    "E|review-all|23",
+    "E|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "E|review-all|23",
+    "E|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23F": {
+   "n": 23,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|23",
+    "F|review-wrong|23"
+   ],
+   "changed_default": [
+    "F|review-all|23",
+    "F|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "F|review-all|23",
+    "F|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23G": {
+   "n": 23,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|23",
+    "G|review-wrong|23"
+   ],
+   "changed_default": [
+    "G|review-all|23",
+    "G|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "G|review-all|23",
+    "G|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23H": {
+   "n": 23,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|23",
+    "H|review-wrong|23"
+   ],
+   "changed_default": [
+    "H|review-all|23",
+    "H|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "H|review-all|23",
+    "H|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23I": {
+   "n": 23,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|23",
+    "I|review-wrong|23"
+   ],
+   "changed_default": [
+    "I|review-all|23",
+    "I|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "I|review-all|23",
+    "I|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "23J": {
+   "n": 23,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|23",
+    "J|review-wrong|23"
+   ],
+   "changed_default": [
+    "J|review-all|23",
+    "J|review-wrong|23"
+   ],
+   "changed_expanded": [
+    "J|review-all|23",
+    "J|review-wrong|23"
+   ],
+   "reasons": [
+    "23D 易錯清單（分類＋說明）"
+   ]
+  },
+  "24A": {
+   "n": 24,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|24",
+    "A|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24B": {
+   "n": 24,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|24",
+    "B|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24C": {
+   "n": 24,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|24",
+    "C|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24D": {
+   "n": 24,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|24",
+    "D|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24E": {
+   "n": 24,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|24",
+    "E|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24F": {
+   "n": 24,
+   "opt": "F",
+   "correct": true,
+   "seen": [
+    "F|review-all|24",
+    "correct|review-all|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24G": {
+   "n": 24,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|24",
+    "G|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24H": {
+   "n": 24,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|24",
+    "H|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24I": {
+   "n": 24,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|24",
+    "I|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "24J": {
+   "n": 24,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|24",
+    "J|review-wrong|24"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25A": {
+   "n": 25,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|25",
+    "A|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25B": {
+   "n": 25,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|25",
+    "B|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25C": {
+   "n": 25,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|25",
+    "C|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25D": {
+   "n": 25,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|25",
+    "correct|review-all|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25E": {
+   "n": 25,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|25",
+    "E|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25F": {
+   "n": 25,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|25",
+    "F|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25G": {
+   "n": 25,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|25",
+    "G|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25H": {
+   "n": 25,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|25",
+    "H|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25I": {
+   "n": 25,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|25",
+    "I|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "25J": {
+   "n": 25,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|25",
+    "J|review-wrong|25"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26A": {
+   "n": 26,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|26",
+    "A|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26B": {
+   "n": 26,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|26",
+    "B|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26C": {
+   "n": 26,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|26",
+    "correct|review-all|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26D": {
+   "n": 26,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|26",
+    "D|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26E": {
+   "n": 26,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|26",
+    "E|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26F": {
+   "n": 26,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|26",
+    "F|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26G": {
+   "n": 26,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|26",
+    "G|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26H": {
+   "n": 26,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|26",
+    "H|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26I": {
+   "n": 26,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|26",
+    "I|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "26J": {
+   "n": 26,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|26",
+    "J|review-wrong|26"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "27A": {
+   "n": 27,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|27",
+    "A|review-wrong|27"
+   ],
+   "changed_default": [
+    "A|review-all|27",
+    "A|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "A|review-all|27",
+    "A|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27B": {
+   "n": 27,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|27",
+    "B|review-wrong|27"
+   ],
+   "changed_default": [
+    "B|review-all|27",
+    "B|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "B|review-all|27",
+    "B|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27C": {
+   "n": 27,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|27",
+    "C|review-wrong|27"
+   ],
+   "changed_default": [
+    "C|review-all|27",
+    "C|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "C|review-all|27",
+    "C|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 你選擇（說明）"
+   ]
+  },
+  "27D": {
+   "n": 27,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|27",
+    "D|review-wrong|27"
+   ],
+   "changed_default": [
+    "D|review-all|27",
+    "D|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "D|review-all|27",
+    "D|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27E": {
+   "n": 27,
+   "opt": "E",
+   "correct": true,
+   "seen": [
+    "E|review-all|27",
+    "correct|review-all|27"
+   ],
+   "changed_default": [
+    "E|review-all|27",
+    "correct|review-all|27"
+   ],
+   "changed_expanded": [
+    "E|review-all|27",
+    "correct|review-all|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27F": {
+   "n": 27,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|27",
+    "F|review-wrong|27"
+   ],
+   "changed_default": [
+    "F|review-all|27",
+    "F|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "F|review-all|27",
+    "F|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27G": {
+   "n": 27,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|27",
+    "G|review-wrong|27"
+   ],
+   "changed_default": [
+    "G|review-all|27",
+    "G|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "G|review-all|27",
+    "G|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27H": {
+   "n": 27,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|27",
+    "H|review-wrong|27"
+   ],
+   "changed_default": [
+    "H|review-all|27",
+    "H|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "H|review-all|27",
+    "H|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27I": {
+   "n": 27,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|27",
+    "I|review-wrong|27"
+   ],
+   "changed_default": [
+    "I|review-all|27",
+    "I|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "I|review-all|27",
+    "I|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "27J": {
+   "n": 27,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|27",
+    "J|review-wrong|27"
+   ],
+   "changed_default": [
+    "J|review-all|27",
+    "J|review-wrong|27"
+   ],
+   "changed_expanded": [
+    "J|review-all|27",
+    "J|review-wrong|27"
+   ],
+   "reasons": [
+    "27C 易錯清單（說明）"
+   ]
+  },
+  "28A": {
+   "n": 28,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|28",
+    "A|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28B": {
+   "n": 28,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|28",
+    "B|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28C": {
+   "n": 28,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|28",
+    "C|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28D": {
+   "n": 28,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|28",
+    "D|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28E": {
+   "n": 28,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|28",
+    "E|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28F": {
+   "n": 28,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|28",
+    "F|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28G": {
+   "n": 28,
+   "opt": "G",
+   "correct": true,
+   "seen": [
+    "G|review-all|28",
+    "correct|review-all|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28H": {
+   "n": 28,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|28",
+    "H|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28I": {
+   "n": 28,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|28",
+    "I|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "28J": {
+   "n": 28,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|28",
+    "J|review-wrong|28"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29A": {
+   "n": 29,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|29",
+    "A|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29B": {
+   "n": 29,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|29",
+    "B|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29C": {
+   "n": 29,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|29",
+    "C|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29D": {
+   "n": 29,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|29",
+    "D|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29E": {
+   "n": 29,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|29",
+    "E|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29F": {
+   "n": 29,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|29",
+    "F|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29G": {
+   "n": 29,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|29",
+    "G|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29H": {
+   "n": 29,
+   "opt": "H",
+   "correct": false,
+   "seen": [
+    "H|review-all|29",
+    "H|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29I": {
+   "n": 29,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|29",
+    "I|review-wrong|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "29J": {
+   "n": 29,
+   "opt": "J",
+   "correct": true,
+   "seen": [
+    "J|review-all|29",
+    "correct|review-all|29"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30A": {
+   "n": 30,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|30",
+    "A|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30B": {
+   "n": 30,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|30",
+    "B|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30C": {
+   "n": 30,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|30",
+    "C|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30D": {
+   "n": 30,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|30",
+    "D|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30E": {
+   "n": 30,
+   "opt": "E",
+   "correct": false,
+   "seen": [
+    "E|review-all|30",
+    "E|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30F": {
+   "n": 30,
+   "opt": "F",
+   "correct": false,
+   "seen": [
+    "F|review-all|30",
+    "F|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30G": {
+   "n": 30,
+   "opt": "G",
+   "correct": false,
+   "seen": [
+    "G|review-all|30",
+    "G|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30H": {
+   "n": 30,
+   "opt": "H",
+   "correct": true,
+   "seen": [
+    "H|review-all|30",
+    "correct|review-all|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30I": {
+   "n": 30,
+   "opt": "I",
+   "correct": false,
+   "seen": [
+    "I|review-all|30",
+    "I|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "30J": {
+   "n": 30,
+   "opt": "J",
+   "correct": false,
+   "seen": [
+    "J|review-all|30",
+    "J|review-wrong|30"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "31A": {
+   "n": 31,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|31",
+    "A|review-wrong|31"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "31B": {
+   "n": 31,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|31",
+    "B|review-wrong|31"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "31C": {
+   "n": 31,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|31",
+    "C|review-wrong|31"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "31D": {
+   "n": 31,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|31",
+    "correct|review-all|31"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "32A": {
+   "n": 32,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|32",
+    "A|review-wrong|32"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "32B": {
+   "n": 32,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|32",
+    "B|review-wrong|32"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "32C": {
+   "n": 32,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|32",
+    "correct|review-all|32"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "32D": {
+   "n": 32,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|32",
+    "D|review-wrong|32"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "33A": {
+   "n": 33,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|33",
+    "correct|review-all|33"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "33B": {
+   "n": 33,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|33",
+    "B|review-wrong|33"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "33C": {
+   "n": 33,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|33",
+    "C|review-wrong|33"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "33D": {
+   "n": 33,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|33",
+    "D|review-wrong|33"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "34A": {
+   "n": 34,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|34",
+    "A|review-wrong|34"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "34B": {
+   "n": 34,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|34",
+    "correct|review-all|34"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "34C": {
+   "n": 34,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|34",
+    "C|review-wrong|34"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  },
+  "34D": {
+   "n": 34,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|34",
+    "D|review-wrong|34"
+   ],
+   "changed_default": [],
+   "changed_expanded": [],
+   "reasons": []
+  }
+ }
+}

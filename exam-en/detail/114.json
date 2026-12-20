@@ -482,8 +482,8 @@
    "traps": [
     {
      "opt": "D",
-     "kind": "與上下文相反",
-     "say": "preserve 是「保存」;換桌的目的是讓想法交流、擴散,不是把想法留在原處保存。"
+     "kind": "語意不合",
+     "say": "preserve 是「保存、維持」，通常表示把某件事物保存下來。保存想法並不代表不能交流想法，但這裡的句子說參與者定時換桌（switch tables），目的是讓各桌的 insights and ideas（見解和想法）在不同人之間流通，並且逐漸深化（deepen）。preserve 本身沒有「在各桌之間傳播、交流」的意思，而且通常需要接受詞；放在 the insights and ideas might ___ and deepen 的位置也不自然。因此應選 circulate（流通、傳播），不能選 preserve。"
     }
    ]
   },
@@ -547,7 +547,7 @@
     {
      "opt": "C",
      "kind": "搭配不當",
-     "say": "burst 是「爆裂、突然爆發」,常說 burst into tears;但不用 burst 來表示疾病或不適突然發作。"
+     "say": "burst 是「爆裂、突然爆發」，常見用法如 a pipe burst（水管爆裂）、burst into tears（突然大哭）。這裡的主詞 It 指 motion sickness（暈動症），要表達的是不適「突然來襲、發作」，英文常用 strike（疾病、災難突然來襲）；burst 沒有這種病症發作的常見用法。後面 progressing from a feeling of uneasiness to a cold sweat 描述的也是病症發作的過程，所以不能選 burst。"
     }
    ]
   },
@@ -592,8 +592,8 @@
    "traps": [
     {
      "opt": "A",
-     "kind": "文法不合",
-     "say": "aren’t 是 be 動詞的否定;前面的動詞是一般動詞 detects,要用 do/does/don’t 來代替,不能用 be 動詞。"
+     "kind": "語意不合",
+     "say": "aren’t 是 be 動詞的否定。前面 that 子句裡有 is moving，所以 the other parts aren’t 在文法上可以解讀成「其他部位沒有在動」；但這句要對比的是各部位偵測到什麼：One part of your balance-sensing system detects that your body is moving, but the other parts ___，後面應該是「其他部位沒有偵測到」，也就是省略重複的 detect，用助動詞 don’t 代替。前一句也說這些部位 send conflicting information（傳來互相衝突的訊息），重點在偵測結果不一致，不是部位本身動不動，所以不能選 aren’t。"
     }
    ]
   },
@@ -616,7 +616,7 @@
     {
      "opt": "C",
      "kind": "語意不合",
-     "say": "potential risks 是「潛在風險」;風險不是可以「採取」來避免不適的東西。"
+     "say": "potential risks 是「潛在風險」。take risks 是常見說法，但意思是「冒險」，和這句的目的不合：You can take some ___ to help avoid the discomfort（採取一些＿＿來幫助避免不適）。後面列出的選晃動最小的座位、看遠方、事先吃藥，都是事先預防的做法，所以要選 preventive measures（預防措施），不能選 potential risks。"
     }
    ]
   },
@@ -685,7 +685,7 @@
     {
      "opt": "B",
      "kind": "搭配不當",
-     "say": "bearing 當名詞時用 have a bearing on(與…有關),不接 to,也沒有「文獻記載」的意思。"
+     "say": "bearing 當名詞時，常見的意思是「舉止、方位」，或用在 have a bearing on（和…有關）。documented ___ to the ringing of bells 要表達的是「文獻中有提到鐘聲」，也就是 reference to（提及…）；bearing 沒有「提及、記載」的意思，所以不能選。bearing 是第 23 題的答案（each bearing a name）。"
     }
    ]
   },
@@ -707,8 +707,8 @@
    "traps": [
     {
      "opt": "D",
-     "kind": "語意不合",
-     "say": "each retained a name 會變成每口鐘「保留了」名字,但這句只是在介紹每口鐘都有自己的名字,沒有「保留」的意思;retained 要留給第 25 題。"
+     "kind": "文法不合",
+     "say": "這句只是在介紹每口鐘各有一個名字（The 10 bells vary in size, each ___ a name），沒有「保留」的意思。從結構看，retained 若當過去式，each retained a name 會變成另一個完整的句子，只用逗號和前面的 The 10 bells vary in size 相接，缺少連接詞；若當過去分詞，each retained 表示「每一口被保留」，後面不能再接受詞 a name。所以不能選 retained；retained 是第 25 題的答案（which retained its renowned, excellent sound）。"
     }
    ]
   },
@@ -795,7 +795,7 @@
     {
      "opt": "C",
      "kind": "語意不合",
-     "say": "the familiar 不是指一群人;被召喚去禱告的應該是信徒。"
+     "say": "the + 形容詞可以表示一類人（the poor、the faithful），但 the familiar 通常指「熟悉的事物」，不是一群人。鐘聲 call the ___ to prayer，被召喚去禱告的是信徒，所以要用 the faithful，不能選 familiar；familiar 是第 26 題的答案（a familiar part of life）。"
     }
    ]
   },

@@ -1,0 +1,194 @@
+{
+ "batch": "第七批 B 正式寫入",
+ "base_commit": "a041555aab79f0047b509e7cfdce037cad62ed90",
+ "v2": "docs/recovery/20261214/proposals/114-11-34-traps/v2/b114-7b-proposal-v2.json",
+ "v2_sha256": "4afa11cf5704ffc762801b2d82367af4ca71412686f8978eac2ecb3c9c879d0a",
+ "leaves": {
+  "total": 10,
+  "say": [
+   "13D",
+   "16C",
+   "18A",
+   "19C",
+   "22B",
+   "23D",
+   "27C"
+  ],
+  "kind": [
+   "13D",
+   "18A",
+   "23D"
+  ],
+  "exact_match_v2": true
+ },
+ "changed_files": [
+  "exam-en/detail/114.json",
+  "exam-en/detail.js"
+ ],
+ "unchanged": {
+  "app_js": "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e",
+  "explain_js": "8a8887f7963fe56538eb63d217625232d19f1dee69a9ff4462de988b8d6a8248",
+  "data_js": "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e",
+  "score_rescue": "git diff 無變動"
+ },
+ "build": {
+  "twice_identical": true,
+  "detail_js": "42a18a60c3fc9f952687e8d66258724119d9560be5dd89035cc0fd9e82769075",
+  "detail_114_json": "c333b98b755a3e517c7bf9c55b1900c72d494b32744b778e0f3f1149cda62310",
+  "equals_trial": true
+ },
+ "viewports": {
+  "phone": {
+   "sweep_checked": 2134,
+   "cards_changed": 7,
+   "cards_changed_list": [
+    "114-13D",
+    "114-16C",
+    "114-18A",
+    "114-19C",
+    "114-22B",
+    "114-23D",
+    "114-27C"
+   ],
+   "mine_changed": [
+    "114-13D",
+    "114-16C",
+    "114-18A",
+    "114-19C",
+    "114-22B",
+    "114-23D",
+    "114-27C"
+   ],
+   "mine_verbatim": true,
+   "fb_changed": 0,
+   "retained_cards_unchanged": true,
+   "non114_changed": [],
+   "sweep_errors": 0,
+   "states": 156,
+   "states_changed_expanded": 46,
+   "states_changed_default": 7,
+   "states_unchanged": 110,
+   "unexplained": 0,
+   "changed_outside_7q": [],
+   "correct_states_checked": [
+    "13A",
+    "16D",
+    "18C",
+    "19B",
+    "22A",
+    "23B",
+    "27E"
+   ],
+   "correct_states_trap_list_changed": true,
+   "state_errors": 0,
+   "state_hscroll": 0,
+   "regression": "51/51",
+   "reg_texts_equal": true
+  },
+  "desktop": {
+   "sweep_checked": 2134,
+   "cards_changed": 39,
+   "cards_changed_list": [
+    "114-13B",
+    "114-13C",
+    "114-13D",
+    "114-16A",
+    "114-16B",
+    "114-16C",
+    "114-18A",
+    "114-18B",
+    "114-18D",
+    "114-19A",
+    "114-19C",
+    "114-19D",
+    "114-22B",
+    "114-22C",
+    "114-22D",
+    "114-22E",
+    "114-22F",
+    "114-22G",
+    "114-22H",
+    "114-22I",
+    "114-22J",
+    "114-23A",
+    "114-23C",
+    "114-23D",
+    "114-23E",
+    "114-23F",
+    "114-23G",
+    "114-23H",
+    "114-23I",
+    "114-23J",
+    "114-27A",
+    "114-27B",
+    "114-27C",
+    "114-27D",
+    "114-27F",
+    "114-27G",
+    "114-27H",
+    "114-27I",
+    "114-27J"
+   ],
+   "mine_changed": [
+    "114-13D",
+    "114-16C",
+    "114-18A",
+    "114-19C",
+    "114-22B",
+    "114-23D",
+    "114-27C"
+   ],
+   "mine_verbatim": true,
+   "fb_changed": 0,
+   "retained_cards_unchanged": true,
+   "non114_changed": [],
+   "sweep_errors": 0,
+   "states": 156,
+   "states_changed_expanded": 46,
+   "states_changed_default": 46,
+   "states_unchanged": 110,
+   "unexplained": 0,
+   "changed_outside_7q": [],
+   "correct_states_checked": [
+    "13A",
+    "16D",
+    "18C",
+    "19B",
+    "22A",
+    "23B",
+    "27E"
+   ],
+   "correct_states_trap_list_changed": true,
+   "state_errors": 0,
+   "state_hscroll": 0,
+   "regression": "51/51",
+   "reg_texts_equal": true
+  }
+ },
+ "old_texts_remaining": 0,
+ "new_texts_present": 7,
+ "coverage": "114 198/198；全站 1348/2134（不變）",
+ "retained": {
+  "prewrite": "17/17",
+  "precommit": "17/17",
+  "negative_test": "試行中改動 11A 一個逗號、31A 分類 → 15/17，兩則不升級"
+ },
+ "levels": {
+  "y114": {
+   "A+顯示": 198,
+   "all": 198
+  },
+  "total": {
+   "B+顯示": 739,
+   "all": 2134,
+   "C+未顯示": 296,
+   "D+未顯示": 480,
+   "B+未顯示": 10,
+   "A+顯示": 526,
+   "C+顯示": 83
+  },
+  "expected_114": "A198 B0 C0 D0",
+  "expected_total": "A526 B749 C379 D480"
+ },
+ "screenshots": "scratchpad（未納入 Git）：13 選 D、13 與 23 答對畫面，手機與桌機"
+}

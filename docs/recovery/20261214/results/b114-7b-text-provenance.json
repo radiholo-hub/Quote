@@ -1,0 +1,167 @@
+{
+ "note": "區分教師逐字文字與 Claude 整理文字。v2 檔案為唯一核准基準，未修改；13D_reason_note 在 v2 中已標示「此欄為整理說明，不是教師原文」，本檔進一步註明整理者為 Claude。",
+ "teacher_verbatim": [
+  "13D final_say（教師修訂全文）",
+  "18A、23D 改分類理由",
+  "13D、18A、23D 的分類決定",
+  "Q31–34 分類決定"
+ ],
+ "claude_written_teacher_approved": [
+  "16C、18A、19C、22B、23D、27C final_say（v1 稿，教師核准逐字採用）"
+ ],
+ "claude_summary_not_teacher_words": [
+  "teacher-texts.json 的 13D_reason_note，以及由它複製到 b114-7b-proposal-v2.json、v1-v2-diff.json 的 13D kind_change_reason"
+ ],
+ "items": [
+  {
+   "key": "11A",
+   "final_kind": "時態不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "9f070f45462875decaa88bd025e3ac7c88962049ad5a7df339da079a07af0d79"
+  },
+  {
+   "key": "12A",
+   "final_kind": "與上下文相反",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "d8840cfb169fd45cbabedd253eeb6ad121db54a1d3686257411c8932d8c8a1fd"
+  },
+  {
+   "key": "13D",
+   "final_kind": "語意不合",
+   "say_source": "教師修訂全文（教師逐字提供）",
+   "say_sha256": "ece413f415dcea1ff6b528c75a7026f19c0af5638fae187604321d6e5a5ea575",
+   "kind_change_reason": "教師未另外寫出 13D 改分類的理由；理由見教師修訂全文本身（保存想法並不代表不能交流想法；preserve 沒有在各桌之間傳播、交流的意思，放在 might ___ and deepen 的位置也不自然）。此欄為整理說明，不是教師原文。",
+   "kind_change_reason_source": "Claude 從教師修訂全文整理出的理由摘要，不是教師逐字發言；教師未另外寫出 13D 改分類的理由"
+  },
+  {
+   "key": "14A",
+   "final_kind": "偷換概念",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "6be4cfa567c4e24fa0a59a6e95b38bf3a3b18a0ae208c77de2a5905d22b7aa91"
+  },
+  {
+   "key": "15B",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "28f51ed9b2731c5e731dbd09210b61e0c73efe17f05e290d2296299ae62393c5"
+  },
+  {
+   "key": "16C",
+   "final_kind": "搭配不當",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "4a24b484bd720912aa801d8cd434e6d06f297abf04b5c653a531dc71c1f3729b"
+  },
+  {
+   "key": "17A",
+   "final_kind": "偷換概念",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "be8bfaffd68d7d3ec9c4c48aa759ef11de551e5fd52accc310f9a91349b9952b"
+  },
+  {
+   "key": "18A",
+   "final_kind": "語意不合",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "52d7b0864825d2b860e982b5500727cd24013f2ea2ea399915c8cd236b09793a",
+   "kind_change_reason": "aren’t 可以形成另一種否定省略表達，但無法符合本文的訊號偵測對比。不能一概說成 be 動詞在文法上不可能使用。",
+   "kind_change_reason_source": "教師逐字理由"
+  },
+  {
+   "key": "19C",
+   "final_kind": "語意不合",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "3f463f4211e1a7dde3786f8aca7bb3362a90a1db9c03b191b73ecfdda901da40"
+  },
+  {
+   "key": "20C",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "8361eaf2ac7aef2cb7be84ae891f65c8b0c3f740a34f550f53246c87000814c3"
+  },
+  {
+   "key": "21C",
+   "final_kind": "搭配不當",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "c3bdfea517c5c37400fe974e0ea4df7a0eefb28ec9f6dd6026888d26a005cec2"
+  },
+  {
+   "key": "22B",
+   "final_kind": "搭配不當",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "70b0a0d6c7b865d3a7ab23dd8c6a2345874b343b5d31ef2f9c115ca27a536c91"
+  },
+  {
+   "key": "23D",
+   "final_kind": "文法不合",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "3050e870cbe9e9f73d7ca795cdfbe0b428ade530b6a76e596ac09e7fbaaf2fb3",
+   "kind_change_reason": "The 10 bells vary in size, each bearing a name 使用獨立主格結構。若 retained 當作過去式，each retained a name 會變成另一個完整子句，與前面完整句子形成逗號拼接錯誤。若 retained 當作過去分詞，則不適合再直接接受詞 a name。因此文法結構是更具決定性的排除理由，語意問題可作補充。",
+   "kind_change_reason_source": "教師逐字理由"
+  },
+  {
+   "key": "24D",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "400771e8ef23b3cc898fb87b48fa7b9a51aa0cf4d61f886132de52637d315ecf"
+  },
+  {
+   "key": "25F",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "a593b0d24adb0cd6c757d2478d0b1d41c6a4a2925c88660e2a4c69ea8f3379c0"
+  },
+  {
+   "key": "26E",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "1871fe3353a05c5797920f2cd5ccd98423b98d4258a54ee6eefef8bf06e695fe"
+  },
+  {
+   "key": "27C",
+   "final_kind": "語意不合",
+   "say_source": "Claude 撰寫的 v1 修訂稿，教師 2026-12-20 核准逐字採用",
+   "say_sha256": "91a715240e76db5ce8032992e57ee72e2084810fb4bcc1dc628cef00e1954e6d"
+  },
+  {
+   "key": "28H",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "5f52816faa8d4e8f90b1903689c6aef416f6b59ca84b1682bf4fdcdd727eadd5"
+  },
+  {
+   "key": "29C",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "d01060984ed7fa3491ff452b669e96d40078b6f940f43d0a3d65289bc9dd239c"
+  },
+  {
+   "key": "30G",
+   "final_kind": "語意不合",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "e14f889ee9397924f97cd3758197129752cb661b8abe36c409b72b09ca0fb777"
+  },
+  {
+   "key": "31A",
+   "final_kind": "表面同主題但接不起來",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "b018419d794ecb246577bcd37e52c4f6dfc0e5287da4e79a31cdf09172742ae9"
+  },
+  {
+   "key": "32B",
+   "final_kind": "表面同主題但接不起來",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "77ca3af12dc4f0400a799c640293f80d6cc284d9ed121de517a888d01ee45d25"
+  },
+  {
+   "key": "33D",
+   "final_kind": "表面同主題但接不起來",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "1324a5aa56414ffe4a96231fae7b39447bbe64ce292050b2050823ac1d127f5a"
+  },
+  {
+   "key": "34C",
+   "final_kind": "表面同主題但接不起來",
+   "say_source": "題庫原文（復原前已存在；教師 2026-12-20 核准保留）",
+   "say_sha256": "b371d1e51beb5c1a18230a4ea84a9a71349c3d6de8a6d3511ea1af3b6ba3d1f8"
+  }
+ ]
+}
