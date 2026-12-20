@@ -1,0 +1,22 @@
+{
+ "_source": "教師 2026-12-20 第七批 B v1 審查決定；以下文字與分類逐字採用",
+ "13D": {
+  "kind_v1_current": "與上下文相反",
+  "kind": "語意不合",
+  "say": "preserve 是「保存、維持」，通常表示把某件事物保存下來。保存想法並不代表不能交流想法，但這裡的句子說參與者定時換桌（switch tables），目的是讓各桌的 insights and ideas（見解和想法）在不同人之間流通，並且逐漸深化（deepen）。preserve 本身沒有「在各桌之間傳播、交流」的意思，而且通常需要接受詞；放在 the insights and ideas might ___ and deepen 的位置也不自然。因此應選 circulate（流通、傳播），不能選 preserve。"
+ },
+ "18A": {
+  "kind_v1_current": "文法不合",
+  "kind": "語意不合",
+  "say_source": "v1 修訂全文，逐字維持",
+  "reason": "aren’t 可以形成另一種否定省略表達，但無法符合本文的訊號偵測對比。不能一概說成 be 動詞在文法上不可能使用。"
+ },
+ "23D": {
+  "kind_v1_current": "語意不合",
+  "kind": "文法不合",
+  "say_source": "v1 修訂全文，逐字維持",
+  "reason": "The 10 bells vary in size, each bearing a name 使用獨立主格結構。若 retained 當作過去式，each retained a name 會變成另一個完整子句，與前面完整句子形成逗號拼接錯誤。若 retained 當作過去分詞，則不適合再直接接受詞 a name。因此文法結構是更具決定性的排除理由，語意問題可作補充。"
+ },
+ "13D_reason_note": "教師未另外寫出 13D 改分類的理由；理由見教師修訂全文本身（保存想法並不代表不能交流想法；preserve 沒有在各桌之間傳播、交流的意思，放在 might ___ and deepen 的位置也不自然）。此欄為整理說明，不是教師原文。",
+ "Q31-34": "31A、32B、33D、34C 分類維持「表面同主題但接不起來」；不統一改為「段落主題不合」或「銜接線索不足」，三種分類判斷重點不同，可以並存；不修改其他年度分類。"
+}

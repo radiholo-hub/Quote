@@ -1,0 +1,1262 @@
+{
+ "total": 246,
+ "passed": 246,
+ "checked_at_commit": "b2b1fa5cef3315b28d631ebdbdee77b5b52ac77b",
+ "decisions": {
+  "核准保留": 17,
+  "分類與文字皆改": 3,
+  "只改文字": 4
+ },
+ "kinds_current": {
+  "時態不合": 1,
+  "與上下文相反": 2,
+  "偷換概念": 2,
+  "語意不合": 11,
+  "搭配不當": 3,
+  "文法不合": 1,
+  "表面同主題但接不起來": 4
+ },
+ "kinds_final": {
+  "時態不合": 1,
+  "與上下文相反": 1,
+  "語意不合": 12,
+  "偷換概念": 2,
+  "搭配不當": 3,
+  "文法不合": 1,
+  "表面同主題但接不起來": 4
+ },
+ "proposal_sha256": "4afa11cf5704ffc762801b2d82367af4ca71412686f8978eac2ecb3c9c879d0a",
+ "v1_sha256": "b225825a4dd0da45dd8abd7510d0ff12548c4bc5f3ab3073902c6e84a3c0e848",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "version v2",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v1 SHA256SUMS 相符（v1 保留不改）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v1 資料夾無修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "exam-en 自題庫基準 c0b5ec3 起未變動",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24 則、四類互斥且完整",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "每題一則易錯、欄位對應題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11 正解 B（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12 正解 B（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13 正解 A（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14 正解 C（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15 正解 D（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16 正解 D（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17 正解 C（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18 正解 C（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19 正解 B（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20 正解 A（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21 正解 I（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22 正解 A（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23 正解 B（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24 正解 F（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25 正解 D（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26 正解 C（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27 正解 E（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28 正解 G（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29 正解 J（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 正解 H（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31 正解 D（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32 正解 C（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33 正解 A（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34 正解 B（題庫與詳解一致）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 與教師修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 分類 與上下文相反→語意不合（教師指定）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 與 v1 修訂全文逐字相同、分類不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 與 v1 修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 分類 文法不合→語意不合（教師指定）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 改分類理由逐字為教師理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 與 v1 修訂全文逐字相同、分類不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 與 v1 修訂全文逐字相同、分類不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 與 v1 修訂全文逐字相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 分類 語意不合→文法不合（教師指定）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 改分類理由逐字為教師理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 與 v1 修訂全文逐字相同、分類不變",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 選項、正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 上下文段落等於題庫原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C v1 建議原樣保存",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 有教師決定紀錄（2026-12-20）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 目標為 detail traps[0]",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 保留＝題庫原文逐字（分類與說明）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 引用「switch tables」存在於原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 引用「insights and ideas」存在於原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 引用「deepen」存在於原文",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 引用「the insights and ideas might ___ and deepen」與原文結構一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 承認 aren’t 在文法上可解讀（不判為文法錯誤）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 不以時態不同為理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 說明含逗號拼接與過去分詞接受詞兩項結構理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "Q31–34 分類維持「表面同主題但接不起來」",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "分類總數變化只有 13D、18A、23D 三則",
+   "ok": true,
+   "info": "{'時態不合': 1, '與上下文相反': 1, '語意不合': 12, '偷換概念': 2, '搭配不當': 3, '文法不合': 1, '表面同主題但接不起來': 4}"
+  },
+  {
+   "check": "v1→v2 對照 7 則",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "寫入範圍：說明 7、分類 3、葉節點 10、保留 17",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17 則保留逐字比對全數一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "v2 資料夾以外無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}
