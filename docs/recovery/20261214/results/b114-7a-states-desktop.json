@@ -1,0 +1,965 @@
+{
+ "states": 40,
+ "changed_expanded": [
+  "10A",
+  "10B",
+  "10C",
+  "10D",
+  "1A",
+  "1B",
+  "1C",
+  "1D",
+  "2A",
+  "2B",
+  "2C",
+  "2D",
+  "3A",
+  "3B",
+  "3C",
+  "3D",
+  "4A",
+  "4B",
+  "4C",
+  "4D",
+  "5A",
+  "5B",
+  "5C",
+  "5D",
+  "6A",
+  "6B",
+  "6C",
+  "6D",
+  "7A",
+  "7B",
+  "7C",
+  "7D",
+  "8A",
+  "8B",
+  "8C",
+  "8D",
+  "9A",
+  "9B",
+  "9C",
+  "9D"
+ ],
+ "changed_default": [
+  "10B",
+  "10C",
+  "10D",
+  "1A",
+  "1D",
+  "2B",
+  "2C",
+  "2D",
+  "3B",
+  "3C",
+  "3D",
+  "4A",
+  "4B",
+  "4D",
+  "5A",
+  "5B",
+  "5D",
+  "6A",
+  "6B",
+  "7B",
+  "8B",
+  "8C",
+  "9D"
+ ],
+ "unexplained": {
+  "expanded": [],
+  "default": []
+ },
+ "errors": [],
+ "hscroll": [],
+ "detail": {
+  "1A": {
+   "n": 1,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|1",
+    "A|review-wrong|1"
+   ],
+   "changed_expanded": [
+    "A|review-all|1",
+    "A|review-wrong|1"
+   ],
+   "changed_default": [
+    "A|review-all|1",
+    "A|review-wrong|1"
+   ],
+   "reasons_expanded": [
+    "1A 你選擇",
+    "1D 選項清單"
+   ],
+   "reasons_default": [
+    "1A 你選擇"
+   ]
+  },
+  "1B": {
+   "n": 1,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|1",
+    "B|review-wrong|1"
+   ],
+   "changed_expanded": [
+    "B|review-all|1",
+    "B|review-wrong|1"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "1A 選項清單",
+    "1D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "1C": {
+   "n": 1,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|1",
+    "correct|review-all|1"
+   ],
+   "changed_expanded": [
+    "C|review-all|1",
+    "correct|review-all|1"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "1A 選項清單",
+    "1D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "1D": {
+   "n": 1,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|1",
+    "D|review-wrong|1"
+   ],
+   "changed_expanded": [
+    "D|review-all|1",
+    "D|review-wrong|1"
+   ],
+   "changed_default": [
+    "D|review-all|1",
+    "D|review-wrong|1"
+   ],
+   "reasons_expanded": [
+    "1A 選項清單",
+    "1D 你選擇"
+   ],
+   "reasons_default": [
+    "1D 你選擇"
+   ]
+  },
+  "2A": {
+   "n": 2,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|2",
+    "correct|review-all|2"
+   ],
+   "changed_expanded": [
+    "A|review-all|2",
+    "correct|review-all|2"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "2B 選項清單",
+    "2C 選項清單",
+    "2D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "2B": {
+   "n": 2,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|2",
+    "B|review-wrong|2"
+   ],
+   "changed_expanded": [
+    "B|review-all|2",
+    "B|review-wrong|2"
+   ],
+   "changed_default": [
+    "B|review-all|2",
+    "B|review-wrong|2"
+   ],
+   "reasons_expanded": [
+    "2B 你選擇",
+    "2C 選項清單",
+    "2D 選項清單"
+   ],
+   "reasons_default": [
+    "2B 你選擇"
+   ]
+  },
+  "2C": {
+   "n": 2,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|2",
+    "C|review-wrong|2"
+   ],
+   "changed_expanded": [
+    "C|review-all|2",
+    "C|review-wrong|2"
+   ],
+   "changed_default": [
+    "C|review-all|2",
+    "C|review-wrong|2"
+   ],
+   "reasons_expanded": [
+    "2B 選項清單",
+    "2C 你選擇",
+    "2D 選項清單"
+   ],
+   "reasons_default": [
+    "2C 你選擇"
+   ]
+  },
+  "2D": {
+   "n": 2,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|2",
+    "D|review-wrong|2"
+   ],
+   "changed_expanded": [
+    "D|review-all|2",
+    "D|review-wrong|2"
+   ],
+   "changed_default": [
+    "D|review-all|2",
+    "D|review-wrong|2"
+   ],
+   "reasons_expanded": [
+    "2B 選項清單",
+    "2C 選項清單",
+    "2D 你選擇"
+   ],
+   "reasons_default": [
+    "2D 你選擇"
+   ]
+  },
+  "3A": {
+   "n": 3,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|3",
+    "correct|review-all|3"
+   ],
+   "changed_expanded": [
+    "A|review-all|3",
+    "correct|review-all|3"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "3B 選項清單",
+    "3C 選項清單",
+    "3D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "3B": {
+   "n": 3,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|3",
+    "B|review-wrong|3"
+   ],
+   "changed_expanded": [
+    "B|review-all|3",
+    "B|review-wrong|3"
+   ],
+   "changed_default": [
+    "B|review-all|3",
+    "B|review-wrong|3"
+   ],
+   "reasons_expanded": [
+    "3B 你選擇",
+    "3C 選項清單",
+    "3D 選項清單"
+   ],
+   "reasons_default": [
+    "3B 你選擇"
+   ]
+  },
+  "3C": {
+   "n": 3,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|3",
+    "C|review-wrong|3"
+   ],
+   "changed_expanded": [
+    "C|review-all|3",
+    "C|review-wrong|3"
+   ],
+   "changed_default": [
+    "C|review-all|3",
+    "C|review-wrong|3"
+   ],
+   "reasons_expanded": [
+    "3B 選項清單",
+    "3C 你選擇",
+    "3D 選項清單"
+   ],
+   "reasons_default": [
+    "3C 你選擇"
+   ]
+  },
+  "3D": {
+   "n": 3,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|3",
+    "D|review-wrong|3"
+   ],
+   "changed_expanded": [
+    "D|review-all|3",
+    "D|review-wrong|3"
+   ],
+   "changed_default": [
+    "D|review-all|3",
+    "D|review-wrong|3"
+   ],
+   "reasons_expanded": [
+    "3B 選項清單",
+    "3C 選項清單",
+    "3D 你選擇"
+   ],
+   "reasons_default": [
+    "3D 你選擇"
+   ]
+  },
+  "4A": {
+   "n": 4,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|4",
+    "A|review-wrong|4"
+   ],
+   "changed_expanded": [
+    "A|review-all|4",
+    "A|review-wrong|4"
+   ],
+   "changed_default": [
+    "A|review-all|4",
+    "A|review-wrong|4"
+   ],
+   "reasons_expanded": [
+    "4A 你選擇",
+    "4B 選項清單",
+    "4D 選項清單"
+   ],
+   "reasons_default": [
+    "4A 你選擇"
+   ]
+  },
+  "4B": {
+   "n": 4,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|4",
+    "B|review-wrong|4"
+   ],
+   "changed_expanded": [
+    "B|review-all|4",
+    "B|review-wrong|4"
+   ],
+   "changed_default": [
+    "B|review-all|4",
+    "B|review-wrong|4"
+   ],
+   "reasons_expanded": [
+    "4A 選項清單",
+    "4B 你選擇",
+    "4D 選項清單"
+   ],
+   "reasons_default": [
+    "4B 你選擇"
+   ]
+  },
+  "4C": {
+   "n": 4,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|4",
+    "correct|review-all|4"
+   ],
+   "changed_expanded": [
+    "C|review-all|4",
+    "correct|review-all|4"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "4A 選項清單",
+    "4B 選項清單",
+    "4D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "4D": {
+   "n": 4,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|4",
+    "D|review-wrong|4"
+   ],
+   "changed_expanded": [
+    "D|review-all|4",
+    "D|review-wrong|4"
+   ],
+   "changed_default": [
+    "D|review-all|4",
+    "D|review-wrong|4"
+   ],
+   "reasons_expanded": [
+    "4A 選項清單",
+    "4B 選項清單",
+    "4D 你選擇"
+   ],
+   "reasons_default": [
+    "4D 你選擇"
+   ]
+  },
+  "5A": {
+   "n": 5,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|5",
+    "A|review-wrong|5"
+   ],
+   "changed_expanded": [
+    "A|review-all|5",
+    "A|review-wrong|5"
+   ],
+   "changed_default": [
+    "A|review-all|5",
+    "A|review-wrong|5"
+   ],
+   "reasons_expanded": [
+    "5A 你選擇",
+    "5B 選項清單",
+    "5D 選項清單"
+   ],
+   "reasons_default": [
+    "5A 你選擇"
+   ]
+  },
+  "5B": {
+   "n": 5,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|5",
+    "B|review-wrong|5"
+   ],
+   "changed_expanded": [
+    "B|review-all|5",
+    "B|review-wrong|5"
+   ],
+   "changed_default": [
+    "B|review-all|5",
+    "B|review-wrong|5"
+   ],
+   "reasons_expanded": [
+    "5A 選項清單",
+    "5B 你選擇",
+    "5D 選項清單"
+   ],
+   "reasons_default": [
+    "5B 你選擇"
+   ]
+  },
+  "5C": {
+   "n": 5,
+   "opt": "C",
+   "correct": true,
+   "seen": [
+    "C|review-all|5",
+    "correct|review-all|5"
+   ],
+   "changed_expanded": [
+    "C|review-all|5",
+    "correct|review-all|5"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "5A 選項清單",
+    "5B 選項清單",
+    "5D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "5D": {
+   "n": 5,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|5",
+    "D|review-wrong|5"
+   ],
+   "changed_expanded": [
+    "D|review-all|5",
+    "D|review-wrong|5"
+   ],
+   "changed_default": [
+    "D|review-all|5",
+    "D|review-wrong|5"
+   ],
+   "reasons_expanded": [
+    "5A 選項清單",
+    "5B 選項清單",
+    "5D 你選擇"
+   ],
+   "reasons_default": [
+    "5D 你選擇"
+   ]
+  },
+  "6A": {
+   "n": 6,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|6",
+    "A|review-wrong|6"
+   ],
+   "changed_expanded": [
+    "A|review-all|6",
+    "A|review-wrong|6"
+   ],
+   "changed_default": [
+    "A|review-all|6",
+    "A|review-wrong|6"
+   ],
+   "reasons_expanded": [
+    "6A 你選擇",
+    "6B 選項清單"
+   ],
+   "reasons_default": [
+    "6A 你選擇"
+   ]
+  },
+  "6B": {
+   "n": 6,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|6",
+    "B|review-wrong|6"
+   ],
+   "changed_expanded": [
+    "B|review-all|6",
+    "B|review-wrong|6"
+   ],
+   "changed_default": [
+    "B|review-all|6",
+    "B|review-wrong|6"
+   ],
+   "reasons_expanded": [
+    "6A 選項清單",
+    "6B 你選擇"
+   ],
+   "reasons_default": [
+    "6B 你選擇"
+   ]
+  },
+  "6C": {
+   "n": 6,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|6",
+    "C|review-wrong|6"
+   ],
+   "changed_expanded": [
+    "C|review-all|6",
+    "C|review-wrong|6"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "6A 選項清單",
+    "6B 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "6D": {
+   "n": 6,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|6",
+    "correct|review-all|6"
+   ],
+   "changed_expanded": [
+    "D|review-all|6",
+    "correct|review-all|6"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "6A 選項清單",
+    "6B 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "7A": {
+   "n": 7,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|7",
+    "A|review-wrong|7"
+   ],
+   "changed_expanded": [
+    "A|review-all|7",
+    "A|review-wrong|7"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "7B 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "7B": {
+   "n": 7,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|7",
+    "B|review-wrong|7"
+   ],
+   "changed_expanded": [
+    "B|review-all|7",
+    "B|review-wrong|7"
+   ],
+   "changed_default": [
+    "B|review-all|7",
+    "B|review-wrong|7"
+   ],
+   "reasons_expanded": [
+    "7B 你選擇"
+   ],
+   "reasons_default": [
+    "7B 你選擇"
+   ]
+  },
+  "7C": {
+   "n": 7,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|7",
+    "C|review-wrong|7"
+   ],
+   "changed_expanded": [
+    "C|review-all|7",
+    "C|review-wrong|7"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "7B 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "7D": {
+   "n": 7,
+   "opt": "D",
+   "correct": true,
+   "seen": [
+    "D|review-all|7",
+    "correct|review-all|7"
+   ],
+   "changed_expanded": [
+    "D|review-all|7",
+    "correct|review-all|7"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "7B 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "8A": {
+   "n": 8,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|8",
+    "correct|review-all|8"
+   ],
+   "changed_expanded": [
+    "A|review-all|8",
+    "correct|review-all|8"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "8B 選項清單",
+    "8C 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "8B": {
+   "n": 8,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|8",
+    "B|review-wrong|8"
+   ],
+   "changed_expanded": [
+    "B|review-all|8",
+    "B|review-wrong|8"
+   ],
+   "changed_default": [
+    "B|review-all|8",
+    "B|review-wrong|8"
+   ],
+   "reasons_expanded": [
+    "8B 你選擇",
+    "8C 選項清單"
+   ],
+   "reasons_default": [
+    "8B 你選擇"
+   ]
+  },
+  "8C": {
+   "n": 8,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|8",
+    "C|review-wrong|8"
+   ],
+   "changed_expanded": [
+    "C|review-all|8",
+    "C|review-wrong|8"
+   ],
+   "changed_default": [
+    "C|review-all|8",
+    "C|review-wrong|8"
+   ],
+   "reasons_expanded": [
+    "8B 選項清單",
+    "8C 你選擇"
+   ],
+   "reasons_default": [
+    "8C 你選擇"
+   ]
+  },
+  "8D": {
+   "n": 8,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|8",
+    "D|review-wrong|8"
+   ],
+   "changed_expanded": [
+    "D|review-all|8",
+    "D|review-wrong|8"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "8B 選項清單",
+    "8C 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "9A": {
+   "n": 9,
+   "opt": "A",
+   "correct": false,
+   "seen": [
+    "A|review-all|9",
+    "A|review-wrong|9"
+   ],
+   "changed_expanded": [
+    "A|review-all|9",
+    "A|review-wrong|9"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "9D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "9B": {
+   "n": 9,
+   "opt": "B",
+   "correct": true,
+   "seen": [
+    "B|review-all|9",
+    "correct|review-all|9"
+   ],
+   "changed_expanded": [
+    "B|review-all|9",
+    "correct|review-all|9"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "9D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "9C": {
+   "n": 9,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|9",
+    "C|review-wrong|9"
+   ],
+   "changed_expanded": [
+    "C|review-all|9",
+    "C|review-wrong|9"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "9D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "9D": {
+   "n": 9,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|9",
+    "D|review-wrong|9"
+   ],
+   "changed_expanded": [
+    "D|review-all|9",
+    "D|review-wrong|9"
+   ],
+   "changed_default": [
+    "D|review-all|9",
+    "D|review-wrong|9"
+   ],
+   "reasons_expanded": [
+    "9D 你選擇"
+   ],
+   "reasons_default": [
+    "9D 你選擇"
+   ]
+  },
+  "10A": {
+   "n": 10,
+   "opt": "A",
+   "correct": true,
+   "seen": [
+    "A|review-all|10",
+    "correct|review-all|10"
+   ],
+   "changed_expanded": [
+    "A|review-all|10",
+    "correct|review-all|10"
+   ],
+   "changed_default": [],
+   "reasons_expanded": [
+    "10B 選項清單",
+    "10C 選項清單",
+    "10D 選項清單"
+   ],
+   "reasons_default": []
+  },
+  "10B": {
+   "n": 10,
+   "opt": "B",
+   "correct": false,
+   "seen": [
+    "B|review-all|10",
+    "B|review-wrong|10"
+   ],
+   "changed_expanded": [
+    "B|review-all|10",
+    "B|review-wrong|10"
+   ],
+   "changed_default": [
+    "B|review-all|10",
+    "B|review-wrong|10"
+   ],
+   "reasons_expanded": [
+    "10B 你選擇",
+    "10C 選項清單",
+    "10D 選項清單"
+   ],
+   "reasons_default": [
+    "10B 你選擇"
+   ]
+  },
+  "10C": {
+   "n": 10,
+   "opt": "C",
+   "correct": false,
+   "seen": [
+    "C|review-all|10",
+    "C|review-wrong|10"
+   ],
+   "changed_expanded": [
+    "C|review-all|10",
+    "C|review-wrong|10"
+   ],
+   "changed_default": [
+    "C|review-all|10",
+    "C|review-wrong|10"
+   ],
+   "reasons_expanded": [
+    "10B 選項清單",
+    "10C 你選擇",
+    "10D 選項清單"
+   ],
+   "reasons_default": [
+    "10C 你選擇"
+   ]
+  },
+  "10D": {
+   "n": 10,
+   "opt": "D",
+   "correct": false,
+   "seen": [
+    "D|review-all|10",
+    "D|review-wrong|10"
+   ],
+   "changed_expanded": [
+    "D|review-all|10",
+    "D|review-wrong|10"
+   ],
+   "changed_default": [
+    "D|review-all|10",
+    "D|review-wrong|10"
+   ],
+   "reasons_expanded": [
+    "10B 選項清單",
+    "10C 選項清單",
+    "10D 你選擇"
+   ],
+   "reasons_default": [
+    "10D 你選擇"
+   ]
+  }
+ }
+}

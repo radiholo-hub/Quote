@@ -1,0 +1,154 @@
+{
+ "batch": "第七批 A 114 年 Q1–10 正式寫入",
+ "base_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+ "source": "docs/recovery/20261214/proposals/114-1-10/v2/b114-7a-proposal-v2.json",
+ "source_sha256": "bd171d5c9ccef7ac9871f98317de64ddd83f640381da35c4abd1713094c30e2e",
+ "leaves": {
+  "changed": 23,
+  "added": 0,
+  "deleted": 0,
+  "exact_set": true,
+  "verbatim_v2_final": true,
+  "teacher_texts_7": true,
+  "keep_7_unchanged": true,
+  "key_order_identical": true
+ },
+ "build": {
+  "twice_identical": true,
+  "changed_outputs": [
+   "explain.js"
+  ],
+  "app_js_sha256": "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e",
+  "unchanged": [
+   "app.js",
+   "detail.js",
+   "detail/114.json",
+   "其他年度",
+   "score-rescue"
+  ],
+  "before": [
+   "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e  app.js",
+   "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e  data.js",
+   "a05932a4996269d08d18fb9f7e91eb53a7a88d59ebf9d3f44455f455188ec4d1  detail.js",
+   "5a636d8f9b1adbe7408e7fe9308df2301af7271dae693b1784a54222d78349be  evidence.js",
+   "44bd482149594fb105c8d9f062316547794b71a9b0bc7f962bc6062bfe53ec04  explain.js",
+   "4989ba43c595d5c30660828c6c7ad80ebcd6b6c6a6acafc4cec5a22bce882ef3  format.js",
+   "77707a62d13fe3695f91ac2930414cb7e0d9fdb2a628d810e3fa6ba25d4071e3  fullpaper.js",
+   "5eddd6960b295501cbd81ce3121a795090083aab41b0670c66bc5a073d970404  translate.js",
+   "f072f192b8e7575f4e116ecc03c956939455221d8a1296f408d0b1ba02b09cdf  writing.js",
+   "99917d1d2085af66a725742f2c2de1e196acac562f971706143f292d765e9632  style.css",
+   "f952171f1fba6205d31e00af0d9035e7d70261d4f62d48a9909316abcef19676  index.html"
+  ],
+  "after": [
+   "db599bd51bec2b9069198dcd16b89de5129bf9398a312a77eff795c1fa73d52e  app.js",
+   "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e  data.js",
+   "a05932a4996269d08d18fb9f7e91eb53a7a88d59ebf9d3f44455f455188ec4d1  detail.js",
+   "5a636d8f9b1adbe7408e7fe9308df2301af7271dae693b1784a54222d78349be  evidence.js",
+   "8a8887f7963fe56538eb63d217625232d19f1dee69a9ff4462de988b8d6a8248  explain.js",
+   "4989ba43c595d5c30660828c6c7ad80ebcd6b6c6a6acafc4cec5a22bce882ef3  format.js",
+   "77707a62d13fe3695f91ac2930414cb7e0d9fdb2a628d810e3fa6ba25d4071e3  fullpaper.js",
+   "5eddd6960b295501cbd81ce3121a795090083aab41b0670c66bc5a073d970404  translate.js",
+   "f072f192b8e7575f4e116ecc03c956939455221d8a1296f408d0b1ba02b09cdf  writing.js",
+   "99917d1d2085af66a725742f2c2de1e196acac562f971706143f292d765e9632  style.css",
+   "f952171f1fba6205d31e00af0d9035e7d70261d4f62d48a9909316abcef19676  index.html"
+  ]
+ },
+ "browser": {
+  "phone": {
+   "checked": 2134,
+   "changed": 23,
+   "changed_eq_23": true,
+   "q1_10_cards": 30,
+   "q1_10_changed": 23,
+   "mine_verbatim": true,
+   "keep_cards_unchanged": true,
+   "errors": [],
+   "hscroll": [],
+   "states": 40,
+   "states_changed_default": 23,
+   "states_changed_expanded": 40,
+   "unexplained": {
+    "expanded": [],
+    "default": []
+   },
+   "default_eq_replaced": true,
+   "reg_pass": 51,
+   "reg_fail": [],
+   "reg_texts_changed": 0
+  },
+  "desktop": {
+   "checked": 2134,
+   "changed": 23,
+   "changed_eq_23": true,
+   "q1_10_cards": 30,
+   "q1_10_changed": 23,
+   "mine_verbatim": true,
+   "keep_cards_unchanged": true,
+   "errors": [],
+   "hscroll": [],
+   "states": 40,
+   "states_changed_default": 23,
+   "states_changed_expanded": 40,
+   "unexplained": {
+    "expanded": [],
+    "default": []
+   },
+   "default_eq_replaced": true,
+   "reg_pass": 51,
+   "reg_fail": [],
+   "reg_texts_changed": 0
+  }
+ },
+ "old_text_remaining_q1_10": 0,
+ "coverage": {
+  "y114": "198/198",
+  "all": "1348/2134"
+ },
+ "levels": {
+  "y114": {
+   "A": 174,
+   "B": 24
+  },
+  "all": {
+   "A": 502,
+   "B": 773,
+   "C": 379,
+   "D": 480
+  },
+  "q1_10": {
+   "A 有明確教師核准與寫入紀錄": 23,
+   "A 有明確教師核准保留紀錄且題庫逐字一致": 7
+  },
+  "visible": 1348,
+  "retained": {
+   "retained_A": [
+    "114-35B",
+    "114-35C",
+    "114-37A",
+    "114-38B",
+    "114-39D",
+    "114-40D",
+    "114-41A",
+    "114-42C",
+    "114-43B",
+    "114-44B",
+    "114-46D",
+    "114-1B",
+    "114-6C",
+    "114-7A",
+    "114-7C",
+    "114-8D",
+    "114-9A",
+    "114-9C"
+   ],
+   "failed": []
+  }
+ },
+ "retained_approval": {
+  "prewrite": "7/7 @ fb5b47d",
+  "postwrite_worktree": "7/7",
+  "evidence": "results/b114-7a-retained-approval.json"
+ },
+ "screenshots": "暫存目錄保存（未入版）：114-4A（替換）、114-7A（保留），手機與桌機，展開「其他選項與補充」",
+ "draft_label": "app.js 的「草稿・待老師審核」標籤為多種教材共用，本批不修改（教師 2026-12-20 決定另案研究）"
+}

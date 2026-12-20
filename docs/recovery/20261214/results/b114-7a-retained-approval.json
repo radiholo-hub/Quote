@@ -1,0 +1,321 @@
+{
+ "check_mode": "worktree（寫入後、提交前；基準 commit fb5b47d8cb770175fb5f3957741953b3182dd5b5）",
+ "bank_files_sha256": {
+  "explain/114.json": "0b31c0aa1f1607a21c00f1977bbd7128cf23ec2e7b40a49eca5fbe98317566c4"
+ },
+ "rule": "A 級：具有明確教師核准紀錄，且目前題庫內容與教師核准版本逐字一致；不要求修改文字的 commit（教師 2026-12-17 決定方案甲）",
+ "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+ "v2_proposal": "docs/recovery/20261214/proposals/114-1-10/v2/b114-7a-proposal-v2.json",
+ "v2_proposal_sha256": "bd171d5c9ccef7ac9871f98317de64ddd83f640381da35c4abd1713094c30e2e",
+ "decision_record": "docs/recovery/20261214/proposals/114-1-10/v2/教師決定紀錄-20261217-114第1-10題v1審查.md",
+ "total": 7,
+ "matched": 7,
+ "records": [
+  {
+   "key": "114-1B",
+   "year": 114,
+   "question": 1,
+   "option": "B",
+   "option_word": "timer",
+   "answer": "C",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /1/opts/B",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "timer 是「計時器」,雖然可以計算 24 小時,但不能收集水。"
+   },
+   "bank_value": {
+    "say": "timer 是「計時器」,雖然可以計算 24 小時,但不能收集水。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "f0ba7a85a7d3ce35a89b366c38a8b6e0584c05f40164f339fce43866f72667be",
+     "bank_sha256": "f0ba7a85a7d3ce35a89b366c38a8b6e0584c05f40164f339fce43866f72667be",
+     "approved_len": 33,
+     "bank_len": 33
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-6C",
+   "year": 114,
+   "question": 6,
+   "option": "C",
+   "option_word": "remote",
+   "answer": "D",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /6/opts/C",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "remote 是「偏遠的」,left + 形容詞的結構可以,但房子不會因為「被放著」而變偏遠。"
+   },
+   "bank_value": {
+    "say": "remote 是「偏遠的」,left + 形容詞的結構可以,但房子不會因為「被放著」而變偏遠。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "b7431c198a854303f0d2222a69d437b0043f4367e020598bef126d02ffcdff97",
+     "bank_sha256": "b7431c198a854303f0d2222a69d437b0043f4367e020598bef126d02ffcdff97",
+     "approved_len": 47,
+     "bank_len": 47
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-7A",
+   "year": 114,
+   "question": 7,
+   "option": "A",
+   "option_word": "gigantic",
+   "answer": "D",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /7/opts/A",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "gigantic 也是「巨大的」,但多半形容實體的體積(gigantic building),很少用來形容勇氣。"
+   },
+   "bank_value": {
+    "say": "gigantic 也是「巨大的」,但多半形容實體的體積(gigantic building),很少用來形容勇氣。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "156ad0bf85e968cd646ea8918111c4ecdda7bd8c5e0b0d981510a0b7618161a4",
+     "bank_sha256": "156ad0bf85e968cd646ea8918111c4ecdda7bd8c5e0b0d981510a0b7618161a4",
+     "approved_len": 56,
+     "bank_len": 56
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-7C",
+   "year": 114,
+   "question": 7,
+   "option": "C",
+   "option_word": "multiple",
+   "answer": "D",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /7/opts/C",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "multiple 是「多個的」,要接複數可數名詞;courage 不可數,不能用 multiple。"
+   },
+   "bank_value": {
+    "say": "multiple 是「多個的」,要接複數可數名詞;courage 不可數,不能用 multiple。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "37942bc88177f49ca2128a92e9192f26909c8c20b94798323948e87f3d4df249",
+     "bank_sha256": "37942bc88177f49ca2128a92e9192f26909c8c20b94798323948e87f3d4df249",
+     "approved_len": 50,
+     "bank_len": 50
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-8D",
+   "year": 114,
+   "question": 8,
+   "option": "D",
+   "option_word": "reinforced",
+   "answer": "A",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /8/opts/D",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "reinforced 是「被加強」,和資源不足的情況相反。"
+   },
+   "bank_value": {
+    "say": "reinforced 是「被加強」,和資源不足的情況相反。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "e76c1b4a0e5672d07492eb96234b925a1c5b22c95a92d4f822bc13497a1f323b",
+     "bank_sha256": "e76c1b4a0e5672d07492eb96234b925a1c5b22c95a92d4f822bc13497a1f323b",
+     "approved_len": 29,
+     "bank_len": 29
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-9A",
+   "year": 114,
+   "question": 9,
+   "option": "A",
+   "option_word": "praised",
+   "answer": "B",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /9/opts/A",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "praised 是「稱讚」,praise sth with one’s presence 不是英文的說法。"
+   },
+   "bank_value": {
+    "say": "praised 是「稱讚」,praise sth with one’s presence 不是英文的說法。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "901cb1be92e82ce856fc6ca80d23744c8262cba075462562f5e4f0fcc4994809",
+     "bank_sha256": "901cb1be92e82ce856fc6ca80d23744c8262cba075462562f5e4f0fcc4994809",
+     "approved_len": 53,
+     "bank_len": 53
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  },
+  {
+   "key": "114-9C",
+   "year": 114,
+   "question": 9,
+   "option": "C",
+   "option_word": "addressed",
+   "answer": "B",
+   "field_type": "explain_opt",
+   "target": "explain/114.json /9/opts/C",
+   "teacher_decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "第七批 A v1 審查核准保留題庫原文（逐字，不調整標點）"
+    }
+   ],
+   "v2_decision_text": "2026-12-17 核准保留題庫原文（逐字，不調整標點）",
+   "approved": {
+    "say": "addressed 是「對…發表演說」,address the ceremony 可以,但不會再接 with his presence。"
+   },
+   "bank_value": {
+    "say": "addressed 是「對…發表演說」,address the ceremony 可以,但不會再接 with his presence。"
+   },
+   "comparison": {
+    "say": {
+     "equal": true,
+     "approved_sha256": "475df5857da2dca086b2af6c1cb1c1db355fff046c5461c7d4bf5fe02aba6634",
+     "bank_sha256": "475df5857da2dca086b2af6c1cb1c1db355fff046c5461c7d4bf5fe02aba6634",
+     "approved_len": 68,
+     "bank_len": 68
+    }
+   },
+   "match": true,
+   "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+   "level_before": "B 有較完整文字但無法確認簽核",
+   "level_after": "A 有明確教師核准保留紀錄且題庫逐字一致",
+   "upgrade_basis": "方案甲（教師 2026-12-17 決定）：明確教師核准紀錄（第七批 A v2 決定紀錄）＋核對時題庫內容與核准版本逐字一致；未重新寫入、未調整標點"
+  }
+ ],
+ "prewrite_check": {
+  "verified_commit": "fb5b47d8cb770175fb5f3957741953b3182dd5b5",
+  "check_mode": "commit",
+  "matched": 7,
+  "total": 7,
+  "bank_files_sha256": {
+   "explain/114.json": "14d60dd9944dcd1d7037ab2a9cd715dc98bbf4d5f8db549aa597eea432b27dcb"
+  },
+  "per_record": [
+   {
+    "key": "114-1B",
+    "match": true,
+    "bank_sha256": "f0ba7a85a7d3ce35a89b366c38a8b6e0584c05f40164f339fce43866f72667be"
+   },
+   {
+    "key": "114-6C",
+    "match": true,
+    "bank_sha256": "b7431c198a854303f0d2222a69d437b0043f4367e020598bef126d02ffcdff97"
+   },
+   {
+    "key": "114-7A",
+    "match": true,
+    "bank_sha256": "156ad0bf85e968cd646ea8918111c4ecdda7bd8c5e0b0d981510a0b7618161a4"
+   },
+   {
+    "key": "114-7C",
+    "match": true,
+    "bank_sha256": "37942bc88177f49ca2128a92e9192f26909c8c20b94798323948e87f3d4df249"
+   },
+   {
+    "key": "114-8D",
+    "match": true,
+    "bank_sha256": "e76c1b4a0e5672d07492eb96234b925a1c5b22c95a92d4f822bc13497a1f323b"
+   },
+   {
+    "key": "114-9A",
+    "match": true,
+    "bank_sha256": "901cb1be92e82ce856fc6ca80d23744c8262cba075462562f5e4f0fcc4994809"
+   },
+   {
+    "key": "114-9C",
+    "match": true,
+    "bank_sha256": "475df5857da2dca086b2af6c1cb1c1db355fff046c5461c7d4bf5fe02aba6634"
+   }
+  ]
+ },
+ "note": "寫入前以 fb5b47d commit 核對、寫入後提交前以工作區題庫檔核對，兩次均 7/7 一致；推送後於重新 clone 版本再核對一次（見驗收報告）。這 7 則未重新寫入、未調整標點。"
+}
