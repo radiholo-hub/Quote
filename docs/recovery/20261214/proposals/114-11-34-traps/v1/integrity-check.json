@@ -1,0 +1,1309 @@
+{
+ "total": 256,
+ "passed": 256,
+ "recommendations": {
+  "核准保留": 18,
+  "只改文字": 5,
+  "分類與文字皆改": 1
+ },
+ "kinds_current": {
+  "時態不合": 1,
+  "與上下文相反": 2,
+  "偷換概念": 2,
+  "語意不合": 11,
+  "搭配不當": 3,
+  "文法不合": 1,
+  "表面同主題但接不起來": 4
+ },
+ "kinds_proposed": {
+  "時態不合": 1,
+  "與上下文相反": 2,
+  "偷換概念": 2,
+  "語意不合": 12,
+  "搭配不當": 3,
+  "表面同主題但接不起來": 4
+ },
+ "proposal_sha256": "b225825a4dd0da45dd8abd7510d0ff12548c4bc5f3ab3073902c6e84a3c0e848",
+ "checks": [
+  {
+   "check": "notice",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approved=false",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "version v1",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "基準 commit c0b5ec3",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "涵蓋 24 則易錯（每題一則）",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "114 年剩餘 B 級正好是這 24 則",
+   "ok": true,
+   "info": "set()"
+  },
+  {
+   "check": "11 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21 正解 I",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24 正解 F",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27 正解 E",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28 正解 G",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29 正解 J",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30 正解 H",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31 正解 D",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32 正解 C",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33 正解 A",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34 正解 B",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "12A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "13D 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "14A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "15B 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "16C 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "17A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "17A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "19C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "19C 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "20C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "20C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "21C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "22B 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "23D 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "24D 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "24D 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "25F 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "26E 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 新說明無直撇號",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 新說明無絕對化用語",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 新說明提到選項字",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 新說明說明為什麼不能選",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "27C 新說明英文片語來自原文、選項或列為用法示例",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "check": "28H 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "28H 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "29C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "30G 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "31A 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "32B 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "33D 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 選項與正解文字與題庫相同",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 上下文段落含空格",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 現行分類與說明等於題庫",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 學生頁（phone）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 學生頁（desktop）「你選擇」等於題庫說明",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 建議類別有效",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 建議類別與實際變動一致",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "34C 有審查理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "18A 分類改為語意不合，且說明承認文法可成立",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "23D 不以時態不同作為理由",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "exam-en 未修改",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "提案資料夾以外無修改",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}
