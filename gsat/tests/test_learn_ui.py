@@ -61,6 +61,67 @@ def test_pending_review_matches_are_listed_but_not_counted(make_page):
     assert '詞性有疑義' in box.locator('[data-role=review]').inner_text() or '複合詞' in box.locator('[data-role=review]').inner_text()
 
 
+INJECT_PENDING = """(() => {
+  const e = window.VOCAB.entries['communicate-v'], x = window.VOCAB_INDEX.entries['communicate-v'];
+  e.amb = Object.assign({}, e.amb, {communicated: '也可作過去分詞形容詞', communicates: '   '});
+  e.status = 'reviewed';
+  const base = {y: '901', u: '901:vocab:1', t: 'vocab', n: 1, role: 'stem', loc: '題幹', c: 1};
+  x.review = [
+    Object.assign({}, base, {f: ['communicate'], r: 'pos', k: 'k1'}),
+    Object.assign({}, base, {f: ['communicated'], r: 'pos', k: 'k2'}),
+    Object.assign({}, base, {f: ['communicates'], r: 'pos', k: 'k3'}),
+    Object.assign({}, base, {f: ['communicate'], r: 'compound', k: 'k4'}),
+  ];
+})()"""
+
+
+def pending_items(page):
+    page.goto(URL + '#/words')
+    page.evaluate(INJECT_PENDING)
+    page.goto(URL + '#/word/communicate-v')
+    box = page.locator('[data-role=records]')
+    box.locator('[data-role=review] summary').click()
+    return box, box.locator('[data-role=review] li').all_inner_texts()
+
+
+@needs_exam
+@pytest.mark.parametrize('device', ['desktop', 'phone'])
+def test_pending_record_wording_distinguishes_real_amb_from_not_yet_confirmed(make_page, device):
+    page = make_page(device)
+    box, items = pending_items(page)
+    assert box.locator('[data-role=review] summary').inner_text() == '另有 4 筆待審核紀錄（尚未計入已確認次數）'
+    assert items[0].endswith('(尚未確認此筆出現紀錄)') and '詞性有疑義' not in items[0]               # r=pos 但沒有 amb
+    assert items[1].endswith('(詞性有疑義:也可作過去分詞形容詞)')                                    # 有實際 amb 說明：保留具體說明
+    assert items[2].endswith('(尚未確認此筆出現紀錄)')                                              # amb 只有空白：不顯示空白的「詞性有疑義：」
+    assert items[3].endswith('(位於連字號複合詞內)')                                                 # 連字號複合詞文案不變
+    text = box.inner_text()
+    assert 'undefined' not in text and 'null' not in text and '詞性有疑義:)' not in text and '詞性有疑義:　' not in text
+    assert box.locator('[data-k=total] b').inner_text() == '1'                                      # 待審核不計入已確認次數
+    assert hscroll_overflow(page) <= 1 and page.errors == []
+
+
+@needs_exam
+def test_signed_entry_status_does_not_make_index_records_look_confirmed(make_page):
+    page = make_page('desktop')
+    box, items = pending_items(page)                                                                 # 注入時已把詞條 status 設為 reviewed
+    assert page.evaluate("window.VOCAB.entries['communicate-v'].status") == 'reviewed'
+    assert all('尚未確認' in i or '詞性有疑義' in i or '複合詞' in i for i in items)
+    assert box.locator('[data-k=total] b').inner_text() == '1' and '尚未計入已確認次數' in box.locator('[data-role=review] summary').inner_text()
+
+
+@needs_exam
+def test_real_pending_records_never_show_blank_or_undefined_wording(make_page):
+    page = make_page('desktop')
+    page.goto(URL + '#/words')
+    ids = page.evaluate("Object.entries(window.VOCAB_INDEX.entries).filter(([k, e]) => e.review.length).map(([k]) => k)")
+    assert len(ids) >= 5
+    for eid in ids:
+        page.goto(URL + '#/word/' + eid)
+        t = page.locator('[data-role=review]').inner_text()
+        assert 'undefined' not in t and 'null' not in t and '詞性有疑義:)' not in t, eid
+    assert page.errors == []
+
+
 @needs_exam
 def test_human_reviewed_records_are_counted_and_no_longer_pending(make_page):
     """tight-adj 的三筆待審核已由教師(負責人)審核:計入 2 次(正確答案 1、文章用字 1)、待審核 0 筆;skin-tight 不計入獨立 tight-adj。"""
