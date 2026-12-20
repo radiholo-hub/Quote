@@ -13,6 +13,9 @@ declare
 begin
   -- 測試前先讓期間制商品上架（交易結束會回滾）
   update public.products set active = true where code in ('toeic_90','toeic_365','gsat_trial','gsat_pass_117');
+  -- 12/20 setup：本檔的期望值以第一版暫定價（90 天 299、365 天 499）計算；正式定價 C 另見 entitlements_v2.test.sql
+  update public.products set price = 299 where code = 'toeic_90';
+  update public.products set price = 499 where code = 'toeic_365';
 
 
   -- ---------- A：首次購買 90 天 ----------
@@ -77,7 +80,8 @@ begin
   insert into public.orders (trade_no, user_id, email, plan, amount, status, product_code, family, kind)
   values ('TG1', uid, 'g@test.local', 'toeic_90', 299, 'paid', 'toeic_90', 'toeic', 'new');
   perform public.orders_grant_paid('TG1');
-  update public.entitlements set bought_at = now() - 100 * d where order_no = 'TG1';
+  -- 12/20 setup：模擬「100 天前買、100 天前開始用」＝整段往前移（已開始的段落不再依購買時間重算）
+  update public.entitlements set bought_at = bought_at - 100 * d, starts_at = starts_at - 100 * d, ends_at = ends_at - 100 * d where order_no = 'TG1';
   perform public.ent_rechain('g@test.local', 'toeic');
   if exists (select 1 from public.paid_users where email = 'g@test.local') then raise exception 'ENT_TEST_FAIL G1: still active after expiry'; end if;
   select * into q from public.order_quote('g@test.local', 'toeic_90', false);
@@ -88,8 +92,8 @@ begin
   select ends_at into e1 from public.paid_users where email = 'g@test.local';
   if e1 <> now() + 90 * d then raise exception 'ENT_TEST_FAIL G3: %', e1; end if;
   -- 過期的那一段不能拿來升級
-  update public.entitlements set bought_at = now() - 400 * d where order_no = 'TG1';
-  update public.entitlements set bought_at = now() - 100 * d where order_no = 'TG2';
+  update public.entitlements set bought_at = bought_at - 300 * d, starts_at = starts_at - 300 * d, ends_at = ends_at - 300 * d where order_no = 'TG1';
+  update public.entitlements set bought_at = bought_at - 100 * d, starts_at = starts_at - 100 * d, ends_at = ends_at - 100 * d where order_no = 'TG2';
   perform public.ent_rechain('g@test.local', 'toeic');
   select * into q from public.order_quote('g@test.local', 'toeic_365', true);
   if q.ok then raise exception 'ENT_TEST_FAIL G4: expired base upgradable'; end if;
@@ -106,7 +110,10 @@ begin
   passed := passed + 1;
 
   -- ---------- I：既有永久會員權益保留：期間制報價回 already；誤付款不開通、標記待退款 ----------
+  -- 12/20 setup：舊習慣 insert into paid_users 只在期間制未上架時可用（上架時會被擋下，見 v2 S4）
+  update public.products set active = false where family = 'toeic' and kind = 'period';
   insert into public.paid_users (email, note) values ('Perm@Test.local ', '轉帳 12/18');
+  update public.products set active = true where code in ('toeic_90','toeic_365');
   if not exists (select 1 from public.paid_users where email = 'perm@test.local' and permanent) then raise exception 'ENT_TEST_FAIL I1: manual insert'; end if;
   select * into q from public.order_quote('perm@test.local', 'toeic_365', false);
   if q.ok or q.reason <> 'already' then raise exception 'ENT_TEST_FAIL I2: %', row_to_json(q); end if;
@@ -191,6 +198,9 @@ begin
   insert into public.orders (trade_no, user_id, email, plan, amount, status, product_code, family, kind)
   values ('TP1', uid, 'p@test.local', 'toeic_90', 299, 'paid', 'toeic_90', 'toeic', 'new');
   perform public.orders_grant_paid('TP1');
+  -- 12/20 setup：人工轉帳改為建立轉帳訂單，需要學員帳號
+  insert into auth.users (id, instance_id, aud, role, email, email_confirmed_at, created_at, updated_at)
+  values ('00000000-0000-4000-8000-0000000000b1', '00000000-0000-0000-0000-000000000000', 'authenticated', 'authenticated', 'p@test.local', now(), now(), now());
   select * into r from public.ent_grant_manual(' P@test.local', 'toeic_90', '轉帳測試');
   select ends_at into e1 from public.paid_users where email = 'p@test.local';
   if r.ends_at <> now() + 180 * d or e1 <> r.ends_at then raise exception 'ENT_TEST_FAIL P1: % %', r.ends_at, e1; end if;

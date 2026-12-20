@@ -1,5 +1,5 @@
 // 到期提醒（到期前 7 天、前 1 天）：中文 Email。資料庫函式 ent_due_reminders 找出該寄的人，
-// 寄出成功才寫入 ent_reminders（寄過不重寄）；寄送失敗的下次執行會再試。
+// 先登記再寄（寄過、或正在寄的不重寄）；寄送失敗會取消登記，下次執行再試。
 // 純 JavaScript，Deno（Edge Function）與 Node 22（測試）都能載入；不含任何金鑰。
 
 export const FAMILY_NAME = { toeic: '多益', gsat: '學測英文', gept: '全民英檢', cap: '國中會考' };
@@ -41,26 +41,40 @@ export function reminderEmail({ family, ends_at, days_left }) {
 }
 
 /**
- * deps.due() → [{email,family,ends_at,kind,days_left}]
- * deps.send({to,subject,text,html})（失敗丟出錯誤）
- * deps.log(row)（寫入 ent_reminders；失敗丟出錯誤）
- * dryRun：只列出會寄的信，不寄、不記錄。max：單次最多寄幾封（避免超過免費額度）。
+ * 寄送順序（12/20 審查：寄出成功但紀錄失敗時不得重寄；寄送失敗要能重試）
+ *   1. deps.claim(row)  先登記（ent_reminders 寫入 status='sending'；主鍵相同代表別人已登記 → 回 false，跳過）
+ *   2. deps.send(mail)  寄信
+ *   3. deps.markSent(row) 改成 status='sent'
+ *   寄送失敗 → deps.release(row) 刪除登記，下次執行會重試（刪除也失敗就保留登記：寧可漏寄一次，不重寄）。
+ *   寄出成功但第 3 步失敗 → 登記保留為 sending，不會再列入待寄（不重寄），結果列為 sentUnmarked 供檢查。
+ * deps.due() → [{email,family,ends_at,kind,days_left}]（資料庫 ent_due_reminders；已登記的不列入）
+ * dryRun：只列出會寄的信，不登記、不寄。max：單次最多寄幾封（避免超過免費額度）。
  */
 export async function runReminders(deps, { dryRun = true, max = 200 } = {}) {
+  // 相容第一版的呼叫方式（只給 log）：log＝寄出後記錄。正式的 Edge Function 一律提供 claim／markSent／release。
+  const claim = deps.claim || (async () => true);
+  const markSent = deps.markSent || deps.log;
+  const release = deps.release || (async () => {});
   const due = await deps.due();
-  const out = { due: due.length, sent: 0, failed: 0, skipped: 0, dryRun, items: [] };
+  const out = { due: due.length, sent: 0, failed: 0, skipped: 0, claimedElsewhere: 0, sentUnmarked: 0, dryRun, items: [] };
   for (const r of due) {
     if (out.sent + out.failed >= max) { out.skipped++; continue; }
     const mail = reminderEmail(r);
     if (dryRun) { out.items.push({ family: r.family, kind: r.kind, subject: mail.subject }); continue; }
+    const key = { email: r.email, family: r.family, ends_at: r.ends_at, kind: r.kind };
+    let claimed = false;
+    try { claimed = await claim(key); } catch (e) { out.failed++; out.items.push({ family: r.family, kind: r.kind, error: 'claim: ' + String(e && e.message || e).slice(0, 160) }); continue; }
+    if (!claimed) { out.claimedElsewhere++; continue; }
     try {
       await deps.send({ to: r.email, ...mail });
-      await deps.log({ email: r.email, family: r.family, ends_at: r.ends_at, kind: r.kind });
-      out.sent++;
     } catch (e) {
       out.failed++;
       out.items.push({ family: r.family, kind: r.kind, error: String(e && e.message || e).slice(0, 200) });
+      try { await release(key); } catch { /* 保留登記：不重寄 */ }
+      continue;
     }
+    out.sent++;
+    try { await markSent(key); } catch { out.sentUnmarked++; }
   }
   return out;
 }

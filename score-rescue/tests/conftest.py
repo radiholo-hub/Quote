@@ -21,7 +21,7 @@ EXPOSE = [
     'drawDiag', 'retestMix', 'finishDiag', 'tagState', 'tagLevel', 'freshLeft', 'chFreshList',
     'canChallenge', 'startPlanDay', 'startMore', 'startMoreReview',
     'startChallenge', 'startFreeMore', 'showScore', 'renderPlan', 'planRanked', 'doneCount',
-    'runQuiz', 'applyBlob', 'backupBlob', 'fetchPaid', 'fallbackUntil', 'save', 'show', 'go', 'examAllowed', 'coveredDays', 'LV_V0',
+    'runQuiz', 'applyBlob', 'backupBlob', 'fetchPaid', 'fallbackUntil', 'refreshPrices', 'save', 'show', 'go', 'examAllowed', 'coveredDays', 'LV_V0',
     'examBegin', 'examSubmit', 'examRenderCurrent', 'examStartScreen', 'examRenderReview', 'examFull', 'loadPaidExams', 'EXAM1_P5_TEXTS', 'EXAM1_P6', 'EXAM1_P7', 'EXAM2_P5_TEXTS', 'EXAM2_P7',
 ]
 
@@ -39,8 +39,10 @@ STUB = """window.supabase={createClient:()=>{
   const user=()=>{const k=K();return 'user' in k?k.user:{email:'a@b.c',id:'1'}};
   let cur=null;
   const paid=()=>{const k=K();return 'paidUsers' in k?k.paidUsers.indexOf(cur&&cur.id)>=0:'paid' in k?k.paid:!!window.__SB_PAID};
-  const q=t=>{const v=fail(t)?{data:null,error:{message:'fail'}}:({data:t==='paid_users'?(paid()?[K().paidRow||{email:'a@b.c'}]:[]):t==='products'?(K().products||[]):[],error:null});
-    const d=t==='paid_users'?((K().delays||[]).shift()||0):0;
+  // 預設商品＝正式環境現況（只有永久方案上架）；測試可用 products 覆寫
+  const LEGACY_PRODUCTS=[{code:'toeic_full',kind:'permanent',title:'英文助攻隊 多益完整方案',price:499,days:null,sort:30}];
+  const q=t=>{const v=fail(t)?{data:null,error:{message:'fail'}}:({data:t==='paid_users'?(paid()?[K().paidRow||{email:'a@b.c'}]:[]):t==='products'?(K().products||LEGACY_PRODUCTS):[],error:null});
+    const d=t==='paid_users'?((K().delays||[]).shift()||0):t==='products'?(K().productsDelay||0):0;   // productsDelay：模擬商品資料讀取很慢
     const p=d?new Promise(ok=>setTimeout(()=>ok(v),d)):Promise.resolve(v);p.eq=function(){return this};
     p.maybeSingle=async()=>fail(t)?{data:null,error:{message:'fail'}}:{data:null,error:null};return p};
   let cb=null;

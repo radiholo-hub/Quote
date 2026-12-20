@@ -173,7 +173,9 @@ test('已退款訂單：綠界重送付款通知也不會再開通', async () =>
 // handleCreate
 const CCFG = { mode: 'stage', merchantId: MID, hashKey: KEY, hashIV: IV, allowed: ['https://radiholo-hub.github.io'], returnURL: 'https://x.supabase.co/functions/v1/ecpay-notify' };
 // 模擬資料庫 order_quote（實際規則在 SQL，回歸測試見 entitlements.test.sql）
-const QUOTE = { ok: true, reason: 'ok', kind: 'new', amount: 499, family: 'toeic', base_order: null, item: '英文助攻隊 多益完整方案' };
+// 12/20：報價多了開通內容快照（grant_*），模擬資料跟著補上
+const QUOTE = { ok: true, reason: 'ok', kind: 'new', amount: 499, family: 'toeic', base_order: null, item: '英文助攻隊 多益完整方案',
+  grant_kind: 'permanent', grant_days: null, grant_until: null, grant_families: ['toeic'] };
 function cdeps(o = {}) {
   const s = { inserted: [], quotes: [] };
   return { s, deps: {
@@ -214,7 +216,8 @@ test('建單：沒指定商品 → 現行永久方案；指定期間制與升級
   const a = cdeps();
   await handleCreate({ jwt: 'good', body: {} }, CCFG, a.deps);
   assert.deepEqual(a.s.quotes[0], ['buyer@example.com', 'toeic_full', false]);
-  const up = { ok: true, reason: 'ok', kind: 'upgrade', amount: 200, family: 'toeic', base_order: 'SR1', item: '英文助攻隊 多益 365 天完整版（升級補差額）' };
+  const up = { ok: true, reason: 'ok', kind: 'upgrade', amount: 200, family: 'toeic', base_order: 'SR1', item: '英文助攻隊 多益 365 天完整版（升級補差額）',
+    grant_kind: 'period', grant_days: 275, grant_until: null, grant_families: ['toeic'] };
   const b = cdeps({ quote: async (e, p, u) => { b.s.quotes.push([e, p, u]); return up; } });
   const r = await handleCreate({ jwt: 'good', body: { product: 'toeic_365', upgrade: true, amount: 1 } }, CCFG, b.deps);
   assert.deepEqual(b.s.quotes[0], ['buyer@example.com', 'toeic_365', true]);
@@ -350,4 +353,25 @@ test('有效期限架構：關鍵保護條件仍在，且有對應的 SQL 回歸
   const t = await readFile(new URL('./entitlements.test.sql', import.meta.url), 'utf8');
   for (const c of ['A2', 'B2', 'B3', 'C2', 'C3', 'D1', 'D2', 'E1', 'F1', 'G1', 'G4', 'H1', 'I3', 'J1', 'K1', 'L2', 'M3', 'N2', 'N3', 'O2', 'P1', 'P2', 'ENT_TESTS_PASS'])
     assert.ok(t.includes(c), c);
+});
+
+
+// ---- 12/20 第一輪審查：建單固定開通內容 ----
+test('建單：訂單寫入開通內容快照（天數、系列、品名），付款時照建單當時開通', async () => {
+  const q = { ok: true, reason: 'ok', kind: 'new', amount: 399, family: 'toeic', base_order: null, item: '英文助攻隊 多益 90 天方案',
+              grant_kind: 'period', grant_days: 90, grant_until: null, grant_families: ['toeic'] };
+  const { s, deps } = cdeps({ quote: async () => q });
+  const r = await handleCreate({ jwt: 'good', body: { product: 'toeic_90' } }, CCFG, deps);
+  assert.equal(r.status, 200);
+  const row = s.inserted[0];
+  assert.deepEqual([row.grant_kind, row.grant_days, row.grant_until, row.grant_families, row.item_title, row.amount],
+                   ['period', 90, null, ['toeic'], '英文助攻隊 多益 90 天方案', 399]);
+});
+
+test('建單：報價缺少開通內容、或期間制沒有天數 → 不建單', async () => {
+  for (const bad of [{ grant_kind: undefined }, { grant_kind: 'period', grant_days: null }, { grant_kind: 'period', grant_days: 0 }, { grant_kind: 'weird' }]) {
+    const { s, deps } = cdeps({ quote: async () => ({ ...QUOTE, ...bad }) });
+    const r = await handleCreate({ jwt: 'good', body: {} }, CCFG, deps);
+    assert.equal(r.status, 500); assert.equal(s.inserted.length, 0);
+  }
 });

@@ -91,6 +91,9 @@ export async function handleCreate({ jwt, body, now = new Date() }, cfg, deps) {
   }
   const amount = Number(q.amount);
   if (!Number.isInteger(amount) || amount <= 0) return { status: 500, body: { error: 'bad_quote' }, outcome: 'bad_quote' };
+  // 報價必須帶開通內容；期間制必須有天數（缺少就不建單，避免付款後不知道要開通多久）
+  if (!['period', 'permanent', 'pass'].includes(q.grant_kind) || (q.grant_kind === 'period' && !(Number(q.grant_days) > 0)))
+    return { status: 500, body: { error: 'bad_quote' }, outcome: 'bad_quote' };
 
   // 付款完成後「返回商店」的網址：只接受允許的網站來源
   let clientBackURL;
@@ -99,8 +102,11 @@ export async function handleCreate({ jwt, body, now = new Date() }, cfg, deps) {
 
   const tradeNo = newTradeNo(now);
   try {
+    // 建單時固定商品、金額與開通內容（天數、到期日、系列）：ATM 延遲付款期間商品改了，也照購買當時開通
     await deps.insertOrder({ trade_no: tradeNo, user_id: user.id, email, plan: product, amount,
-      product_code: product, family: q.family, kind: q.kind, base_order: q.base_order || null });
+      product_code: product, family: q.family, kind: q.kind, base_order: q.base_order || null,
+      grant_kind: q.grant_kind || null, grant_days: q.grant_days ?? null, grant_until: q.grant_until || null,
+      grant_families: q.grant_families || null, item_title: q.item || null });
   } catch (e) { return { status: 500, body: { error: 'order_failed' }, outcome: 'order_failed', error: String(e && e.message || e) }; }
   const fields = await buildOrderFields({ merchantId: cfg.merchantId, hashKey: cfg.hashKey, hashIV: cfg.hashIV,
     tradeNo, amount, now, returnURL: cfg.returnURL, clientBackURL, itemName: q.item });

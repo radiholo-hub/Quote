@@ -41,13 +41,26 @@ Deno.serve(async (req) => {
         });
         if (!r.ok) throw new Error('brevo ' + r.status);
       },
-      log: async (row) => {
-        const { error } = await admin.from('ent_reminders').insert(row);
-        if (error) throw new Error('log: ' + error.message);
+      // 先登記：主鍵衝突（已登記）回 false
+      claim: async (row) => {
+        const { error } = await admin.from('ent_reminders').insert({ ...row, status: 'sending' });
+        if (!error) return true;
+        if (error.code === '23505') return false;
+        throw new Error('claim: ' + error.message);
+      },
+      markSent: async (row) => {
+        const { error } = await admin.from('ent_reminders').update({ status: 'sent', sent_at: new Date().toISOString() })
+          .eq('email', row.email).eq('family', row.family).eq('ends_at', row.ends_at).eq('kind', row.kind);
+        if (error) throw new Error('markSent: ' + error.message);
+      },
+      release: async (row) => {
+        const { error } = await admin.from('ent_reminders').delete()
+          .eq('email', row.email).eq('family', row.family).eq('ends_at', row.ends_at).eq('kind', row.kind).eq('status', 'sending');
+        if (error) throw new Error('release: ' + error.message);
       },
     }, { dryRun });
     // 記錄結果；不記 Email
-    console.log(JSON.stringify({ entitlement_remind: { due: out.due, sent: out.sent, failed: out.failed, skipped: out.skipped, dryRun } }));
+    console.log(JSON.stringify({ entitlement_remind: { due: out.due, sent: out.sent, failed: out.failed, skipped: out.skipped, claimedElsewhere: out.claimedElsewhere, sentUnmarked: out.sentUnmarked, dryRun } }));
     return new Response(JSON.stringify(out), { status: 200, headers: { 'Content-Type': 'application/json' } });
   } catch (e) {
     console.log(JSON.stringify({ entitlement_remind: 'error', error: String((e as Error)?.message || e) }));
