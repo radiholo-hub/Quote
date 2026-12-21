@@ -260,13 +260,30 @@ function bankWhy(y,n,a){
   if(o)return '這個選項是第 '+o.n+' 題的正解;本格的判斷請看上方正解理由。';
   return g.type==="structure"?'這個選項是本題組多出的選項,四個空格的正解都不是它;本格的判斷請看上方正解理由。':"";
 }
-function mineWhy(p,q,x){
-  var a=mineOpt(p),y=+p[0],n=+p[1],e=dxOf(p[0],p[1]);if(!a)return "";
-  var tr=(e.traps||[]).filter(function(t){return t.opt===a})[0],t=tr?tr.say:"";
+function wrongSay(ys,n,a,x){   // 選錯 a 時學生看到的說明(分步驟詳解題);mineWhy 與檢討頁審核狀態核對共用
+  var y=+ys,e=dxOf(ys,n),tr=(e.traps||[]).filter(function(t){return t.opt===a})[0],t=tr?tr.say:"";
   if(!t&&((y>=111&&y<=115&&n>=35&&n<=46)||(y===115&&n>=11&&n<=34)||(y===114&&n>=11&&n<=34)||(y===110&&n>=16&&n<=56)||(y===111&&((n>=11&&n<=30)||(n>=31&&n<=34))))&&x&&x.opts&&x.opts[a])t=x.opts[a];
-  if(!t&&y===115&&n>=21&&n<=34)t=bankWhy(p[0],n,a);
+  if(!t&&y===115&&n>=21&&n<=34)t=bankWhy(ys,n,a);
+  return t;
+}
+function mineWhy(p,q,x){
+  var a=mineOpt(p);if(!a)return "";
+  var t=wrongSay(p[0],+p[1],a,x);
   return t?'<p class="dxmine"><b>你選擇 ('+a+'):</b>'+esc(t)+'</p>':"";
 }
+/* 檢討頁上方提示:該年度每個錯選項,學生看到的說明(易錯選項另含分類)都與 approved.js 的教師核准版本逐字一致,才顯示審核狀態;
+   缺漏、不一致、approved.js 沒載入或核對出錯,一律顯示原有草稿提示 */
+function wrongAudit(y){
+  try{
+    var A=(window.APPROVED||{})[y],X=(window.EXPLAIN||{})[y]||{},it=A&&A.items,c=0,ok=true;if(!it)return 0;
+    groupsOf(y).forEach(function(g){g.qs.forEach(function(q){(g.bank||q.opts||[]).forEach(function(_,i){
+      var L="ABCDEFGHIJ".charAt(i);if(!ok||L===q.ans)return;c++;
+      var a=it[q.n+L],x=X[q.n],e=dxOf(y,q.n),tr=e?(e.traps||[]).filter(function(t){return t.opt===L}):[],s=e?wrongSay(y,q.n,L,x):(x&&x.opts&&x.opts[L]);
+      if(!a||typeof a.say!=="string"||!s||s!==a.say||tr.length>1||(tr.length?a.kind!==tr[0].kind:a.kind!==undefined))ok=false})})});
+    return ok&&c>0&&c===Object.keys(it).length?c:0;
+  }catch(err){return 0}
+}
+function rvNote(y){var c=wrongAudit(y);return c?esc(y)+' 年錯選項說明已完成教師審核（'+c+'／'+c+' 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。':'詳解與翻譯是草稿・待老師審核'}
 /* 閱讀題:把線索片語放回它所在的整句原文(句子取自已核對的題組本文),片語加粗;找不到就只列片語 */
 function sentSpan(t,c){var a=t?t.indexOf(c):-1;if(a<0)return null;var b=a+c.length,re=/[.!?]["”’)]*\s+(?=["“‘(]?[A-Z0-9])/g,m,st=0,en=t.length;
   while((m=re.exec(t))){var z=m.index+m[0].length;if(z<=a)st=z;else{var pe=m.index+m[0].replace(/\s+$/,"").length;if(pe>=b){en=pe;break}}}
@@ -829,7 +846,7 @@ function review(name){
   document.body.classList.add("rvmode");document.body.classList.toggle("rvfilter",!!keep);
   app.innerHTML='<div class="bar"><a class="btn" href="#result">‹ 成績</a><span class="mute">'+rec.year+' 學年度 檢討</span><button type="button" class="btn" id="rvtools" aria-haspopup="dialog">工具</button></div>'+
     '<nav class="rvtabs" aria-label="檢討範圍">'+tabs+'</nav>'+
-    '<p class="rvdraft">詳解與翻譯是草稿・待老師審核</p>'+
+    '<p class="rvdraft">'+rvNote(rec.year)+'</p>'+
     '<div class="rvpanel" id="rvpanel" role="dialog" aria-modal="true" aria-label="工具"><div class="rvsheet rtools">'+
       '<div class="qshead"><b>工具</b><span class="mute"></span><button type="button" class="btn" data-rvclose="1">關閉</button></div>'+
       '<h3>朗讀設定</h3>'+voiceBarHtml()+

@@ -1,0 +1,22 @@
+# 反向測試：在 neg/ 副本製造一種異常，輸出說明；用法 python3 negcase.py <case>
+import json,sys,re,pathlib,subprocess
+c=sys.argv[1];R=pathlib.Path('neg');EN=R/'exam-en'
+def jl(p):return json.loads((EN/p).read_text(encoding='utf-8'))
+def jw(p,o):(EN/p).write_text(json.dumps(o,ensure_ascii=False,indent=1),encoding='utf-8')
+def build():subprocess.run(['python3','tools/build_exam_en.py'],cwd=R,check=True,capture_output=True)
+A=(EN/'approved.js').read_text(encoding='utf-8');head,body=A.split('window.APPROVED = ',1);AP=json.loads(body.rstrip().rstrip(';'))
+def aw(o):(EN/'approved.js').write_text(head+'window.APPROVED = '+json.dumps(o,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
+if c=='explain-opt-Q5A':X=jl('explain/114.json');X['5']['opts']['A']=X['5']['opts']['A'].replace('。','.',1) if '。' in X['5']['opts']['A'] else X['5']['opts']['A']+' ';jw('explain/114.json',X);build()
+elif c=='explain-opt-Q35D':X=jl('explain/114.json');X['35']['opts']['D']=X['35']['opts']['D'][:-1];jw('explain/114.json',X);build()
+elif c=='trap-say-13D':D=jl('detail/114.json');t=D['q']['13']['traps'][0];t['say']=t['say'].replace('，',',',1);jw('detail/114.json',D);build()
+elif c=='trap-kind-31A':D=jl('detail/114.json');D['q']['31']['traps'][0]['kind']='段落主題不合';jw('detail/114.json',D);build()
+elif c=='approved-missing':(EN/'approved.js').unlink()
+elif c=='approved-item-deleted':del AP['114']['items']['5A'];aw(AP)
+elif c=='approved-item-extra':AP['114']['items']['99Z']={'say':'x'};aw(AP)
+elif c=='approved-text-altered':AP['114']['items']['13D']['say']+='。';aw(AP)
+elif c=='approved-kind-missing':del AP['114']['items']['31A']['kind'];aw(AP)
+elif c=='approved-syntax-broken':(EN/'approved.js').write_text(A[:len(A)//2],encoding='utf-8')
+elif c=='approved-malformed':AP['114']['items']['13D']={'say':12345};aw(AP)
+elif c=='audit-throws':(EN/'approved.js').write_text(A+'Object.defineProperty(window.APPROVED["114"].items,"5A",{get:function(){throw new Error("boom")}});\n',encoding='utf-8')
+else:raise SystemExit('unknown case')
+print('case',c,'ok')

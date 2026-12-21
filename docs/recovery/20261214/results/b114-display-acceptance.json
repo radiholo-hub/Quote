@@ -1,0 +1,212 @@
+{
+ "change": "114 年檢討頁審核狀態提示（方案一）",
+ "base_commit": "bd90cfffcef6bd5f53ee1cbe74c306c831e81457",
+ "files": {
+  "modified": {
+   "exam-en/app.js": "955154ea2f381567d850625576050f1e174b21badc415594167dcaa781cacc97",
+   "exam-en/index.html": "841363b49f33c51c82123e04122f558643aebdef29e114f1e5623ce37911616b"
+  },
+  "added": {
+   "exam-en/approved.js": "59e845cbf09fcf957dd0aac4d1efea64d9dcbfc1142b20dd889356f037ffac29",
+   "tools/gen_exam_en_approved.py": "a118dbb90c87c88cbedbbdad9ad7f158e55e5681901f141f2144bba3a04c4598"
+  }
+ },
+ "unchanged": {
+  "bank": [
+   "explain/*.json",
+   "detail/*.json",
+   "translate/*.json"
+  ],
+  "builds": {
+   "data.js": "75c9e332f3652f4aa3a5fdd82427fe0101ae8d77d3dfcca01f98117a5312585e",
+   "explain.js": "8a8887f7963fe56538eb63d217625232d19f1dee69a9ff4462de988b8d6a8248",
+   "detail.js": "42a18a60c3fc9f952687e8d66258724119d9560be5dd89035cc0fd9e82769075",
+   "translate.js": "5eddd6960b295501cbd81ce3121a795090083aab41b0670c66bc5a073d970404",
+   "evidence.js": "5a636d8f9b1adbe7408e7fe9308df2301af7271dae693b1784a54222d78349be"
+  },
+  "score_rescue": "無變動"
+ },
+ "generator": {
+  "result": "114：198 則全部有核准紀錄且逐字一致",
+  "deterministic": true,
+  "negative": "題庫改動一則（5A、35D、13D 說明、31A 分類）→ 該則列為不一致、114 不寫入、結束碼 2"
+ },
+ "runtime_negative_cases": [
+  [
+   "explain-opt-Q5A",
+   "fallback-all"
+  ],
+  [
+   "explain-opt-Q35D",
+   "fallback-all"
+  ],
+  [
+   "trap-say-13D",
+   "fallback-all"
+  ],
+  [
+   "trap-kind-31A",
+   "fallback-all"
+  ],
+  [
+   "approved-missing",
+   "fallback-all"
+  ],
+  [
+   "approved-item-deleted",
+   "fallback-all"
+  ],
+  [
+   "approved-item-extra",
+   "fallback-all"
+  ],
+  [
+   "approved-text-altered",
+   "fallback-all"
+  ],
+  [
+   "approved-kind-missing",
+   "fallback-all"
+  ],
+  [
+   "approved-syntax-broken",
+   "fallback-all"
+  ],
+  [
+   "approved-malformed",
+   "fallback-all"
+  ],
+  [
+   "audit-throws",
+   "fallback-all"
+  ]
+ ],
+ "positive_control": "未改動副本 114 顯示新提示、113 顯示原提示",
+ "viewports": {
+  "phone": {
+   "review_pages": 45,
+   "notes": {
+    "106|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "106|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "106|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "114|mc|review-all": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|mc|review-wrong": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|mc|review-blank": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-all": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-wrong": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-blank": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "115|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "115|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "115|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-blank": "詳解與翻譯是草稿・待老師審核"
+   },
+   "js_errors": 0,
+   "hscroll": 0,
+   "page_text_diff": "只有 114 的 6 個檢討頁頂端一句改變；其他 39 頁整頁文字相同",
+   "sweep_2134_identical": true,
+   "sweep_checked": 2134,
+   "q1_46_cards_default_identical": true,
+   "q1_46_cards_expanded_identical": true,
+   "q1_46_views": 488,
+   "regression": "51/51",
+   "regression_texts": 81
+  },
+  "desktop": {
+   "review_pages": 45,
+   "notes": {
+    "106|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "106|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "106|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "107|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "108|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "109|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "110|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "111|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "111|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "112|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "112|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "113|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "113|full|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "114|mc|review-all": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|mc|review-wrong": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|mc|review-blank": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-all": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-wrong": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "114|full|review-blank": "114 年錯選項說明已完成教師審核（198／198 則）。正解理由、原文線索、中文翻譯及其他補充內容尚未完成整體審核，內容仍可能調整。",
+    "115|mc|review-all": "詳解與翻譯是草稿・待老師審核",
+    "115|mc|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "115|mc|review-blank": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-all": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-wrong": "詳解與翻譯是草稿・待老師審核",
+    "115|full|review-blank": "詳解與翻譯是草稿・待老師審核"
+   },
+   "js_errors": 0,
+   "hscroll": 0,
+   "page_text_diff": "只有 114 的 6 個檢討頁頂端一句改變；其他 39 頁整頁文字相同",
+   "sweep_2134_identical": true,
+   "sweep_checked": 2134,
+   "q1_46_cards_default_identical": true,
+   "q1_46_cards_expanded_identical": true,
+   "q1_46_views": 488,
+   "regression": "51/51",
+   "regression_texts": 81
+  }
+ },
+ "levels": {
+  "y114": "A198 B0 C0 D0",
+  "total": "A526 B749 C379 D480"
+ },
+ "deploy": "0 個 workflow 執行（推送後另行核對）"
+}
