@@ -14,6 +14,8 @@ on:
       - 'tools/make_score_rescue_audio.py'
       - 'tools/audio_changes.sh'
       - 'tools/stage_site.sh'
+      - 'tools/listening_switch.py'
+      - 'tools/listening_audio_pins.json'
       - 'tools/gsat_public_exams.py'
       - 'tools/gsat_audio_provenance.py'
       - 'tools/gsat_vocab_signoff.py'
@@ -49,6 +51,8 @@ jobs:
             tools/make_score_rescue_audio.py
             tools/audio_changes.sh
             tools/stage_site.sh
+            tools/listening_switch.py
+            tools/listening_audio_pins.json
             tools/gsat_public_exams.py
             tools/gsat_audio_provenance.py
             tools/gsat_vocab_signoff.py
