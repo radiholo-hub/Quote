@@ -1,0 +1,35 @@
+# entitlements_v2.test.sql 在「第一版」測試資料庫上的執行結果（2026-12-20，修正前）
+# R 組原文執行；S 組只執行到第一個缺少的新功能（舊版沒有建單快照欄位、人工轉帳訂單、提醒登記欄位）
+ERROR:  P0001: V2_TESTS_FAIL: 8 of 12 failed
+| R1: B starts -50 days ends 40 days (expected today, +90)          ← 審查重現：退 A 後 B 只剩 40 天
+| R3: B moved to -50 days .. 40 days (expected -10 .. +80)          ← 退已用完的 A，使用中的 B 反被縮短
+| R4: after A refund C -60 days .. 30 days
+| S1: record "q" has no field "grant_days"                           ← 沒有建單快照
+| S2: record "q" has no field "grant_days"                           ← 沒有 toeic_180／快照
+| S3: permanent sellable while period on sale: {"ok":true,...,"amount":499}   ← 期間制上架仍可買永久
+| S4: record "r" has no field "result"                               ← 人工轉帳未走訂單規則
+| S6: column "status" of relation "ent_reminders" does not exist     ← 提醒無寄送前登記
+（R2、R5、R6、S5 在舊版也通過）
+
+# 網站測試：新增的 9 項在第一版 index.html 上執行（2026-12-20）
+FAILED tests/test_ecpay_checkout.py::test_period_on_sale_never_promises_permanent[False]
+FAILED tests/test_ecpay_checkout.py::test_period_on_sale_never_promises_permanent[True]
+FAILED tests/test_ecpay_checkout.py::test_period_result_and_unlock_copy - ass...
+FAILED tests/test_ecpay_checkout.py::test_period_start_and_products_fail_neutral_and_blocks_checkout
+FAILED tests/test_ecpay_checkout.py::test_period_start_while_loading_no_permanent_no_checkout
+FAILED tests/test_ecpay_checkout.py::test_legacy_start_products_fail_keeps_current_copy_but_blocks_online_checkout
+FAILED tests/test_ecpay_checkout.py::test_period_no_plan_selected_blocks_checkout
+FAILED tests/test_ecpay_checkout.py::test_existing_permanent_member_sees_rights_in_period_mode
+8 failed, 1 passed, 14 deselected in 159.84s (0:02:39)
+（180 天方案下單在舊版也通過：第一版已會送出所選商品）
+
+# 單元測試：新版測試檔在第一版程式（ecpay.js、remind.js、entitlement-remind）上執行
+not ok 37 - 建單：訂單寫入開通內容快照（天數、系列、品名），付款時照建單當時開通
+not ok 38 - 建單：報價缺少開通內容、或期間制沒有天數 → 不建單
+not ok 61 - 寄送失敗 → 取消登記，下次執行重試成功；成功的不會再寄
+not ok 62 - 寄出成功但記錄失敗 → 登記保留，下次不重寄
+not ok 63 - 兩個排程同時執行：已被另一個登記的提醒跳過，不重寄
+not ok 64 - 登記失敗（資料庫錯誤）→ 不寄
+not ok 65 - Edge Function 使用先登記再寄的流程（claim／markSent／release）
+# pass 58
+# fail 7

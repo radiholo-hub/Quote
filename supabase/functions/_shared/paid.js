@@ -10,18 +10,18 @@
 //        通過才從私有儲存桶轉送該段內容（206）。票證本身不是授權：撤銷或登出後，下一個分段請求就被拒絕。
 
 export const FILES = {
-  'listening-paid.json': { path: 'listening-paid.json', type: 'application/json; charset=utf-8', kind: 'data' },
+  'listening-paid.json': { path: 'listening-paid.json', type: 'application/json; charset=utf-8', kind: 'data', family: 'toeic' },
   // 正式站付費教材（另開 PR；測試專案只放測試用檔案）
-  'exams.json': { path: 'exams.json', type: 'application/json; charset=utf-8', kind: 'data' },
-  'l4.js': { path: 'l4.js', type: 'text/javascript; charset=utf-8', kind: 'data' },
-  'l5.js': { path: 'l5.js', type: 'text/javascript; charset=utf-8', kind: 'data' },
-  'l6.js': { path: 'l6.js', type: 'text/javascript; charset=utf-8', kind: 'data' },
-  'l7.js': { path: 'l7.js', type: 'text/javascript; charset=utf-8', kind: 'data' },
-  'final.js': { path: 'final.js', type: 'text/javascript; charset=utf-8', kind: 'data' },
-  'lesson4.mp4': { path: 'lesson4.mp4', type: 'video/mp4', kind: 'stream' },
-  'lesson5.mp4': { path: 'lesson5.mp4', type: 'video/mp4', kind: 'stream' },
-  'lesson6.mp4': { path: 'lesson6.mp4', type: 'video/mp4', kind: 'stream' },
-  'lesson7.mp4': { path: 'lesson7.mp4', type: 'video/mp4', kind: 'stream' },
+  'exams.json': { path: 'exams.json', type: 'application/json; charset=utf-8', kind: 'data', family: 'toeic' },
+  'l4.js': { path: 'l4.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  'l5.js': { path: 'l5.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  'l6.js': { path: 'l6.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  'l7.js': { path: 'l7.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  'final.js': { path: 'final.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  'lesson4.mp4': { path: 'lesson4.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
+  'lesson5.mp4': { path: 'lesson5.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
+  'lesson6.mp4': { path: 'lesson6.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
+  'lesson7.mp4': { path: 'lesson7.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
 };
 export const BUCKET = 'paid-content';
 export const TICKET_TTL_SEC = 6 * 3600;   // 與原本影片簽名網址相同；撤銷不靠過期，而是每個分段請求都即時查名單
@@ -80,7 +80,7 @@ export async function readTicket(secret, t, now = Date.now()) {
  * deps:
  *   allowed, secret, publicUrl
  *   getUser(jwt)              -> { id } | null
- *   check(uid, sessionId)     -> { session_ok, paid }
+ *   check(uid, sessionId, family) -> { session_ok, paid }（family：檔案所屬產品系列，例如 toeic）
  *   download(path)            -> Uint8Array | null
  *   storageFetch(path, method, range) -> Response（私有儲存桶，轉送 Range）
  */
@@ -109,7 +109,7 @@ export async function handlePaid(req, deps) {
       if (file.kind !== 'stream') return out(400, 'bad_request', 'ticket_on_data');
       const tk = await readTicket(deps.secret, q.get('t'));
       if (!tk || tk.f !== name) return out(401, 'login_required', 'bad_ticket');
-      const c = await deps.check(tk.u, tk.s);
+      const c = await deps.check(tk.u, tk.s, file.family || 'toeic');
       if (!c || !c.session_ok) return { ...out(401, 'login_required', 'session_ended'), uid: tk.u };
       if (!c.paid) return { ...out(403, 'not_paid', 'not_paid'), uid: tk.u };
       const range = req.headers.get('range');
@@ -129,7 +129,7 @@ export async function handlePaid(req, deps) {
     if (!user || !user.id) return out(401, 'login_required', 'bad_token');
     const sid = (jwtPayload(jwt) || {}).session_id;
     if (!sid) return out(401, 'login_required', 'no_session_id');
-    const c = await deps.check(user.id, sid);
+    const c = await deps.check(user.id, sid, file.family || 'toeic');
     if (!c || !c.session_ok) return { ...out(401, 'login_required', 'session_ended'), uid: user.id };
     if (!c.paid) return { ...out(403, 'not_paid', 'not_paid'), uid: user.id };
 

@@ -205,3 +205,17 @@ test('video: malformed Range → 416, no storage call', async () => {
   assert.equal(r.response.status, 416);
   assert.ok(!w.calls.some((c) => c.startsWith('storage:')));
 });
+
+// 12/18：權限檢查帶入檔案所屬的產品系列（多益、學測資格各自獨立）
+test('access check receives the file family (toeic) for data and stream requests', async () => {
+  const w = world(); const fams = [];
+  const d = deps(w); const orig = d.check;
+  d.check = async (uid, sid, fam) => { fams.push(fam); return orig(uid, sid); };
+  await handlePaid(req(undefined, auth()), d);
+  w.files['lesson4.mp4'] = BYTES;
+  const t = await handlePaid(req('f=lesson4.mp4&mode=ticket', auth()), d);
+  const url = new URL(JSON.parse(await t.response.text()).url);
+  await handlePaid(req(url.search.slice(1), { range: 'bytes=0-3' }), d);
+  assert.deepEqual(fams, ['toeic', 'toeic', 'toeic']);
+  for (const [k, f] of Object.entries(FILES)) assert.equal(f.family, 'toeic', k);
+});
