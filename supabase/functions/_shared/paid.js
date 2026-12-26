@@ -18,6 +18,8 @@ export const FILES = {
   'l6.js': { path: 'l6.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
   'l7.js': { path: 'l7.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
   'final.js': { path: 'final.js', type: 'text/javascript; charset=utf-8', kind: 'data', family: 'toeic' },
+  // 30 天路線付費題目（146 題重測保留題＋20 篇付費閱讀題，見 score-rescue/tools/split_plan.py；第二批 12/26）
+  'plan.json': { path: 'plan.json', type: 'application/json; charset=utf-8', kind: 'data', family: 'toeic' },
   'lesson4.mp4': { path: 'lesson4.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
   'lesson5.mp4': { path: 'lesson5.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
   'lesson6.mp4': { path: 'lesson6.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },

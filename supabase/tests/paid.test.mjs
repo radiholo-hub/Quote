@@ -219,3 +219,35 @@ test('access check receives the file family (toeic) for data and stream requests
   assert.deepEqual(fams, ['toeic', 'toeic', 'toeic']);
   for (const [k, f] of Object.entries(FILES)) assert.equal(f.family, 'toeic', k);
 });
+
+// 第二批（12/26）：30 天路線付費題目 plan.json 走同一套檢查
+test('plan.json: whitelisted data file; 401 without login, 403 unpaid / expired / refunded, 200 paid, no-store', async () => {
+  assert.deepEqual(FILES['plan.json'], { path: 'plan.json', type: 'application/json; charset=utf-8', kind: 'data', family: 'toeic' });
+  const PLAN = new TextEncoder().encode('{"v":1,"rows":{},"reading":{}}');
+  const w = world(); w.files['plan.json'] = PLAN;
+  let r = await handlePaid(req('f=plan.json'), deps(w));
+  assert.equal(r.response.status, 401);
+  assert.ok(!w.calls.includes('download'));
+  w.paid.delete('u1');   // 未付款、已到期或已退款：paid_access_check 回 paid=false
+  r = await handlePaid(req('f=plan.json', auth()), deps(w));
+  assert.equal(r.response.status, 403);
+  assert.ok(!w.calls.includes('download'));
+  w.paid.add('u1');
+  r = await handlePaid(req('f=plan.json', auth()), deps(w));
+  assert.equal(r.response.status, 200);
+  assertNoStore(r.response);
+  assert.match(r.response.headers.get('content-type'), /application\/json/);
+  assert.equal(await r.response.text(), '{"v":1,"rows":{},"reading":{}}');
+  w.sessions.clear();   // 登出：同一個 token 也立即 401
+  r = await handlePaid(req('f=plan.json', auth()), deps(w));
+  assert.equal(r.response.status, 401);
+});
+
+test('plan.json is data only: no video ticket, no Range streaming', async () => {
+  const w = world(); w.files['plan.json'] = new TextEncoder().encode('{}');
+  let r = await handlePaid(req('f=plan.json&t=x'), deps(w));
+  assert.equal(r.response.status, 400);
+  r = await handlePaid(req('f=plan.json&mode=ticket', auth()), deps(w));
+  assert.equal(r.response.status, 200);
+  assert.equal(await r.response.text(), '{}');   // 一般資料檔，不發影片票證
+});

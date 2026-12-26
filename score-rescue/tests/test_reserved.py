@@ -2,6 +2,7 @@
 
 
 def test_daily_pool_excludes_reserved_and_exam(app):
+    app.setup(paid=True)   # 第二批（12/26）：保留題只在付費題庫 plan.json，付費會員載入後才有（免費狀態另見 test_batch2_plan.py）
     bad = app.js("()=>__t.PBANK.filter(q=>q.rs||__t.EXAM_STEMS.has(q.q)).length")
     assert bad == 0
     assert app.js("__t.TBANK.length") > 0 and app.js("__t.TBANK.every(q=>q.rs)")

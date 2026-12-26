@@ -24,7 +24,19 @@ EXPOSE = [
     'startChallenge', 'startFreeMore', 'showScore', 'renderPlan', 'planRanked', 'doneCount',
     'runQuiz', 'applyBlob', 'backupBlob', 'fetchPaid', 'fallbackUntil', 'refreshPrices', 'save', 'show', 'go', 'examAllowed', 'coveredDays', 'LV_V0',
     'examBegin', 'examSubmit', 'examRenderCurrent', 'examStartScreen', 'examRenderReview', 'examFull', 'loadPaidExams', 'EXAM1_P5_TEXTS', 'EXAM1_P6', 'EXAM1_P7', 'EXAM2_P5_TEXTS', 'EXAM2_P7',
+    # 第二批（12/26）：30 天路線付費題目
+    'PLAN_PH_BANK', 'PLAN_PH_RB', 'mergePaidPlan', 'clearPaidPlan', 'loadPaidPlan', 'planReady', 'rbOk', 'pickReadingFor', 'readingPlanList',
+    'hasWrongToReview', 'recheckPaid', 'startPlanDay', 'coveredDays',
 ]
+
+# 第二批（12/26）：30 天路線付費題目的測試用內容（不是正式題目）：依公開頁佔位的題號、分類、難度、閱讀技巧產生，
+# 合併方式與網站下載 plan.json 後相同（mergePaidPlan），並標記為已載入。正式題目只在私有 plan.json，不進公開 GitHub。
+SYN_PLAN_JS = """()=>{const t=__t,d={v:1,rows:{},reading:{}};
+  Object.keys(t.PLAN_PH_BANK).forEach(i=>{const p=t.PLAN_PH_BANK[i];
+    d.rows[i]=[p.tag,'Reserved item '+i+' takes the ___ option.',['right'+i,'other'+i+'a','other'+i+'b','other'+i+'c'],0,null,'測試詳解 '+i,p.lv,'測試中譯',null,null,null,null,1]});
+  Object.keys(t.PLAN_PH_RB).forEach(i=>{const p=t.PLAN_PH_RB[i];
+    d.reading[i]={skill:p.skill,passages:[{heading:'Notice',body:'Test passage '+i+'. Staff will meet at noon.',translation:'測試文章'}],q:'Test question '+i+'?',o:['A'+i,'B'+i,'C'+i,'D'+i],a:0,explain:'測試詳解',ev:[]}});
+  t.mergePaidPlan(d);t.setPaidPlanOk();return d}"""
 
 # 假 Supabase：登入中的使用者 a@b.c；window.__SB_PAID 決定付費名單裡有沒有他。
 # 另可在 STUB 前面加上 window.__SBK={...} 指定（test_paid_fallback.py 每次載入時由 Python 寫入）：
@@ -82,7 +94,7 @@ def real_acct():
 def _build_test_page():
     s = fake_pay_info(SRC.read_text(encoding='utf-8'))
     i = s.rindex('})();\n</script>')
-    hook = 'window.__t={' + ','.join(EXPOSE) + ',getR:()=>R,setR:v=>{R=v},getEX:()=>EX,paidExamsState:()=>paidExams};\n'
+    hook = 'window.__t={' + ','.join(sorted(set(EXPOSE), key=EXPOSE.index)) + ',getR:()=>R,setR:v=>{R=v},getEX:()=>EX,paidExamsState:()=>paidExams,paidPlanState:()=>paidPlan,setPaidPlanOk:()=>{paidPlan=\'ok\'},paidUntilV:()=>paidUntil,paidViaV:()=>paidVia};\n'
     TEST_PAGE.write_text(s[:i] + hook + s[i:], encoding='utf-8')
 
 
@@ -116,6 +128,8 @@ class App:
           S.diag={qs:qs,ans:qs.map(q=>wrongs?(q.a+1)%4:q.a),times:qs.map(()=>20),unsure:[],level:level};
           S.res=t.analyze(S.diag);S.res.at=1;S.planOrder=S.res.ranked.map(x=>x.t);S.first={x:1};
           S.daysDone=dd||{};S.paid=paid}""", [level, paid, wrongs, {str(k): v for k, v in (days_done or {}).items()}, diag_skip_tag])
+        if paid:   # 第二批（12/26）：付費會員的網站會載入 30 天路線付費題目（plan.json）；測試用佔位的分類與難度產生的測試題目，等同載入成功
+            self.js(SYN_PLAN_JS)
 
     def mark_seen(self, tag, lv, keep):
         """把某類某難度的日常題，除了前 keep 題以外都標為做過。"""

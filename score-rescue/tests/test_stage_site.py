@@ -161,3 +161,18 @@ def test_deploy_fails_if_paid_content_leaks(repo, leak):
     (repo / leak).write_text('var PR=[{"id": "L6-PR-01"}];' if 'l6' in leak else 'FINAL=[{"id": "FINAL-01"}];')
     p = stage(repo, '_site')
     assert p.returncode != 0 and '完整方案教材' in p.stdout + p.stderr
+
+
+def test_plan_json_never_deployed_and_private_questions_not_in_output(repo):
+    """第二批（12/26）：30 天路線付費題目 plan.json 不進部署輸出；公開頁若含有私有題目文字，整理直接失敗。"""
+    plan = {'v': 1, 'rows': {'5': ['pos', 'Secret retest stem ___ here.', ['a', 'b', 'c', 'd'], 0]}, 'reading': {'21': {'skill': 'detail', 'q': 'Secret reading question?'}}}
+    import json as _json
+    (repo / 'score-rescue' / 'private').mkdir()
+    (repo / 'score-rescue' / 'private' / 'plan.json').write_text(_json.dumps(plan))
+    (repo / 'score-rescue' / 'plan.json').write_text(_json.dumps(plan))                        # 誤放在公開資料夾的複本
+    p = stage(repo, '_site')
+    assert p.returncode == 0, p.stdout + p.stderr
+    assert not list((repo / '_site').rglob('plan.json')) and not (repo / '_site' / 'score-rescue' / 'private').exists()
+    (repo / 'score-rescue' / 'index.html').write_text('<script>const RAW=[["pos","Secret retest stem ___ here."]];</script>')
+    p = stage(repo, '_site2')
+    assert p.returncode != 0 and '30 天路線付費題目' in p.stdout

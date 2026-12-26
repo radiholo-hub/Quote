@@ -15,9 +15,10 @@ def _collect():
 def test_page_texts_are_collected(app):
     texts, sr_hash = _collect()
     hashes = set(sr_hash(t) for t in texts)
+    # 第二批（12/26）：付費閱讀題在公開頁是佔位（沒有文章），和題庫的模考佔位一樣略過；音檔程式 collect() 也同樣略過
     page_texts = app.js("""()=>{const t=__t,out=[];
       t.BANK.forEach(q=>{if(!q.o.length)return;out.push(q.q.replace('___',q.o[q.a]));q.o.forEach(o=>o.trim()&&out.push(o))});
-      t.RBANK.forEach(r=>{r.passages.forEach(p=>out.push(p.body));out.push(r.q+' Answer: '+r.o[r.a]);r.o.forEach(o=>o.trim()&&out.push(o))});
+      t.RBANK.forEach(r=>{if(!r.passages)return;r.passages.forEach(p=>out.push(p.body));out.push(r.q+' Answer: '+r.o[r.a]);r.o.forEach(o=>o.trim()&&out.push(o))});
       return out.map(x=>[x,t.srHash(x)])}""")
     js_vs_py = [x for x, h in page_texts if sr_hash(x) != h]
     assert not js_vs_py, '前端與 Python 的雜湊不一致：%s' % js_vs_py[:3]

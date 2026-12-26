@@ -20,9 +20,24 @@ cp -r score-rescue "$OUT"/score-rescue
 # 完整方案教材（詞性小課第 4～7 課）只放在 Supabase 私有儲存桶。private/ 雖然不進 git，
 # 但在有教材的工作目錄執行這支腳本時仍會被複製，所以這裡一律刪掉，最後再檢查一次。
 rm -rf "$OUT"/score-rescue/private "$OUT"/score-rescue/tests
-find "$OUT"/score-rescue \( -name 'lessons_upload*.zip' -o -name '*.full.html' -o -name 'lesson[4-7].mp4' -o -name 'audio-texts-paid.json' -o -name 'final.js' -o -name 'exams.json' \) -delete
+find "$OUT"/score-rescue \( -name 'lessons_upload*.zip' -o -name '*.full.html' -o -name 'lesson[4-7].mp4' -o -name 'audio-texts-paid.json' -o -name 'final.js' -o -name 'exams.json' -o -name 'plan.json' \) -delete
 if grep -rlE 'L[4-7]-(DEMO|PR|CHK)-[0-9]|FINAL-[0-9][0-9]' "$OUT"/score-rescue >/dev/null 2>&1 || find "$OUT"/score-rescue -name 'l[4-7].js' | grep -q .; then
   echo "::error::公開輸出含有完整方案教材（第 4～7 課或結業測驗）"; exit 1
+fi
+# 30 天路線付費題目（重測保留題、付費閱讀題）只放在 Supabase 私有儲存桶：有 private/plan.json 的工作目錄，
+# 確認公開輸出不含其中任何一題的題目文字（見 score-rescue/tools/split_plan.py）
+if [ -f score-rescue/private/plan.json ]; then
+  python3 - "$OUT"/score-rescue score-rescue/private/plan.json <<'PY' || { echo "::error::公開輸出含有 30 天路線付費題目（plan.json 的內容）"; exit 1; }
+import json, pathlib, sys
+out, d = pathlib.Path(sys.argv[1]), json.loads(pathlib.Path(sys.argv[2]).read_text(encoding='utf-8'))
+needles = [json.dumps(r[1], ensure_ascii=False)[1:-1] for r in d.get('rows', {}).values()]
+needles += [json.dumps(r['q'], ensure_ascii=False)[1:-1] for r in d.get('reading', {}).values()]
+for f in out.rglob('*'):
+    if f.is_file() and f.suffix in ('.html', '.js', '.json'):
+        t = f.read_text(encoding='utf-8', errors='ignore')
+        if any(n and n in t for n in needles):
+            sys.exit(1)
+PY
 fi
 cp -r gsat "$OUT"/gsat
 rm -rf "$OUT"/gsat/tests
