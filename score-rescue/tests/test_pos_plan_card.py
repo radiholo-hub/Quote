@@ -72,7 +72,7 @@ def test_card_shows_weakness_content_price_and_keeps_free_and_line(open_pos):
     assert cats[first_two[0]] in weak and cats[first_two[1]] in weak       # 答錯的類別列為可補強的弱點
     assert p.locator('#planItems li').all_inner_texts() == ITEMS
     assert p.inner_text('#planLead') == '根據你的弱點，安排每天的練習內容，循序補強多益閱讀能力。'
-    assert p.get_attribute('#planLink', 'href') == '../#pricing' and p.inner_text('#planLink') == '查看完整方案'
+    assert p.get_attribute('#planLink', 'href') == '../?src=pos_result#pricing' and p.inner_text('#planLink') == '查看完整方案'   # 指令 5：來源參數
     assert p.is_visible('#trial')                                            # 免費課程入口保留
     assert p.get_attribute('#lineQ', 'href').startswith('https://line.me/')   # 官方 LINE 保留
     card = p.inner_text('#planCard')

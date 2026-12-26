@@ -173,14 +173,31 @@ function logOnce(name,attempt){
   var k='ev_'+name+'_'+attempt;
   try{if(sessionStorage.getItem(k)){dbg(name,'本次作答已記錄');return}sessionStorage.setItem(k,'1')}catch(e){}
   if(DEBUG||!EV_HOST){dbg(name,DEBUG?'記錄':'非正式站，不送出');return}
-  try{if(authSb)authSb.from('events').insert({name:name}).then(function(){},function(){})}catch(e){}
+  try{if(authSb)evInsert(authSb,name).then(function(){},function(){})}catch(e){}
+}
+/* ---------- 匿名轉換追蹤（12/26 指令 5）----------
+   vid：這個瀏覽器隨機產生的匿名代碼（16 位十六進位，存在 localStorage sr_vid），不含 Email、帳號或任何個資；清除瀏覽器資料就會換新。
+   src：來源。網址帶 src／utm_source 參數時以參數為準（例如前測方案卡片連到主站帶 src=pos_result），否則沿用這個分頁先前記下的來源，都沒有時依來源網站分類；存在 sessionStorage sr_src。
+   資料庫還沒有這兩個欄位時（例如正式專案尚未套用），自動改送只有事件名稱的紀錄，不會漏記。 */
+function evVid(){try{var v=localStorage.getItem('sr_vid');if(!/^[a-f0-9]{16}$/.test(v||'')){var a=new Uint8Array(8);crypto.getRandomValues(a);v='';for(var i=0;i<8;i++)v+=('0'+a[i].toString(16)).slice(-2);localStorage.setItem('sr_vid',v)}return v}catch(e){return null}}
+function evSrc(){try{var m=location.search.match(/[?&](?:src|utm_source)=([^&#]*)/),s=m?decodeURIComponent(m[1]).toLowerCase().replace(/[^a-z0-9_]/g,'_').slice(0,24):'';
+  if(s&&/^[a-z0-9_]{1,24}$/.test(s)){sessionStorage.setItem('sr_src',s);return s}   // 網址帶來源參數（例如前測方案卡片的 src=pos_result）時以它為準，之後同一分頁的事件沿用
+  s=sessionStorage.getItem('sr_src');if(s)return s;
+  if(!s){var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
+    s=!r?'direct':r===location.hostname?'internal':/(^|\.)google\./.test(r)?'google':/(^|\.)(facebook|fb)\./.test(r)?'facebook':/(^|\.)line\.(me|naver)/.test(r)?'line':/(^|\.)instagram\./.test(r)?'instagram':/(^|\.)threads\./.test(r)?'threads':'other'}
+  if(!/^[a-z0-9_]{1,24}$/.test(s))s='other';sessionStorage.setItem('sr_src',s);return s}catch(e){return null}}
+function evInsert(client,name){
+  var row={name:name},v=evVid(),s=evSrc();if(v)row.vid=v;if(s)row.src=s;
+  return client.from('events').insert(row).then(function(r){
+    if(r&&r.error&&(row.vid||row.src))return client.from('events').insert({name:name});
+  });
 }
 function logEvent(name){   // 登入頁等一般事件：同一分頁只記一次
   if(!DEBUG&&!EV_HOST)return;
   var k='ev_'+name;
   try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
   if(DEBUG||!EV_HOST){dbg(name,DEBUG?'記錄':'非正式站，不送出');return}
-  try{if(authSb)authSb.from('events').insert({name:name}).then(function(){},function(){})}catch(e){}
+  try{if(authSb)evInsert(authSb,name).then(function(){},function(){})}catch(e){}
 }
 
 /* ---------- 7 課完成紀錄（存在這個瀏覽器；各課提交 4 題確認題、進入完成畫面時記下） ---------- */
