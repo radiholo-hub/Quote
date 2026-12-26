@@ -92,6 +92,7 @@ details.more ul{margin-top:6px}
 .score-pct{font-size:1.1rem;font-weight:700;color:var(--ink)}
 .sheet.rec{border-left:4px solid var(--wine)}
 .sheet.rec h3{color:var(--wine)}
+.plan-card h3{margin-bottom:4px}.plan-card h4{margin:14px 0 6px;font-size:15px}.plan-card ul{margin:0;padding-left:20px;line-height:1.75}.plan-price{margin:14px 0 2px;font-size:22px;font-weight:800;color:var(--ink)}.plan-card .btn{margin-top:12px}
 .rec-lesson{margin:12px 0 10px;font-weight:700;color:var(--ink)}
 .textlink{display:block;margin:8px auto 0;min-height:44px;padding:0 8px;background:none;border:0;color:var(--muted);font-size:.95rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .dir p{margin-top:6px}
@@ -173,7 +174,7 @@ function dbg(name,state){
   var r=document.createElement('div');r.textContent=name+' · '+state;r.setAttribute('data-ev',name);d.appendChild(r);
 }
 var EVENTS={pretest_start:'pos_pretest_start',pretest_done:'pos_pretest_done',trial_click:'pos_trial_click',l1_done:'pos_l1_done',day17_click:'pos_day17_click',l2_click:'pos_l2_click',l2_done:'pos_l2_done',
-  view:'pos_view',line_click:'pos_line_click'};   // l2_done 只在 l2.html 使用
+  view:'pos_view',line_click:'pos_line_click',plan_view:'pos_plan_view',plan_click:'pos_plan_click'};   // plan_*：前測結果頁的完整方案卡片（曝光＝卡片至少一半出現在畫面上）   // l2_done 只在 l2.html 使用
 /* 前測推薦課程：曝光 pos_rec_l{1,2,3}_seen（按鈕至少一半出現在畫面上）、點擊 pos_rec_l{1,2,3}_click（只算推薦的那顆主按鈕） */
 var LINE_URL='https://line.me/R/ti/p/@419zbhxy';   // 官方 LINE（和主站購買視窗相同）
 function logEvent(name){
@@ -416,6 +417,56 @@ function lessonNote(R,rec){   // 按鈕上方的課程說明（一行），不�
     return '推薦：第 1 課・'+LESSONS[1].name+'（示範 4 比較「描述主詞」和「描述動作」）';
   return '推薦：第 '+rec+' 課・'+LESSONS[rec].name;
 }
+/* ---------- 完整方案卡片（12/26 指令 4）：價格與期限一律由商品資料（Supabase products，只回傳上架商品）取得；
+   讀不到、沒有、或不只一個期間制方案時不顯示價格，不寫死金額。不提供估分、保證進步或退款承諾。 ---------- */
+var PLAN_ITEMS=['14 天弱點修復計畫','30 天個人化學習路線','完整閱讀練習與詳解','3 回閱讀模擬試題','詞性小課完整內容','錯題複習與學習進度追蹤'];
+function planWeakList(R){
+  if(R.weak.length)return R.weak.slice(0,3).map(function(x){return CAT[x.c]});
+  if(R.unsure.length)return R.unsure.slice(0,3).map(function(x){return CAT[x.c]+'（答對但不確定）'});
+  return ['作答速度與細節（這次 15 題都答對且有把握）'];
+}
+function planCardHTML(R){
+  return '<div class="sheet plan-card" id="planCard"><h3>想一次補齊？完整方案</h3>'+
+    '<p class="fine">Score Rescue 多益救分計畫</p>'+
+    '<h4>目前可補強的弱點</h4><ul id="planWeak">'+planWeakList(R).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'+
+    '<h4>完整方案提供的學習內容</h4><ul id="planItems">'+PLAN_ITEMS.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'+
+    '<p class="plan-price" id="planPrice" hidden></p><p class="fine" id="planPriceNote">方案資料載入中…</p>'+
+    '<a class="btn line" id="planLink" href="../#pricing">查看完整方案</a></div>';
+}
+var posPlan=null;   // {price, days}：讀到且只有一個上架期間制方案時才有值
+function loadPosPlan(){
+  var done=function(p){
+    posPlan=p;
+    var pr=h('planPrice'),nt=h('planPriceNote');if(!pr||!nt)return;
+    if(p){pr.textContent='NT$'+p.price+'／'+p.days+' 天';pr.hidden=false;nt.textContent='一次付款，使用 '+p.days+' 天。到期自行續購，不自動扣款。'}
+    else{pr.hidden=true;pr.textContent='';nt.textContent='方案價格與期限請見完整方案頁。'}
+  };
+  if(DEBUG){done(null);return Promise.resolve()}
+  return (sbReady||initSb()).then(function(){
+    if(!sb)return null;
+    return Promise.race([sb.from('products').select('code,kind,title,price,days').eq('family','toeic'),
+      new Promise(function(ok){setTimeout(function(){ok({error:{message:'timeout'}})},8000)})]);
+  }).then(function(r){
+    if(!r||r.error||!Array.isArray(r.data))return done(null);
+    var ps=r.data.filter(function(x){return x.kind==='period'&&x.days>0&&x.price>0});
+    done(ps.length===1?{price:ps[0].price,days:ps[0].days}:null);
+  },function(){done(null)});
+}
+function bindPlanCard(){
+  var a=h('planLink');if(!a)return;
+  a.addEventListener('click',function(e){
+    e.preventDefault();var href=this.getAttribute('href'),went=false;
+    function goNow(){if(!went){went=true;location.href=href}}
+    if(DEBUG){logEvent(EVENTS.plan_click);dbg('（debug 模式不跳轉）','');return}
+    logEvent(EVENTS.plan_click).then(goNow);setTimeout(goNow,900);
+  });
+  var card=h('planCard');
+  if(!('IntersectionObserver' in window)){logEvent(EVENTS.plan_view);return}
+  var ob=new IntersectionObserver(function(es){
+    if(es.some(function(e){return e.isIntersecting&&e.intersectionRatio>=0.5})){logEvent(EVENTS.plan_view);ob.disconnect()}
+  },{threshold:[0.5]});
+  ob.observe(card);
+}
 function viewResult(){
   prog(null);
   var R=analyze(),total=0,rec=recLesson(R);
@@ -461,6 +512,7 @@ function viewResult(){
     '<div class="sheet"><h3>各類作答情況</h3><table class="tbl"><thead><tr><th>類別</th><th>答對</th></tr></thead><tbody>'+rows+'</tbody></table>'+
       '<p class="fine" style="margin-top:8px">每類只有 2～3 題，只能當作初步線索。</p></div>'+
     '<details class="sheet more"><summary>看每一題的答案與判斷</summary>'+review+'</details>'+
+    planCardHTML(R)+
     '<div class="sheet"><h3>有問題想問老師？</h3><p style="margin-top:6px">可以加官方 LINE 問題目或學習方式（選擇性，不加也能繼續免費試學）。</p>'+
       '<div style="margin-top:12px"><a class="btn line" id="lineQ" href="'+LINE_URL+'" target="_blank" rel="noopener">加官方 LINE 問老師</a></div></div>'+
   '</div>');
@@ -472,6 +524,7 @@ function viewResult(){
     logEvent('pos_rec_l'+rec+'_click').then(goNow);setTimeout(goNow,900);
   });
   h('lineQ').addEventListener('click',function(){logEvent(EVENTS.line_click)});   // 新分頁開啟，不擋跳轉
+  bindPlanCard();loadPosPlan();
   var recBtn=h('recLesson')||h('trial');   // 推薦的主按鈕
   if(!('IntersectionObserver' in window)){logEvent('pos_rec_l'+rec+'_seen');return}
   var ob=new IntersectionObserver(function(es){
