@@ -135,3 +135,53 @@ def test_shots_pos_result_before_after(browser, dev):
     p.wait_for_function("document.getElementById('planPriceNote').textContent.includes('請見完整方案頁')")
     _shot(p, '#planCard', '4-after-pos-plan-card-no-products-' + dev)
     ctx.close()
+
+
+# ---------- 第二批：30 天路線付費題目由伺服器保護（題目是測試用假題，不是正式題目） ----------
+
+def _b2_open(browser, size, sbk):
+    from test_batch2_plan import plan_day
+    ctx = browser.new_context(viewport={'width': size[0], 'height': size[1]})
+    ctx.add_init_script('window.__SBK=%s;' % json.dumps(sbk))
+    ctx.route('**/supabase-js@2*', lambda r: r.fulfill(status=200, content_type='application/javascript', body=STUB))
+    p = ctx.new_page()
+    p.goto(TEST_PAGE.as_uri())
+    p.wait_for_function('window.__t&&window.__t.S')
+    p.wait_for_timeout(500)
+    return ctx, p, plan_day
+
+
+def _view(p, name):
+    pathlib.Path(OUT).mkdir(parents=True, exist_ok=True)
+    p.evaluate('()=>window.scrollTo(0,0)')
+    p.wait_for_timeout(300)
+    p.screenshot(path=str(pathlib.Path(OUT) / (name + '.png')))
+
+
+@pytest.mark.parametrize('dev', list(SIZES))
+def test_shots_batch2_plan(browser, dev):
+    from test_batch2_plan import SYN, paid_sbk
+    size = SIZES[dev]
+    # 1) 付費會員、私有題庫讀不到：Day 14 顯示等待與重試，不改用練習題
+    ctx, p, plan_day = _b2_open(browser, size, paid_sbk(files={}))
+    p.wait_for_function("__t.paidPlanState()==='fail'")
+    plan_day(p)
+    p.evaluate('()=>__t.startPlanDay(14,true)')
+    p.wait_for_selector('#planWait [data-act="planRetry"]')
+    _view(p, 'B2-day14-private-bank-unavailable-' + dev)
+    ctx.close()
+    # 2) 付費會員、私有題庫載入：Day 14 重測開始（保留題）
+    ctx, p, plan_day = _b2_open(browser, size, paid_sbk())
+    p.wait_for_function("__t.paidPlanState()==='ok'")
+    plan_day(p)
+    p.evaluate('()=>__t.startPlanDay(14,true)')
+    p.wait_for_function("!!__t.getR()&&__t.getR().mode==='diag'")
+    _view(p, 'B2-day14-retest-paid-' + dev)
+    ctx.close()
+    # 3) 登入未付費：Day 8 起鎖住（伺服器回 403，不合併付費題目）
+    ctx, p, plan_day = _b2_open(browser, size, {'paid': False, 'files': {'plan.json': SYN}})
+    plan_day(p)
+    p.evaluate('()=>{__t.S.daysDone={};__t.startPlanDay(8,true)}')
+    p.wait_for_timeout(300)
+    _view(p, 'B2-day8-locked-free-member-' + dev)
+    ctx.close()
