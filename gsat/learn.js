@@ -104,8 +104,15 @@ window.GSATLearn = (function () {
       box.append(h('div', { class: 'tscroll' }, tb));
       if (o.limit && x.records.length > o.limit) box.append(h('p', { class: 'fine' }, '只列出最近 ' + o.limit + ' 筆;完整紀錄請看單字頁。'));
     } else box.append(h('p', { class: 'notice info' }, '歷屆題庫中沒有已確認的出現紀錄。'));
-    if (x.review.length) box.append(h('details', { class: 'pend', 'data-role': 'review' }, h('summary', {}, '另有 ' + x.review.length + ' 筆待審核(詞性或字義無法由程式判斷,尚未計入上面的次數)'),
-      h('ul', {}, x.review.map(r => h('li', {}, r.y + ' ' + (TYPE[r.t] || r.t) + ' ' + (r.n != null ? '第 ' + r.n + ' 題' : '題組') + ' ' + r.loc + ':' + r.f.join(' / ') + (r.r === 'pos' ? '(詞性有疑義:' + (e.amb[r.f[0].toLowerCase()] || '') + ')' : '(位於連字號複合詞內)'))))));
+    // 待審核紀錄的個別說明。索引的 r='pos' 同時用於「詞性有疑義」與「新詞條尚未人工確認」，所以只有實際命中的詞形真的有 amb 說明時才說「詞性有疑義」，
+    // 否則一律說「尚未確認此筆出現紀錄」（不捏造 amb、不顯示空白說明）。詞條內容已簽核不代表這筆歷屆出現紀錄已確認。
+    const pendNote = (r, e) => {
+      if (r.r === 'compound') return '(位於連字號複合詞內)';
+      const amb = (r.r === 'pos' && e.amb && Array.isArray(r.f)) ? r.f.map(f => e.amb[String(f).toLowerCase()]).find(t => typeof t === 'string' && t.trim()) : null;
+      return amb ? '(詞性有疑義:' + amb.trim() + ')' : '(尚未確認此筆出現紀錄)';
+    };
+    if (x.review.length) box.append(h('details', { class: 'pend', 'data-role': 'review' }, h('summary', {}, '另有 ' + x.review.length + ' 筆待審核紀錄（尚未計入已確認次數）'),
+      h('ul', {}, x.review.map(r => h('li', {}, r.y + ' ' + (TYPE[r.t] || r.t) + ' ' + (r.n != null ? '第 ' + r.n + ' 題' : '題組') + ' ' + r.loc + ':' + r.f.join(' / ') + pendNote(r, e))))));
     if (!o.limit) {
       const fam = (V.families[e.family] || { members: [] }).members.filter(m => m !== id);
       if (fam.length) box.append(h('div', { class: 'sub' }, '同字族其他單字的出現紀錄(各自計算,不併入上面的次數)'), h('ul', { class: 'fam', 'data-role': 'family-counts' }, fam.map(m => { const c = counts(m);
@@ -225,7 +232,7 @@ window.GSATLearn = (function () {
       if (!hit.length) list.append(h('p', { class: 'notice info' }, '沒有符合的單字。'));
     }
     q.addEventListener('input', draw); draw();
-    root.append(q, list, h('p', { class: 'fine mt' }, IDX() ? '右側數字是歷屆「已確認」出現次數(詞性有疑義的比對尚未計入)。' : '歷屆出現次數需要歷屆試題資料,目前沒有提供。'));
+    root.append(q, list, h('p', { class: 'fine mt' }, IDX() ? '右側數字是歷屆「已確認」出現次數(待審核的紀錄尚未計入)。' : '歷屆出現次數需要歷屆試題資料,目前沒有提供。'));
     return root;
   }
 
