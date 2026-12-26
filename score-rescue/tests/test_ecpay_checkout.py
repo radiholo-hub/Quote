@@ -296,7 +296,8 @@ def test_period_start_while_loading_no_permanent_no_checkout(pages):
 
 def test_legacy_start_products_fail_keeps_current_copy_but_blocks_online_checkout(pages):
     """現況（只有永久方案）讀不到商品：文案維持現況（屬實），但線上建單要等商品確認"""
-    app = pages(True, sb={'fail': ['products']})
+    # 12/26 setup：起始狀態預設改為 period（第一階段上架），本案例驗的是 legacy 起始，明確指定
+    app = pages(True, sb={'fail': ['products']}, sale_start='legacy')
     app.page.wait_for_timeout(300)
     assert '永久使用' in app.page.inner_text('#planTerms')
     open_buy(app)

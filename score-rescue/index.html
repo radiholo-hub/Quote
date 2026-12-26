@@ -768,10 +768,10 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
         </article>
         <article class="plan hot">
           <span class="badge" id="promoBadge">開賣優惠</span>
-          <h3>完整方案</h3>
+          <h3 id="paidPlanTitle">完整方案</h3>
           <p class="price" data-price>NT$399</p>
           <p class="desc" id="promoDesc">開賣優惠價，至 11/30 止；12/1 起恢復 NT$499。</p>
-          <ul><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li id="planTerms">一次買斷、永久使用、不用月費，不自動續訂</li></ul>
+          <ul id="paidPlanList"><li>詞性小課第 4～7 課：V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞</li><li>依診斷結果排出的 30 天個人化路線</li><li>3 回閱讀模考的完整逐題詳解（第 1 回免費作答，再加第 2、3 回）</li><li id="planTerms">一次買斷、永久使用、不用月費，不自動續訂</li></ul>
           <details class="more plan-more"><summary>看方案完整內容</summary><ul><li>八大弱點全部輪一遍；一般練習日安排 5–20 題，Day 14、30 各有 30 題重測，可依自己的步調完成。</li><li>錯題回顧、閱讀理解、限時混合、期中與總檢測</li><li>新題足夠時可繼續同類加練；符合條件時，可挑戰高一級題目</li><li>每題詳解＋中文翻譯＋發音</li><li>詞性小課結業測驗（製作中）</li></ul></details>
           <button class="btn fire" data-modal="30" id="planBuyBtn">轉帳購買完整方案</button>
         </article>
@@ -1170,20 +1170,38 @@ function promoDate(){const d=PRICE.promoEnd.split('-');return +d[1]+'/'+(+d[2])}
 function restoreDate(){const d=new Date(PRICE.promoEnd+'T12:00:00+08:00');d.setUTCDate(d.getUTCDate()+1);return (d.getUTCMonth()+1)+'/'+d.getUTCDate()}   // 優惠結束隔天（台灣時間）
 /* ---------- 銷售文案（12/20）：依目前上架的商品決定，期間制上架後不再承諾「永久」 ----------
    SALE：legacy（只有永久方案上架＝現況）｜period（期間制上架）｜loading（還沒讀到商品）｜error（讀不到，或沒有可買的方案）
-   SALE_START＝讀到商品前的起始狀態（同步、不需等網路）：現在是 legacy；正式啟用期間制時，和商品上架同一次改成 'period'。
+   SALE_START＝讀到商品前的起始狀態（同步、不需等網路）：12/26 起為 'period'（與測試專案商品上架 toeic_90 同步；正式專案商品上架前不得部署）。
    讀到商品後一律以資料庫為準。period 起始時讀不到商品 → 中性文案（不顯示價格、不寫永久），也不能線上建單。 */
-var SALE_START=window.__SALE_START__||'legacy';   // __SALE_START__ 只給自動測試覆寫
+var SALE_START=window.__SALE_START__||'period';   // __SALE_START__ 只給自動測試覆寫
 var SALE=SALE_START==='period'?'loading':'legacy',saleKnown=false;
 function minPlan(){return Math.min.apply(null,PLANS.map(p=>p.price))}
+/* 第一階段只上架一個期間制方案（toeic_90：Score Rescue 多益救分計畫 NT$499／90 天）：只有一個方案時顯示確切價格與期限、核准的方案內容 */
+function singlePlan(){return SALE==='period'&&PLANS.length===1?PLANS[0]:null}
+function planName(){const p=singlePlan();return p?p.title:'完整方案'}
+const PLAN_ITEMS_LB=['14 天弱點修復計畫','30 天個人化學習路線','完整閱讀練習與詳解','3 回閱讀模擬試題','詞性小課完整內容','錯題複習與學習進度追蹤'];
+let planCardOrig=null;   // 方案卡片原本的名稱與內容（不是單一期間制方案時還原）
 function saleCopyMode(){return SALE==='period'?'period':SALE==='legacy'||(!saleKnown&&SALE_START==='legacy')||(SALE==='error'&&SALE_START==='legacy')?'legacy':'neutral'}
 function canCheckout(){return saleKnown&&(SALE==='legacy'||SALE==='period')}
 function planListText(){return PLANS.map(p=>p.days+' 天 NT$'+p.price).join('／')}
-function priceLabel(){const m=saleCopyMode();if(m==='period')return 'NT$'+minPlan()+' 起';if(m==='legacy')return 'NT$'+priceNow().now;return ''}
-function termsShort(){const m=saleCopyMode();if(m==='period')return PLANS.map(p=>p.days+' 天').join('／')+'・一次付款・不自動續訂';if(m==='legacy'){const pr=priceNow();return (pr.promo?'開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'・':'')+'一次付費・沒有自動續訂'}return '不自動續訂'}
+function priceLabel(){const m=saleCopyMode(),one=singlePlan();if(m==='period')return one?'NT$'+one.price:'NT$'+minPlan()+' 起';if(m==='legacy')return 'NT$'+priceNow().now;return ''}
+function termsShort(){const m=saleCopyMode(),one=singlePlan();if(m==='period'&&one)return one.days+' 天完整使用權・一次付款・不自動扣款';if(m==='period')return PLANS.map(p=>p.days+' 天').join('／')+'・一次付款・不自動續訂';if(m==='legacy'){const pr=priceNow();return (pr.promo?'開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'・':'')+'一次付費・沒有自動續訂'}return '不自動續訂'}
 const NEUTRAL_MSG={loading:'方案資料載入中…',error:'方案資料暫時讀不到，請重新整理頁面；或加官方 LINE 詢問目前方案與金額。'};
 function refreshPrices(){
-  const m=saleCopyMode(),d=$('#promoDesc'),g=$('#promoBadge'),t=$('#planTerms'),n=$('#planNote');
-  if(m==='period'){
+  const m=saleCopyMode(),d=$('#promoDesc'),g=$('#promoBadge'),t=$('#planTerms'),n=$('#planNote'),one=singlePlan();
+  const pt=$('#paidPlanTitle'),pl=$('#paidPlanList');
+  if(pt&&pl&&!planCardOrig)planCardOrig={title:pt.textContent,list:pl.innerHTML};
+  if(pt&&pl&&planCardOrig){
+    if(one){pt.textContent=one.title;pl.innerHTML='';PLAN_ITEMS_LB.forEach(x=>{const li=document.createElement('li');li.textContent=x;pl.appendChild(li)})}
+    else{pt.textContent=planCardOrig.title;pl.innerHTML=planCardOrig.list}
+  }
+  if(m==='period'&&one){
+    $$('[data-price]').forEach(el=>{el.textContent='NT$'+one.price});
+    if(d)d.textContent='NT$'+one.price+'｜'+one.days+' 天完整使用權';
+    if(g)g.textContent='最適合第一次衝分';
+    if(t)t.textContent='一次付款，使用 '+one.days+' 天。到期自行續購，不自動扣款。';
+    if(n)n.textContent=ECPAY_ON?'可用信用卡或 ATM 線上付款，付款完成後，登入的帳號會自動開通；也可以轉帳後加官方 LINE 回報。'
+      :'目前採轉帳付款，轉帳後加官方 LINE 回報，並告訴我們你要用來登入的 Email；我們登記後，你用那個 Email 登入就會自動解鎖，通常數小時內處理。';
+  }else if(m==='period'){
     $$('[data-price]').forEach(el=>{el.textContent='NT$'+minPlan()+' 起'});
     if(d)d.textContent=planListText()+'。功能完全相同，只差使用期限。';
     if(g)g.textContent='最適合第一次衝分';
@@ -1209,7 +1227,8 @@ function refreshPrices(){
   $$('[data-price-paren]').forEach(el=>{const p=priceLabel();el.textContent=p?'（'+p+(m==='legacy'&&priceNow().promo?' 限時特價':'')+'）':''});
   $$('[data-terms]').forEach(el=>{el.textContent=termsShort()});
   const lf=$('#lineFine');
-  if(lf)lf.textContent=m==='period'?'加好友後傳：轉帳後五碼 ＋ 購買的方案（'+PLANS.map(p=>p.days+' 天').join(' 或 ')+'）＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。'
+  if(lf)lf.textContent=m==='period'&&one?'加好友後傳：轉帳後五碼 ＋ 購買的方案（'+one.title+' '+one.days+' 天）＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。'
+    :m==='period'?'加好友後傳：轉帳後五碼 ＋ 購買的方案（'+PLANS.map(p=>p.days+' 天').join(' 或 ')+'）＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。'
     :'加好友後傳：轉帳後五碼 ＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。';
   renderEntNote();
 }
@@ -1311,9 +1330,9 @@ function renderEntNote(){
   if(pn){const on=S.paid&&paidVia==='server'&&paidPermanent;pn.hidden=!on;if(on)pn.textContent='你是完整方案永久會員（早期購買），權益不受方案調整影響，不需要續購。'}
   const n=$('#entNote'),b=$('#entBanner');
   const on=S.paid&&paidVia==='server'&&paidUntil>Date.now();
-  if(n){n.hidden=!on;if(on)n.textContent='你的完整方案使用到 '+twDay(paidUntil)+'（剩 '+daysLeft(paidUntil)+' 天）。到期後恢復免費會員，學習紀錄都會保留；不會自動扣款，要續用再自己續購，天數會接在到期日之後。'}
+  if(n){n.hidden=!on;if(on)n.textContent='你的'+(singlePlan()?' '+planName()+' ':'完整方案')+'使用到 '+twDay(paidUntil)+'（剩 '+daysLeft(paidUntil)+' 天）。到期後恢復免費會員，學習紀錄都會保留；不會自動扣款，要續用再自己續購，天數會接在到期日之後。'}
   if(b){const soon=on&&daysLeft(paidUntil)<=7;b.hidden=!soon;
-    if(soon){b.textContent='你的完整方案將在 '+twDay(paidUntil)+' 到期（剩 '+daysLeft(paidUntil)+' 天）。';
+    if(soon){b.textContent='你的'+(singlePlan()?' '+planName()+' ':'完整方案')+'將在 '+twDay(paidUntil)+' 到期（剩 '+daysLeft(paidUntil)+' 天）。';
       const k=document.createElement('button');k.className='btn';k.type='button';k.dataset.modal='renew';k.textContent='續購';b.appendChild(k)}}
 }
 const PAY_NOTE_FALLBACK='目前無法確認付費狀態，暫時沿用上次驗證結果，付費功能可使用至 {until}。恢復連線後會自動重新確認。';
@@ -2993,6 +3012,7 @@ function openModal(plan){
   lastFocus=document.activeElement;
   logEvent('buy_modal_open');const pr=priceNow(),m=saleCopyMode();
   $('#mPlan').textContent=paidPermanent&&S.paid?'你是完整方案永久會員，不需要購買。'
+    :m==='period'&&singlePlan()?singlePlan().title+' · NT$'+singlePlan().price+'｜'+singlePlan().days+' 天完整使用權。一次付款，使用 '+singlePlan().days+' 天；到期自行續購，不自動扣款'
     :m==='period'?'完整方案 · '+planListText()+'，一次付款，不自動續訂'
     :m==='legacy'?'完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'）':'')
     :(NEUTRAL_MSG[SALE]||NEUTRAL_MSG.loading);
@@ -3003,7 +3023,7 @@ function openModal(plan){
   $('#payOnline').hidden=!ECPAY_ON;
   renderPayPlans(plan);
   if(ECPAY_ON){$('#payAgree').checked=false;$('#payOnlineBtn').disabled=!canCheckout();if(!canCheckout())payOnlineMsg(NEUTRAL_MSG[SALE==='error'?'error':'loading'])}
-  if(ECPAY_ON){$('#mTitle').textContent='購買完整方案';$('#mLead').textContent='線上付款完成後自動開通；也可以轉帳後加官方 LINE 回報。'}
+  if(ECPAY_ON){$('#mTitle').textContent='購買'+(singlePlan()?' '+planName():'完整方案');$('#mLead').textContent='線上付款完成後自動開通；也可以轉帳後加官方 LINE 回報。'}
   $('#modal').hidden=false;
   $('#mClose').focus();
 }
