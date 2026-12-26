@@ -1,31 +1,89 @@
 # 付費與使用統計設定(Supabase)
 
-## 方案
-只有一個付費方案:**完整方案**(內含 30 天個人化學習路線;買斷、永久、不自動續訂,沒有 30 天使用期限)。
-- 免費:診斷、所有錯題的完整解析、3 題補強、Day 1–7(Day 7 為錯題回顧)、Day 1 免費加練一次(需有足夠新題)。
-- 付費(登入的 Email 在付費名單裡):Day 8–30 全部 + 3 份模擬試題 + 同類加練(新題足夠時)與挑戰練習(符合條件時)。
-- 價格在 `index.html` 最上面的 `PRICE`:
-  ```js
-  const PRICE={launch:399,regular:499,promoEnd:'2026-11-30'};
-  ```
-  優惠到 `promoEnd` 當天(台灣時間 23:59)為止,之後網站自動顯示 `regular`。要延長優惠或調價,改這三個數字即可。
-  (網站上的價格只是顯示;實際收款是你在 LINE 告訴買家的金額。)
+> **適用範圍（2026-12-26 更新）**：下面「90 天方案」各節適用於套用 `20261218000000_entitlements.sql` 與
+> `20261226053453_launch_b_90d.sql` 之後的資料庫。目前只有測試專案（score-rescue-test）套用；
+> 正式專案（score-rescue）套用前，正式站仍用最後一節「舊流程（正式專案套用前）」。
+> 每段 SQL 都在測試專案用測試帳號實際跑過（`supabase/tests/ops_handbook.test.sql`，跑完全部回滾，不留資料）。
 
-## 一次性設定
-1. Supabase 後台 → **SQL Editor** → New query,貼上 `supabase/setup.sql` 整段,按 Run。
-   (會跳出「destructive」提醒是因為檔案裡有 drop policy / drop trigger,正常。)
+## 方案（90 天）
+- 上架商品只有 `toeic_90`：**Score Rescue 多益救分計畫**，NT$499，使用 90 天，一次付款，不自動續訂、不自動扣款。
+- 價格、天數、是否上架都在資料表 `products`（網站只顯示，不決定金額）；網頁讀不到商品時不顯示價格，也不顯示轉帳帳號。
+- 到期前 7 天網站顯示續購提示；續購的 90 天接在原到期日之後。
+- 既有永久會員（舊「一次買斷」）權益保留：網站顯示永久會員說明，報價會回 `already`，不能再購買。
 
-## 賣出一個時
-1. 買家轉帳後在 LINE 回報:**轉帳後五碼 + 要用來登入的 Email**。
-2. 你確認到款後,到 Supabase → **Table Editor** → `paid_users` → **Insert row**,填:
-   - `email`:買家的 Email(大小寫沒關係,會自動轉小寫)
-   - `note`:備註,例如買家 LINE 名稱、金額、日期
-3. 告訴買家「已開通,用那個 Email 登入就會自動解鎖」。如果他已經在登入狀態,請他在計畫頁按「重新檢查」或重新整理。
+## 賣出一個時（人工轉帳開通）
+1. 買家轉帳後在 LINE 回報：**轉帳帳號末五碼 + 要用來登入的 Email**。請他先用這個 Email 在網站登入一次（開通要綁定帳號）。
+2. 核對銀行入帳（金額 NT$499、末五碼）。
+3. Supabase → **SQL Editor** 執行（把 Email 與備註換掉）：
+   ```sql
+   select * from public.ent_grant_manual('student@example.com', 'toeic_90', '轉帳 12/26 末五碼 12345');
+   ```
+   - `result = granted`：已開通，`ends_at` 是新的到期時間。
+   - `result = granted_flagged`：已開通（接在原到期日之後），但 30 分鐘內同一人買過同商品，訂單標記 `possible_duplicate`，請確認是不是重複付款。
+   - 出現 `no account for ...`：買家還沒用這個 Email 登入過，請他先登入一次再執行。
+   - 出現 `cannot grant ... already`：他是永久會員，不需要購買，請退回款項。
+   - 出現 `cannot grant ... no_product`：商品沒有上架或代碼打錯（只有 `toeic_90` 可開）。
+4. 告訴買家「已開通，用那個 Email 登入就會自動解鎖」；已在登入狀態的請他重新整理。
 
-**買家登入的 Email 必須和你登記的完全一致**,所以請他先確認要用哪個 Email。
+**不要再用 Table Editor 新增 `paid_users`**：套用新版資料庫後 `paid_users` 是檢視表，直接新增會被擋下並提示改用 `ent_grant_manual`。
 
-## 退款 / 收回
-Table Editor → `paid_users` → 刪除那一列。他下次登入(或重新整理)就會恢復成免費。
+## 查一位會員目前的資格
+```sql
+select product_code, kind, starts_at, ends_at, source, order_no, revoked_at, revoke_reason
+  from public.entitlements where email = lower('student@example.com') order by starts_at;
+```
+
+## 退款
+1. 先把錢退給買家：信用卡在綠界後台刷退；ATM 或轉帳以匯款退還。
+2. 找到訂單編號（人工轉帳是 `MT` 開頭）：
+   ```sql
+   select trade_no, amount, status, payment_type, paid_at, granted_at, review
+     from public.orders where email = lower('student@example.com') order by created_at desc;
+   ```
+3. 標記退款並撤銷那一段資格：
+   ```sql
+   select * from public.orders_mark_refunded('MT2612261200001234');
+   ```
+   - `revoked = true`：已撤銷；後面若有續購的期間，會自動往前接續。
+   - 有升級訂單時要先退升級那一筆（第一階段沒有升級）。
+   - 重複付款只退多付的那一筆：標記那一筆即可，其他期間不受影響。
+4. 用「查一位會員目前的資格」確認到期日正確。
+5. 舊永久會員（沒有訂單、只在舊付費名單）要退款時：`delete from public.paid_users where email = lower('student@example.com');`
+   這會撤銷這個 Email **所有人工開通的資格**（舊名單、手動、轉帳訂單），並把他的轉帳訂單都標記為已退款；線上付款的資格不受影響。
+   他若同時有 90 天轉帳訂單，請改用 `orders_mark_refunded` 逐筆處理；執行前先用「查一位會員目前的資格」確認。
+
+## 每日對帳（建議每天一次）
+1. 已付款但還沒開通（應為 0；有的話先查原因再處理）：
+   ```sql
+   select trade_no, amount, payment_type, paid_at, review from public.orders
+    where status = 'paid' and granted_at is null order by paid_at;
+   ```
+2. 需要人工判斷的訂單（重複付款、可能重複、升級無效、需人工處理）：
+   ```sql
+   select trade_no, amount, payment_type, review, paid_at from public.orders
+    where review is not null and status = 'paid' order by paid_at;
+   ```
+3. 綠界金額不符（應為 0）：
+   ```sql
+   select trade_no, amount, rtn_code, created_at from public.orders where status = 'amount_mismatch';
+   ```
+4. 前一天確認收款與銀行或綠界明細逐筆核對（台灣時間；不含綠界模擬付款）：
+   ```sql
+   select trade_no, amount, payment_type, paid_at at time zone 'Asia/Taipei' as paid_tw, status
+     from public.orders
+    where status in ('paid', 'refunded') and paid_at is not null and coalesce(simulate_paid, false) = false
+      and (paid_at at time zone 'Asia/Taipei')::date = (now() at time zone 'Asia/Taipei')::date - 1
+    order by paid_at;
+   ```
+5. 期間合計（線上付款、人工轉帳、開通、退款、淨收款分開）：`supabase/queries/score_rescue_funnel.sql` 第二段。
+
+查詢結果含 Email 時只在 SQL Editor 看，不要截圖外傳或貼到聊天群組。
+
+## 舊流程（正式專案套用前）
+正式專案目前仍是舊資料庫（沒有 `products`、`orders`、`entitlements`）：
+- 開通：Supabase → **Table Editor** → `paid_users` → **Insert row**，填 `email`（買家登入的 Email）與 `note`。
+- 退款／收回：Table Editor → `paid_users` → 刪除那一列，他下次登入或重新整理就恢復免費。
+- 正式套用新版資料庫之後，改用上面的 90 天流程，不要再新增 `paid_users`。
 
 ## 看使用統計
 SQL Editor 執行:
