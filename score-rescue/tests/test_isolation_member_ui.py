@@ -70,7 +70,13 @@ def days(p):
     return p.evaluate('()=>Object.keys(__t.S.daysDone||{}).sort((a,b)=>a-b).map(Number)')
 
 
+RES_JS = """()=>{const t=__t,S=t.S;if(S.res)return;const qs=t.PBANK.filter((q,i)=>i%15===0).slice(0,30);
+  S.diag={qs:qs,ans:qs.map(q=>(q.a+1)%4),times:qs.map(()=>20),unsure:[],level:2};S.res=t.analyze(S.diag);S.res.at=1;S.planOrder=S.res.ranked.map(x=>x.t)}"""
+
+
 def mark(p, ds):
+    """建立診斷結果（網站只在有診斷結果時讀回完成天數）並標記完成的天數後存檔。"""
+    p.evaluate(RES_JS)
     p.evaluate("ds=>{ds.forEach(d=>{__t.S.daysDone[d]=true});__t.save()}", ds)
 
 
@@ -188,9 +194,17 @@ def test_declined_guest_records_are_not_asked_again_for_that_account(opn):
     assert p.evaluate("()=>document.getElementById('adoptBox').hidden") and days(p) == []
 
 
+def _real_blob(opn, ds):
+    """在訪客頁用網站本身產生一份真實格式的紀錄（含診斷結果）。"""
+    g = opn({'user': None})
+    mark(g, ds)
+    return stored(g, KEY)
+
+
 def test_legacy_records_of_a_logged_in_member_are_kept_once(opn):
     """升級前（紀錄未分帳號）登入中的會員：舊紀錄移到該帳號，不清空其他 localStorage。"""
-    blob = {'savedAt': 3, 'daysDone': {'1': True, '2': True}, 'seen': {'5': 1}}
+    blob = _real_blob(opn, [1, 2])
+    blob.pop('owner', None)                                    # 升級前的紀錄沒有 owner
     init = ("if(!sessionStorage.getItem('__s')){sessionStorage.setItem('__s','1');localStorage.setItem('%s',%s);"
             "localStorage.setItem('%s',JSON.stringify({user:{id:'1',email:'a@b.c'}}));localStorage.setItem('sr_pos_done_1','1')}"
             % (KEY, json.dumps(json.dumps(blob)), SB_TOKEN_KEY))
@@ -203,7 +217,8 @@ def test_legacy_records_of_a_logged_in_member_are_kept_once(opn):
 
 
 def test_new_style_guest_records_are_never_claimed_automatically(opn):
-    blob = {'owner': 'guest', 'savedAt': 3, 'daysDone': {'1': True}}
+    blob = _real_blob(opn, [1])
+    assert blob['owner'] == 'guest'
     init = ("if(!sessionStorage.getItem('__s')){sessionStorage.setItem('__s','1');localStorage.setItem('%s',%s);"
             "localStorage.setItem('%s',JSON.stringify({user:{id:'1',email:'a@b.c'}}))}" % (KEY, json.dumps(json.dumps(blob)), SB_TOKEN_KEY))
     p = opn({'user': A}, init=init)
@@ -212,9 +227,15 @@ def test_new_style_guest_records_are_never_claimed_automatically(opn):
 
 def test_switch_during_sync_never_writes_old_accounts_cloud_into_new_account(opn):
     """同步途中切換帳號：前一個帳號晚到的雲端進度丟棄，不寫進新帳號。"""
-    cloud = {'1': {'v': 1, 'savedAt': 9e12, 'daysDone': {str(d): True for d in range(1, 11)}}}
-    p = opn({'user': A, 'cloud': cloud, 'progressDelay': 1500})
-    login(p, B)
+    blob = {'v': 1, 'savedAt': 9e12, 'diag': None, 'res': None, 'daysDone': {str(d): True for d in range(1, 11)}}
+    p = opn({'user': None})
+    p.evaluate(RES_JS)
+    res = p.evaluate("()=>({diag:__t.S.diag,res:__t.S.res})")
+    blob.update(res)
+    p.evaluate("()=>{__t.S.diag=null;__t.S.res=null}")
+    p.evaluate("b=>{window.__SBK.cloud={'1':b};window.__SBK.progressDelay=1500}", blob)
+    login(p, A)                                               # A 的雲端進度 1.5 秒後才到
+    login(p, B)                                               # 還沒到就換成 B
     p.wait_for_timeout(2200)
     assert days(p) == [] and stored(p, KEY + '.u.2') is None
     login(p, A)
@@ -254,13 +275,16 @@ def test_same_account_other_tab_progress_shows_here(opn, browser):
         ctx.close()
 
 
-def test_offline_reload_reads_own_account_records(browser):
+def test_offline_reload_reads_own_account_records(opn, browser):
     """離線（登入程式載入不到）重新整理：依這台裝置保存的登入帳號讀那個帳號的紀錄，不讀訪客紀錄。"""
+    mine = _real_blob(opn, [1, 2])
+    mine['owner'] = '1'
+    guest = _real_blob(opn, [1])
     ctx = browser.new_context(viewport={'width': 390, 'height': 844})
     ctx.add_init_script("if(!sessionStorage.getItem('__s')){sessionStorage.setItem('__s','1');"
                         "localStorage.setItem('%s',JSON.stringify({user:{id:'1',email:'a@b.c'}}));"
-                        "localStorage.setItem('%s.u.1',JSON.stringify({owner:'1',savedAt:2,daysDone:{'1':true,'2':true}}));"
-                        "localStorage.setItem('%s',JSON.stringify({owner:'guest',savedAt:2,daysDone:{'1':true}}))}" % (SB_TOKEN_KEY, KEY, KEY))
+                        "localStorage.setItem('%s.u.1',%s);localStorage.setItem('%s',%s)}"
+                        % (SB_TOKEN_KEY, KEY, json.dumps(json.dumps(mine)), KEY, json.dumps(json.dumps(guest))))
     ctx.route('**/supabase-js@2*', lambda r: r.abort())
     try:
         p = ctx.new_page()
@@ -349,7 +373,9 @@ def test_result_page_updates_when_paid_status_arrives_late(opn):
     p = opn({'user': A, 'paid': False, 'products': LB_PLANS})
     p.wait_for_timeout(300)
     _result(p)
-    p.evaluate("()=>{Object.assign(window.__SBK,{paid:true,paidRow:{email:'a@b.c',permanent:true,ends_at:null}});return __t.fetchPaid()}")
+    p.evaluate("()=>{Object.assign(window.__SBK,{paid:true,paidRow:{email:'a@b.c',permanent:true,ends_at:null}})}")
+    p.wait_for_timeout(15500)                                 # 重新確認的最短間隔 15 秒（網站既有規則）
+    p.evaluate("()=>document.dispatchEvent(new Event('visibilitychange'))")   # 回到前景時重新確認
     p.wait_for_function("document.querySelectorAll('#resRoad li.lock').length===0")
     assert p.locator('#resPlanBtn').count() == 0
 
