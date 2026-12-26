@@ -1179,7 +1179,7 @@ function minPlan(){return Math.min.apply(null,PLANS.map(p=>p.price))}
 function singlePlan(){return SALE==='period'&&PLANS.length===1?PLANS[0]:null}
 function planName(){const p=singlePlan();return p?p.title:'完整方案'}
 const PLAN_ITEMS_LB=['14 天弱點修復計畫','30 天個人化學習路線','完整閱讀練習與詳解','3 回閱讀模擬試題','詞性小課完整內容','錯題複習與學習進度追蹤'];
-let planCardOrig=null;   // 方案卡片原本的名稱與內容（不是單一期間制方案時還原）
+let planCardOrig=null,planCardMode='';   // 方案卡片原本的名稱與項目（不含 #planTerms）；不是單一期間制方案時還原
 function saleCopyMode(){return SALE==='period'?'period':SALE==='legacy'||(!saleKnown&&SALE_START==='legacy')||(SALE==='error'&&SALE_START==='legacy')?'legacy':'neutral'}
 function canCheckout(){return saleKnown&&(SALE==='legacy'||SALE==='period')}
 function planListText(){return PLANS.map(p=>p.days+' 天 NT$'+p.price).join('／')}
@@ -1189,10 +1189,13 @@ const NEUTRAL_MSG={loading:'方案資料載入中…',error:'方案資料暫時�
 function refreshPrices(){
   const m=saleCopyMode(),d=$('#promoDesc'),g=$('#promoBadge'),t=$('#planTerms'),n=$('#planNote'),one=singlePlan();
   const pt=$('#paidPlanTitle'),pl=$('#paidPlanList');
-  if(pt&&pl&&!planCardOrig)planCardOrig={title:pt.textContent,list:pl.innerHTML};
-  if(pt&&pl&&planCardOrig){
-    if(one){pt.textContent=one.title;pl.innerHTML='';PLAN_ITEMS_LB.forEach(x=>{const li=document.createElement('li');li.textContent=x;pl.appendChild(li)})}
-    else{pt.textContent=planCardOrig.title;pl.innerHTML=planCardOrig.list}
+  if(pt&&pl&&!planCardOrig)planCardOrig={title:pt.textContent,items:[...pl.children].filter(li=>li.id!=='planTerms').map(li=>li.innerHTML)};
+  const cardMode=one?'single':'orig';
+  if(pt&&pl&&planCardOrig&&cardMode!==planCardMode){   // 只換項目，#planTerms（期限文字）保留在最後一項
+    planCardMode=cardMode;pt.textContent=one?one.title:planCardOrig.title;
+    [...pl.children].forEach(li=>{if(li.id!=='planTerms')li.remove()});
+    const terms=$('#planTerms',pl);
+    (one?PLAN_ITEMS_LB.map(x=>esc(x)):planCardOrig.items).forEach(h=>{const li=document.createElement('li');li.innerHTML=h;pl.insertBefore(li,terms)});
   }
   if(m==='period'&&one){
     $$('[data-price]').forEach(el=>{el.textContent='NT$'+one.price});

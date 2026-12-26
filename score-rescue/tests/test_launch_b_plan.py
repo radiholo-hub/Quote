@@ -44,7 +44,7 @@ def test_single_plan_card_shows_approved_copy(pages, on):
     assert app.page.inner_text('#paidPlanTitle') == 'Score Rescue 多益救分計畫'
     assert app.page.inner_text('#promoDesc') == 'NT$499｜90 天完整使用權'
     assert app.page.inner_text('#planTerms') == '一次付款，使用 90 天。到期自行續購，不自動扣款。'
-    assert app.page.locator('#paidPlanList li').all_inner_texts() == LB_ITEMS
+    assert app.page.locator('#paidPlanList li').all_inner_texts() == LB_ITEMS + ['一次付款，使用 90 天。到期自行續購，不自動扣款。']
     assert '起' not in app.page.inner_text('#pricing [data-price]')
     _assert_no_permanent(_all_sales_text(app))
 
