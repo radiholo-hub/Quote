@@ -70,20 +70,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch'
         env:
           SR_SHOTS: ${{ github.workspace }}/sr-shots
-        run: python3 -m pytest score-rescue/tests/test_zz_screenshots.py -q
-      # 審查工具若無法下載 artifact，可從執行紀錄取得截圖（base64，分段輸出；只在手動執行時）
-      - name: Print screenshots as base64 (manual runs only)
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          python3 - <<'PY'
-          import base64, pathlib
-          for f in sorted(pathlib.Path('sr-shots').glob('*.png')):
-              b = base64.b64encode(f.read_bytes()).decode()
-              print('SHOT-BEGIN %s %d' % (f.name, len(b)))
-              for i in range(0, len(b), 30000):
-                  print('SHOT-PART ' + b[i:i + 30000])
-              print('SHOT-END %s' % f.name)
-          PY
+        run: python3 -m pytest score-rescue/tests/test_zz_screenshots.py score-rescue/tests/test_mobile_plan_anchor.py -q
       - name: Upload screenshots
         if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4

@@ -495,6 +495,9 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .err{color:var(--fire-d);font-weight:700;font-size:.92rem;min-height:1.4em}
 .sent{margin-top:16px;padding:16px;border-radius:10px;background:var(--ok-soft);font-weight:700}
+.pay-gate{margin-top:16px;padding:16px;border-radius:12px;background:#fff8e6;border:1px solid #f1d58a}
+.pay-gate p{margin:0 0 12px;font-weight:600}
+.pay-gate .btn{width:100%}
 .pay-box{margin-top:16px;padding:16px;border-radius:12px;background:#f4f5f7;border:1px solid var(--line)}
 .pay-box.code{background:#fff4f1;border-color:#ffd2c4}
 .pay-h{font-weight:800;margin:0 0 8px}
@@ -969,7 +972,12 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       <p class="pay-h" style="margin-top:14px">或用轉帳付款</p>
     </div>
 
-    <div class="pay-box">
+    <div class="pay-gate" id="payGate" hidden>
+      <p id="payGateMsg"></p>
+      <button class="btn" type="button" id="payReload">重新載入方案</button>
+    </div>
+
+    <div class="pay-box" id="payBox">
       <p class="pay-h">轉帳資訊</p>
       <dl class="pay-grid">
         <dt>銀行</dt><dd id="payBank"></dd>
@@ -1234,6 +1242,7 @@ function refreshPrices(){
   if(lf)lf.textContent=m==='period'&&one?'加好友後傳：轉帳後五碼 ＋ 購買的方案（'+one.title+' '+one.days+' 天）＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。'
     :m==='period'?'加好友後傳：轉帳後五碼 ＋ 購買的方案（'+PLANS.map(p=>p.days+' 天').join(' 或 ')+'）＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。'
     :'加好友後傳：轉帳後五碼 ＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。';
+  if($('#modal')&&!$('#modal').hidden)updatePayGate();   // 視窗開著時讀到（或讀不到）商品，即時更新轉帳入口
   renderEntNote();
 }
 function coveredDays(){return S.paid?30:7}
@@ -3038,9 +3047,8 @@ function openModal(plan){
     :m==='legacy'?'完整方案 · NT$'+pr.now+'，一次付費'+(pr.promo?'（開賣優惠至 '+promoDate()+'，'+restoreDate()+' 起恢復 NT$'+PRICE.regular+'）':'')
     :(NEUTRAL_MSG[SALE]||NEUTRAL_MSG.loading);
   if(SALE==='error'||(!saleKnown&&SALE_START==='period'))loadPlans();   // 讀不到時再試一次
-  $('#payBank').textContent=PAY_INFO.bank;
-  $('#payAcct').textContent=PAY_INFO.acct;
   $('#lineBtn').href='https://line.me/R/ti/p/'+PAY_INFO.lineId;
+  updatePayGate();
   $('#payOnline').hidden=!ECPAY_ON;
   renderPayPlans(plan);
   if(ECPAY_ON){$('#payAgree').checked=false;$('#payOnlineBtn').disabled=!canCheckout();if(!canCheckout())payOnlineMsg(NEUTRAL_MSG[SALE==='error'?'error':'loading'])}
@@ -3049,8 +3057,30 @@ function openModal(plan){
   $('#mClose').focus();
 }
 function closeModal(){$('#modal').hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+/* 人工轉帳入口：商品資料載入中、讀取失敗或沒有可買的方案時，不顯示銀行帳號、不能複製帳號，
+   只留「重新載入方案」與「加官方 LINE 詢問」（避免依錯誤的方案或金額轉帳）。 */
+function payGateOpen(){return canCheckout()}
+function updatePayGate(){
+  const ok=payGateOpen(),box=$('#payBox'),gate=$('#payGate');if(!box||!gate)return;
+  box.hidden=!ok;gate.hidden=ok;
+  $('#payBank').textContent=ok?PAY_INFO.bank:'';
+  $('#payAcct').textContent=ok?PAY_INFO.acct:'';
+  const lb=$('#lineBtn'),lf=$('#lineFine'),ml=$('#mLead');
+  if(ok){
+    lb.textContent='轉帳後加官方 LINE 回報';
+    if(!ECPAY_ON&&ml)ml.textContent='轉帳後加官方 LINE 回報，我們確認到款即開通，通常數小時內處理完成。';
+  }else{
+    const msg=plansLoading?NEUTRAL_MSG.loading:(NEUTRAL_MSG[SALE]||NEUTRAL_MSG.loading);
+    $('#payGateMsg').textContent=msg;
+    $('#payReload').disabled=plansLoading;
+    lb.textContent='加官方 LINE 詢問方案';
+    if(lf)lf.textContent='確認方案與金額前請先不要轉帳；可以加官方 LINE 詢問目前方案。';
+    if(ml)ml.textContent='方案資料確認後才會顯示轉帳資訊。';
+  }
+}
 $('#mClose').addEventListener('click',closeModal);
-$('#lineBtn').addEventListener('click',()=>logEvent('line_pay_click'));   // 購買視窗：轉帳後加官方 LINE
+$('#lineBtn').addEventListener('click',()=>logEvent(payGateOpen()?'line_pay_click':'line_ask_click'));   // 購買視窗：轉帳後加官方 LINE；方案未確認時只是詢問
+$('#payReload').addEventListener('click',()=>{loadPlans();updatePayGate()});
 $('#modal').addEventListener('mousedown',e=>{if(e.target.id==='modal')closeModal()});
 $('#modal').addEventListener('keydown',e=>{
   if(e.key==='Escape'){closeModal();return}
@@ -3060,7 +3090,7 @@ $('#modal').addEventListener('keydown',e=>{
   if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus()}
   else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}
 });
-$('#copyAcct').addEventListener('click',function(){copyText(PAY_INFO.acct,this)});
+$('#copyAcct').addEventListener('click',function(){if(payGateOpen())copyText(PAY_INFO.acct,this)});
 
 /* ---------- 線上付款（綠界）----------
    上線開關：正式金流設定完成並驗收前維持 false（只顯示轉帳）。
@@ -3072,7 +3102,7 @@ var PLANS=[],plansLoaded=false,plansLoading=false;   // var：其他函式可能
 async function loadPlans(){
   if(plansLoaded||plansLoading)return;
   if(!sb){SALE='error';saleKnown=false;refreshPrices();return}
-  plansLoading=true;
+  plansLoading=true;if($('#modal')&&!$('#modal').hidden)updatePayGate();
   let r=null;
   try{r=await Promise.race([sb.from('products').select('code,kind,title,price,days,sort').eq('family','toeic'),
     new Promise(ok=>setTimeout(()=>ok({error:{message:'timeout'}}),8000))])}catch(e){r={error:e}}

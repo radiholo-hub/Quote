@@ -12,7 +12,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from conftest import ROOT, STUB, TEST_PAGE
+from conftest import ROOT, STUB, TEST_PAGE, fake_pay_info
 
 OUT = os.environ.get('SR_SHOTS')
 pytestmark = pytest.mark.skipif(not OUT, reason='只在手動執行的 CI 產生驗收截圖（SR_SHOTS）')
@@ -29,7 +29,7 @@ def _in_days(n):
 
 def _before(rel, name):
     p = ROOT / rel.replace('index.html', name)
-    p.write_bytes(urllib.request.urlopen(RAW + rel, timeout=30).read())
+    p.write_text(fake_pay_info(urllib.request.urlopen(RAW + rel, timeout=30).read().decode('utf-8')), encoding='utf-8')   # 截圖一律用虛構帳號
     return p
 
 
@@ -85,6 +85,11 @@ def test_shots_main_load_fail_and_identities(browser):
     for name, sb in cases:
         ctx, p = _main(browser, TEST_PAGE, size, sb)
         _shot(p, '#pricing', name)
+        if name == '3-after-products-fail':   # A1：讀不到商品時的購買視窗（不顯示帳號）
+            p.click('#planBuyBtn')
+            p.wait_for_selector('#modal:not([hidden])')
+            p.wait_for_timeout(300)
+            _shot(p, '#modal .modal-box', 'A1-buy-modal-products-fail')
         if p.is_visible('#entBanner'):
             _shot(p, '#entBanner', name + '-banner')
         ctx.close()

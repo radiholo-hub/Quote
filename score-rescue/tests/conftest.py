@@ -6,6 +6,7 @@
 """
 import os
 import pathlib
+import re
 
 import pytest
 from playwright.sync_api import sync_playwright
@@ -63,8 +64,23 @@ STUB = """window.supabase={createClient:()=>{
 
 
 
+# 測試與驗收截圖一律使用虛構的銀行資料，不在測試頁、截圖與執行紀錄出現真實帳號（12/26 Lo 指示 A3）
+FAKE_BANK, FAKE_ACCT = '000　測試銀行（虛構）', '000000123456'
+_PAY_RE = re.compile(r"(bank:')([^']*)(',\s*acct:')(\d+)(')")
+
+
+def fake_pay_info(s):
+    """把頁面 PAY_INFO 的銀行與帳號換成虛構值；找不到 PAY_INFO 時原樣回傳。"""
+    return _PAY_RE.sub(lambda m: m.group(1) + FAKE_BANK + m.group(3) + FAKE_ACCT + m.group(5), s, count=1)
+
+
+def real_acct():
+    m = _PAY_RE.search(SRC.read_text(encoding='utf-8'))
+    return m.group(4) if m else None
+
+
 def _build_test_page():
-    s = SRC.read_text(encoding='utf-8')
+    s = fake_pay_info(SRC.read_text(encoding='utf-8'))
     i = s.rindex('})();\n</script>')
     hook = 'window.__t={' + ','.join(EXPOSE) + ',getR:()=>R,setR:v=>{R=v},getEX:()=>EX,paidExamsState:()=>paidExams};\n'
     TEST_PAGE.write_text(s[:i] + hook + s[i:], encoding='utf-8')

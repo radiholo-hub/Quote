@@ -28,7 +28,7 @@
 | 3 | 前測完成 | `pos_pretest_done` |
 | 4 | 方案曝光 | `pricing_seen`（主站方案區）、`result_plan_seen`（30 題診斷結果的方案按鈕）、`pos_plan_view`（前測結果頁方案卡片，一半以上出現在畫面上） |
 | 5 | 方案點擊 | `result_plan_click`、`pos_plan_click`、`buy_modal_open`（任何購買按鈕打開購買視窗） |
-| 6 | 結帳開始 | `ecpay_start`（線上付款建單；目前 ECPAY_ON=false 不會出現）、`line_pay_click`（轉帳後加 LINE 回報） |
+| 6 | 結帳開始 | `ecpay_start`（線上付款建單；目前 ECPAY_ON=false 不會出現）、`line_pay_click`（看得到轉帳資訊時按「轉帳後加官方 LINE 回報」）。方案未確認（載入中或讀不到）時同一顆按鈕記為 `line_ask_click`（只是詢問），不算結帳開始 |
 | 7 | 付款成功 | 只看後端訂單：`orders.paid_at` 在期間內、狀態 paid 或 refunded、不含人工轉帳 |
 | 8 | 會員開通成功 | 只看後端訂單：`orders.granted_at` 在期間內，且有對應的 `entitlements.order_no`（含人工轉帳訂單） |
 
