@@ -13,7 +13,7 @@ from conftest import ROOT
 
 POS = ROOT / 'pos' / 'index.html'
 LB_PLANS = [{'code': 'toeic_90', 'kind': 'period', 'title': 'Score Rescue 多益救分計畫', 'price': 499, 'days': 90}]
-ITEMS = ['14 天弱點修復計畫', '30 天個人化學習路線', '完整閱讀練習與詳解', '3 回閱讀模擬試題', '詞性小課完整內容', '錯題複習與學習進度追蹤']
+ITEMS = ['30 天個人化學習路線，前 14 天集中修復弱點', '完整閱讀練習與中文詳解', '3 回多益閱讀模擬試題', '詞性小課完整 7 課', '錯題複習與學習進度追蹤', 'Day 14、Day 30 階段性重測']   # 12/26 核准第二版
 CAT = {'NOUN': '名詞位置', 'ADJ_N': '名詞前的形容詞', 'ADV_V': '修飾動詞的副詞', 'ADV_MOD': '修飾形容詞或副詞的副詞',
        'LINK_ADJ': '連綴動詞後的形容詞補語', 'MAIN_V': '主要動詞位置'}   # 與 pos/index.html 的 CAT 相同
 BANNED = ('保證', '退款', '估分', '預估分數', '換算多益', '分數提升', '進步保證')
@@ -71,6 +71,7 @@ def test_card_shows_weakness_content_price_and_keeps_free_and_line(open_pos):
     assert weak and all(w in cats.values() for w in weak)
     assert cats[first_two[0]] in weak and cats[first_two[1]] in weak       # 答錯的類別列為可補強的弱點
     assert p.locator('#planItems li').all_inner_texts() == ITEMS
+    assert p.inner_text('#planLead') == '根據你的弱點，安排每天的練習內容，循序補強多益閱讀能力。'
     assert p.get_attribute('#planLink', 'href') == '../#pricing' and p.inner_text('#planLink') == '查看完整方案'
     assert p.is_visible('#trial')                                            # 免費課程入口保留
     assert p.get_attribute('#lineQ', 'href').startswith('https://line.me/')   # 官方 LINE 保留

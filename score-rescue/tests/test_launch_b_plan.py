@@ -9,7 +9,7 @@ from conftest import TEST_PAGE
 from test_ecpay_checkout import ON_PAGE, _page, _in_days, _all_sales_text, _assert_no_permanent, open_buy
 
 LB_PLANS = [{'code': 'toeic_90', 'kind': 'period', 'title': 'Score Rescue 多益救分計畫', 'price': 499, 'days': 90, 'sort': 10}]
-LB_ITEMS = ['14 天弱點修復計畫', '30 天個人化學習路線', '完整閱讀練習與詳解', '3 回閱讀模擬試題', '詞性小課完整內容', '錯題複習與學習進度追蹤']
+LB_ITEMS = ['30 天個人化學習路線，前 14 天集中修復弱點', '完整閱讀練習與中文詳解', '3 回多益閱讀模擬試題', '詞性小課完整 7 課', '錯題複習與學習進度追蹤', 'Day 14、Day 30 階段性重測']   # 12/26 核准第二版
 
 
 @pytest.fixture
@@ -42,7 +42,7 @@ def test_single_plan_card_shows_approved_copy(pages, on):
     app = pages(on, sb={'products': LB_PLANS})
     _ready(app)
     assert app.page.inner_text('#paidPlanTitle') == 'Score Rescue 多益救分計畫'
-    assert app.page.inner_text('#promoDesc') == 'NT$499｜90 天完整使用權'
+    assert app.page.inner_text('#promoDesc') == 'NT$499｜90 天完整使用權。根據你的弱點，安排每天的練習內容，循序補強多益閱讀能力。'
     assert app.page.inner_text('#planTerms') == '一次付款，使用 90 天。到期自行續購，不自動扣款。'
     assert app.page.locator('#paidPlanList li').all_inner_texts() == LB_ITEMS + ['一次付款，使用 90 天。到期自行續購，不自動扣款。']
     assert '起' not in app.page.inner_text('#pricing [data-price]')

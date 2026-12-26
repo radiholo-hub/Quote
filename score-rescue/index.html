@@ -1178,7 +1178,8 @@ function minPlan(){return Math.min.apply(null,PLANS.map(p=>p.price))}
 /* 第一階段只上架一個期間制方案（toeic_90：Score Rescue 多益救分計畫 NT$499／90 天）：只有一個方案時顯示確切價格與期限、核准的方案內容 */
 function singlePlan(){return SALE==='period'&&PLANS.length===1?PLANS[0]:null}
 function planName(){const p=singlePlan();return p?p.title:'完整方案'}
-const PLAN_ITEMS_LB=['14 天弱點修復計畫','30 天個人化學習路線','完整閱讀練習與詳解','3 回閱讀模擬試題','詞性小課完整內容','錯題複習與學習進度追蹤'];
+const PLAN_ITEMS_LB=['30 天個人化學習路線，前 14 天集中修復弱點','完整閱讀練習與中文詳解','3 回多益閱讀模擬試題','詞性小課完整 7 課','錯題複習與學習進度追蹤','Day 14、Day 30 階段性重測'];   // Lo 12/26 核准第二版文案
+const PLAN_LEAD_LB='根據你的弱點，安排每天的練習內容，循序補強多益閱讀能力。';
 let planCardOrig=null,planCardMode='';   // 方案卡片原本的名稱與項目（不含 #planTerms）；不是單一期間制方案時還原
 function saleCopyMode(){return SALE==='period'?'period':SALE==='legacy'||(!saleKnown&&SALE_START==='legacy')||(SALE==='error'&&SALE_START==='legacy')?'legacy':'neutral'}
 function canCheckout(){return saleKnown&&(SALE==='legacy'||SALE==='period')}
@@ -1199,7 +1200,7 @@ function refreshPrices(){
   }
   if(m==='period'&&one){
     $$('[data-price]').forEach(el=>{el.textContent='NT$'+one.price});
-    if(d)d.textContent='NT$'+one.price+'｜'+one.days+' 天完整使用權';
+    if(d)d.textContent='NT$'+one.price+'｜'+one.days+' 天完整使用權。'+PLAN_LEAD_LB;
     if(g)g.textContent='最適合第一次衝分';
     if(t)t.textContent='一次付款，使用 '+one.days+' 天。到期自行續購，不自動扣款。';
     if(n)n.textContent=ECPAY_ON?'可用信用卡或 ATM 線上付款，付款完成後，登入的帳號會自動開通；也可以轉帳後加官方 LINE 回報。'

@@ -419,7 +419,8 @@ function lessonNote(R,rec){   // 按鈕上方的課程說明（一行），不�
 }
 /* ---------- 完整方案卡片（12/26 指令 4）：價格與期限一律由商品資料（Supabase products，只回傳上架商品）取得；
    讀不到、沒有、或不只一個期間制方案時不顯示價格，不寫死金額。不提供估分、保證進步或退款承諾。 ---------- */
-var PLAN_ITEMS=['14 天弱點修復計畫','30 天個人化學習路線','完整閱讀練習與詳解','3 回閱讀模擬試題','詞性小課完整內容','錯題複習與學習進度追蹤'];
+var PLAN_ITEMS=['30 天個人化學習路線，前 14 天集中修復弱點','完整閱讀練習與中文詳解','3 回多益閱讀模擬試題','詞性小課完整 7 課','錯題複習與學習進度追蹤','Day 14、Day 30 階段性重測'];   // Lo 12/26 核准第二版文案（與主站相同）
+var PLAN_LEAD='根據你的弱點，安排每天的練習內容，循序補強多益閱讀能力。';
 function planWeakList(R){
   if(R.weak.length)return R.weak.slice(0,3).map(function(x){return CAT[x.c]});
   if(R.unsure.length)return R.unsure.slice(0,3).map(function(x){return CAT[x.c]+'（答對但不確定）'});
@@ -427,7 +428,7 @@ function planWeakList(R){
 }
 function planCardHTML(R){
   return '<div class="sheet plan-card" id="planCard"><h3>想一次補齊？完整方案</h3>'+
-    '<p class="fine">Score Rescue 多益救分計畫</p>'+
+    '<p class="fine">Score Rescue 多益救分計畫</p><p style="margin-top:6px" id="planLead">'+esc(PLAN_LEAD)+'</p>'+
     '<h4>目前可補強的弱點</h4><ul id="planWeak">'+planWeakList(R).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'+
     '<h4>完整方案提供的學習內容</h4><ul id="planItems">'+PLAN_ITEMS.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'+
     '<p class="plan-price" id="planPrice" hidden></p><p class="fine" id="planPriceNote">方案資料載入中…</p>'+
