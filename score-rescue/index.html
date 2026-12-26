@@ -3079,7 +3079,7 @@ function updatePayGate(){
   }
 }
 $('#mClose').addEventListener('click',closeModal);
-$('#lineBtn').addEventListener('click',()=>logEvent(payGateOpen()?'line_pay_click':'line_ask_click'));   // 購買視窗：轉帳後加官方 LINE；方案未確認時只是詢問
+$('#lineBtn').addEventListener('click',()=>{if(payGateOpen())logEvent('line_pay_click');else logEvent('line_ask_click')});   // 購買視窗：轉帳後加官方 LINE；方案未確認時只是詢問
 $('#payReload').addEventListener('click',()=>{loadPlans();updatePayGate()});
 $('#modal').addEventListener('mousedown',e=>{if(e.target.id==='modal')closeModal()});
 $('#modal').addEventListener('keydown',e=>{

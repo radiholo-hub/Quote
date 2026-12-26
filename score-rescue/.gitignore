@@ -3,3 +3,5 @@
 .test-index-ecpay.html
 tests/__pycache__/
 private/
+.test-index-terms-on.html
+.shot-before-*.html

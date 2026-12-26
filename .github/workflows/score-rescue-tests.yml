@@ -43,6 +43,7 @@ jobs:
           sparse-checkout: |
             score-rescue/index.html
             score-rescue/privacy.html
+            .github/workflows/score-rescue-tests.yml
             score-rescue/cards
             score-rescue/pos
             score-rescue/tests
