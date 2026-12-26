@@ -45,6 +45,7 @@ def _assert_gated(app):
     assert p.inner_text('#lineBtn') == '加官方 LINE 詢問方案'
     assert p.get_attribute('#lineBtn', 'href').startswith('https://line.me/R/ti/p/')
     visible_pay = p.evaluate("[...document.querySelectorAll('#modal button,#modal a')].filter(b=>b.offsetParent&&!b.disabled)"
+                             ".filter(b=>!/^(terms|refund)\\.html$/.test(b.getAttribute('href')||''))"   # 條款連結不是付款按鈕
                              ".map(b=>b.id).filter(id=>id!=='mClose'&&id!=='payReload'&&id!=='lineBtn')")
     assert visible_pay == [], visible_pay                       # 沒有其他可操作的付款按鈕
 
