@@ -65,3 +65,16 @@ jobs:
           python3 -c "import importlib.metadata as m; print('playwright', m.version('playwright'), 'pytest', m.version('pytest'))"
       - name: Run tests
         run: python3 -m pytest score-rescue/tests -q
+      # 驗收截圖：只在手動執行（workflow_dispatch）時產生，上傳為保留 7 天的 artifact；一般測試會略過 test_zz_screenshots.py
+      - name: Acceptance screenshots (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SR_SHOTS: ${{ github.workspace }}/sr-shots
+        run: python3 -m pytest score-rescue/tests/test_zz_screenshots.py -q
+      - name: Upload screenshots
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: score-rescue-screenshots
+          path: sr-shots
+          retention-days: 7
