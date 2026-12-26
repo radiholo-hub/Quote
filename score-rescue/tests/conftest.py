@@ -27,6 +27,8 @@ EXPOSE = [
     # 第二批（12/26）：30 天路線付費題目
     'PLAN_PH_BANK', 'PLAN_PH_RB', 'mergePaidPlan', 'clearPaidPlan', 'loadPaidPlan', 'planReady', 'rbOk', 'pickReadingFor', 'readingPlanList',
     'hasWrongToReview', 'recheckPaid', 'startPlanDay', 'coveredDays',
+    # 12/26 學習紀錄隔離與付費會員介面
+    'openModal', 'diagSlots', 'renderResult', 'storeKey', 'retestMix',
 ]
 
 # 第二批（12/26）：30 天路線付費題目的測試用內容（不是正式題目）：依公開頁佔位的題號、分類、難度、閱讀技巧產生，

@@ -164,6 +164,10 @@ mark{background:linear-gradient(transparent 58%,var(--hi) 58%);color:inherit;pad
 .plan.hot li::before{color:#7FE0A8}
 .plan .btn{width:100%}
 .plan-note{margin-top:22px;font-size:.92rem;color:var(--muted);text-align:center}
+.member-bar{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:#EAF5EC;color:#1F5130;font-size:.95rem;line-height:1.6}
+.member-bar.off{background:#F3F0EA;color:#5B5346}
+.pay-note.adopt{background:#E8F0FB;color:#1D3557}
+.plan-retry{margin-top:8px}
 footer{padding:36px 20px 56px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
 
 /* run (quiz) */
@@ -722,6 +726,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 <noscript><p style="padding:20px">這個網站需要開啟 JavaScript 才能使用。</p></noscript>
 <div id="payNote" class="pay-note" role="status" hidden></div>
 <div id="entBanner" class="pay-note" role="status" hidden></div>
+<div id="adoptBox" class="pay-note adopt" role="region" aria-label="學習紀錄歸屬" hidden></div>
 
 <!-- ============ 首頁 ============ -->
 <div id="view-home" class="view">
@@ -741,6 +746,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
   </header>
 
   <main id="main">
+    <div class="wrap"><p class="member-bar" id="memberBar" role="status" hidden></p></div>
     <section class="wrap hero">
       <div>
         <h1>多益 Part 5，<br>先學會判斷空格。</h1>
@@ -1141,11 +1147,18 @@ function zhHTML(o){return OPT_ZH[o]?' <span class="zh">'+esc(OPT_ZH[o])+'</span>
 
 
 /* ---------- 狀態與儲存 ---------- */
-const KEY='scoreRescue.v2';
+const KEY='scoreRescue.v2';   // 訪客（未登入）的本機學習紀錄
+/* 12/26 學習紀錄隔離：每個登入帳號各自一份本機紀錄（KEY.u.帳號 id），和訪客紀錄分開。
+   換帳號、登出只切換要讀寫哪一份，不清空其他帳號的紀錄，也不把前一個帳號的紀錄存到新帳號。
+   訪客紀錄要存進帳號，必須雲端確定沒有這個帳號的紀錄，並由使用者確認是自己的（見 offerAdopt）。 */
+const UKEY=uid=>KEY+'.u.'+uid;
+let storeUid=null;   // S 目前是誰的紀錄：null＝訪客
+function storeKey(){return storeUid?UKEY(storeUid):KEY}
+function blankProgress(){S.diag=null;S.res=null;S.extra={};S.dayDone=false;S.daysDone={};S.bonusReview=false;S.level=2;S.examScores={};S.readSeen={};S.seen={};S.plog=[];S.planOrder=null;S.first=null;S.retests={};S.draft=null;S.freeMore=null;S.savedAt=0}
 const S={diag:null,res:null,extra:{},dayDone:false,daysDone:{},paid:false,bonusReview:false,level:2,examScores:{},readSeen:{},seen:{},plog:[]};
-function save(){S.savedAt=Date.now();try{localStorage.setItem(KEY,JSON.stringify({draft:S.draft||null,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[],freeMore:S.freeMore||null}))}catch(e){}
+function save(){S.savedAt=Date.now();try{localStorage.setItem(storeKey(),JSON.stringify({owner:storeUid||'guest',draft:S.draft||null,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[],freeMore:S.freeMore||null}))}catch(e){}
   if(typeof schedulePush==='function')schedulePush()}
-function load(){try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.res&&j.diag&&j.res.ranked){S.diag=j.diag;S.res=j.res;S.extra=j.extra||{};S.dayDone=!!j.dayDone;S.daysDone=j.daysDone||{};if(S.dayDone)S.daysDone[1]=true;S.bonusReview=!!j.bonusReview;S.level=j.level||2;S.planOrder=j.planOrder||j.res.ranked.map(x=>x.t);S.first=j.first||null;S.retests=j.retests||{}}S.seen=seenFrom(j);S.plog=(j&&j.plog)||[];S.savedAt=(j&&j.savedAt)||0;S.draft=(j&&j.draft&&j.draft.list&&j.draft.i>0)?j.draft:null;if(j&&j.examScores)S.examScores=j.examScores;if(j&&j.readSeen)S.readSeen=j.readSeen;S.freeMore=(j&&j.freeMore)||null}catch(e){}}
+function load(){try{const j=JSON.parse(localStorage.getItem(storeKey())||'null');if(j&&j.res&&j.diag&&j.res.ranked){S.diag=j.diag;S.res=j.res;S.extra=j.extra||{};S.dayDone=!!j.dayDone;S.daysDone=j.daysDone||{};if(S.dayDone)S.daysDone[1]=true;S.bonusReview=!!j.bonusReview;S.level=j.level||2;S.planOrder=j.planOrder||j.res.ranked.map(x=>x.t);S.first=j.first||null;S.retests=j.retests||{}}S.seen=seenFrom(j);S.plog=(j&&j.plog)||[];S.savedAt=(j&&j.savedAt)||0;S.draft=(j&&j.draft&&j.draft.list&&j.draft.i>0)?j.draft:null;if(j&&j.examScores)S.examScores=j.examScores;if(j&&j.readSeen)S.readSeen=j.readSeen;S.freeMore=(j&&j.freeMore)||null}catch(e){}}
 /* 備份碼：把解鎖狀態與學習進度編碼成一段文字，讓使用者換裝置/清快取時能自己還原。
    不含模擬試題的完整詳解內容（那部分體積太大），只保留分數本身；詳解可以重新測驗取得。 */
 function backupBlob(){
@@ -1240,7 +1253,7 @@ function refreshPrices(){
   }else{
     const msg=NEUTRAL_MSG[SALE]||NEUTRAL_MSG.loading;
     $$('[data-price]').forEach(el=>{el.textContent='完整方案'});
-    if(d)d.textContent=msg;
+    if(d){d.textContent=msg;if(SALE==='error'){const b=document.createElement('button');b.className='btn line sm plan-retry';b.type='button';b.dataset.act='plansRetry';b.textContent='重新載入方案';d.appendChild(document.createElement('br'));d.appendChild(b)}}
     if(g)g.textContent='完整方案';
     if(t)t.textContent='不自動續訂、不自動扣款';
     if(n)n.textContent=msg;
@@ -1339,6 +1352,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)recheckPai
 window.addEventListener('focus',recheckPaid);
 window.addEventListener('pageshow',e=>{if(e.persisted)recheckPaid()});
 window.addEventListener('storage',e=>{   // 其他分頁登出或換帳號：立即同步登入狀態並重新確認
+  if(e.key&&e.key===storeKey()&&!R){blankProgress();load();refreshHome();if(!$('#view-plan').hidden)renderPlan();return}   // 同帳號另一分頁存了新進度：沒在作答時跟著更新
   if(!sb||!e.key||!/^sb-.*-auth-token$/.test(e.key))return;
   sb.auth.getSession().then(r=>onSession(r&&r.data&&r.data.session)).catch(()=>{});
 });
@@ -1360,13 +1374,32 @@ async function fetchPaid(){
   S.paid=!!row;paidVia=S.paid?'server':'';
   paidUntil=row&&row.ends_at&&row.permanent!==true?(Date.parse(row.ends_at)||0):0;   // 0：永久（或舊資料沒有到期日）
   paidPermanent=!!row&&!paidUntil;
-  if(S.paid){try{localStorage.setItem(PAY_KEY,JSON.stringify({uid:uid,at:Date.now(),until:paidUntil}))}catch(e){}}
-  else clearPayRecord();
+  if(S.paid){try{localStorage.setItem(PAY_KEY,JSON.stringify({uid:uid,at:Date.now(),until:paidUntil}))}catch(e){}pastEnt=null}
+  else{clearPayRecord();loadPastEnt(uid,seq)}
   renderPayNote();
   loadPlans();
   if(S.paid){loadPaidExams();loadPaidPlan()}else clearPaidPlan();
   armExpiry();
   return true;
+}
+/* 沒有有效資格時，讀自己帳號的權益紀錄（RLS 只回傳自己的列），分辨「已到期」與「已退款」，顯示不同提示。
+   讀不到（例如正式專案尚未套用權益表）就維持一般提示。 */
+var pastEnt=null;   // null｜{kind:'expired',at}｜{kind:'refunded',at}
+async function loadPastEnt(uid,seq){
+  pastEnt=null;
+  if(!sb||!uid)return;
+  try{
+    const r=await sb.from('entitlements').select('family,kind,ends_at,revoked_at,revoke_reason').eq('family','toeic');
+    if(seq!==paidSeq||!sbUser||sbUser.id!==uid||S.paid||r.error||!Array.isArray(r.data))return;
+    let best=null;
+    r.data.forEach(e=>{
+      const rv=e.revoked_at?Date.parse(e.revoked_at):0,en=e.ends_at?Date.parse(e.ends_at):0;
+      const c=rv&&/^refund/.test(e.revoke_reason||'')?{kind:'refunded',at:rv}:(!rv&&en&&en<=Date.now())?{kind:'expired',at:en}:null;
+      if(c&&(!best||c.at>best.at))best=c;
+    });
+    pastEnt=best;
+  }catch(e){return}
+  renderEntNote();if(!$('#view-plan').hidden)renderPlan();
 }
 /* 付費確認的備援：伺服器確認付費時，在這台裝置記下帳號與確認時間（不放進進度或備份碼）。
    之後若連不上伺服器（網路中斷、Supabase 暫停、登入程式載入失敗），且這台裝置仍保存同一個登入帳號，
@@ -1411,7 +1444,27 @@ var paidUntil=0;   // 期間制方案的到期時間（毫秒）；0＝永久或
 function twDay(t){const d=new Date(t+8*3600e3);return d.getUTCFullYear()+' 年 '+(d.getUTCMonth()+1)+' 月 '+d.getUTCDate()+' 日'}
 function daysLeft(t){return Math.max(0,Math.ceil((t-Date.now())/864e5))}
 var paidPermanent=false;   // 伺服器確認的永久會員（早期購買）
+function renderMemberBar(){
+  const mb=$('#memberBar');if(!mb)return;
+  let t='',off=false;
+  if(S.paid&&paidVia==='server'&&paidPermanent)t='✓ 完整方案永久會員：所有付費內容都可使用，不需要續購。';
+  else if(S.paid&&paidVia==='server'&&paidUntil>Date.now())t='✓ '+planName()+'：使用到 '+twDay(paidUntil)+'（剩 '+daysLeft(paidUntil)+' 天）。';
+  else if(S.paid&&paidVia==='fallback')t='✓ 付費功能暫時沿用上次驗證結果（見上方說明）。';
+  else if(sbUser&&!S.paid&&pastEnt&&pastEnt.kind==='expired'){t='你的方案已在 '+twDay(pastEnt.at)+' 到期，Day 8–30 已鎖回；學習紀錄都還在。';off=true}
+  else if(sbUser&&!S.paid&&pastEnt&&pastEnt.kind==='refunded'){t='這個帳號的訂單已退款，付費功能已停止；學習紀錄都還在。';off=true}
+  mb.textContent=t;mb.hidden=!t;mb.classList.toggle('off',off);
+  const bb=$('#planBuyBtn'),pnote=$('#planNote');
+  if(bb){
+    const renew=S.paid&&paidVia==='server'&&!paidPermanent&&paidUntil>Date.now()&&daysLeft(paidUntil)<=7;
+    if(!bb.dataset.label)bb.dataset.label=bb.textContent;
+    bb.hidden=S.paid&&!renew;   // 已付費：不顯示首次購買；期間制剩 7 天內改為續購；永久會員不顯示
+    bb.dataset.modal=renew?'renew':'30';
+    bb.textContent=renew?'續購（天數接在到期日之後）':bb.dataset.label;
+    if(pnote)pnote.hidden=S.paid&&!renew;
+  }
+}
 function renderEntNote(){
+  renderMemberBar();
   const pn=$('#permNote');
   if(pn){const on=S.paid&&paidVia==='server'&&paidPermanent;pn.hidden=!on;if(on)pn.textContent='你是完整方案永久會員（早期購買），權益不受方案調整影響，不需要續購。'}
   const n=$('#entNote'),b=$('#entBanner');
@@ -1434,7 +1487,8 @@ window.addEventListener('online',retryPaid);
 window.addEventListener('pageshow',e=>{if(e.persisted)retryPaid()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)retryPaid()});
 setInterval(recheckFallback,60000);
-function afterPlansChanged(){refreshExamCards();refreshPrices();if(!$('#view-plan').hidden)renderPlan()}
+function afterPlansChanged(){refreshExamCards();refreshPrices();if(!$('#view-plan').hidden)renderPlan();
+  const rr=$('#resRoad');if(rr&&S.res&&!$('#view-result').hidden){rr.outerHTML=roadPreviewHTML(S.res);watchPlanBtn()}}
 
 /* ---------- 登入與雲端同步(Supabase)----------
    把下面兩個值換成你 Supabase 專案的 Project URL 與 anon public key(設定步驟見 ACCOUNT_SETUP.md)。
@@ -1458,7 +1512,7 @@ async function initCloud(){
     await onSession(r.data&&r.data.session);
     if(!sbUser&&fallbackUntil()){usePaidFallback();afterPlansChanged()}
     sb.auth.onAuthStateChange((ev,sess)=>{if(ev==='SIGNED_IN'||ev==='SIGNED_OUT')onSession(sess)});
-  }catch(e){renderAccount();usePaidFallback();afterPlansChanged()}
+  }catch(e){renderAccount();usePaidFallback();afterPlansChanged();if(!plansLoaded&&!plansLoading)loadPlans()}
 }
 /* 付費方案區曝光：#pricing 至少 30% 出現在畫面上、而且在首頁時記一次 pricing_seen */
 function watchPricing(){
@@ -1481,33 +1535,99 @@ async function onSession(sess){
   if(!uid||(rec&&rec.uid!==uid))clearPayRecord();   // 登出或換帳號
   // 帳號改變：先停用原本的資格、讓進行中的查詢失效，再確認新帳號
   paidSeq++;S.paid=false;paidVia='';paidUntil=0;paidPermanent=false;clearPaidPlan();armExpiry();renderPayNote();
-  sbUser=sess?sess.user:null;renderAccount();afterPlansChanged();
+  sbUser=sess?sess.user:null;
+  if(storeUid!==(uid||null))switchStore(uid);   // 學習紀錄跟著帳號切換
+  renderAccount();afterPlansChanged();
   try{await fetchPaid()}catch(e){usePaidFallback()}
   afterPlansChanged();
   if(sbUser)await pullMerge();
 }
-/* 登入後比對雲端與本機,以「最後儲存時間」較新的為準 */
+/* 登入後比對雲端與本機（同一個帳號的兩份紀錄），以「最後儲存時間」較新的為準。
+   每次同步記下開始時的帳號與序號；途中登出、換帳號或已有較新的同步，就丟棄結果，不寫進任何一份紀錄。
+   雲端確定沒有這個帳號的紀錄、本機這個帳號也還沒有紀錄時，才詢問要不要把這台裝置的訪客紀錄存進來（不會覆蓋雲端既有進度）。 */
+let syncSeq=0;
 async function pullMerge(){
   if(!sb||!sbUser||pulling)return;
-  pulling=true;
+  const uid=sbUser.id,seq=++syncSeq;pulling=true;
+  const stale=()=>seq!==syncSeq||!sbUser||sbUser.id!==uid||storeUid!==uid;
   try{
-    const r=await sb.from('progress').select('data').eq('user_id',sbUser.id).maybeSingle();
+    const r=await sb.from('progress').select('data').eq('user_id',uid).maybeSingle();
+    if(stale())return;
     if(r.error)throw r.error;
     const remote=r.data&&r.data.data;
-    if(!remote){if(hasProgress())await pushNow();return}
+    if(!remote){if(hasProgress())await pushNow();else offerAdopt(uid);return}
     if(!hasProgress()||(remote.savedAt||0)>(S.savedAt||0)){
       applyBlob(remote);S.savedAt=remote.savedAt||Date.now();
-      try{localStorage.setItem(KEY,JSON.stringify({savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[]}))}catch(e){}
+      try{localStorage.setItem(storeKey(),JSON.stringify({owner:uid,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[]}))}catch(e){}
       refreshHome();if(!$('#view-plan').hidden)renderPlan();
       toast('已同步雲端進度');
     }else await pushNow();
-  }catch(e){toast('同步失敗，稍後會再試')}
-  finally{pulling=false}
+  }catch(e){if(!stale())toast('同步失敗，稍後會再試')}
+  finally{if(seq===syncSeq)pulling=false}
 }
 async function pushNow(){
-  if(!sb||!sbUser||!hasProgress())return;
-  const r=await sb.from('progress').upsert({user_id:sbUser.id,data:backupBlob(),updated_at:new Date().toISOString()});
+  if(!sb||!sbUser||storeUid!==sbUser.id||!hasProgress())return;
+  const uid=sbUser.id,blob=backupBlob();
+  const r=await sb.from('progress').upsert({user_id:uid,data:blob,updated_at:new Date().toISOString()});
   if(r.error)throw r.error;
+}
+/* 這台裝置的訪客紀錄（有診斷結果或完成過任何一天才算） */
+function guestBlob(){try{const j=JSON.parse(localStorage.getItem(KEY)||'null');return j&&(j.res||Object.keys(j.daysDone||{}).length)?j:null}catch(e){return null}}
+let adoptFor=null;
+function hideAdopt(){adoptFor=null;const b=$('#adoptBox');if(b){b.hidden=true;b.innerHTML=''}}
+function offerAdopt(uid){
+  const g=guestBlob();
+  if(!g||!sbUser||sbUser.id!==uid||storeUid!==uid||hasProgress())return;
+  try{if(localStorage.getItem(KEY+'.asked.'+uid))return}catch(e){}
+  const b=$('#adoptBox');if(!b)return;
+  adoptFor=uid;
+  const days=Object.keys(g.daysDone||{}).length;
+  b.innerHTML='這台裝置上有未登入時的學習紀錄（'+(g.res?'有診斷結果':'沒有診斷結果')+'、完成 '+days+' 天）。這是你的紀錄嗎？確認後會存到 <b>'+esc(sbUser.email||'這個帳號')+'</b>。'+
+    '<button class="btn" type="button" data-act="adoptYes">是我的，存到這個帳號</button><button class="btn" type="button" data-act="adoptNo">不是，不要存</button>';
+  b.hidden=false;
+}
+async function adoptGuest(yes){
+  const uid=adoptFor;hideAdopt();
+  if(!uid||!sbUser||sbUser.id!==uid||storeUid!==uid)return;
+  if(!yes){try{localStorage.setItem(KEY+'.asked.'+uid,'1')}catch(e){}return}
+  const g=guestBlob();if(!g||hasProgress())return;
+  // 寫入前再確認一次雲端仍沒有這個帳號的紀錄，避免覆蓋其他裝置剛存的進度
+  try{const r=await sb.from('progress').select('data').eq('user_id',uid).maybeSingle();
+    if(!sbUser||sbUser.id!==uid||storeUid!==uid)return;
+    if(r.error)throw r.error;
+    if(r.data&&r.data.data){toast('這個帳號已經有雲端進度，沒有存入，以雲端為準');pulling=false;await pullMerge();return}
+  }catch(e){toast('目前無法確認雲端進度，沒有存入，稍後登入時會再詢問');return}
+  applyBlob(g);S.draft=null;S.examScores=g.examScores||S.examScores;
+  save();
+  try{localStorage.removeItem(KEY)}catch(e){}   // 已存到這個帳號：訪客紀錄移走，不會再被其他帳號看到
+  try{await pushNow()}catch(e){toast('同步失敗，稍後會再試')}
+  refreshHome();if(!$('#view-plan').hidden)renderPlan();
+  toast('已把這台裝置的紀錄存到這個帳號');
+}
+/* 換帳號或登出：改讀那個帳號自己的紀錄（訪客則讀訪客紀錄）；作答中就回到首頁，前一個帳號的作答不會存到新帳號 */
+function switchStore(uid){
+  clearTimeout(pushTimer);pushTimer=null;syncSeq++;pulling=false;hideAdopt();
+  if(R){clearQuizTimer();R=null}
+  storeUid=uid||null;blankProgress();load();
+  refreshHome();
+  const v=$$('.view').find(x=>!x.hidden);
+  if(v&&v.id==='view-plan')renderPlan();
+  else if(v&&v.id!=='view-home')show('home');
+}
+/* 升級前的紀錄沒有分帳號：開頁時這台裝置仍登入某個帳號、而那個帳號還沒有自己的紀錄，就把舊紀錄移給它（只做一次）。
+   新版存的訪客紀錄標有 owner:'guest'，不會自動歸給任何帳號。 */
+function claimLegacy(uid){
+  try{
+    if(localStorage.getItem(UKEY(uid))!=null)return;
+    const raw=localStorage.getItem(KEY);if(!raw)return;
+    const j=JSON.parse(raw);if(!j||j.owner)return;
+    j.owner=uid;localStorage.setItem(UKEY(uid),JSON.stringify(j));localStorage.removeItem(KEY);
+  }catch(e){}
+}
+function bootStore(){
+  let uid=null;try{uid=savedAccountId()}catch(e){}
+  if(uid)claimLegacy(uid);
+  storeUid=uid||null;load();
 }
 /* 匿名使用次數:只記「發生了什麼事」,不含 Email、不含任何個人資料;同一個分頁同一種事件只記一次 */
 const EV_DEBUG=/[?&]debug=1(&|$)/.test(location.search);   // 預覽用：?debug=1 不送任何事件
@@ -1541,7 +1661,7 @@ function logEvent(name){
   return Promise.resolve();
 }
 function schedulePush(){
-  if(!sb||!sbUser||pulling)return;
+  if(!sb||!sbUser||pulling||storeUid!==sbUser.id)return;
   clearTimeout(pushTimer);
   pushTimer=setTimeout(()=>{pushNow().catch(()=>{})},1500);
 }
@@ -1561,7 +1681,7 @@ function closeAuth(){$('#authModal').hidden=true}
 $('#btnAccount').addEventListener('click',async()=>{
   if(!sb){openAuth();return}
   if(sbUser){
-    if(confirm('登出後，這個瀏覽器仍會保留目前的進度。確定要登出嗎？')){await sb.auth.signOut()}
+    if(confirm('登出後，這個帳號的進度會留在帳號裡，下次登入接著用；畫面會換成這台裝置未登入時的紀錄。確定要登出嗎？')){await sb.auth.signOut()}
   }else openAuth();
 });
 $('#aClose').addEventListener('click',closeAuth);
@@ -2032,15 +2152,19 @@ function shareHTML(r){
     '<button class="btn line" type="button" id="shareCopy">複製結果文字</button></div></section>';
 }
 function roadPreviewHTML(r){
-  const specs=daySpecs(planRanked()),pr=priceNow();
+  const specs=daySpecs(planRanked()),pr=priceNow(),covered=coveredDays(),paid=!!S.paid;
   const names=r.ranked.filter(x=>x.n-x.c>0).slice(0,4).map(x=>TAGS[x.t].name);
   const rows=specs.slice(0,8).map(x=>{
-    const km=KIND_META[x.kind],free=x.day<=7;
+    const km=KIND_META[x.kind],free=x.day<=covered;
     return '<li class="'+(free?'open':'lock')+'"><span class="dchip" style="background:'+km.bg+';color:'+km.fg+'">'+km.icon+'</span>'+
       '<span class="dinfo"><b>Day '+x.day+'</b><span class="dtitle">'+x.title+'</span><span class="dtag" style="color:'+km.fg+'">'+km.label+'</span></span>'+
-      '<span class="state">'+(free?'免費':LOCK)+'</span></li>';
+      '<span class="state">'+(free?(paid?'已解鎖':'免費'):LOCK)+'</span></li>';
   }).join('');
-  return '<section class="road-sec rp"><h2>為你排好的 30 天路線</h2>'+
+  if(paid)return '<section class="road-sec rp" id="resRoad"><h2>為你排好的 30 天路線</h2>'+
+    '<p class="lead">'+(names.length?'依你的結果，路線會從「'+names.join(' → ')+'」依序補起。':'依你的結果排好了路線。')+'你已解鎖全部 30 天。</p>'+
+    '<ol class="road">'+rows+'</ol>'+
+    '<div class="cta-row"><button class="btn pri lg" type="button" data-go="plan">看我的 30 天路線</button></div></section>';
+  return '<section class="road-sec rp" id="resRoad"><h2>為你排好的 30 天路線</h2>'+
     '<p class="lead">'+(names.length?'依你的結果，路線會從「'+names.join(' → ')+'」依序補起，':'依你的結果，')+'先做 Day 1–7 看看適不適合你。</p>'+
     '<ol class="road">'+rows+'</ol>'+
     '<div class="cta-row"><button class="btn pri lg" type="button" data-go="plan">開始 Day 1（免費）</button>'+
@@ -2254,6 +2378,8 @@ function renderPlan(){
   let codeBox;
   if(!cloudReady())codeBox='<p class="code-label">付費功能尚未開放，請聯絡客服。</p>';
   else if(!sbUser)codeBox='<p class="code-label">已經付款了嗎？請用你付款時告訴我們的 Email 登入，就會自動解鎖：</p><button class="btn line" type="button" data-act="openAuth">登入</button>';
+  else if(pastEnt&&pastEnt.kind==='expired')codeBox='<p class="code-label">你目前登入的是 <b>'+esc(sbUser.email||'')+'</b>，方案已在 '+twDay(pastEnt.at)+' 到期，所以 Day 8–30 鎖回了，學習紀錄都還在。要繼續使用，可以重新購買；登記後按下面的按鈕重新檢查：</p><button class="btn line" type="button" data-act="recheckPaid">重新檢查</button><p class="unlock-msg" id="unlockMsg" hidden></p>';
+  else if(pastEnt&&pastEnt.kind==='refunded')codeBox='<p class="code-label">你目前登入的是 <b>'+esc(sbUser.email||'')+'</b>，這個帳號的訂單已退款，付費功能已停止，學習紀錄都還在。如有疑問，請加官方 LINE 詢問。</p><button class="btn line" type="button" data-act="recheckPaid">重新檢查</button><p class="unlock-msg" id="unlockMsg" hidden></p>';
   else codeBox='<p class="code-label">你目前登入的是 <b>'+esc(sbUser.email||'')+'</b>，還不在付費名單裡。如果剛付款，請確認這個 Email 和你在 LINE 告訴我們的一致；我們登記後，按下面的按鈕重新檢查：</p><button class="btn line" type="button" data-act="recheckPaid">重新檢查</button><p class="unlock-msg" id="unlockMsg" hidden></p>';
   const unlockSection=paid
     ? '<section class="sheet unlock"><h2>已解鎖全部 30 天</h2><p>點選上方任一天即可開始，進度會自動儲存。模擬試題在首頁下方。</p></section>'
@@ -3203,6 +3329,15 @@ async function loadPlans(){
   refreshPrices();
 }
 function periodOn(){return SALE==='period'&&PLANS.length>0}
+/* 重試讀取商品：登入程式沒載入成功時先重新載入，仍不行就維持「讀不到」並可再按 */
+async function retryPlans(){
+  if(plansLoading)return;
+  if(!sb&&cloudReady()){try{await loadScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2');sb=window.supabase.createClient(SB_URL,SB_KEY)}catch(e){}}
+  SALE=SALE_START==='period'?'loading':SALE;refreshPrices();
+  await loadPlans();
+}
+/* 開頁 12 秒後仍在「載入中」（例如登入程式卡住），改顯示讀不到與重試按鈕，不會一直停在載入中 */
+setTimeout(()=>{if(SALE==='loading'&&!plansLoading){SALE='error';saleKnown=false;refreshPrices()}},12000);
 function renderPayPlans(pref){
   const box=$('#payPlans'),note=$('#payRenewNote');if(!box)return;
   box.hidden=!periodOn();note.hidden=true;box.innerHTML='';
@@ -3249,7 +3384,7 @@ async function startOnlinePay(){
 }
 $('#payOnlineBtn').addEventListener('click',startOnlinePay);
 if(ECPAY_ON){
-  $('#planBuyBtn').textContent='購買完整方案';
+  $('#planBuyBtn').textContent='購買完整方案';$('#planBuyBtn').dataset.label='購買完整方案';
   refreshPrices();   // 方案說明（含線上付款說明）依目前上架的商品
 }
 /* 從綠界「返回商店」回來：只提示並重新向伺服器確認付費資格（是否開通以伺服器為準） */
@@ -3277,6 +3412,9 @@ document.addEventListener('click',e=>{
   else if(el.dataset.act==='seePlans'){logEvent('upsell_click');go('home');const pe=$('#pricing');if(pe)pe.scrollIntoView()}
   else if(el.dataset.act==='chTag')startChallenge(el.dataset.tag,+el.dataset.day||1,!!el.dataset.skip);
   else if(el.dataset.act==='recheckPaid')recheckPaid();
+  else if(el.dataset.act==='adoptYes')adoptGuest(true);
+  else if(el.dataset.act==='adoptNo')adoptGuest(false);
+  else if(el.dataset.act==='plansRetry')retryPlans();
   else if(el.dataset.act==='openAuth')openAuth();
   else if(el.dataset.act==='resumeDiag'&&S.draft){const d=S.draft;runQuiz({list:d.list,mode:'diag',title:d.redoDay?'Day '+d.redoDay+' · 再診斷一次':'弱點診斷',back:d.redoDay?'plan':'home',level:d.level,redoDay:d.redoDay||0,reused:d.reused||0,onDone:d.redoDay?(r=>redoDiag(r,'30',d.redoDay)):finishDiag,i:d.i,ans:d.ans,times:d.times,unsure:d.unsure||[]})}
   else if(el.dataset.act==='dropDraft'){S.draft=null;save();refreshHome()}
@@ -3301,7 +3439,7 @@ document.addEventListener('keydown',e=>{
     box.appendChild(b);
   });
 })();
-load();refreshHome();show('home');initCloud();
+bootStore();refreshHome();show('home');initCloud();
 $('#posCardBtn').addEventListener('click',function(e){
   if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;   // 開新分頁時不攔
   e.preventDefault();const href=this.getAttribute('href')+(EV_DEBUG?'?debug=1':'');let went=false;   // 預覽：debug 帶到前測頁，那邊也不送事件

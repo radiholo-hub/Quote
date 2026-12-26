@@ -62,7 +62,11 @@ def pages(browser):
 
 
 def open_buy(app, agree=True):
-    app.page.click('#planBuyBtn')
+    # 12/26：已付費會員（非續購期間）的方案卡不再顯示購買按鈕，改由網站本身開啟購買視窗，驗證視窗內容不變
+    if app.page.is_visible('#planBuyBtn'):
+        app.page.click('#planBuyBtn')
+    else:
+        app.page.evaluate("window.__t.openModal('30')")
     app.page.wait_for_selector('#modal:not([hidden])')
     if agree and app.page.is_visible('#payAgree'):
         app.page.check('#payAgree')
