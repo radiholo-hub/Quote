@@ -40,13 +40,14 @@ def top_of(p, sel):
 
 
 def test_next_step_right_after_score_and_main_weakness(browser):
-    """兩個弱點時：分數 → 主要弱點＋推薦課程與按鈕（同一張卡）→ 第二個弱點 → 各類作答 → 每題解析 → 官方 LINE。"""
+    """兩個弱點時：分數 → 主要弱點＋推薦課程與按鈕（同一張卡）→ 第二個弱點 → 各類作答 → 每題解析 → 完整方案卡片 → 官方 LINE。"""
     ctx, p, ev, errs = open_pos(browser)
     try:
         pretest(p, ['ADV_V', 'ADJ_N'])
         order = p.evaluate("""[...document.querySelectorAll('#app .stack > *')].map(e=>
-            e.id==='nextStep'?'next':e.classList.contains('dir')?'dir':e.matches('details')?'review':e.querySelector('#lineQ')?'line':e.tagName==='H1'?'h1':e.classList.contains('score')?'score':e.tagName==='P'?'note':e.querySelector('table')?'table':'?')""")
-        assert order == ['h1', 'score', 'note', 'next', 'dir', 'table', 'review', 'line'], order
+            e.id==='planCard'?'plan':e.id==='nextStep'?'next':e.classList.contains('dir')?'dir':e.matches('details')?'review':e.querySelector('#lineQ')?'line':e.tagName==='H1'?'h1':e.classList.contains('score')?'score':e.tagName==='P'?'note':e.querySelector('table')?'table':'?')""")
+        # 12/26 指令 4（Lo 核准）：完整方案卡片加在每題解析之後、官方 LINE 之前；原本 8 個區塊與順序照舊逐一檢查
+        assert order == ['h1', 'score', 'note', 'next', 'dir', 'table', 'review', 'plan', 'line'], order
         assert '修飾動詞的副詞' in p.inner_text('#nextStep') or '名詞前的形容詞' in p.inner_text('#nextStep'), '主要弱點在推薦卡裡'
         b = top_of(p, '#trial')
         assert b['top'] + b['height'] <= 844, '手機第一個畫面就看得到免費試學按鈕'

@@ -14,6 +14,8 @@ from conftest import ROOT
 POS = ROOT / 'pos' / 'index.html'
 LB_PLANS = [{'code': 'toeic_90', 'kind': 'period', 'title': 'Score Rescue 多益救分計畫', 'price': 499, 'days': 90}]
 ITEMS = ['14 天弱點修復計畫', '30 天個人化學習路線', '完整閱讀練習與詳解', '3 回閱讀模擬試題', '詞性小課完整內容', '錯題複習與學習進度追蹤']
+CAT = {'NOUN': '名詞位置', 'ADJ_N': '名詞前的形容詞', 'ADV_V': '修飾動詞的副詞', 'ADV_MOD': '修飾形容詞或副詞的副詞',
+       'LINK_ADJ': '連綴動詞後的形容詞補語', 'MAIN_V': '主要動詞位置'}   # 與 pos/index.html 的 CAT 相同
 BANNED = ('保證', '退款', '估分', '預估分數', '換算多益', '分數提升', '進步保證')
 
 
@@ -64,7 +66,7 @@ def test_card_shows_weakness_content_price_and_keeps_free_and_line(open_pos):
     assert p.inner_text('#planPrice') == 'NT$499／90 天'
     assert '不自動扣款' in p.inner_text('#planPriceNote')
     weak = p.locator('#planWeak li').all_inner_texts()
-    cats = p.evaluate('__pos.CAT')
+    cats = CAT
     first_two = p.evaluate('[__pos.PRE[0].c,__pos.PRE[1].c]')
     assert weak and all(w in cats.values() for w in weak)
     assert cats[first_two[0]] in weak and cats[first_two[1]] in weak       # 答錯的類別列為可補強的弱點
