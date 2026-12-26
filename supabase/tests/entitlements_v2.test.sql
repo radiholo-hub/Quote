@@ -12,6 +12,10 @@ declare
   r record; q record; t text; e1 timestamptz; e2 timestamptz; ok boolean;
 
 begin
+  -- 12/26 setup：本檔期望值以定價 C（90 天 399）與「期間制全部下架時才賣永久方案」計算；
+  -- 測試專案 12/26 套用第一階段上架（toeic_90 改 499、toeic_full 下架）後，交易內先還原這兩個前提（結束會回滾）
+  update public.products set price = 399 where code = 'toeic_90';
+  update public.products set active = true where code = 'toeic_full';
   update public.products set active = true where code in ('toeic_90', 'toeic_365');
 
   -- ---------- R1 審查重現：60 天前買 A、50 天前續購 B、今天退 A → B 從今天起算 90 天 ----------
