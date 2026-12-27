@@ -28,6 +28,23 @@ STUB2 = STUB.replace(
     "upsert:async row=>{if(fail(t))return {error:{message:'fail'}};window.__ups=window.__ups||[];window.__ups.push(row);"
     "if(t==='progress'){const k=window.__SBK||(window.__SBK={});k.cloud=k.cloud||{};k.cloud[row.user_id]=row.data}return {error:null}}"
 )
+# 12/27：progress 改為「只新增、不覆蓋」寫入（insert）。假伺服器照資料庫主鍵的行為：該帳號已有雲端紀錄就回 23505，不覆蓋；
+# 寫入成功同樣記在 window.__ups 與 cloud。raceCloud：模擬另一台裝置剛好在這次寫入前先存入（用來測同時寫入）。
+STUB2 = STUB2.replace(
+    "insert:async row=>{console.log('__ins:'+(row&&row.name));return {error:null}}",
+    "insert:async row=>{if(t==='progress'){if(fail(t))return {error:{message:'fail'}};const k=window.__SBK||(window.__SBK={});k.cloud=k.cloud||{};"
+    "if(k.raceCloud&&!k.cloud[row.user_id]){k.cloud[row.user_id]=k.raceCloud;window.__raced=(window.__raced||0)+1}"
+    "if(k.cloud[row.user_id])return {error:{code:'23505',message:'duplicate key'},status:409};"
+    "window.__ups=window.__ups||[];window.__ups.push(row);k.cloud[row.user_id]=row.data;return {error:null,status:201}}"
+    "console.log('__ins:'+(row&&row.name));return {error:null}}"
+).replace(
+    "getSession:async()=>{const u=user();",
+    "getSession:async()=>{if(K().sessDelay)await new Promise(ok=>setTimeout(ok,K().sessDelay));const u=user();"
+).replace(
+    "const body=(k.files||{})[f];return body==null",
+    "if(k.examDelay)await new Promise(ok=>setTimeout(ok,k.examDelay));const body=(k.files||{})[f];return body==null"
+)
+assert STUB2.count("k.raceCloud") == 2 and STUB2.count('sessDelay') == 2 and STUB2.count('examDelay') == 2
 assert STUB2.count('progressDelay') == 1 and STUB2.count("K().ents") == 1 and STUB2.count('window.__ups.push') == 1
 
 LB_PLANS = [{'code': 'toeic_90', 'kind': 'period', 'title': 'Score Rescue 多益救分計畫', 'price': 499, 'days': 90, 'sort': 10}]

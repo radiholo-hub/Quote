@@ -536,6 +536,22 @@ function viewNotPaid(email){
       '<button class="btn line" id="swap" type="button">換一個 Email 登入</button></div>'+
     planHTML()+'</div>');
   h('swap').addEventListener('click',function(){authSb.auth.signOut().then(viewLogin,viewLogin)});
+  showPastEnt();
+}
+/* 伺服器判定沒有資格時，讀自己帳號的權益紀錄（RLS 只回傳自己的列），已退款、已到期顯示各自的提示；讀不到就維持一般提示 */
+function showPastEnt(){
+  try{authSb.from('entitlements').select('family,kind,ends_at,revoked_at,revoke_reason').eq('family','toeic').then(function(r){
+    var w=h('who');if(!r||r.error||!Array.isArray(r.data)||!w)return;
+    var best=null,now=Date.now();
+    r.data.forEach(function(e){var rv=e.revoked_at?Date.parse(e.revoked_at):0,en=e.ends_at?Date.parse(e.ends_at):0;
+      var c=rv&&/^refund/.test(e.revoke_reason||'')?{k:'refunded',at:rv}:(!rv&&en&&en<=now)?{k:'expired',at:en}:null;
+      if(c&&(!best||c.at>best.at))best=c});
+    if(!best)return;
+    var s=w.closest('.sheet'),t=s.querySelector('h3'),f=s.querySelector('.fine');
+    if(best.k==='refunded'){t.textContent='這個帳號的訂單已退款';f.textContent='完整方案已停用，所以完整方案的課程無法觀看，學習紀錄都還在。如有疑問，請加官方 LINE 詢問。'}
+    else{t.textContent='這個帳號的方案已到期';f.textContent='方案已在 '+new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'numeric',day:'numeric'}).format(new Date(best.at))+' 到期，所以完整方案的課程鎖回了。要繼續使用，可以重新購買。'}
+    s.setAttribute('data-past',best.k);
+  },function(){})}catch(e){}
 }
 /* 付費內容一律經由 Edge Function paid-content：每次即時驗證登入＋付費名單，回應不快取（撤銷後重新整理立即鎖住）。
    影片先取得播放網址（綁定這次登入），播放時每個分段請求也都重新驗證。 */

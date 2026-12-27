@@ -1156,7 +1156,7 @@ let storeUid=null;   // S 目前是誰的紀錄：null＝訪客
 function storeKey(){return storeUid?UKEY(storeUid):KEY}
 function blankProgress(){S.diag=null;S.res=null;S.extra={};S.dayDone=false;S.daysDone={};S.bonusReview=false;S.level=2;S.examScores={};S.readSeen={};S.seen={};S.plog=[];S.planOrder=null;S.first=null;S.retests={};S.draft=null;S.freeMore=null;S.savedAt=0}
 const S={diag:null,res:null,extra:{},dayDone:false,daysDone:{},paid:false,bonusReview:false,level:2,examScores:{},readSeen:{},seen:{},plog:[]};
-function save(){S.savedAt=Date.now();try{localStorage.setItem(storeKey(),JSON.stringify({owner:storeUid||'guest',draft:S.draft||null,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[],freeMore:S.freeMore||null}))}catch(e){}
+function save(){if(storeUid===AUTH_PENDING)return;S.savedAt=Date.now();try{localStorage.setItem(storeKey(),JSON.stringify({owner:storeUid||'guest',draft:S.draft||null,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[],freeMore:S.freeMore||null}))}catch(e){}
   if(typeof schedulePush==='function')schedulePush()}
 function load(){try{const j=JSON.parse(localStorage.getItem(storeKey())||'null');if(j&&j.res&&j.diag&&j.res.ranked){S.diag=j.diag;S.res=j.res;S.extra=j.extra||{};S.dayDone=!!j.dayDone;S.daysDone=j.daysDone||{};if(S.dayDone)S.daysDone[1]=true;S.bonusReview=!!j.bonusReview;S.level=j.level||2;S.planOrder=j.planOrder||j.res.ranked.map(x=>x.t);S.first=j.first||null;S.retests=j.retests||{}}S.seen=seenFrom(j);S.plog=(j&&j.plog)||[];S.savedAt=(j&&j.savedAt)||0;S.draft=(j&&j.draft&&j.draft.list&&j.draft.i>0)?j.draft:null;if(j&&j.examScores)S.examScores=j.examScores;if(j&&j.readSeen)S.readSeen=j.readSeen;S.freeMore=(j&&j.freeMore)||null}catch(e){}}
 /* 備份碼：把解鎖狀態與學習進度編碼成一段文字，讓使用者換裝置/清快取時能自己還原。
@@ -1270,30 +1270,60 @@ function refreshPrices(){
 function coveredDays(){return S.paid?30:7}
 /* 模擬試題：第 1 回所有人免費作答（看正解＋5 題示範詳解）；完整詳解與第 2、3 回要付費。
    付費內容放在 Supabase 不公開的 lessons 儲存桶（exams.json），確認付費後才下載合併。見 tools/split_exams.py。 */
-let paidExams='';   // ''：未載入；'loading'；'ok'；'fail'
+let paidExams='',examSeq=0,examFree=null,examLoadP=null;   // paidExams：''：未載入；'loading'；'ok'；'fail'
 function examFull(){return !!S.paid&&paidExams==='ok'}
 function examAllowed(id){return id===1||examFull()}
+const EXAM_ARRS=()=>[EXAM1_P5_TEXTS,EXAM1_P6,EXAM1_P7,EXAM2_P5_TEXTS,EXAM2_P6,EXAM2_P7,EXAM3_P5_TEXTS,EXAM3_P6,EXAM3_P7];
+/* 第一次合併付費模擬試題前，先記下免費版的原樣（第 1 回免費題、第 2、3 回空白、題庫列、已知題幹），清除時整份還原 */
+function snapFreeExams(){if(examFree)return;examFree={arrs:EXAM_ARRS().map(a=>a.slice()),stems:new Set(EXAM_STEMS),bank:{}}}
 function mergePaidExams(d){
-  Object.keys(d.rows||{}).forEach(k=>{const r=d.rows[k],i=+k;BANK[i]=Object.assign(BANK[i]||{},{id:i,tag:r[0],q:r[1],o:r[2],a:r[3],c:r[4],d:r[5],lv:r[6],tr:r[7],y:r[8],w:r[9],n:r[10],k:r[11],rs:r[12]===1})});
+  snapFreeExams();
+  Object.keys(d.rows||{}).forEach(k=>{const r=d.rows[k],i=+k;if(!(i in examFree.bank))examFree.bank[i]=BANK[i];
+    BANK[i]=Object.assign({},BANK[i]||{},{id:i,tag:r[0],q:r[1],o:r[2],a:r[3],c:r[4],d:r[5],lv:r[6],tr:r[7],y:r[8],w:r[9],n:r[10],k:r[11],rs:r[12]===1})});
   const put=(arr,v)=>{arr.length=0;Array.prototype.push.apply(arr,v)};
   [[EXAM1_P5_TEXTS,EXAM1_P6,EXAM1_P7,d.exam1],[EXAM2_P5_TEXTS,EXAM2_P6,EXAM2_P7,d.exam2],[EXAM3_P5_TEXTS,EXAM3_P6,EXAM3_P7,d.exam3]].forEach(([t,p6,p7,x])=>{
     if(!x)return;put(t,x.p5);put(p6,x.p6);put(p7,x.p7);x.p5.forEach(q=>EXAM_STEMS.add(q));
   });
   p7CurHash=null;
 }
+/* 登出、換帳號、到期、退款（伺服器確認沒有資格）時呼叫：讓下載中的請求失效、還原免費版題目；
+   正在作答或看解析的第 2、3 回立即關閉（第 1 回作答可以繼續，解析改回免費版）。 */
+function clearPaidExams(){
+  examSeq++;examLoadP=null;
+  const had=paidExams!=='';paidExams='';
+  if(examFree){
+    const put=(arr,v)=>{arr.length=0;Array.prototype.push.apply(arr,v)};
+    EXAM_ARRS().forEach((a,i)=>put(a,examFree.arrs[i]));
+    EXAM_STEMS.clear();examFree.stems.forEach(q=>EXAM_STEMS.add(q));
+    Object.keys(examFree.bank).forEach(i=>{BANK[i]=examFree.bank[i]});
+    examFree=null;rebuildTBANK();p7CurHash=null;
+  }
+  if(!had)return;
+  const inPaidExam=EX&&EX.examId!==1&&!$('#view-exam').hidden;
+  const inPaidReview=lastReviewExam&&lastReviewExam!==1&&!$('#view-exam-review').hidden;
+  if(inPaidExam){stopExamTimer();EX=null}
+  if(inPaidExam||inPaidReview){show('home');refreshHome();toast('付費資格已停用，模擬試題第 2、3 回已關閉')}
+  else{refreshExamCards();if(!$('#view-exam-review').hidden&&lastReviewExam)examRenderReview(lastReviewExam)}
+}
 function loadPaidExams(){
-  if(!sb||!S.paid||paidExams==='ok'||paidExams==='loading')return Promise.resolve();
-  paidExams='loading';refreshExamCards();
-  // 經由 Edge Function paid-content 取得：每次即時驗證登入＋付費名單，回應不快取
-  const p=sb.auth.getSession().then(r=>{const s=r&&r.data&&r.data.session;if(!s)throw new Error('login');
-    return fetch(SB_URL+'/functions/v1/paid-content?f='+encodeURIComponent(EXAM_PRIVATE_FILE),{headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY},cache:'no-store'})});
-  return p.then(x=>{
-    if(!x.ok)throw new Error('http '+x.status);
-    return x.text();
-  }).then(t=>{const d=JSON.parse(t);if(!d||!d.exam1||!d.rows)throw new Error('bad data');mergePaidExams(d);paidExams='ok'}).catch(()=>{paidExams='fail'}).then(()=>{
-    refreshExamCards();
+  if(paidExams==='loading')return examLoadP||Promise.resolve();
+  if(!sb||!sbUser||!S.paid||paidExams==='ok')return Promise.resolve();
+  const seq=++examSeq,uid=sbUser.id;paidExams='loading';refreshExamCards();
+  const stale=()=>seq!==examSeq||!sbUser||sbUser.id!==uid||!S.paid;
+  // 經由 Edge Function paid-content 取得：每次即時驗證登入＋付費名單，回應不快取；
+  // 回應抵達時若已登出、換帳號、失去資格或已清除，就丟棄，不合併
+  examLoadP=sb.auth.getSession().then(r=>{const s=r&&r.data&&r.data.session;if(!s||!s.user||s.user.id!==uid)throw new Error('login');
+    return fetch(SB_URL+'/functions/v1/paid-content?f='+encodeURIComponent(EXAM_PRIVATE_FILE),{headers:{Authorization:'Bearer '+s.access_token,apikey:SB_KEY},cache:'no-store'})})
+  .then(x=>{if(!x.ok)throw new Error('http '+x.status);return x.text()})
+  .then(t=>{if(stale())return;const d=JSON.parse(t);if(!d||!d.exam1||!d.rows)throw new Error('bad data');mergePaidExams(d);paidExams='ok'})
+  .catch(()=>{if(!stale())paidExams='fail'})
+  .then(()=>{
+    if(seq!==examSeq)return;
+    if(stale()&&paidExams==='loading')paidExams='';
+    examLoadP=null;refreshExamCards();
     if(!$('#view-exam-review').hidden&&lastReviewExam)examRenderReview(lastReviewExam);
   });
+  return examLoadP;
 }
 /* 30 天路線付費題目：每次下載記下開始時的帳號與序號；回應抵達時若已登出、換帳號、失去資格或已清除，就丟棄，不合併。
    合併以題號、閱讀題編號為準（重複載入不會重複加入）；清除時還原佔位。 */
@@ -1310,6 +1340,7 @@ function clearPaidPlan(){
   Object.keys(PLAN_PH_BANK).forEach(i=>{BANK[i]=PLAN_PH_BANK[i]});
   Object.keys(PLAN_PH_RB).forEach(i=>{RBANK[i]=PLAN_PH_RB[i]});
   rebuildTBANK();paidPlan='';
+  clearPaidExams();
 }
 function loadPaidPlan(){
   if(paidPlan==='loading')return planLoadP||Promise.resolve();
@@ -1512,7 +1543,7 @@ async function initCloud(){
     await onSession(r.data&&r.data.session);
     if(!sbUser&&fallbackUntil()){usePaidFallback();afterPlansChanged()}
     sb.auth.onAuthStateChange((ev,sess)=>{if(ev==='SIGNED_IN'||ev==='SIGNED_OUT')onSession(sess)});
-  }catch(e){renderAccount();usePaidFallback();afterPlansChanged();if(!plansLoaded&&!plansLoading)loadPlans()}
+  }catch(e){if(storeUid===AUTH_PENDING)endPending(savedAccountId());renderAccount();usePaidFallback();afterPlansChanged();if(!plansLoaded&&!plansLoading)loadPlans()}
 }
 /* 付費方案區曝光：#pricing 至少 30% 出現在畫面上、而且在首頁時記一次 pricing_seen */
 function watchPricing(){
@@ -1530,13 +1561,14 @@ function renderAccount(){
 }
 async function onSession(sess){
   const uid=sess&&sess.user?sess.user.id:null;
-  if((sbUser&&sbUser.id)===uid){renderAccount();return}
+  if((sbUser&&sbUser.id)===uid){if(storeUid===AUTH_PENDING)endPending(uid);renderAccount();return}
   const rec=payRecord();
   if(!uid||(rec&&rec.uid!==uid))clearPayRecord();   // 登出或換帳號
   // 帳號改變：先停用原本的資格、讓進行中的查詢失效，再確認新帳號
   paidSeq++;S.paid=false;paidVia='';paidUntil=0;paidPermanent=false;clearPaidPlan();armExpiry();renderPayNote();
   sbUser=sess?sess.user:null;
-  if(storeUid!==(uid||null))switchStore(uid);   // 學習紀錄跟著帳號切換
+  if(storeUid===AUTH_PENDING)endPending(uid);
+  else if(storeUid!==(uid||null))switchStore(uid);   // 學習紀錄跟著帳號切換
   renderAccount();afterPlansChanged();
   try{await fetchPaid()}catch(e){usePaidFallback()}
   afterPlansChanged();
@@ -1550,12 +1582,19 @@ async function pullMerge(){
   if(!sb||!sbUser||pulling)return;
   const uid=sbUser.id,seq=++syncSeq;pulling=true;
   const stale=()=>seq!==syncSeq||!sbUser||sbUser.id!==uid||storeUid!==uid;
+  let again=false;
   try{
     const r=await sb.from('progress').select('data').eq('user_id',uid).maybeSingle();
     if(stale())return;
     if(r.error)throw r.error;
     const remote=r.data&&r.data.data;
-    if(!remote){if(hasProgress())await pushNow();else offerAdopt(uid);return}
+    if(!remote){   // 雲端沒有這個帳號的紀錄：本機有紀錄就「只新增」上傳；其他裝置剛好先存了（重複主鍵）就重新比對，不覆蓋
+      if(!hasProgress()){offerAdopt(uid);return}
+      const ins=await insertProgress(uid);
+      if(stale())return;
+      if(ins==='dup')again=true;
+      return;
+    }
     if(!hasProgress()||(remote.savedAt||0)>(S.savedAt||0)){
       applyBlob(remote);S.savedAt=remote.savedAt||Date.now();
       try{localStorage.setItem(storeKey(),JSON.stringify({owner:uid,savedAt:S.savedAt,diag:S.diag,res:S.res,extra:S.extra,dayDone:S.dayDone,daysDone:S.daysDone,bonusReview:!!S.bonusReview,level:S.level,examScores:S.examScores,readSeen:S.readSeen,planOrder:S.planOrder||null,first:S.first||null,retests:S.retests||{},seen:S.seen||{},plog:S.plog||[]}))}catch(e){}
@@ -1563,7 +1602,14 @@ async function pullMerge(){
       toast('已同步雲端進度');
     }else await pushNow();
   }catch(e){if(!stale())toast('同步失敗，稍後會再試')}
-  finally{if(seq===syncSeq)pulling=false}
+  finally{if(seq===syncSeq)pulling=false;if(again&&!stale())pullMerge()}
+}
+/* 只新增、不覆蓋：progress 以 user_id 為主鍵，雲端已有這個帳號的紀錄時資料庫會拒絕（23505），回傳 'dup'；其他錯誤丟出 */
+async function insertProgress(uid,blob){
+  const r=await sb.from('progress').insert({user_id:uid,data:blob||backupBlob(),updated_at:new Date().toISOString()});
+  if(!r||!r.error)return 'ok';
+  if(r.error.code==='23505'||r.status===409)return 'dup';
+  throw r.error;
 }
 async function pushNow(){
   if(!sb||!sbUser||storeUid!==sbUser.id||!hasProgress())return;
@@ -1586,21 +1632,33 @@ function offerAdopt(uid){
     '<button class="btn" type="button" data-act="adoptYes">是我的，存到這個帳號</button><button class="btn" type="button" data-act="adoptNo">不是，不要存</button>';
   b.hidden=false;
 }
+function adoptMsg(uid,html,busy){
+  const b=$('#adoptBox');if(!b)return;adoptFor=uid;
+  b.innerHTML=html+(busy?'':'<button class="btn" type="button" data-act="adoptYes">重試</button><button class="btn" type="button" data-act="adoptLater">先不要</button>');
+  b.hidden=false;
+}
+/* 確認是自己的訪客紀錄後：先在雲端「只新增、不覆蓋」寫入；資料庫確認寫入成功，才存到這個帳號的本機紀錄、移走訪客副本。
+   雲端已經有這個帳號的紀錄（另一台裝置剛存）就不寫入、以雲端為準；連線或權限失敗時，訪客紀錄原封不動保留，可以重試。 */
 async function adoptGuest(yes){
-  const uid=adoptFor;hideAdopt();
-  if(!uid||!sbUser||sbUser.id!==uid||storeUid!==uid)return;
-  if(!yes){try{localStorage.setItem(KEY+'.asked.'+uid,'1')}catch(e){}return}
-  const g=guestBlob();if(!g||hasProgress())return;
-  // 寫入前再確認一次雲端仍沒有這個帳號的紀錄，避免覆蓋其他裝置剛存的進度
-  try{const r=await sb.from('progress').select('data').eq('user_id',uid).maybeSingle();
-    if(!sbUser||sbUser.id!==uid||storeUid!==uid)return;
-    if(r.error)throw r.error;
-    if(r.data&&r.data.data){toast('這個帳號已經有雲端進度，沒有存入，以雲端為準');pulling=false;await pullMerge();return}
-  }catch(e){toast('目前無法確認雲端進度，沒有存入，稍後登入時會再詢問');return}
-  applyBlob(g);S.draft=null;S.examScores=g.examScores||S.examScores;
+  const uid=adoptFor;
+  if(!uid||!sbUser||sbUser.id!==uid||storeUid!==uid){hideAdopt();return}
+  if(!yes){hideAdopt();try{localStorage.setItem(KEY+'.asked.'+uid,'1')}catch(e){}return}
+  const g=guestBlob();if(!g||hasProgress()){hideAdopt();return}
+  adoptMsg(uid,'存入中，請稍候…',true);
+  applyBlob(g);S.draft=null;S.examScores=g.examScores||S.examScores;S.savedAt=Date.now();
+  const blob=backupBlob();
+  let res;
+  try{res=await insertProgress(uid,blob)}catch(e){res='fail'}
+  if(!sbUser||sbUser.id!==uid||storeUid!==uid)return;   // 途中登出或換帳號：已切換紀錄，不寫入任何一份
+  if(res!=='ok'){
+    blankProgress();load();refreshHome();   // 還原：這個帳號的本機紀錄維持原樣，訪客紀錄沒有動
+    if(res==='dup'){hideAdopt();pulling=false;await pullMerge();toast('這個帳號已經有雲端進度，沒有存入，以雲端為準；訪客紀錄仍保留在這台裝置');return}
+    adoptMsg(uid,'存入失敗：目前無法寫入雲端，這台裝置的訪客紀錄完整保留、沒有任何變動。');
+    return;
+  }
+  hideAdopt();
   save();
-  try{localStorage.removeItem(KEY)}catch(e){}   // 已存到這個帳號：訪客紀錄移走，不會再被其他帳號看到
-  try{await pushNow()}catch(e){toast('同步失敗，稍後會再試')}
+  try{localStorage.removeItem(KEY)}catch(e){}   // 雲端已確認存入：訪客紀錄移走，不會再被其他帳號看到
   refreshHome();if(!$('#view-plan').hidden)renderPlan();
   toast('已把這台裝置的紀錄存到這個帳號');
 }
@@ -1624,8 +1682,19 @@ function claimLegacy(uid){
     j.owner=uid;localStorage.setItem(UKEY(uid),JSON.stringify(j));localStorage.removeItem(KEY);
   }catch(e){}
 }
+/* 從登入連結回來（網址帶 access_token、code 或 token_hash）時，這台裝置原本存的可能是另一個帳號的登入：
+   在新帳號確認前不顯示、也不寫入任何一份紀錄（不再短暫顯示上一位會員的紀錄）；確認後才切到那個帳號自己的紀錄。 */
+const AUTH_PENDING='?pending';
+const AUTH_CB=/[#&?](access_token|code|token_hash)=/.test(location.href);
+let pendingTimer=null;
+function endPending(uid){clearTimeout(pendingTimer);pendingTimer=null;if(storeUid===AUTH_PENDING)switchStore(uid)}
 function bootStore(){
   let uid=null;try{uid=savedAccountId()}catch(e){}
+  if(AUTH_CB&&cloudReady()){
+    storeUid=AUTH_PENDING;blankProgress();
+    pendingTimer=setTimeout(()=>{if(storeUid===AUTH_PENDING)endPending(sbUser?sbUser.id:null)},10000);   // 登入一直沒有結果：以目前登入狀態為準
+    return;
+  }
   if(uid)claimLegacy(uid);
   storeUid=uid||null;load();
 }
@@ -2409,7 +2478,7 @@ function renderPlan(){
    unlockSection+
    '';
 }
-async function recheckPaid(){
+async function unlockRecheck(){   // 「重新檢查」按鈕：立即向伺服器確認並顯示結果（切回頁面時的自動確認是 recheckPaid）
   const m=$('#unlockMsg');
   try{if(!await fetchPaid())return}catch(e){usePaidFallback();afterPlansChanged();if(m){m.hidden=false;m.className='unlock-msg bad';m.textContent='目前連不上伺服器，請稍後再試。'}return}
   afterPlansChanged();
@@ -2735,8 +2804,19 @@ function examStartScreen(examId){
   show('exam-start');
 }
 
-function examBegin(examId){
+let examStarting=false;
+async function examBegin(examId){
   if(!examAllowed(examId)){toast(S.paid?'模擬試題載入中，請稍候再試':'這份模擬試題需要付費方案');return}
+  if(examId!==1||examFull()){   // 用到付費內容：開始前一律向伺服器重新確認資格（不沿用先前的結果）
+    if(examStarting)return;
+    if(!sb||!sbUser){toast('請先登入再開始這份模擬試題');return}
+    examStarting=true;let ok=false;
+    try{ok=await fetchPaid()}catch(e){toast('目前無法確認付費資格，請確認網路後再試一次');return}
+    finally{examStarting=false}
+    if(!ok)return;   // 確認途中登出或換帳號
+    afterPlansChanged();
+    if(!examAllowed(examId)){toast(S.paid?'模擬試題載入中，請稍候再試':'這個帳號目前沒有有效的付費資格，無法開始這份模擬試題');return}
+  }
   logEvent('exam_start');if(examId===1)logEvent(examFull()?'exam1_start_paid':'exam1_start_free');
   const items=buildExamItems(examId);
   EX={examId:examId,items:items,ans:new Array(items.length).fill(null),cur:0,startedAt:Date.now(),endAt:Date.now()+EXAM_DURATION_SEC*1000};
@@ -3130,6 +3210,7 @@ function examIsDemo(it){return examDemoKey(it)}
 function examRenderReview(examId,demosOnly){
   const sc=S.examScores[examId];
   if(!sc||!sc.items){show('home');return}
+  if(examId!==1&&!examFull()){show('home');return}   // 第 2、3 回的解析只給目前有效的付費帳號
   lastReviewExam=examId;
   const full=examFull();
   if(full)logEvent('exam_review_full');else logEvent('exam_review_free');
@@ -3411,9 +3492,10 @@ document.addEventListener('click',e=>{
   else if(el.dataset.act==='freeMore')startFreeMore(el.dataset.tag);
   else if(el.dataset.act==='seePlans'){logEvent('upsell_click');go('home');const pe=$('#pricing');if(pe)pe.scrollIntoView()}
   else if(el.dataset.act==='chTag')startChallenge(el.dataset.tag,+el.dataset.day||1,!!el.dataset.skip);
-  else if(el.dataset.act==='recheckPaid')recheckPaid();
+  else if(el.dataset.act==='recheckPaid')unlockRecheck();
   else if(el.dataset.act==='adoptYes')adoptGuest(true);
   else if(el.dataset.act==='adoptNo')adoptGuest(false);
+  else if(el.dataset.act==='adoptLater')hideAdopt();
   else if(el.dataset.act==='plansRetry')retryPlans();
   else if(el.dataset.act==='openAuth')openAuth();
   else if(el.dataset.act==='resumeDiag'&&S.draft){const d=S.draft;runQuiz({list:d.list,mode:'diag',title:d.redoDay?'Day '+d.redoDay+' · 再診斷一次':'弱點診斷',back:d.redoDay?'plan':'home',level:d.level,redoDay:d.redoDay||0,reused:d.reused||0,onDone:d.redoDay?(r=>redoDiag(r,'30',d.redoDay)):finishDiag,i:d.i,ans:d.ans,times:d.times,unsure:d.unsure||[]})}
