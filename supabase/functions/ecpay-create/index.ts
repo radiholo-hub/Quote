@@ -4,8 +4,9 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 import { handleCreate } from '../_shared/ecpay.js';
 
 const env = (k: string, d = '') => Deno.env.get(k) ?? d;
-// 允許呼叫的網站（不是秘密，直接寫在程式裡）
-const ALLOWED = ['https://radiholo-hub.github.io', 'https://sr-lis-test.pages.dev'];
+// 允許呼叫的網站（不是秘密）。預設＝正式網站與測試站主網址；測試專案可用 ECPAY_ALLOWED_ORIGINS（逗號分隔）另加 Preview 網址。
+const ALLOWED = env('ECPAY_ALLOWED_ORIGINS', 'https://radiholo-hub.github.io,https://sr-lis-test.pages.dev')
+  .split(',').map((s) => s.trim()).filter(Boolean);
 
 function cors(origin: string | null) {
   const ok = origin && ALLOWED.includes(origin);
