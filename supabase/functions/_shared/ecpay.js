@@ -57,8 +57,13 @@ export async function verifyMac(params, hashKey, hashIV) {
   return safeEqual(mine, String(params.CheckMacValue || '').toUpperCase());
 }
 
-// 不開放的付款方式（老師 12/14 決定：先開信用卡、ATM，保留人工轉帳，暫不開放超商）
-export const IGNORE_PAYMENT = 'CVS#BARCODE';
+// 只開放信用卡與 ATM 虛擬帳號（老師 12/14 決定：先開信用卡、ATM，保留人工轉帳）。
+// ChoosePayment=ALL 時，綠界會顯示商店開通的所有付款方式，所以其餘方式全部列入 IgnorePayment 隱藏
+//（綠界文件列出的可隱藏值：Credit、ApplePay、WebATM、ATM、CVS、BARCODE、TWQR、BNPL、WeiXin、DigitalPayment）。
+// 12/27 真人驗收發現只隱藏 CVS、BARCODE 時付款頁出現 8 種方式，因此改為全部列出。
+export const ECPAY_METHODS = ['Credit', 'ApplePay', 'WebATM', 'ATM', 'CVS', 'BARCODE', 'TWQR', 'BNPL', 'WeiXin', 'DigitalPayment'];
+export const ALLOWED_PAYMENT = ['Credit', 'ATM'];
+export const IGNORE_PAYMENT = ECPAY_METHODS.filter((m) => !ALLOWED_PAYMENT.includes(m)).join('#');
 // 綠界「取號成功、等待繳費」的代碼（ATM 2、超商 10100073、條碼 10100073）：不是付款失敗，訂單維持待付款
 const AWAITING_CODES = new Set(['2', '10100073']);
 
@@ -127,7 +132,7 @@ export async function buildOrderFields({ merchantId, hashKey, hashIV, tradeNo, a
     ItemName: String(itemName || '英文助攻隊 多益完整方案').replace(/#/g, ' ').slice(0, 200),   // # 是綠界多品項分隔符號
     ReturnURL: returnURL,
     ChoosePayment: 'ALL',
-    IgnorePayment: IGNORE_PAYMENT,   // 只開放信用卡與 ATM（含網路 ATM）；不開放超商代碼、超商條碼
+    IgnorePayment: IGNORE_PAYMENT,   // 只開放信用卡與 ATM 虛擬帳號；其餘付款方式全部隱藏
     EncryptType: '1',
   };
   if (clientBackURL) f.ClientBackURL = clientBackURL;

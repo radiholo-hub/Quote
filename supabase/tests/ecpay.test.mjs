@@ -127,7 +127,10 @@ test('建單參數：金額由後端決定且檢查碼正確', async () => {
     returnURL: 'https://example.supabase.co/functions/v1/ecpay-notify', clientBackURL: 'https://example.com/back', itemName: '英文助攻隊 多益#完整方案' });
   assert.equal(f.ItemName, '英文助攻隊 多益 完整方案');   // # 是綠界多品項分隔，不可出現在單一品名
   assert.equal(f.TotalAmount, '499'); assert.equal(f.MerchantTradeDate, '2026/12/13 09:00:00');
-  assert.equal(f.ChoosePayment, 'ALL'); assert.equal(f.IgnorePayment, 'CVS#BARCODE'); assert.equal(IGNORE_PAYMENT, 'CVS#BARCODE');   // 只開信用卡、ATM
+  assert.equal(f.ChoosePayment, 'ALL'); assert.equal(f.IgnorePayment, 'ApplePay#WebATM#CVS#BARCODE#TWQR#BNPL#WeiXin#DigitalPayment'); assert.equal(IGNORE_PAYMENT, 'ApplePay#WebATM#CVS#BARCODE#TWQR#BNPL#WeiXin#DigitalPayment');   // 只開信用卡、ATM（其餘全部隱藏）
+  for (const m of ['Credit', 'ATM']) assert.ok(!f.IgnorePayment.split('#').includes(m), m + ' 不可被隱藏');
+  for (const m of ['ApplePay', 'WebATM', 'CVS', 'BARCODE', 'TWQR', 'BNPL', 'WeiXin', 'DigitalPayment']) assert.ok(f.IgnorePayment.split('#').includes(m), m + ' 必須隱藏');
+  assert.ok(f.IgnorePayment.length <= 100, 'IgnorePayment 上限 100 字');
   assert.equal(await verifyMac(f, KEY, IV), true);
 });
 
@@ -252,7 +255,7 @@ test('建單：金額由伺服器決定、Email 小寫、只開信用卡＋ATM�
   const { s, deps } = cdeps();
   const r = await handleCreate({ jwt: 'good', body: { amount: 1, back: 'https://radiholo-hub.github.io/Quote/score-rescue/?pay=back#pricing' }, now }, CCFG, deps);
   assert.equal(r.status, 200); assert.equal(r.body.amount, 499); assert.equal(s.inserted[0].amount, 499);   // 前端傳的 amount: 1 不採用
-  assert.equal(s.inserted[0].email, 'buyer@example.com'); assert.equal(r.body.fields.IgnorePayment, 'CVS#BARCODE');
+  assert.equal(s.inserted[0].email, 'buyer@example.com'); assert.equal(r.body.fields.IgnorePayment, 'ApplePay#WebATM#CVS#BARCODE#TWQR#BNPL#WeiXin#DigitalPayment');
   assert.match(r.body.fields.ClientBackURL, /^https:[/][/]radiholo-hub.github.io[/]/);
   assert.equal(await verifyMac(r.body.fields, KEY, IV), true);
   const evil = await handleCreate({ jwt: 'good', body: { back: 'https://evil.example/x' }, now }, CCFG, cdeps().deps);
