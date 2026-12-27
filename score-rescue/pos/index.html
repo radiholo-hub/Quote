@@ -451,6 +451,13 @@ function planCardHTML(R){
     '<p class="plan-price" id="planPrice" hidden></p><p class="fine" id="planPriceNote">方案資料載入中…</p>'+
     '<a class="btn line" id="planLink" href="../?src=pos_result#pricing">查看完整方案</a></div>';
 }
+/* 付費會員不顯示方案卡：沿用主站最近一次伺服器確認的付費紀錄（sr_paid_ok，7 天內、同一個登入帳號、未過期）；
+   讀不到或不確定就照常顯示，只影響要不要顯示方案說明，不影響任何權限 */
+function posPaidHint(){try{
+  var rec=JSON.parse(localStorage.getItem('sr_paid_ok')||'null'),tok=JSON.parse(localStorage.getItem('sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token')||'null');
+  var uid=tok&&tok.user&&tok.user.id,now=Date.now();
+  if(!rec||typeof rec.at!=='number'||!uid||rec.uid!==uid||now<rec.at)return false;
+  var end=rec.until>0?Math.min(rec.at+7*864e5,rec.until):rec.at+7*864e5;return now<end}catch(e){return false}}
 var posPlan=null;   // {price, days}：讀到且只有一個上架期間制方案時才有值
 function loadPosPlan(){
   var done=function(p){
@@ -506,6 +513,8 @@ function viewResult(){
     head='本次表現穩定';
     body='15 題都答對且有把握。可以用第 1 課確認判斷步驟，或接著練其他閱讀題型。';
   }
+  // 首頁依這筆本機紀錄判斷「已做過詞性前測」（只存分數與建議補強的類別，不含個資）
+  try{localStorage.setItem('sr_pos_pre',JSON.stringify({at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}
   var pct=Math.round(total/PRE.length*100);
   var btnText=(R.weak.length?'開始免費補強第 ':'開始免費試學第 ')+rec+' 課';
   var rows=R.list.map(function(x){return '<tr><td>'+CAT[x.c]+'</td><td>'+x.right+' / '+x.n+'</td></tr>'}).join('');
@@ -530,7 +539,7 @@ function viewResult(){
     '<div class="sheet"><h3>各類作答情況</h3><table class="tbl"><thead><tr><th>類別</th><th>答對</th></tr></thead><tbody>'+rows+'</tbody></table>'+
       '<p class="fine" style="margin-top:8px">每類只有 2～3 題，只能當作初步線索。</p></div>'+
     '<details class="sheet more"><summary>看每一題的答案與判斷</summary>'+review+'</details>'+
-    planCardHTML(R)+
+    (posPaidHint()?'':planCardHTML(R))+
     '<div class="sheet"><h3>有問題想問老師？</h3><p style="margin-top:6px">可以加官方 LINE 問題目或學習方式（選擇性，不加也能繼續免費試學）。</p>'+
       '<div style="margin-top:12px"><a class="btn line" id="lineQ" href="'+LINE_URL+'" target="_blank" rel="noopener">加官方 LINE 問老師</a></div></div>'+
   '</div>');

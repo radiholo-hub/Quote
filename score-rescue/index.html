@@ -719,6 +719,53 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 }
 @media (min-width:900px){.pp-toggle{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* ---------- 首頁 v3：依狀態的主要行動、底部導覽 ---------- */
+.hero-lite{margin-top:26px;max-width:30em}
+.lite-h{font-size:.85rem;color:var(--muted);font-weight:700;margin:0 0 4px}
+.lite-row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;padding:0 2px;background:none;border:0;border-top:1px solid var(--line);color:var(--muted);font:inherit;font-size:.95rem;text-align:left;text-decoration:none;cursor:pointer}
+.lite-row:last-child{border-bottom:1px solid var(--line)}
+.lite-row:hover{color:var(--ink)}
+.lite-go{font-size:1.3rem;line-height:1}
+.home-next{padding:20px 20px 8px;max-width:720px}
+.hn-status{background:var(--ok-soft);color:#1F5130;border-radius:12px;padding:10px 14px;font-size:.95rem;line-height:1.6;margin:0 0 14px}
+.hn-h{font-size:clamp(1.5rem,5vw,2rem);margin:6px 0 8px}
+.today-card{padding:18px 20px;margin-bottom:14px}
+.tc-k{font-size:.85rem;color:var(--muted);margin:0}
+.tc-t{font-size:1.3rem;font-weight:900;margin:4px 0 2px}
+.tc-s{font-size:.92rem;color:var(--muted);margin:0 0 10px}
+.today-card .progress{margin:8px 0 6px}
+.hn-cta .btn{width:100%;max-width:420px}
+.hn-hint{font-size:.88rem;color:var(--muted);line-height:1.6;margin:12px 0 0}
+.plans.one{grid-template-columns:minmax(0,560px);justify-content:center;margin-top:24px}
+#pricing h2{text-align:center}
+#pricing.plan-off{padding-top:0;padding-bottom:16px}
+#pricing.plan-off>h2,#pricing.plan-off .plans,#pricing.plan-off #planNote{display:none}
+.free-list{padding-top:24px;padding-bottom:8px}
+.free-ul{display:grid;gap:8px;margin:14px 0 0;padding-left:20px;line-height:1.6}
+.tab-page{padding-bottom:24px}
+.tab-page>h1,.tab-page .t-h{font-size:clamp(1.6rem,5vw,2.1rem);margin:8px 0 6px}
+.p-group{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.p-group h2{font-size:.85rem;color:var(--muted);margin:0;padding:12px 16px 4px;font-weight:700}
+.p-row{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:10px 16px;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.p-group h2+.p-row{border-top:0}
+.p-row .p-tx{flex:1;min-width:0}
+.p-row b{display:block;font-size:1rem}
+.p-row small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px;line-height:1.5}
+.p-row .lite-go{color:var(--muted)}
+.p-row.off{cursor:default;color:var(--muted)}
+.p-tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px;background:var(--ok-soft);color:#1F5130}
+.p-tag.lock{background:#EEE;color:#555}
+.p-note{padding:10px 16px 14px;color:var(--muted);font-size:.9rem;line-height:1.6;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.exam-lockline{margin-top:14px;color:var(--muted);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar[hidden]{display:none}
+.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;background:none;border:0;color:var(--muted);font:inherit;font-size:.75rem;cursor:pointer}
+.tabbar button[aria-current="page"]{color:var(--fire);font-weight:700}
+.tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body.has-tabbar{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+@media (min-width:900px){.tabbar{left:50%;right:auto;width:520px;transform:translateX(-50%);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0}}
+.pay-alt{margin-top:14px}
+.pay-alt>summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 </style>
 </head>
 <body class="ans-bg">
@@ -736,27 +783,27 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
         <svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 6c1 3.2 5 5.2 5 9.2A5 5 0 0 1 14 20a5 5 0 0 1-5-4.8c0-1.9 1-3.2 2-4.2.2 1.2.8 2 1.6 2.4C12.3 11 12.7 8.2 14 6z" fill="#D63A1F"/></svg>
         <span><b>Score Rescue</b> 英文助攻隊</span>
       </a>
-      <nav class="nav" aria-label="主選單"><a href="./pos/">詞性前測</a><a href="#pricing">方案</a><a href="#more">診斷介紹</a></nav>
       <div class="bar-actions">
         <button class="btn line sm" id="btnAccount" type="button" hidden>登入</button>
-        <button class="btn line sm" id="btnContinue" data-go="plan" hidden>繼續學習</button>
-        <a class="btn pri sm" href="./pos/">免費前測</a>
       </div>
     </div>
   </header>
 
   <main id="main">
     <div class="wrap"><p class="member-bar" id="memberBar" role="status" hidden></p></div>
-    <section class="wrap hero">
+    <section class="wrap hero" id="heroGuest">
       <div>
         <h1>多益 Part 5，<br>先學會判斷空格。</h1>
-        <p class="lead">免費做 15 題詞性前測，約 5–8 分鐘，馬上知道你卡在哪一種詞性。看完結果，直接上免費的詞性小課第 1～3 課。</p>
+        <p class="lead">15 題詞性前測，約 5–8 分鐘，馬上知道你卡在哪一種詞性。看完結果，直接上免費的詞性小課第 1～3 課。</p>
         <div class="hero-cta">
           <a class="btn pri lg" id="posCardBtn" href="./pos/">開始免費詞性前測</a>
         </div>
-        <p class="note">免費 · 不用註冊 · 約 5–8 分鐘</p>
-        <p class="hero-exam"><a class="link" id="heroExamLink" href="#exams">免費做第 1 回閱讀模考 →</a> <span class="fine">100 題・75 分鐘</span></p>
-        <p class="resume-bar" id="resumeBar" hidden><button class="btn pri" type="button" id="resumeBtn" data-act="resumeDiag">繼續診斷</button> <button class="link fine" type="button" data-act="dropDraft">放棄，重新開始</button></p>
+        <p class="note">免費 · 不用註冊</p>
+        <div class="hero-lite hero-exam">
+          <p class="lite-h">其他免費測驗</p>
+          <button class="lite-row" type="button" data-start><span>30 題閱讀診斷・8 種錯因・約 20 分鐘</span><span class="lite-go" aria-hidden="true">›</span></button>
+          <a class="lite-row" id="heroExamLink" href="#exams"><span>第 1 回閱讀模考・100 題・75 分鐘</span><span class="lite-go" aria-hidden="true">›</span></a>
+        </div>
       </div>
       <div class="sheet demo">
         <p class="demo-h">先試一題，10 秒就好</p>
@@ -766,15 +813,11 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       </div>
     </section>
 
+    <section class="wrap home-next" id="homeNext" hidden></section>
+
     <section class="wrap sec" id="pricing">
-      <h2>先免費試，再決定要不要開始助攻。</h2>
-      <div class="plans two">
-        <article class="plan">
-          <h3>免費體驗</h3>
-          <p class="price">NT$0</p>
-          <ul><li>15 題詞性前測＋詞性小課第 1～3 課</li><li>30 題閱讀診斷＋八大能力分析</li><li>所有錯題的完整解析＋ Day 1–7 每日練習</li><li>Day 1 可免費加練一次（需有足夠新題）</li><li>第 1 回閱讀模考 100 題：預估分數、各 Part 表現、每題正解＋ 5 題示範詳解</li></ul>
-          <a class="btn line" href="./pos/">開始免費詞性前測</a>
-        </article>
+      <h2 id="pricingH">完整方案</h2>
+      <div class="plans one">
         <article class="plan hot">
           <span class="badge" id="promoBadge">開賣優惠</span>
           <h3 id="paidPlanTitle">完整方案</h3>
@@ -790,22 +833,12 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       <p class="plan-note" id="planNote">目前採轉帳付款，轉帳後加官方 LINE 回報，並告訴我們你要用來登入的 Email；我們登記後，你用那個 Email 登入就會自動解鎖，通常數小時內處理。</p>
     </section>
 
-    <section class="wrap sec" id="exams">
-      <h2>模擬試題，練習實戰節奏</h2>
-      <p class="lead">跟正式多益一樣的題型與配分，閱讀 100 題（聽力製作中）。第 1 回免費作答，交卷看預估分數、各 Part 表現和每題正解；完整逐題詳解與第 2、3 回在完整方案。</p>
-      <div class="exam-cards" id="examCards"></div>
-    </section>
-
-    <section class="wrap sec" id="diagSec">
-      <div class="sheet pos-card" id="diagCard">
-        <h2>想看整份閱讀弱點？</h2>
-        <p>30 題閱讀診斷，涵蓋 8 種常見錯因，約 20 分鐘，做完拿到「先補哪裡」的報告。</p>
-        <button class="btn line" data-start>開始 30 題閱讀診斷</button>
-      </div>
-    </section>
-
     <details class="wrap more-home" id="more">
-      <summary>看更多：30 題閱讀診斷怎麼幫你、報告範例</summary>
+      <summary>看更多：免費內容、30 題閱讀診斷怎麼幫你、報告範例</summary>
+    <section class="wrap sec free-list" id="freeIncl">
+      <h2>免費就能用的內容</h2>
+      <ul class="free-ul"><li>15 題詞性前測＋詞性小課第 1～3 課</li><li>30 題閱讀診斷＋八大能力分析</li><li>所有錯題的完整解析＋ Day 1–7 每日練習</li><li>Day 1 可免費加練一次（需有足夠新題）</li><li>第 1 回閱讀模考 100 題：預估分數、各 Part 表現、每題正解＋ 5 題示範詳解</li></ul>
+    </section>
     <section class="wrap sec" id="how">
       <h2>題目做得多，不等於分數升得快。</h2>
       <ol class="steps">
@@ -838,6 +871,39 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
   </main>
   <footer><div class="wrap"><span id="buildTag" style="float:right;font-size:.75rem;opacity:.6"></span>© Score Rescue 英文助攻隊　·　TOEIC® 是 ETS 的註冊商標，本網站與 ETS 無關。　·　<a href="https://line.me/R/ti/p/@419zbhxy" target="_blank" rel="noopener" class="line-link">加官方 LINE 聯絡我們</a>　·　<button class="link fine" type="button" data-privacy>隱私權說明</button></div></footer>
 </div>
+
+<!-- ============ 練習（底部導覽） ============ -->
+<div id="view-practice" class="view" hidden>
+  <header class="site"><div class="wrap bar"><a class="brand" href="#main" data-tab="home" aria-label="Score Rescue 英文助攻隊 首頁"><svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 6c1 3.2 5 5.2 5 9.2A5 5 0 0 1 14 20a5 5 0 0 1-5-4.8c0-1.9 1-3.2 2-4.2.2 1.2.8 2 1.6 2.4C12.3 11 12.7 8.2 14 6z" fill="#D63A1F"/></svg><span><b>Score Rescue</b> 英文助攻隊</span></a></div></header>
+  <main class="wrap narrow page tab-page" id="practiceBody"></main>
+</div>
+
+<!-- ============ 模考（底部導覽） ============ -->
+<div id="view-exams" class="view" hidden>
+  <header class="site"><div class="wrap bar"><a class="brand" href="#main" data-tab="home" aria-label="Score Rescue 英文助攻隊 首頁"><svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 6c1 3.2 5 5.2 5 9.2A5 5 0 0 1 14 20a5 5 0 0 1-5-4.8c0-1.9 1-3.2 2-4.2.2 1.2.8 2 1.6 2.4C12.3 11 12.7 8.2 14 6z" fill="#D63A1F"/></svg><span><b>Score Rescue</b> 英文助攻隊</span></a></div></header>
+  <main class="tab-page">
+    <section class="wrap sec" id="exams">
+      <h2>模擬試題，練習實戰節奏</h2>
+      <p class="lead">跟正式多益一樣的題型與配分，閱讀 100 題（聽力製作中）。第 1 回免費作答，交卷看預估分數、各 Part 表現和每題正解；完整逐題詳解與第 2、3 回在完整方案。</p>
+      <div class="exam-cards" id="examCards"></div>
+      <p class="exam-lockline" id="examLockLine" hidden></p>
+    </section>
+  </main>
+</div>
+
+<!-- ============ 我的（底部導覽） ============ -->
+<div id="view-mine" class="view" hidden>
+  <header class="site"><div class="wrap bar"><a class="brand" href="#main" data-tab="home" aria-label="Score Rescue 英文助攻隊 首頁"><svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 6c1 3.2 5 5.2 5 9.2A5 5 0 0 1 14 20a5 5 0 0 1-5-4.8c0-1.9 1-3.2 2-4.2.2 1.2.8 2 1.6 2.4C12.3 11 12.7 8.2 14 6z" fill="#D63A1F"/></svg><span><b>Score Rescue</b> 英文助攻隊</span></a></div></header>
+  <main class="wrap narrow page tab-page" id="mineBody"></main>
+</div>
+
+<!-- ============ 底部導覽：首頁、練習、模考、我的 ============ -->
+<nav class="tabbar" id="tabbar" aria-label="主要分頁" hidden>
+  <button type="button" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>首頁</span></button>
+  <button type="button" data-tab="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>練習</span></button>
+  <button type="button" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM10 8h4M10 12h4M10 16h2"/></svg><span>模考</span></button>
+  <button type="button" data-tab="mine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>我的</span></button>
+</nav>
 
 <!-- ============ 選擇程度 ============ -->
 <div id="view-level" class="view" hidden>
@@ -934,14 +1000,14 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
 <div class="modal" id="authModal" hidden>
   <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="aTitle">
     <button class="x" id="aClose" type="button" aria-label="關閉">×</button>
-    <h2 id="aTitle">登入，進度自動同步</h2>
-    <p class="lead">輸入 Email，我們會寄一封登入連結給你，點開就登入，不用設密碼。換手機或電腦時用同一個 Email 登入，進度和解鎖狀態就會回來。</p>
+    <h2 id="aTitle">登入</h2>
+    <p class="lead">輸入 Email，我們會寄一封登入連結給你，點開就登入，不用設密碼。付費內容依登入的帳號開通。</p>
     <form id="authForm" novalidate>
       <label>Email<input type="email" id="authEmail" autocomplete="email" placeholder="you@example.com" required></label>
       <button class="btn pri lg" type="submit" id="authSend">寄登入連結</button>
       <p class="err" id="authMsg" role="status"></p>
     </form>
-    <p class="fine">只用來登入與同步進度，不會寄廣告信。<button class="link fine" type="button" data-privacy>隱私權說明</button></p>
+    <p class="fine">只用來登入與帳號服務，不會寄廣告信。<button class="link fine" type="button" data-privacy>隱私權說明</button></p>
   </div>
 </div>
 <div class="modal" id="privacyModal" hidden>
@@ -975,7 +1041,6 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       <label class="pay-agree"><input type="checkbox" id="payAgree"><span>我已閱讀並同意<a href="terms.html" target="_blank" rel="noopener">服務條款</a>與<a href="refund.html" target="_blank" rel="noopener">退款規範</a>，了解本方案為數位內容，付款後立即開通，開通後不適用 7 天解除契約。</span></label>
       <button class="btn fire lg" type="button" id="payOnlineBtn">信用卡／ATM 線上付款</button>
       <p class="fine" id="payOnlineMsg">由綠界科技處理付款。信用卡付款成功後，你目前登入的帳號會自動開通；選 ATM 會取得轉帳帳號，完成轉帳後自動開通。</p>
-      <p class="pay-h" style="margin-top:14px">或用轉帳付款</p>
     </div>
 
     <div class="pay-gate" id="payGate" hidden>
@@ -983,6 +1048,8 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       <button class="btn" type="button" id="payReload">重新載入方案</button>
     </div>
 
+    <details class="pay-alt" id="payAlt" open>
+    <summary id="payAltSum" hidden>改用轉帳付款</summary>
     <div class="pay-box" id="payBox">
       <p class="pay-h">轉帳資訊</p>
       <dl class="pay-grid">
@@ -997,6 +1064,7 @@ label.check input{width:22px;height:22px;margin-top:2px;flex:none}
       <a class="btn fire lg" id="lineBtn" href="https://line.me/R/ti/p/@419zbhxy" target="_blank" rel="noopener">轉帳後加官方 LINE 回報</a>
       <p class="fine" id="lineFine">加好友後傳：轉帳後五碼 ＋ 你要用來登入的 Email，我們登記後，登入就會自動解鎖。</p>
     </div>
+    </details>
   </div>
 </div>
 
@@ -1493,6 +1561,7 @@ function renderMemberBar(){
     bb.textContent=renew?'續購（天數接在到期日之後）':bb.dataset.label;
     if(pnote)pnote.hidden=S.paid&&!renew;
   }
+  renderHomeNext();
 }
 function renderEntNote(){
   renderMemberBar();
@@ -1519,7 +1588,8 @@ window.addEventListener('pageshow',e=>{if(e.persisted)retryPaid()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)retryPaid()});
 setInterval(recheckFallback,60000);
 function afterPlansChanged(){refreshExamCards();refreshPrices();if(!$('#view-plan').hidden)renderPlan();
-  const rr=$('#resRoad');if(rr&&S.res&&!$('#view-result').hidden){rr.outerHTML=roadPreviewHTML(S.res);watchPlanBtn()}}
+  const rr=$('#resRoad');if(rr&&S.res&&!$('#view-result').hidden){rr.outerHTML=roadPreviewHTML(S.res);watchPlanBtn()}
+  renderHomeNext();if(!$('#view-mine').hidden)renderMine();if(!$('#view-practice').hidden)renderPractice()}
 
 /* ---------- 登入與雲端同步(Supabase)----------
    把下面兩個值換成你 Supabase 專案的 Project URL 與 anon public key(設定步驟見 ACCOUNT_SETUP.md)。
@@ -1558,6 +1628,8 @@ function renderAccount(){
   const btn=$('#btnAccount');if(!btn||!cloudReady())return;
   btn.textContent=sbUser?'登出':'登入';
   btn.title=sbUser?sbUser.email:'';
+  btn.hidden=!!sbUser;   // 已登入：登出改在「我的」，上方不放
+  renderHomeNext();if(!$('#view-mine').hidden)renderMine();if(!$('#view-practice').hidden)renderPractice();
 }
 async function onSession(sess){
   const uid=sess&&sess.user?sess.user.id:null;
@@ -1769,20 +1841,122 @@ $('#authForm').addEventListener('submit',async e=>{
 });
 
 /* ---------- 頁面切換 ---------- */
-function show(name){$$('.view').forEach(v=>{v.hidden=v.id!=='view-'+name});window.scrollTo(0,0)}
+function show(name){$$('.view').forEach(v=>{v.hidden=v.id!=='view-'+name});window.scrollTo(0,0);
+  const tb=$('#tabbar'),on=TAB_VIEWS.indexOf(name)>=0;   // 底部導覽只在首頁、練習、模考、我的出現；作答、上課、結果頁不出現
+  if(tb){tb.hidden=!on;$$('button',tb).forEach(b=>{if(b.dataset.tab===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
+  document.body.classList.toggle('has-tabbar',on);
+}
 function go(name){
   if(name==='result'&&S.res)renderResult();
   if(name==='plan'&&S.res)renderPlan();
   if((name==='result'||name==='plan')&&!S.res)name='home';
+  if(name==='practice')renderPractice();
+  if(name==='mine')renderMine();
   refreshHome();show(name);
   if(name==='result')growBars($('#resBody'));
 }
 function refreshHome(){
-  $('#btnContinue').hidden=!S.res;refreshExamCards();refreshPrices();
+  refreshExamCards();refreshPrices();
   const dn=$('#d17Notice');if(dn&&S.res)dn.remove();
-  const rb=$('#resumeBar');
-  if(rb){rb.hidden=!S.draft;if(S.draft)$('#resumeBtn').textContent=(S.draft.redoDay?'繼續 Day '+S.draft.redoDay+' 重測（已做 ':'繼續診斷（已做 ')+S.draft.i+' / '+S.draft.list.length+' 題）'}
+  renderHomeNext();
 }
+/* ---------- 首頁 v3：依真實狀態決定唯一的主要行動 ----------
+   詞性前測（本機紀錄 sr_pos_pre）、閱讀診斷（S.res）、會員資格（伺服器確認的 S.paid、到期或退款紀錄）、
+   學習進度（S.daysDone）分別判斷，不互相推定；沒有資料就不顯示，不用示範資料。 */
+const TAB_VIEWS=['home','practice','exams','mine'];
+const LINE_URL='https://line.me/R/ti/p/@419zbhxy';
+function posPretest(){try{const j=JSON.parse(localStorage.getItem('sr_pos_pre')||'null');return j&&typeof j.at==='number'&&j.n>0&&typeof j.total==='number'?j:null}catch(e){return null}}
+function nextPlanDay(){if(!S.res)return null;const dd=S.daysDone||{},cov=coveredDays();return daySpecs(planRanked()).find(x=>x.day<=cov&&!dd[x.day])||null}
+function nextRetest(day){if(!S.res)return null;return daySpecs(planRanked()).find(x=>x.kind==='diag'&&x.day>=day)||null}
+function homeState(){
+  if(S.draft)return 'draft';
+  if(S.paid){if(!S.res)return 'paidNoDiag';const d=doneCount();return d>=30||!nextPlanDay()?'paidDone':d===0?'paidStart':'paidMid'}
+  if(sbUser&&pastEnt&&pastEnt.kind==='expired')return 'expired';
+  if(sbUser&&pastEnt&&pastEnt.kind==='refunded')return 'refunded';
+  if(S.res)return nextPlanDay()?'freeMid':'freeDone';
+  if(posPretest())return 'posDone';
+  return 'new';
+}
+function todayCardHTML(nd){
+  const done=doneCount(),pct=Math.round(done/30*100);
+  return '<div class="sheet today-card"><p class="tc-k">Day '+nd.day+' / 30・今天的助攻目標</p><p class="tc-t">'+esc(nd.title)+'</p>'+(nd.sub?'<p class="tc-s">'+esc(nd.sub)+'</p>':'')+
+    '<div class="progress" aria-hidden="true"><i style="width:'+pct+'%"></i></div><p class="tc-k">已完成 '+done+' / 30 天</p></div>';
+}
+function homeNextHTML(st){
+  const cta=h=>'<div class="hn-cta">'+h+'</div>',hint=t=>'<p class="hn-hint">'+t+'</p>';
+  if(st==='draft'){const d=S.draft,lab=(d.redoDay?'繼續 Day '+d.redoDay+' 重測（已做 ':'繼續診斷（已做 ')+d.i+' / '+d.list.length+' 題）';
+    return '<h2 class="hn-h">'+(d.redoDay?'重測做到一半':'閱讀診斷做到一半')+'</h2>'+cta('<button class="btn pri lg" type="button" id="resumeBtn" data-act="resumeDiag">'+lab+'</button>')+
+      hint('<button class="link fine" type="button" data-act="dropDraft">放棄，重新開始</button>')}
+  if(st==='posDone'){const p=posPretest();
+    return '<p class="hn-status">✓ 15 題詞性前測已完成：答對 '+p.total+' / '+p.n+(p.weak?'，建議先補「'+esc(p.weak)+'」':'')+'。</p>'+
+      '<h2 class="hn-h">下一步：找出整份閱讀的弱點</h2><p class="lead">30 題閱讀診斷涵蓋 8 種錯因，做完就排出你的 30 天路線，Day 1–7 免費。</p>'+
+      cta('<button class="btn pri lg" type="button" data-start>開始 30 題閱讀診斷</button>')+hint('這是整份閱讀的診斷，和剛做的 15 題詞性前測不同。')}
+  if(st==='paidNoDiag')return '<div class="sheet today-card"><p class="tc-t">先做 30 題閱讀診斷</p><p class="tc-s">做完就依你的弱點排出 30 天路線，約 20 分鐘。</p></div>'+
+      cta('<button class="btn pri lg" type="button" data-start>開始 30 題閱讀診斷</button>')+hint('模擬試題 3 回與詞性小課第 4～7 課已經可以用，在下方的「模考」與「練習」。');
+  if(st==='paidDone')return '<div class="sheet today-card"><p class="tc-k">30 天路線</p><p class="tc-t">全部完成，辛苦了。</p><div class="progress" aria-hidden="true"><i style="width:100%"></i></div><p class="tc-k">已完成 '+doneCount()+' / 30 天</p></div>'+
+      cta('<button class="btn pri lg" type="button" data-tab="exams">做模擬試題，檢驗成果</button>')+hint('想重練任一天，可以在「練習」打開 30 天學習路線。');
+  if(st==='expired')return '<h2 class="hn-h">要繼續使用完整方案嗎？</h2>'+cta('<button class="btn fire lg" type="button" data-modal="30">重新購買</button>')+
+      hint('學習紀錄都還在；Day 1–7 可以繼續免費練習（在「練習」）。');
+  if(st==='refunded')return '<h2 class="hn-h">可以繼續免費練習</h2>'+(S.res?cta('<button class="btn pri lg" type="button" data-go="plan">繼續免費練習（Day 1–7）</button>'):cta('<button class="btn pri lg" type="button" data-start>開始 30 題閱讀診斷</button>'))+
+      hint('退款或帳號問題，可以<a href="'+LINE_URL+'" target="_blank" rel="noopener">加官方 LINE 詢問</a>。');
+  if(st==='freeDone')return '<h2 class="hn-h">免費體驗的 7 天都完成了</h2><p class="lead">解鎖後可以繼續 Day 8–30 與 3 回模擬試題的完整詳解。</p>'+
+      cta('<button class="btn fire lg" type="button" data-modal="30">解鎖完整方案</button>');
+  // freeMid、paidStart、paidMid：今日任務
+  const nd=nextPlanDay();if(!nd)return '';
+  const lab=doneCount()?'繼續學習・Day '+nd.day:'開始 Day '+nd.day;
+  let h=todayCardHTML(nd)+cta('<button class="btn pri lg" type="button" data-act="day" data-day="'+nd.day+'">'+lab+'</button>');
+  if(st==='freeMid')h+=hint('Day 1–7 免費；Day 8 起與模擬試題第 2、3 回含在完整方案。');
+  else{const rt=nextRetest(nd.day);   // 階段重測（Day 14、30）：依路線與已完成天數判斷
+    if(rt&&rt.day===nd.day)h+=hint('今天是階段重測：30 題，對照第 1 天的結果。');
+    else if(rt)h+=hint('下一次階段重測：Day '+rt.day+'（再完成 '+(rt.day-nd.day)+' 天練習）。')}
+  return h;
+}
+function renderHomeNext(){
+  const box=$('#homeNext');if(!box)return;
+  const st=homeState(),isNew=st==='new';
+  box.hidden=isNew;box.dataset.state=st;box.innerHTML=isNew?'':homeNextHTML(st);
+  const hero=$('#heroGuest');if(hero)hero.hidden=!isNew;
+  const more=$('#more');if(more)more.hidden=!isNew;
+  const pr=$('#pricing');if(pr)pr.classList.toggle('plan-off',!!S.paid||st==='freeDone'||st==='expired'||st==='refunded');
+}
+function pRow(o){   // 練習、我的分頁的一列：連結或按鈕
+  const inner='<span class="p-tx"><b>'+o.title+(o.tag||'')+'</b>'+(o.sub?'<small>'+o.sub+'</small>':'')+'</span>'+(o.off?'':'<span class="lite-go" aria-hidden="true">›</span>');
+  if(o.off)return '<div class="p-row off">'+inner+'</div>';
+  return o.href?'<a class="p-row" href="'+o.href+'"'+(o.ext?' target="_blank" rel="noopener"':'')+'>'+inner+'</a>':'<button class="p-row" type="button" '+o.attr+'>'+inner+'</button>';
+}
+const P_FREE='<span class="p-tag">免費</span>',P_LOCK='<span class="p-tag lock">完整方案</span>';
+function renderPractice(){
+  const box=$('#practiceBody');if(!box)return;
+  const pre=posPretest(),paid=!!S.paid;
+  box.innerHTML='<h1>練習</h1><p class="lead">15 題詞性前測只看 Part 5 詞性；30 題閱讀診斷看整份閱讀的 8 種錯因。</p>'+
+   '<div class="p-group"><h2>先找弱點</h2>'+
+    pRow({href:'./pos/',title:'詞性前測',tag:P_FREE,sub:pre?'已完成：答對 '+pre.total+' / '+pre.n+'・可以重做':'Part 5 詞性判斷・15 題・約 5–8 分鐘'})+
+    pRow({attr:S.draft?'data-act="resumeDiag"':'data-start',title:'閱讀診斷',tag:P_FREE,sub:S.draft?'做到一半：已做 '+S.draft.i+' / '+S.draft.list.length+' 題，點這裡繼續':S.res?'已完成・可以重做':'8 種錯因・30 題・約 20 分鐘'})+'</div>'+
+   '<div class="p-group"><h2>每天練習</h2>'+
+    (S.res?pRow({attr:'data-go="plan"',title:'30 天學習路線',sub:'已完成 '+doneCount()+' / 30 天・'+(paid?'30 天全部開放':'Day 1–7 免費，Day 8 起含在完整方案')}):pRow({off:true,title:'30 天學習路線',sub:'做完閱讀診斷後，依你的弱點排出'}))+'</div>'+
+   '<div class="p-group"><h2>詞性小課</h2>'+
+    pRow({href:'./pos/#l1',title:'第 1 課',tag:P_FREE,sub:'先找它修飾誰'})+pRow({href:'./pos/l2.html',title:'第 2 課',tag:P_FREE,sub:'先找中心名詞'})+pRow({href:'./pos/l3.html',title:'第 3 課',tag:P_FREE})+
+    pRow({href:'./pos/l4.html',title:'第 4～7 課',tag:paid?'':P_LOCK,sub:'V-ing 和 p.p.、to V 和 V-ing、意思相近怎麼選、關係代名詞'})+'</div>';
+}
+function renderMine(){
+  const box=$('#mineBody');if(!box)return;
+  let acct;
+  if(!cloudReady())acct='<div class="p-note">帳號功能尚未開放。</div>';
+  else if(sbUser)acct='<div class="p-note"><span>已登入：'+esc(sbUser.email||'')+'</span><button class="btn line sm" type="button" data-act="account">登出</button></div>';
+  else acct=pRow({attr:'data-act="openAuth"',title:'登入',sub:'用 Email 收登入連結；付費內容依登入的帳號開通'});
+  let plan;
+  if(S.paid&&paidPermanent)plan='<div class="p-note">完整方案永久會員，不需要續購。</div>';
+  else if(S.paid&&paidUntil>Date.now())plan='<div class="p-note"><span>'+esc(planName())+'：使用到 '+twDay(paidUntil)+'（剩 '+daysLeft(paidUntil)+' 天）。</span>'+(daysLeft(paidUntil)<=7?'<button class="btn line sm" type="button" data-modal="renew">續購</button>':'')+'</div>';
+  else if(S.paid)plan='<div class="p-note">付費功能可以使用。</div>';
+  else if(sbUser&&pastEnt&&pastEnt.kind==='expired')plan='<div class="p-note"><span>方案已在 '+twDay(pastEnt.at)+' 到期，學習紀錄都還在。</span><button class="btn line sm" type="button" data-modal="30">重新購買</button></div>';
+  else if(sbUser&&pastEnt&&pastEnt.kind==='refunded')plan='<div class="p-note">這個帳號的訂單已退款，付費功能已停止。</div>';
+  else plan='<div class="p-note"><span>目前是免費體驗。</span><button class="btn line sm" type="button" data-modal="30">看方案與購買</button></div>';
+  box.innerHTML='<h1>我的</h1><div class="p-group"><h2>帳號</h2>'+acct+'</div><div class="p-group"><h2>方案</h2>'+plan+'</div>'+
+   '<div class="p-group"><h2>幫助</h2>'+pRow({href:LINE_URL,ext:true,title:'官方 LINE',sub:'問題目、學習方式或付款問題'})+pRow({attr:'data-privacy',title:'隱私權說明'})+
+    pRow({href:'terms.html',ext:true,title:'服務條款'})+pRow({href:'refund.html',ext:true,title:'退款規範'})+'</div>';
+}
+function routeHash(){const h=location.hash.slice(1);if(h==='exams'||h==='practice'||h==='mine'){go(h);return true}return false}
+window.addEventListener('hashchange',routeHash);
 $$('.topbar-slot').forEach(el=>{el.outerHTML='<div class="topbar"><div class="wrap narrow bar2"><button class="link" type="button" data-go="home">← 回首頁</button><span class="brand"><b>Score Rescue</b></span></div></div>'});
 
 /* ---------- 選項與長條圖 ---------- */
@@ -2314,7 +2488,7 @@ function renderResult(){
    compareHTML(r)+
    adjustHTML(r)+
    roadPreviewHTML(r)+shareHTML(r)+
-   (cloudReady()&&!sbUser?'<p class="fine" style="margin-top:18px">想在其他裝置繼續練習，請按右上角「登入」，用 Email 登入後進度會自動同步。</p>':'')+
+   (cloudReady()&&!sbUser?'<p class="fine" style="margin-top:18px">想在其他裝置繼續練習，請按右上角「登入」，用 Email 登入。</p>':'')+
    '<div class="res-foot"><button class="link" type="button" data-go="plan">看我的 30 天路線</button><button class="link" type="button" data-start>重新做一次診斷</button></div>';
   const sc=$('#shareCopy'),sl=$('#shareLine');
   if(sc)sc.addEventListener('click',function(){logEvent('share_click');copyText(shareText(r),this)});
@@ -2481,7 +2655,7 @@ function renderPlan(){
   else if(pastEnt&&pastEnt.kind==='refunded')codeBox='<p class="code-label">你目前登入的是 <b>'+esc(sbUser.email||'')+'</b>，這個帳號的訂單已退款，付費功能已停止，學習紀錄都還在。如有疑問，請加官方 LINE 詢問。</p><button class="btn line" type="button" data-act="recheckPaid">重新檢查</button><p class="unlock-msg" id="unlockMsg" hidden></p>';
   else codeBox='<p class="code-label">你目前登入的是 <b>'+esc(sbUser.email||'')+'</b>，還不在付費名單裡。如果剛付款，請確認這個 Email 和你在 LINE 告訴我們的一致；我們登記後，按下面的按鈕重新檢查：</p><button class="btn line" type="button" data-act="recheckPaid">重新檢查</button><p class="unlock-msg" id="unlockMsg" hidden></p>';
   const unlockSection=paid
-    ? '<section class="sheet unlock"><h2>已解鎖全部 30 天</h2><p>點選上方任一天即可開始，進度會自動儲存。模擬試題在首頁下方。</p></section>'
+    ? '<section class="sheet unlock"><h2>已解鎖全部 30 天</h2><p>點選上方任一天即可開始。模擬試題在下方的「模考」。</p></section>'
     : '<section class="sheet unlock-promo">'+
       '<div class="unlock-badge">🔓 解鎖 Day 8–30 與模擬試題完整詳解</div>'+
       '<h2>你已經抓到問題出在哪了，接下來呢？</h2>'+
@@ -2789,7 +2963,7 @@ function examCardsHTML(){
       return '<div class="exam-card locked"><div><h3>'+e.title+'</h3><p class="ec-meta">閱讀 100 題 · 聽力製作中</p></div><div class="ec-right"><span class="soon-tag">即將推出</span></div></div>';
     }
     if(!examAllowed(e.id)){
-      const st=S.paid?(paidExams==='fail'?'<span class="soon-tag">載入失敗，請重新整理</span>':'<span class="soon-tag">載入中…</span>'):'<span class="soon-tag">🔒 需解鎖</span><a class="btn line sm" href="#pricing">看方案</a>';
+      const st=S.paid?(paidExams==='fail'?'<span class="soon-tag">載入失敗，請重新整理</span>':'<span class="soon-tag">載入中…</span>'):'<span class="soon-tag">🔒 需解鎖</span>';
       return '<div class="exam-card locked"><div><h3>'+e.title+'</h3><p class="ec-meta">閱讀 100 題 · 完整方案內含</p></div><div class="ec-right">'+st+'</div></div>';
     }
     if(e.id===1&&!examFull()){
@@ -2803,7 +2977,9 @@ function examCardsHTML(){
     return '<div class="exam-card"><div><h3>'+e.title+'</h3><p class="ec-meta">閱讀 100 題（無聽力）· Part 5/6/7 · 約 75 分鐘</p></div><div class="ec-right">'+right+'</div></div>';
   }).join('');
 }
-function refreshExamCards(){const el=$('#examCards');if(el)el.innerHTML=examCardsHTML()}
+function refreshExamCards(){const el=$('#examCards');if(el)el.innerHTML=examCardsHTML();
+  const ll=$('#examLockLine');if(ll){const lock=!S.paid&&EXAMS.some(e=>!e.locked&&!examAllowed(e.id));   // 第 2、3 回的「看方案」合成一行
+    ll.hidden=!lock;ll.innerHTML=lock?'<span>第 2、3 回與完整逐題詳解含在完整方案</span><button class="btn line sm" type="button" data-act="toPricing">看方案</button>':''}}
 
 function examStartScreen(examId){
   if(!examAllowed(examId)){toast(S.paid?'模擬試題載入中，請稍候再試':'這份模擬試題需要付費方案');return}
@@ -3373,6 +3549,7 @@ function openModal(plan){
     :(NEUTRAL_MSG[SALE]||NEUTRAL_MSG.loading);
   if(SALE==='error'||(!saleKnown&&SALE_START==='period'))loadPlans();   // 讀不到時再試一次
   $('#lineBtn').href='https://line.me/R/ti/p/'+PAY_INFO.lineId;
+  const alt0=$('#payAlt');if(alt0)alt0.open=!ECPAY_ON;
   updatePayGate();
   $('#payOnline').hidden=!ECPAY_ON;
   renderPayPlans(plan);
@@ -3388,6 +3565,8 @@ function payGateOpen(){return canCheckout()}
 function updatePayGate(){
   const ok=payGateOpen(),box=$('#payBox'),gate=$('#payGate');if(!box||!gate)return;
   box.hidden=!ok;gate.hidden=ok;
+  const alt=$('#payAlt'),sum=$('#payAltSum');   // 開放線上付款時，轉帳收在「改用轉帳付款」；方案未確認時一律展開（只剩 LINE 詢問）
+  if(alt&&sum){const fold=ECPAY_ON&&ok;sum.hidden=!fold;if(!fold)alt.open=true}
   $('#payBank').textContent=ok?PAY_INFO.bank:'';
   $('#payAcct').textContent=ok?PAY_INFO.acct:'';
   const lb=$('#lineBtn'),lf=$('#lineFine'),ml=$('#mLead');
@@ -3507,6 +3686,10 @@ if(new URLSearchParams(location.search).get('pay')==='back'){
 
 /* ---------- 全域點擊 ---------- */
 document.addEventListener('click',e=>{
+  const tab=e.target.closest('[data-tab]');
+  if(tab){e.preventDefault();go(tab.dataset.tab);return}
+  const ha=e.target.closest('a[href="#exams"],a[href="#practice"],a[href="#mine"]');
+  if(ha){e.preventDefault();go(ha.getAttribute('href').slice(1));return}
   const el=e.target.closest('[data-start],[data-go],[data-act],[data-modal]');
   if(!el)return;
   if(el.hasAttribute('data-start'))openLevel();
@@ -3521,6 +3704,7 @@ document.addEventListener('click',e=>{
   else if(el.dataset.act==='moreReview')startMoreReview();
   else if(el.dataset.act==='freeMore')startFreeMore(el.dataset.tag);
   else if(el.dataset.act==='seePlans'){logEvent('upsell_click');go('home');const pe=$('#pricing');if(pe)pe.scrollIntoView()}
+  else if(el.dataset.act==='toPricing'){go('home');const pe=$('#pricing');if(pe)pe.scrollIntoView()}   // 模考分頁的「看方案」：和原本卡片連到 #pricing 相同，不另記事件
   else if(el.dataset.act==='chTag')startChallenge(el.dataset.tag,+el.dataset.day||1,!!el.dataset.skip);
   else if(el.dataset.act==='recheckPaid')unlockRecheck();
   else if(el.dataset.act==='adoptYes')adoptGuest(true);
@@ -3528,8 +3712,9 @@ document.addEventListener('click',e=>{
   else if(el.dataset.act==='adoptLater')hideAdopt();
   else if(el.dataset.act==='plansRetry')retryPlans();
   else if(el.dataset.act==='openAuth')openAuth();
+  else if(el.dataset.act==='account'){const b=$('#btnAccount');if(b)b.click()}
   else if(el.dataset.act==='resumeDiag'&&S.draft){const d=S.draft;runQuiz({list:d.list,mode:'diag',title:d.redoDay?'Day '+d.redoDay+' · 再診斷一次':'弱點診斷',back:d.redoDay?'plan':'home',level:d.level,redoDay:d.redoDay||0,reused:d.reused||0,onDone:d.redoDay?(r=>redoDiag(r,'30',d.redoDay)):finishDiag,i:d.i,ans:d.ans,times:d.times,unsure:d.unsure||[]})}
-  else if(el.dataset.act==='dropDraft'){S.draft=null;save();refreshHome()}
+  else if(el.dataset.act==='dropDraft'){S.draft=null;save();refreshHome();if(!$('#view-practice').hidden)renderPractice()}
   else if(el.dataset.act==='beginDiag')startDiagAt(pendingLevel,placeIds);
   else if(el.dataset.act==='lvup')startDiagAt(Math.min(3,Math.round((S.diag&&S.diag.level)||S.level||2)+1));
   else if(el.dataset.act==='lvdown')startDiagAt(Math.max(1,Math.round((S.diag&&S.diag.level)||S.level||2)-1));
@@ -3551,7 +3736,7 @@ document.addEventListener('keydown',e=>{
     box.appendChild(b);
   });
 })();
-bootStore();refreshHome();show('home');initCloud();
+bootStore();refreshHome();show('home');routeHash();initCloud();
 $('#posCardBtn').addEventListener('click',function(e){
   if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;   // 開新分頁時不攔
   e.preventDefault();const href=this.getAttribute('href')+(EV_DEBUG?'?debug=1':'');let went=false;   // 預覽：debug 帶到前測頁，那邊也不送事件
