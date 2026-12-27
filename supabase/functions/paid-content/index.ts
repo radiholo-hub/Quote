@@ -1,6 +1,7 @@
 // 付費教材下載（每次即時驗證登入＋付費資格；回應不可快取）
 // 文字檔：GET /functions/v1/paid-content?f=<檔名>        Authorization: Bearer <會員登入 token>
 // 影片  ：GET ...?f=<影片>&mode=ticket（帶登入 token）→ { url }；<video src=url> 的每個分段請求都重新驗證
+// 語音  ：GET ...?f=audio&h=<雜湊>[,…]（帶登入 token）→ { urls, ttl }；只限付費專屬語音清單，網址短效（見 _shared/paid.js）
 // 200／206 內容；401 未登入或登入已失效；403 沒有付費資格；404 不在白名單或檔案不存在
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { BUCKET, handlePaid } from '../_shared/paid.js';
@@ -33,6 +34,13 @@ Deno.serve(async (req) => {
       const { data, error } = await admin.storage.from(BUCKET).download(path);
       if (error || !data) return null;
       return new Uint8Array(await data.arrayBuffer());
+    },
+    signUrls: async (paths: string[], ttl: number) => {
+      const { data, error } = await admin.storage.from(BUCKET).createSignedUrls(paths, ttl);
+      if (error || !Array.isArray(data)) return {};
+      const m: Record<string, string> = {};
+      for (const d of data) if (d && d.path && d.signedUrl && !d.error) m[d.path] = d.signedUrl;
+      return m;
     },
     storageFetch: (path: string, method: string, range: string | null) => {
       const h: Record<string, string> = { Authorization: `Bearer ${SERVICE}`, apikey: SERVICE };

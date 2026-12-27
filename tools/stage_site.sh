@@ -20,6 +20,19 @@ cp -r score-rescue "$OUT"/score-rescue
 # 完整方案教材（詞性小課第 4～7 課）只放在 Supabase 私有儲存桶。private/ 雖然不進 git，
 # 但在有教材的工作目錄執行這支腳本時仍會被複製，所以這裡一律刪掉，最後再檢查一次。
 rm -rf "$OUT"/score-rescue/private "$OUT"/score-rescue/tests
+# 付費專屬語音（12/27 方案 A；清單只有雜湊檔名，見 score-rescue/tools/paid_audio_hashes.json）只放在 Supabase 私有儲存桶，
+# 從公開輸出排除；repo 裡的原始檔不刪除。排除後再檢查一次，仍有任何一個就整理失敗。
+if [ -f score-rescue/tools/paid_audio_hashes.json ]; then
+  python3 - "$OUT"/score-rescue score-rescue/tools/paid_audio_hashes.json <<'PY' || { echo "::error::公開輸出仍含付費專屬語音"; exit 1; }
+import json, pathlib, sys
+out, hs = pathlib.Path(sys.argv[1]), json.loads(pathlib.Path(sys.argv[2]).read_text(encoding='utf-8'))['hashes']
+for h in hs:
+    f = out / 'audio' / (h + '.mp3')
+    if f.exists():
+        f.unlink()
+sys.exit(1 if any((out / 'audio' / (h + '.mp3')).exists() for h in hs) or not hs else 0)
+PY
+fi
 find "$OUT"/score-rescue \( -name 'lessons_upload*.zip' -o -name '*.full.html' -o -name 'lesson[4-7].mp4' -o -name 'audio-texts-paid.json' -o -name 'final.js' -o -name 'exams.json' -o -name 'plan.json' \) -delete
 if grep -rlE 'L[4-7]-(DEMO|PR|CHK)-[0-9]|FINAL-[0-9][0-9]' "$OUT"/score-rescue >/dev/null 2>&1 || find "$OUT"/score-rescue -name 'l[4-7].js' | grep -q .; then
   echo "::error::公開輸出含有完整方案教材（第 4～7 課或結業測驗）"; exit 1

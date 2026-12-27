@@ -30,7 +30,7 @@ EXPOSE = [
     # 12/26 學習紀錄隔離與付費會員介面
     'openModal', 'diagSlots', 'renderResult', 'storeKey', 'retestMix',
     # 12/27 第四階段修正
-    'clearPaidExams', 'unlockRecheck', 'insertProgress',
+    'clearPaidExams', 'unlockRecheck', 'insertProgress', 'speak', 'speakPaid', 'clearPaidAudio',
 ]
 
 # 第二批（12/26）：30 天路線付費題目的測試用內容（不是正式題目）：依公開頁佔位的題號、分類、難度、閱讀技巧產生，

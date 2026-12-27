@@ -1,3 +1,4 @@
+import { PAID_AUDIO } from './paid_audio.js';
 // 付費教材下載：每一次下載都即時驗證「登入中的會員」＋「目前仍在付費名單」，
 // 回應一律 Cache-Control: private, no-store，任何一層快取都不得保存。
 // 撤銷付費資格或登出後，下一次請求立即被拒絕。
@@ -24,7 +25,13 @@ export const FILES = {
   'lesson5.mp4': { path: 'lesson5.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
   'lesson6.mp4': { path: 'lesson6.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
   'lesson7.mp4': { path: 'lesson7.mp4', type: 'video/mp4', kind: 'stream', family: 'toeic' },
+  // 付費專屬語音（513 檔，12/27 方案 A）：GET ?f=audio&h=<雜湊>[,<雜湊>…]（帶登入 token）→ { urls: {雜湊: 短效網址}, ttl }
+  // 每次申請都即時驗證登入＋付費資格；只接受 PAID_AUDIO 清單內的雜湊；網址由私有儲存桶簽發，AUDIO_TTL_SEC 秒後失效
+  'audio': { path: 'audio', type: 'application/json; charset=utf-8', kind: 'audio', family: 'toeic' },
 };
+export const AUDIO_PREFIX = 'audio/';   // 私有儲存桶內的資料夾：paid-content/audio/<雜湊>.mp3
+export const AUDIO_TTL_SEC = 300;
+export const AUDIO_MAX = 40;
 export const BUCKET = 'paid-content';
 export const TICKET_TTL_SEC = 6 * 3600;   // 與原本影片簽名網址相同；撤銷不靠過期，而是每個分段請求都即時查名單
 
@@ -85,6 +92,7 @@ export async function readTicket(secret, t, now = Date.now()) {
  *   check(uid, sessionId, family) -> { session_ok, paid }（family：檔案所屬產品系列，例如 toeic）
  *   download(path)            -> Uint8Array | null
  *   storageFetch(path, method, range) -> Response（私有儲存桶，轉送 Range）
+ *   signUrls(paths, ttlSec)   -> { path: 短效網址 }（付費專屬語音；私有儲存桶簽發）
  */
 export async function handlePaid(req, deps) {
   const origin = req.headers.get('origin') || '';
@@ -135,6 +143,16 @@ export async function handlePaid(req, deps) {
     if (!c || !c.session_ok) return { ...out(401, 'login_required', 'session_ended'), uid: user.id };
     if (!c.paid) return { ...out(403, 'not_paid', 'not_paid'), uid: user.id };
 
+    if (file.kind === 'audio') {
+      const hs = (q.get('h') || '').split(',').filter(Boolean);
+      if (!hs.length || hs.length > AUDIO_MAX || hs.some((h) => !/^[0-9a-f]{10,16}$/.test(h) || !PAID_AUDIO.has(h))) return { ...out(404, 'not_found', 'bad_audio'), uid: user.id };
+      if (!deps.signUrls) return { ...out(500, 'server_error', 'no_signer'), uid: user.id };
+      const signed = await deps.signUrls(hs.map((h) => AUDIO_PREFIX + h + '.mp3'), AUDIO_TTL_SEC);
+      const urls = {};
+      for (const h of hs) { const u = signed && signed[AUDIO_PREFIX + h + '.mp3']; if (u) urls[h] = u; }
+      if (!Object.keys(urls).length) return { ...out(404, 'unavailable', 'missing_file'), uid: user.id };
+      return { ...out(200, enc.encode(JSON.stringify({ urls, ttl: AUDIO_TTL_SEC })), 'audio_urls'), uid: user.id };
+    }
     if (file.kind === 'stream') {
       if (q.get('mode') !== 'ticket') return out(400, 'use_ticket', 'stream_without_ticket');
       const t = await makeTicket(deps.secret, { u: user.id, s: sid, f: name });
