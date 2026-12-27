@@ -22,6 +22,8 @@ jobs:
         with:
           sparse-checkout: |
             supabase
+            score-rescue/tools/paid_audio_hashes.json
+            score-rescue/index.html
           sparse-checkout-cone-mode: false
           persist-credentials: false
       - uses: actions/setup-node@v4
