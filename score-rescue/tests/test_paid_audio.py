@@ -62,7 +62,7 @@ def test_real_repo_stage_output_has_none_of_the_513(tmp_path):
 
 AUD = r"""(function(){window.__aud=[];const A=window.Audio;window.Audio=function(src){const a=new A();a.__src=src||'';window.__aud.push(a);
   Object.defineProperty(a,'src',{get(){return a.__src},set(v){a.__src=v;window.__aud.push({set:v})}});a.play=function(){window.__aud.push({play:a.__src});return Promise.resolve()};return a};
-  window.__tts=[];window.speechSynthesis={cancel(){},speak(u){window.__tts.push(u.text)}};window.SpeechSynthesisUtterance=function(t){this.text=t}})();"""
+  window.__tts=[];Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{cancel(){},speak(u){window.__tts.push(u.text)}}});window.SpeechSynthesisUtterance=function(t){this.text=t}})();"""
 
 SIGNED = r"""(function(){const of=window.fetch.bind(window);window.fetch=async(u,o)=>{const m=String(u).match(/paid-content[?]f=audio&h=([0-9a-f]+)/);if(!m)return of(u,o);
   window.__audreq=(window.__audreq||0)+1;const k=window.__SBK||{};const paid='paidUsers' in k?k.paidUsers.indexOf((k.user||{id:'1'}).id)>=0:!!k.paid;
@@ -96,7 +96,7 @@ def test_paid_member_gets_short_lived_url_never_public_file(pg):
     h = LIST[0]
     p.evaluate("h=>__t.speakPaid('x',h)", h)
     p.wait_for_timeout(300)
-    log = p.evaluate("()=>window.__aud.map(x=>x.set||x.play||x.__src||'')")
+    log = p.evaluate("()=>window.__aud.map(x=>(typeof x.set==='string'?x.set:typeof x.play==='string'?x.play:typeof x.__src==='string'?x.__src:''))")
     assert any(s.startswith('https://signed.example/audio/' + h) for s in log)
     assert not any(s.startswith('audio/') for s in log), '不會改用公開檔'
     assert p.evaluate("()=>window.__audreq") == 1
@@ -107,7 +107,7 @@ def test_free_or_logged_out_user_falls_back_to_device_voice_without_public_file(
         p = pg(sbk)
         p.evaluate("h=>__t.speakPaid('hello paid text',h)", LIST[1])
         p.wait_for_timeout(300)
-        log = p.evaluate("()=>window.__aud.map(x=>x.set||x.play||x.__src||'')")
+        log = p.evaluate("()=>window.__aud.map(x=>(typeof x.set==='string'?x.set:typeof x.play==='string'?x.play:typeof x.__src==='string'?x.__src:''))")
         assert not any(s.startswith('audio/') or s.startswith('https://') for s in log)
         assert p.evaluate("()=>window.__tts") == ['hello paid text']
 
@@ -128,5 +128,5 @@ def test_public_audio_still_used_for_non_paid_text(pg):
     p = pg({'paid': False})
     p.evaluate("()=>__t.speak('Hello world')")
     p.wait_for_timeout(200)
-    log = p.evaluate("()=>window.__aud.map(x=>x.__src||x.set||x.play||'')")
+    log = p.evaluate("()=>window.__aud.map(x=>(typeof x.__src==='string'?x.__src:typeof x.set==='string'?x.set:typeof x.play==='string'?x.play:''))")
     assert any(s.startswith('audio/') and s.endswith('.mp3') for s in log)

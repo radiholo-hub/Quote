@@ -1376,7 +1376,7 @@ function onPaidExpired(){
 }
 function recheckPaid(){
   if(paidUntil>0&&Date.now()>=paidUntil&&(S.paid||paidPlan))onPaidExpired();
-  if(!sb||!sbUser||paidVia!=='server'||Date.now()-lastPaidCheck<15000)return;
+  if(!sb||!sbUser||Date.now()-lastPaidCheck<15000)return;   // 15 秒內不重複查詢；未付費帳號回到頁面也會查（剛付款完回來能立即解鎖）
   fetchPaid().then(ok=>{if(ok)afterPlansChanged()}).catch(()=>{});
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)recheckPaid()});

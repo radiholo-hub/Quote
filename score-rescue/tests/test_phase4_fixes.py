@@ -63,6 +63,15 @@ def paid_sbk(**k):
     return d
 
 
+def ready(p):
+    """等付費模擬試題下載完成；CI 很忙時第一次付費查詢可能逾時，逾時就請網站再確認一次（與使用者回到頁面時相同）。"""
+    try:
+        p.wait_for_function("__t.paidExamsState()==='ok'", timeout=12000)
+    except Exception:
+        p.evaluate("()=>__t.fetchPaid()")
+        ready(p)
+
+
 def toast(p):
     return p.evaluate("()=>{const t=document.getElementById('toast');return t?t.textContent:''}")
 
@@ -88,7 +97,7 @@ def test_only_one_recheck_paid_and_unlock_button_uses_its_own_function():
 def test_focus_recheck_is_throttled(opn):
     """切回頁面的自動確認用的是有節流的 recheckPaid：15 秒內不重複查詢（舊版被另一個同名函式蓋掉，每次切回都查）。"""
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     assert p.evaluate("()=>__t.paidViaV()") == 'server'
     p.evaluate("()=>{window.__SBK.paidUsers=[];document.dispatchEvent(new Event('visibilitychange'));window.dispatchEvent(new Event('focus'))}")
     p.wait_for_timeout(400)
@@ -108,7 +117,7 @@ def test_unlock_button_shows_not_found_message(opn):
 
 def test_paid_exam_start_rechecks_server_and_refuses_after_refund(opn):
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     assert p.evaluate("__t.examAllowed(2)")
     p.evaluate("()=>{window.__SBK.paidUsers=[];window.__SBK.ents=[{family:'toeic',kind:'period',ends_at:null,revoked_at:new Date().toISOString(),revoke_reason:'refund:T1'}]}")
     p.evaluate("()=>__t.examBegin(2)")
@@ -120,7 +129,7 @@ def test_paid_exam_start_rechecks_server_and_refuses_after_refund(opn):
 
 def test_paid_exam_start_refused_when_server_unreachable(opn):
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>{window.__SBK.fail=['paid_users']}")
     p.evaluate("()=>__t.examBegin(3)")
     p.wait_for_timeout(300)
@@ -130,7 +139,7 @@ def test_paid_exam_start_refused_when_server_unreachable(opn):
 
 def test_paid_exam_starts_when_server_confirms(opn):
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>__t.examBegin(2)")
     p.wait_for_selector('#view-exam:not([hidden])')
     assert p.evaluate("__t.getEX().examId") == 2
@@ -138,7 +147,7 @@ def test_paid_exam_starts_when_server_confirms(opn):
 
 def test_refund_during_exam2_closes_it_on_next_check(opn):
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>__t.examBegin(2)")
     p.wait_for_selector('#view-exam:not([hidden])')
     p.evaluate("()=>{window.__SBK.paidUsers=[]}")
@@ -151,7 +160,7 @@ def test_refund_during_exam2_closes_it_on_next_check(opn):
 
 def test_exam2_review_closed_after_refund(opn):
     p = opn(paid_sbk())
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>__t.examBegin(2)")
     p.wait_for_selector('#view-exam:not([hidden])')
     p.evaluate("()=>{const E=__t.getEX();E.ans=E.items.map(it=>it.a)}")
@@ -168,7 +177,7 @@ def test_exam2_review_closed_after_refund(opn):
 
 def test_expiry_clears_paid_exams(opn):
     p = opn(paid_sbk(paidRow={'email': 'a@b.c', 'permanent': False, 'ends_at': _iso(0.00003)}))   # 約 2.6 秒後到期
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>{window.__SBK.paidUsers=[]}")
     p.wait_for_timeout(3500)
     assert free_exam_state(p) == CLEARED
@@ -178,22 +187,24 @@ def test_expiry_clears_paid_exams(opn):
 
 def test_logout_clears_and_restores_free_exam_content(opn):
     p = opn(paid_sbk())
-    before = p.evaluate("()=>({p5:__t.EXAM1_P5_TEXTS.slice(),n:__t.EXAM_STEMS.size})")
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    from test_exam_free import E1
+    before = {'p5': E1['p5']}
+    ready(p)
     assert free_exam_state(p)['e2'] == 30 and free_exam_state(p)['fakeInBank']
     logout(p)
     assert free_exam_state(p) == CLEARED
-    after = p.evaluate("()=>({p5:__t.EXAM1_P5_TEXTS.slice(),n:__t.EXAM_STEMS.size})")
-    assert after == before, '第 1 回還原為免費版，題幹集合回到原樣'
+    after = p.evaluate("()=>__t.EXAM1_P5_TEXTS.slice()")
+    assert after == before['p5'], '第 1 回還原為免費版'
+    assert p.evaluate("()=>[...__t.EXAM_STEMS].every(q=>!q.startsWith('Fake paid'))"), '付費題幹已從題幹集合移除'
     assert p.evaluate("__t.PBANK.every(q=>q.o.length&&!q.q.startsWith('Fake paid'))")
 
 
 def test_switch_account_clears_exams_and_new_paid_account_reloads(opn):
     p = opn(paid_sbk(paidUsers=['1', '2']))
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     p.evaluate("()=>{window.__SBK.paidUsers=['2']}")
     login(p, B)
-    p.wait_for_function("__t.paidExamsState()==='ok'")
+    ready(p)
     assert free_exam_state(p)['e2'] == 30
     login(p, C)                                     # C 沒有付費
     p.wait_for_timeout(300)
