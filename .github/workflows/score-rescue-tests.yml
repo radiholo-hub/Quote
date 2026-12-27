@@ -75,7 +75,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch'
         env:
           SR_SHOTS: ${{ github.workspace }}/sr-shots
-        run: python3 -m pytest score-rescue/tests/test_zz_screenshots.py score-rescue/tests/test_mobile_plan_anchor.py -q
+        run: python3 -m pytest score-rescue/tests/test_zz_screenshots.py score-rescue/tests/test_mobile_plan_anchor.py score-rescue/tests/test_w375.py -q
       - name: Upload screenshots
         if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
