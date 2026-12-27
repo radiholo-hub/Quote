@@ -11,6 +11,7 @@ on:
       - 'score-rescue/cards/**'
       - 'score-rescue/pos/**'
       - 'score-rescue/tests/**'
+      - 'score-rescue/tools/paid_audio_hashes.json'
       - 'tools/make_score_rescue_audio.py'
       - 'tools/audio_changes.sh'
       - 'tools/stage_site.sh'
@@ -49,6 +50,7 @@ jobs:
             score-rescue/cards
             score-rescue/pos
             score-rescue/tests
+            score-rescue/tools/paid_audio_hashes.json
             tools/make_score_rescue_audio.py
             tools/audio_changes.sh
             tools/stage_site.sh
