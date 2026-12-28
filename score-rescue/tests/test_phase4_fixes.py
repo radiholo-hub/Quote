@@ -15,13 +15,13 @@ import json
 
 import pytest
 
-from conftest import ROOT, TEST_PAGE, GATE_STUB, SB_TOKEN_KEY
+from conftest import ROOT, TEST_PAGE, GATE_STUB, SB_TOKEN_KEY, http_url
 from test_isolation_member_ui import STUB2, A, B, C, KEY, LB_PLANS, mark, days, stored, login, logout, uploads, _iso
 from test_exam_free import fake_exams
 
 PAGE = (ROOT / 'index.html').read_text(encoding='utf-8')
 EXAMS = json.dumps(fake_exams(), ensure_ascii=False)
-CFG_PAGE = TEST_PAGE.parent / '.test-cfg.html'   # 空白頁（與測試頁同為 file://），只用來先寫入假伺服器設定
+CFG_PAGE = TEST_PAGE.parent / '.test-cfg.html'   # 空白頁（與測試頁同一個本機 HTTP 來源），只用來先寫入假伺服器設定
 
 
 @pytest.fixture
@@ -42,9 +42,9 @@ def opn(browser):
         p.on('dialog', lambda d: d.accept())
         if sbk is not None:
             CFG_PAGE.write_text('<!doctype html><title>cfg</title>', encoding='utf-8')
-            p.goto(CFG_PAGE.as_uri())
+            p.goto(http_url(CFG_PAGE))                 # 12/28：改用本機 HTTP 網址（見 conftest.http_url 的說明）
             p.evaluate("c=>{localStorage.clear();localStorage.setItem('__cfg',JSON.stringify(c))}", sbk)
-        p.goto(TEST_PAGE.as_uri() + hash_)
+        p.goto(http_url(TEST_PAGE) + hash_)
         if wait:
             p.wait_for_function('window.__t&&window.__t.S')
             p.wait_for_timeout(wait)
@@ -63,13 +63,30 @@ def paid_sbk(**k):
     return d
 
 
+READY_TRIES, READY_WAIT, READY_TOTAL = 3, 12000, 45   # 最多 3 次（含第一次）、每次等 12 秒、整體上限 45 秒
+
+
 def ready(p):
-    """等付費模擬試題下載完成；CI 很忙時第一次付費查詢可能逾時，逾時就請網站再確認一次（與使用者回到頁面時相同）。"""
-    try:
-        p.wait_for_function("__t.paidExamsState()==='ok'", timeout=12000)
-    except Exception:
-        p.evaluate("()=>__t.fetchPaid()")
-        ready(p)
+    """等付費模擬試題下載完成；CI 很忙時第一次付費查詢可能逾時，逾時就請網站再確認一次（與使用者回到頁面時相同）。
+    12/28（Lo 核准）：最多 3 次、整體有上限；只接住「等待逾時」，其他錯誤直接拋出；每次失敗記下耗時與狀態，超過上限判定失敗。"""
+    import time
+    from playwright.sync_api import TimeoutError as PwTimeout
+    t0, log = time.monotonic(), []
+    for i in range(READY_TRIES):
+        left = READY_TOTAL - (time.monotonic() - t0)
+        if left <= 0:
+            break
+        try:
+            p.wait_for_function("__t.paidExamsState()==='ok'", timeout=min(READY_WAIT, left * 1000))
+            return
+        except PwTimeout as e:
+            st = p.evaluate("""()=>({paid:!!__t.S.paid,paidVia:__t.paidViaV(),exams:__t.paidExamsState(),
+              fakeServer:Object.keys(window.__SBK||{}),paidUsers:(window.__SBK||{}).paidUsers||null})""")
+            log.append({'try': i + 1, 'elapsed_s': round(time.monotonic() - t0, 2), 'state': st,
+                        'page_errors': list(getattr(p, 'errors', [])), 'error': str(e).splitlines()[0]})
+            if i + 1 < READY_TRIES:
+                p.evaluate("()=>__t.fetchPaid()")
+    pytest.fail('付費模擬試題 %d 次內沒有載入完成（整體上限 %d 秒）：%s' % (READY_TRIES, READY_TOTAL, log))
 
 
 def toast(p):

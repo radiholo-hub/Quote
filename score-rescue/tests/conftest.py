@@ -14,6 +14,26 @@ from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parents[1]          # score-rescue/
 SRC = ROOT / 'index.html'
 TEST_PAGE = ROOT / '.test-index.html'                      # 放在同一層，音檔等相對路徑才找得到
+
+# 12/28：需要「同一個瀏覽器、多個分頁共用 localStorage」的測試改用本機 HTTP 網址開頁。
+# 原因（12/28 查證）：用 file:// 開頁時，Chromium 在機器忙碌時，前一頁寫入的 localStorage 有時下一頁讀不到
+# （單一 CPU 重現 12 次失敗 5 次；同樣步驟改用 http://127.0.0.1 12 次全過），造成假伺服器設定讀不到、測試卡住。
+# 正式網站是 https，跨分頁共用 localStorage 和這裡的 http 行為相同。只在本機 127.0.0.1 提供 score-rescue/，不連外。
+_HTTP = {}
+
+
+def http_url(path):
+    """回傳 score-rescue/ 底下檔案的本機 HTTP 網址（第一次呼叫時啟動伺服器，整個測試期間共用）。"""
+    if 'base' not in _HTTP:
+        import functools
+        import http.server
+        import threading
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
+        handler.log_message = lambda *a: None
+        srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        _HTTP['base'] = 'http://127.0.0.1:%d/' % srv.server_address[1]
+    return _HTTP['base'] + pathlib.Path(path).resolve().relative_to(ROOT).as_posix()
 AUDIO_TOOL = ROOT.parent / 'tools' / 'make_score_rescue_audio.py'
 
 EXPOSE = [

@@ -372,7 +372,7 @@ function viewIntro(){
     '<div class="sheet stack"><h3>作答方式</h3><ul><li>每題選出最適合空格的答案。</li><li>再選「有把握」或「不確定」。沒把握也可以選答案，照實際感覺選就好。</li><li>作答時不顯示對錯，做完再一起看。</li></ul>'+
     '<p class="fine">這份前測用來安排練習方向，不換算多益分數。</p></div>'+
     '<button class="btn pri" id="go">開始前測</button></div>');
-  h('go').addEventListener('click',function(){logEvent(EVENTS.pretest_start);viewPre()});
+  h('go').addEventListener('click',function(){st.owner0=posOwner()||'guest';logEvent(EVENTS.pretest_start);viewPre()});   // 記下開始作答時是誰（帳號 id 或訪客）
 }
 
 /* ---------- 2. 前測作答 ---------- */
@@ -516,7 +516,10 @@ function viewResult(){
   }
   // 首頁依這筆本機紀錄判斷「已做過詞性前測」（只存分數與建議補強的類別，不含個資）。
   // 依這台裝置目前登入的帳號分開存（和主站學習紀錄同一個歸屬）；沒登入存成訪客的，不會算到任何帳號
-  try{var own=posOwner();localStorage.setItem(own?'sr_pos_pre.u.'+own:'sr_pos_pre.g',JSON.stringify({owner:own||'guest',at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}
+  // 12/28：開始作答到看結果之間，這台裝置登入的帳號若改變（另一分頁登入、登出、登入連結換帳號），這次成績不存到任何一份紀錄，
+  // 避免把 A 的成績記到 B 或訪客。開始時沒記到身分（例如舊分頁）也不存。
+  var own=posOwner(),idChanged=!st.owner0||(own||'guest')!==st.owner0;
+  if(!idChanged){try{localStorage.setItem(own?'sr_pos_pre.u.'+own:'sr_pos_pre.g',JSON.stringify({owner:own||'guest',at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}}
   var pct=Math.round(total/PRE.length*100);
   var btnText=(R.weak.length?'開始免費補強第 ':'開始免費試學第 ')+rec+' 課';
   var rows=R.list.map(function(x){return '<tr><td>'+CAT[x.c]+'</td><td>'+x.right+' / '+x.n+'</td></tr>'}).join('');
@@ -531,6 +534,7 @@ function viewResult(){
     '<div class="score"><span class="score-num" id="scoreNum">'+total+'<span class="score-of">／'+PRE.length+'</span></span>'+
       '<span class="score-pct" id="scorePct">答對率 '+pct+'%</span></div>'+
     '<p class="fine" style="margin-top:-4px">這份結果用來安排練習，不換算多益分數。</p>'+
+    (idChanged?'<p class="fine" id="idChangedNote" style="color:#B3261E">作答期間這台裝置登入的帳號有變更，這次成績沒有存到任何帳號；想保存請重新做一次。</p>':'')+
     '<div class="sheet rec" id="nextStep"><h3>'+head+'</h3><p style="margin-top:6px">'+body+'</p>'+
       '<p class="rec-lesson" id="recName">'+lessonNote(R,rec)+'</p>'+
       (rec===1?'<button class="btn pri" id="trial">'+btnText+'</button>':

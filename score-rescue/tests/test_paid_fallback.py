@@ -6,7 +6,7 @@ import re
 
 import pytest
 
-from conftest import ROOT, App, SB_TOKEN_KEY, STUB, TEST_PAGE
+from conftest import ROOT, App, SB_TOKEN_KEY, STUB, TEST_PAGE, http_url
 
 BLANK = ROOT / 'privacy.html'      # 同一來源、沒有程式的頁面，用來讀寫 localStorage
 
@@ -26,10 +26,10 @@ def open_page(browser, sb=None, cdn=True, before=None, clock=False):
     ctx.route('**/supabase-js@2*', lambda r: r.abort() if not app.cdn else
               r.fulfill(status=200, content_type='application/javascript', body='window.__SBK=%s;' % json.dumps(app.sb) + STUB))
     if before:
-        page.goto(BLANK.as_uri())
+        page.goto(http_url(BLANK))                 # 12/28：改用本機 HTTP 網址（見 conftest.http_url 的說明）
         page.evaluate(before)
         committed(app)
-    page.goto(TEST_PAGE.as_uri())
+    page.goto(http_url(TEST_PAGE))
     page.wait_for_function('window.__t&&window.__t.S')
     page.wait_for_timeout(300)
     return app
@@ -49,7 +49,7 @@ def committed(app):
     """等 localStorage 的寫入確實交給瀏覽器（從另一個分頁讀得到）再繼續，避免緊接著重新整理時讀到舊資料。"""
     want = app.page.evaluate('JSON.stringify(Object.assign({},localStorage))')
     other = app.ctx.new_page()
-    other.goto(BLANK.as_uri())
+    other.goto(http_url(BLANK))
     other.wait_for_function('w=>JSON.stringify(Object.assign({},localStorage))===w', arg=want)
     other.close()
 

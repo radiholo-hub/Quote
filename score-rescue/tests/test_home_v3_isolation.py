@@ -129,3 +129,122 @@ def test_source_has_no_shared_pretest_key():
     s = (ROOT / 'pos' / 'index.html').read_text(encoding='utf-8')
     assert "setItem('sr_pos_pre'," not in s
     assert "'sr_pos_pre.u.'+own:'sr_pos_pre.g'" in s
+
+
+# ---------- 12/28 Lo 指示三：前測作答途中身分改變，不把成績寫進另一個帳號或訪客紀錄 ----------
+def _pos_ctx(browser):
+    from conftest import STUB, http_url
+    from test_isolation_member_ui import STUB2
+    from test_pos import POS_STUB
+    ctx = browser.new_context(viewport={'width': 390, 'height': 844})
+    ctx.route('**/supabase-js@2*', lambda r: r.fulfill(status=200, content_type='application/javascript',
+                                                       body=POS_STUB if '/pos/' in (r.request.frame.url if r.request.frame else '') else STUB2))
+    return ctx, http_url
+
+
+def _start_pos(ctx, http_url):
+    p = ctx.new_page()
+    p.goto(http_url(ROOT / 'pos' / 'index.html'))
+    p.wait_for_function('window.__pos')
+    p.click('#go')
+    return p
+
+
+def _finish_pos(p):
+    for a in p.evaluate('__pos.PRE.slice(__pos.st.pre.i).map(q=>q.a)'):
+        answer(p, a)
+    p.wait_for_selector('#scoreNum')
+
+
+def _set_token(ctx, http_url, user):
+    """另一個分頁登入或登出：寫入（或刪除）登入資料，等這個分頁讀得到。"""
+    q = ctx.new_page()
+    q.goto(http_url(ROOT / 'privacy.html'))
+    if user:
+        q.evaluate("([k,u])=>localStorage.setItem(k,JSON.stringify({user:u}))", [SB_TOKEN_KEY, user])
+    else:
+        q.evaluate("k=>localStorage.removeItem(k)", SB_TOKEN_KEY)
+    q.close()
+
+
+def _wait_token(p, uid):
+    p.wait_for_function("([k,u])=>{const t=JSON.parse(localStorage.getItem(k)||'null');return ((t&&t.user&&t.user.id)||null)===u}",
+                        arg=[SB_TOKEN_KEY, uid], timeout=10000)
+
+
+def _records(p):
+    return p.evaluate("()=>Object.keys(localStorage).filter(k=>k.indexOf('sr_pos_pre')===0).sort()")
+
+
+def test_pretest_saved_under_same_account_when_identity_unchanged(browser):
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        _set_token(ctx, http_url, A)
+        p = _start_pos(ctx, http_url)
+        _finish_pos(p)
+        assert _records(p) == ['sr_pos_pre.u.1'] and p.locator('#idChangedNote').count() == 0
+    finally:
+        ctx.close()
+
+
+def test_pretest_a_then_other_tab_logs_in_b(browser):
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        _set_token(ctx, http_url, A)
+        p = _start_pos(ctx, http_url)
+        answer(p, p.evaluate('__pos.PRE[0].a'))
+        _set_token(ctx, http_url, B)
+        _wait_token(p, '2')
+        _finish_pos(p)
+        assert _records(p) == [], 'A 的成績不寫進 B、A 或訪客'
+        assert p.is_visible('#idChangedNote')
+    finally:
+        ctx.close()
+
+
+def test_pretest_guest_then_logs_in(browser):
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        p = _start_pos(ctx, http_url)
+        answer(p, p.evaluate('__pos.PRE[0].a'))
+        _set_token(ctx, http_url, A)
+        _wait_token(p, '1')
+        _finish_pos(p)
+        assert _records(p) == [], '訪客開始的成績不寫進帳號，也不寫成訪客紀錄'
+        assert p.is_visible('#idChangedNote')
+    finally:
+        ctx.close()
+
+
+def test_pretest_member_then_logs_out(browser):
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        _set_token(ctx, http_url, A)
+        p = _start_pos(ctx, http_url)
+        answer(p, p.evaluate('__pos.PRE[0].a'))
+        _set_token(ctx, http_url, None)
+        _wait_token(p, None)
+        _finish_pos(p)
+        assert _records(p) == [], '會員開始的成績不寫成訪客紀錄'
+        assert p.is_visible('#idChangedNote')
+    finally:
+        ctx.close()
+
+
+def test_pretest_during_login_link_account_switch(browser):
+    """作答途中，另一分頁點開 B 的登入連結（網站確認後把登入資料換成 B），原分頁再完成前測。"""
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        _set_token(ctx, http_url, A)
+        p = _start_pos(ctx, http_url)
+        answer(p, p.evaluate('__pos.PRE[0].a'))
+        m = ctx.new_page()
+        m.add_init_script('window.__SBK=%s;' % json.dumps({'user': B}))
+        m.goto(http_url(ROOT / '.test-index.html') + '#access_token=x&type=magiclink')
+        m.wait_for_function("window.__t&&__t.storeKey()==='%s.u.2'" % KEY, timeout=15000)
+        _wait_token(p, '2')
+        _finish_pos(p)
+        assert _records(p) == [] and p.is_visible('#idChangedNote')
+        assert m.evaluate("()=>localStorage.getItem('sr_pos_pre.u.2')") is None
+    finally:
+        ctx.close()
