@@ -5,12 +5,14 @@
 - 直接購買但從未完成任何測驗的會員：引導先做 30 題閱讀診斷，不顯示 Day 進度。
 - 付費會員可看到下一次階段重測提示，依 30 天路線的重測日與已完成天數計算；不增加主要按鈕。
 - 不承諾自動同步；轉帳付款在開放線上付款時收合。"""
+import json
+
 from conftest import ROOT, SRC
 from test_isolation_member_ui import opn, LB_PLANS, A, _iso  # noqa: F401  （opn 是 fixture）
 from test_ecpay_checkout import pages, open_buy  # noqa: F401  （pages 是 fixture）
 
 PAID90 = {'user': A, 'paid': True, 'products': LB_PLANS, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _iso(80)}}
-POS_PRE = "localStorage.setItem('sr_pos_pre',JSON.stringify({at:Date.now(),total:9,n:15,weak:'形容詞修飾名詞'}));"
+POS_PRE = "localStorage.setItem('sr_pos_pre.g',JSON.stringify({owner:'guest',at:Date.now(),total:9,n:15,weak:'形容詞修飾名詞'}));"
 
 
 def primaries(p):
@@ -203,7 +205,7 @@ def test_transfer_folded_when_online_pay_on(pages):
 
 def test_pos_result_saves_pretest_and_paid_hides_plan_card():
     s = (ROOT / 'pos' / 'index.html').read_text(encoding='utf-8')
-    assert "localStorage.setItem('sr_pos_pre'" in s
+    assert "localStorage.setItem(own?'sr_pos_pre.u.'+own:'sr_pos_pre.g'" in s
     assert "(posPaidHint()?'':planCardHTML(R))" in s
 
 
@@ -213,3 +215,111 @@ def test_mobile_widths_no_overflow(opn):
         for tab in ('home', 'practice', 'exams', 'mine'):
             p.click('#tabbar [data-tab="%s"]' % tab)
             assert p.evaluate("()=>document.documentElement.scrollWidth<=innerWidth"), (w, tab)
+
+
+# ---------- 12/28 Lo 指示二-2：方案卡收起時，「看方案」不導向看不到的內容 ----------
+EXPIRED = {'user': A, 'paid': False, 'products': LB_PLANS,
+           'ents': [{'family': 'toeic', 'kind': 'period', 'ends_at': _iso(-3), 'revoked_at': None, 'revoke_reason': None}]}
+REFUNDED = {'user': A, 'paid': False, 'products': LB_PLANS,
+            'ents': [{'family': 'toeic', 'kind': 'period', 'ends_at': _iso(80), 'revoked_at': _iso(-1), 'revoke_reason': 'refund:X1'}]}
+
+
+def _click_exam_plan_link(p):
+    p.click('#tabbar [data-tab="exams"]')
+    assert p.is_visible('#examLockLine')
+    p.click('#examLockLine button')
+    p.wait_for_selector('#modal:not([hidden])', timeout=5000)
+    assert p.is_visible('#modal .modal-box') if p.locator('#modal .modal-box').count() else p.is_visible('#modal')
+
+
+def test_free_done_exam_plan_link_opens_purchase(opn):
+    p = opn({'user': None, 'products': LB_PLANS})
+    setup_res(p, False, days=range(1, 8))
+    assert p.is_hidden('#pricing .plan.hot')
+    _click_exam_plan_link(p)
+
+
+def test_expired_exam_plan_link_opens_purchase(opn):
+    p = opn(EXPIRED)
+    p.wait_for_function("document.querySelector('#homeNext').dataset.state==='expired'")
+    _click_exam_plan_link(p)
+
+
+def test_refunded_exam_plan_link_opens_purchase(opn):
+    p = opn(REFUNDED)
+    p.wait_for_function("document.querySelector('#homeNext').dataset.state==='refunded'")
+    _click_exam_plan_link(p)
+
+
+def test_guest_exam_plan_link_scrolls_to_visible_plan(opn):
+    p = opn({'user': None, 'products': LB_PLANS})
+    p.click('#tabbar [data-tab="exams"]')
+    p.click('#examLockLine button')
+    p.wait_for_selector('#view-home:not([hidden])')
+    assert p.is_visible('#pricing .plan.hot') and p.is_hidden('#modal')
+    p.wait_for_timeout(1000)                                   # 平滑捲動
+    box = p.locator('#pricing').bounding_box()
+    assert box['y'] < 844, '捲到看得到的方案卡'
+
+
+def test_upsell_link_when_plan_hidden_opens_purchase(opn):
+    p = opn({'user': None, 'products': LB_PLANS})
+    setup_res(p, False, days=range(1, 8))
+    p.evaluate("()=>{const b=document.createElement('button');b.dataset.act='seePlans';b.id='tSee';b.textContent='x';document.querySelector('#view-home main').appendChild(b)}")
+    p.click('#tSee')
+    p.wait_for_selector('#modal:not([hidden])', timeout=5000)
+
+
+def test_pricing_hash_from_other_page_when_plan_hidden(browser):
+    """從詞性前測結果頁的「看方案」（../?src=pos_result#pricing）進來，而方案卡因狀態收起：直接開購買視窗。"""
+    from conftest import TEST_PAGE
+    from test_isolation_member_ui import STUB2
+    ctx = browser.new_context(viewport={'width': 390, 'height': 844})
+    ctx.add_init_script('window.__SBK=%s;' % json.dumps(EXPIRED))
+    ctx.route('**/supabase-js@2*', lambda r: r.fulfill(status=200, content_type='application/javascript', body=STUB2))
+    try:
+        p = ctx.new_page()
+        p.goto(TEST_PAGE.as_uri() + '?src=pos_result#pricing')
+        p.wait_for_function("document.querySelector('#homeNext').dataset.state==='expired'", timeout=8000)
+        p.wait_for_selector('#modal:not([hidden])', timeout=5000)
+    finally:
+        ctx.close()
+
+
+# ---------- 12/28 Lo 指示二-4：付費首頁不重複到期說明，詳細權益與續購在「我的」 ----------
+def test_paid_home_has_no_duplicate_expiry_note(opn):
+    p = opn(PAID90)
+    p.wait_for_function("__t.S.paid===true")
+    p.wait_for_timeout(300)
+    assert p.is_visible('#memberBar') and '使用到' in p.inner_text('#memberBar')
+    home_txt = p.inner_text('#view-home')
+    assert '不會自動扣款' not in home_txt and '天數會接在到期日之後' not in home_txt
+    assert p.locator('#view-home #entNote').count() == 0
+    p.click('#tabbar [data-tab="mine"]')
+    assert p.is_visible('#entNote') and '不會自動扣款' in p.inner_text('#entNote')
+    assert p.locator('#mineBody [data-modal="renew"]').count() == 0          # 剩 80 天：不顯示續購
+
+
+def test_renew_state_same_on_home_and_mine(opn):
+    for days, renew in ((5, True), (7, True), (8, False)):
+        sbk = dict(PAID90, paidRow={'email': 'a@b.c', 'permanent': False, 'ends_at': _iso(days - 0.01)})
+        p = opn(sbk)
+        p.wait_for_function("__t.S.paid===true")
+        p.wait_for_timeout(300)
+        home_btn = p.is_visible('#entBanner [data-modal="renew"]')
+        p.click('#tabbar [data-tab="mine"]')
+        mine_btn = p.is_visible('#mineBody [data-modal="renew"]')
+        assert home_btn == renew and mine_btn == renew, (days, home_btn, mine_btn)
+    perm = opn(dict(PAID90, paidRow={'email': 'a@b.c', 'permanent': True, 'ends_at': None}))
+    perm.wait_for_function("__t.S.paid===true")
+    perm.wait_for_timeout(300)
+    assert perm.is_hidden('#entBanner')
+    perm.click('#tabbar [data-tab="mine"]')
+    assert perm.is_visible('#permNote') and perm.locator('#mineBody [data-modal="renew"]').count() == 0
+
+
+def test_privacy_text_matches_current_function():
+    s = SRC.read_text(encoding='utf-8')
+    assert '跨裝置同步' not in s
+    p = (ROOT / 'privacy.html').read_text(encoding='utf-8')
+    assert '在不同裝置之間同步進度' not in p and '為了同步而上傳' not in p

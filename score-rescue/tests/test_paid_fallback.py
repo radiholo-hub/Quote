@@ -154,7 +154,8 @@ def test_server_says_unpaid_stops_immediately(paid_app):
 def test_logout_stops_immediately(paid_app):
     app = paid_app
     app.page.on('dialog', lambda d: d.accept())
-    app.page.click('#btnAccount')
+    app.page.click('#tabbar [data-tab="mine"]')          # 12/28 Lo 核准 B：會員登出改在「我的」（同一個登出流程）
+    app.page.click('#mineBody [data-act="account"]')
     app.page.wait_for_timeout(300)
     st = state(app)
     assert not st['paid'] and st['rec'] is None
@@ -230,7 +231,8 @@ def test_logout_while_query_pending(paid_app):
     knobs(app, paid=True, delays=[1500])
     app.js("()=>{__t.fetchPaid()}")            # 這個查詢會回覆「已付費」，但 1.5 秒後才到
     app.page.on('dialog', lambda d: d.accept())
-    app.page.click('#btnAccount')               # 查詢還沒回來就登出
+    app.page.click('#tabbar [data-tab="mine"]')          # 12/28 Lo 核准 B：會員登出改在「我的」（同一個登出流程）
+    app.page.click('#mineBody [data-act="account"]')    # 查詢還沒回來就登出
     app.page.wait_for_timeout(100)
     assert not state(app)['paid']
     app.page.wait_for_timeout(2000)             # 舊回應抵達

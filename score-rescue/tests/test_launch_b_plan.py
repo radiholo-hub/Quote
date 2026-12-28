@@ -58,6 +58,10 @@ def test_buy_modal_single_plan_sends_toeic_90(pages):
     labels = app.page.locator('#payPlans .pay-plan').all_inner_texts()
     assert len(labels) == 1 and 'Score Rescue 多益救分計畫' in labels[0] and 'NT$499' in labels[0] and '90 天' in labels[0]
     assert app.page.is_checked('#payPlans input[value="toeic_90"]')
+    # 12/28 Lo 核准 A：開放線上付款時轉帳預設收合；先確認收合、點「改用轉帳付款」展開，再做原斷言
+    assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is False and app.page.is_hidden('#copyAcct')
+    app.page.click('#payAltSum')
+    assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is True
     assert 'Score Rescue 多益救分計畫 90 天' in app.page.inner_text('#lineFine')
     app.page.click('#payOnlineBtn')
     app.page.wait_for_selector('#ecpay')
@@ -131,6 +135,7 @@ def test_period_member_sees_plan_name_days_left_no_permanent(pages):
 
 def test_permanent_member_keeps_rights_and_note(pages):
     app = pages(True, sb={'paid': True, 'products': LB_PLANS, 'paidRow': {'email': 'a@b.c', 'permanent': True, 'ends_at': None}})
+    app.page.click('#tabbar [data-tab="mine"]')                                     # 12/28 Lo 核准二-4：權益說明移到「我的」
     app.page.wait_for_selector('#permNote:not([hidden])')
     assert '永久會員' in app.page.inner_text('#permNote') and '不受方案調整影響' in app.page.inner_text('#permNote')
     assert app.page.is_hidden('#entNote') and app.page.is_hidden('#entBanner')

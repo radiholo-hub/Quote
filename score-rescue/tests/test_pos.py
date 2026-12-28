@@ -210,14 +210,14 @@ def test_home_leads_with_pos_pretest(app):
     assert btn.inner_text() == '開始免費詞性前測' and btn.get_attribute('href') == './pos/'
     assert 'pri' in btn.get_attribute('class'), '開始類按鈕用酒紅'
     assert btn.bounding_box()['y'] + btn.bounding_box()['height'] < 844, '手機第一屏就看得到主按鈕'
-    card = pg.locator('#diagCard')
-    diag = card.locator('[data-start]')
-    assert diag.inner_text() == '開始 30 題閱讀診斷' and 'line' in diag.get_attribute('class')
-    assert btn.bounding_box()['y'] < card.bounding_box()['y']
-    order = pg.evaluate("['#posCardBtn','#heroExamLink','.hero .demo','#pricing','#exams','#diagCard'].map(q=>document.querySelector(q).getBoundingClientRect().top+scrollY)")
-    assert order == sorted(order), '手機首頁順序：前測 → 模考連結 → 一題試答 → 方案 → 模考 → 30 題診斷'
+    # 12/28 Lo 核准 D：首頁 v3 順序；30 題閱讀診斷與模考改為主按鈕下方的次要淡色列，上方「免費前測」入口已移除
+    diag = pg.locator('#heroGuest .hero-lite [data-start]')
+    assert '30 題閱讀診斷' in diag.inner_text() and 'lite-row' in diag.get_attribute('class') and 'btn' not in diag.get_attribute('class').split()
+    assert btn.bounding_box()['y'] < diag.bounding_box()['y']
+    order = pg.evaluate("['#posCardBtn','#heroGuest .hero-lite [data-start]','#heroExamLink','.hero .demo','#pricing'].map(q=>document.querySelector(q).getBoundingClientRect().top+scrollY)")
+    assert order == sorted(order), '手機首頁順序：前測 → 30 題診斷 → 模考連結 → 一題試答 → 方案'
     assert pg.get_attribute('#heroExamLink', 'href') == '#exams' and '100 題・75 分鐘' in pg.inner_text('.hero-exam')
-    assert pg.locator('header a.btn[href="./pos/"]').inner_text() == '免費前測'
+    assert pg.locator('header a[href="./pos/"]').count() == 0
     assert not pg.evaluate("document.getElementById('more').open") and pg.is_hidden('#sample'), '介紹與範例預設收起'
     assert pg.is_visible('#pricing [data-price]') and pg.is_visible('#promoDesc')
     assert '詞性小課第 4～7 課' in pg.inner_text('#pricing .plan.hot')

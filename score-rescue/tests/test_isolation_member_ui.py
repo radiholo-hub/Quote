@@ -342,13 +342,24 @@ def test_period_member_no_first_purchase_button_and_sees_expiry(opn):
 
 
 def test_renewal_button_only_within_7_days(opn):
-    p = opn(_paid(5))
-    p.wait_for_selector('#memberBar:not([hidden])')
-    assert p.is_visible('#planBuyBtn') and p.inner_text('#planBuyBtn') == '續購（天數接在到期日之後）'
-    assert p.get_attribute('#planBuyBtn', 'data-modal') == 'renew'
+    # 12/28 Lo 有條件核准 C：付費首頁不再放方案卡；續購在首頁上方提示（#entBanner）與「我的」，兩處狀態一致。
+    # 保留剩 7 天內出現、8 天不出現、永久會員不出現（見下一個測試）與「天數接在到期日之後」的驗證。
+    for d in (5, 6.99):                                       # 剩 5 天、剩 7 天
+        p = opn(_paid(d))
+        p.wait_for_selector('#memberBar:not([hidden])')
+        assert p.is_visible('#entBanner [data-modal="renew"]')
+        p.click('#tabbar [data-tab="mine"]')
+        btn = p.locator('#mineBody [data-modal="renew"]')
+        assert btn.is_visible() and btn.inner_text() == '續購（天數接在到期日之後）'
+        assert btn.get_attribute('data-modal') == 'renew'
+        btn.click()
+        p.wait_for_selector('#modal:not([hidden])')
+        assert p.is_visible('#payRenewNote') and '續購的天數會接在這天之後' in p.inner_text('#payRenewNote')
     q = opn(_paid(8))
     q.wait_for_selector('#memberBar:not([hidden])')
-    assert q.is_hidden('#planBuyBtn')
+    assert q.is_hidden('#planBuyBtn') and q.is_hidden('#entBanner')
+    q.click('#tabbar [data-tab="mine"]')
+    assert q.locator('#mineBody [data-modal="renew"]').count() == 0
 
 
 def test_permanent_member_no_purchase_or_renewal(opn):

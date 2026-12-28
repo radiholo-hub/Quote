@@ -86,6 +86,10 @@ def test_logged_in_goes_to_ecpay_with_server_fields(pages):
     app = pages(True)
     assert app.page.inner_text('#planBuyBtn') == '購買完整方案'
     open_buy(app)
+    # 12/28 Lo 核准 A：開放線上付款時轉帳預設收合；先確認收合、點「改用轉帳付款」展開，再做原斷言
+    assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is False and app.page.is_hidden('#copyAcct')
+    app.page.click('#payAltSum')
+    assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is True
     assert app.page.is_visible('#payOnline') and app.page.is_visible('#copyAcct')   # 轉帳仍可用
     app.page.click('#payOnlineBtn')
     app.page.wait_for_selector('#ecpay')
@@ -188,6 +192,7 @@ def test_member_sees_days_left_banner_renew_and_upgrade(pages):
 
 def test_long_validity_no_banner_permanent_no_note(pages):
     app = pages(True, sb={'paid': True, 'paidRow': {'email': 'a@b.c', 'permanent': False, 'ends_at': _in_days(40)}})
+    app.page.click('#tabbar [data-tab="mine"]')                                     # 12/28 Lo 核准二-4：權益說明移到「我的」
     app.page.wait_for_selector('#entNote:not([hidden])')
     assert app.page.is_hidden('#entBanner')
     perm = pages(True, sb={'paid': True, 'paidRow': {'email': 'a@b.c', 'permanent': True, 'ends_at': None}})
@@ -244,6 +249,11 @@ def test_period_on_sale_never_promises_permanent(pages, on):
     assert '90 天 NT$399／180 天 NT$699' in app.page.inner_text('#mPlan')
     labels = app.page.locator('#payPlans .pay-plan').all_inner_texts()
     assert len(labels) == 2 and 'NT$399' in labels[0] and 'NT$699' in labels[1]      # 永久方案不出現在選項
+    if on:
+        # 12/28 Lo 核准 A：開放線上付款時轉帳預設收合；先確認收合、點「改用轉帳付款」展開，再做原斷言
+        assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is False and app.page.is_hidden('#copyAcct')
+        app.page.click('#payAltSum')
+        assert app.page.evaluate("()=>document.querySelector('#payAlt').open") is True
     assert '購買的方案' in app.page.inner_text('#lineFine')                           # 轉帳回報要寫方案
     _assert_no_permanent(_all_sales_text(app))
 
@@ -342,6 +352,7 @@ def test_period_180_plan_and_upgrade_to_180(pages):
 
 def test_existing_permanent_member_sees_rights_in_period_mode(pages):
     app = pages(True, sb={'paid': True, 'products': PLANS_C, 'paidRow': {'email': 'a@b.c', 'permanent': True, 'ends_at': None}})
+    app.page.click('#tabbar [data-tab="mine"]')                                     # 12/28 Lo 核准二-4：權益說明移到「我的」
     app.page.wait_for_selector('#permNote:not([hidden])')
     assert '永久會員' in app.page.inner_text('#permNote') and '不受方案調整影響' in app.page.inner_text('#permNote')
     assert app.page.is_hidden('#entNote') and app.page.is_hidden('#entBanner')

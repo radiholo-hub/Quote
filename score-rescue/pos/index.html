@@ -453,6 +453,7 @@ function planCardHTML(R){
 }
 /* 付費會員不顯示方案卡：沿用主站最近一次伺服器確認的付費紀錄（sr_paid_ok，7 天內、同一個登入帳號、未過期）；
    讀不到或不確定就照常顯示，只影響要不要顯示方案說明，不影響任何權限 */
+function posOwner(){try{var tok=JSON.parse(localStorage.getItem('sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token')||'null');return (tok&&tok.user&&tok.user.id)||null}catch(e){return null}}
 function posPaidHint(){try{
   var rec=JSON.parse(localStorage.getItem('sr_paid_ok')||'null'),tok=JSON.parse(localStorage.getItem('sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token')||'null');
   var uid=tok&&tok.user&&tok.user.id,now=Date.now();
@@ -513,8 +514,9 @@ function viewResult(){
     head='本次表現穩定';
     body='15 題都答對且有把握。可以用第 1 課確認判斷步驟，或接著練其他閱讀題型。';
   }
-  // 首頁依這筆本機紀錄判斷「已做過詞性前測」（只存分數與建議補強的類別，不含個資）
-  try{localStorage.setItem('sr_pos_pre',JSON.stringify({at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}
+  // 首頁依這筆本機紀錄判斷「已做過詞性前測」（只存分數與建議補強的類別，不含個資）。
+  // 依這台裝置目前登入的帳號分開存（和主站學習紀錄同一個歸屬）；沒登入存成訪客的，不會算到任何帳號
+  try{var own=posOwner();localStorage.setItem(own?'sr_pos_pre.u.'+own:'sr_pos_pre.g',JSON.stringify({owner:own||'guest',at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}
   var pct=Math.round(total/PRE.length*100);
   var btnText=(R.weak.length?'開始免費補強第 ':'開始免費試學第 ')+rec+' 課';
   var rows=R.list.map(function(x){return '<tr><td>'+CAT[x.c]+'</td><td>'+x.right+' / '+x.n+'</td></tr>'}).join('');

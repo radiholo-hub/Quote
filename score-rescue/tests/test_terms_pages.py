@@ -63,6 +63,11 @@ def _modal(browser, on):
 def test_buy_modal_links_to_terms_and_refund(browser, on):
     ctx, p, target = _modal(browser, on)
     try:
+        if on:
+            # 12/28 Lo 核准 A：開放線上付款時轉帳預設收合；先確認收合、點「改用轉帳付款」展開，再做原斷言
+            assert p.evaluate("()=>document.querySelector('#payAlt').open") is False and p.is_hidden('#copyAcct')
+            p.click('#payAltSum')
+            assert p.evaluate("()=>document.querySelector('#payAlt').open") is True
         assert p.is_visible('#payTerms a[href="terms.html"]') and p.is_visible('#payTerms a[href="refund.html"]')
         if on:
             assert p.is_visible('.pay-agree a[href="terms.html"]') and p.is_visible('.pay-agree a[href="refund.html"]')
