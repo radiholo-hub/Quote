@@ -66,27 +66,57 @@ def paid_sbk(**k):
 READY_TRIES, READY_WAIT, READY_TOTAL = 3, 12000, 45   # 最多 3 次（含第一次）、每次等 12 秒、整體上限 45 秒
 
 
-def ready(p):
+def ready(p, tries=READY_TRIES, wait_ms=READY_WAIT, total_s=READY_TOTAL):
     """等付費模擬試題下載完成；CI 很忙時第一次付費查詢可能逾時，逾時就請網站再確認一次（與使用者回到頁面時相同）。
-    12/28（Lo 核准）：最多 3 次、整體有上限；只接住「等待逾時」，其他錯誤直接拋出；每次失敗記下耗時與狀態，超過上限判定失敗。"""
+    12/28（Lo 核准）：最多 3 次、整體有上限；只接住「等待逾時」，其他錯誤直接拋出；每次失敗記下耗時與狀態，超過上限判定失敗。
+    1/3 補強：整體上限也包含重新確認（fetchPaid）的時間：重新確認最多只等剩餘時間，沒等完就記為 still_running，
+    接著的等待也只用剩餘時間，所以全部加起來不超過 total_s（另加幾個狀態查詢的往返時間）。"""
     import time
     from playwright.sync_api import TimeoutError as PwTimeout
     t0, log = time.monotonic(), []
-    for i in range(READY_TRIES):
-        left = READY_TOTAL - (time.monotonic() - t0)
-        if left <= 0:
+    left = lambda: total_s - (time.monotonic() - t0)
+    for i in range(tries):
+        if left() <= 0:
             break
         try:
-            p.wait_for_function("__t.paidExamsState()==='ok'", timeout=min(READY_WAIT, left * 1000))
+            p.wait_for_function("__t.paidExamsState()==='ok'", timeout=max(1, min(wait_ms, left() * 1000)))
             return
         except PwTimeout as e:
             st = p.evaluate("""()=>({paid:!!__t.S.paid,paidVia:__t.paidViaV(),exams:__t.paidExamsState(),
               fakeServer:Object.keys(window.__SBK||{}),paidUsers:(window.__SBK||{}).paidUsers||null})""")
-            log.append({'try': i + 1, 'elapsed_s': round(time.monotonic() - t0, 2), 'state': st,
-                        'page_errors': list(getattr(p, 'errors', [])), 'error': str(e).splitlines()[0]})
-            if i + 1 < READY_TRIES:
-                p.evaluate("()=>__t.fetchPaid()")
-    pytest.fail('付費模擬試題 %d 次內沒有載入完成（整體上限 %d 秒）：%s' % (READY_TRIES, READY_TOTAL, log))
+            entry = {'try': i + 1, 'elapsed_s': round(time.monotonic() - t0, 2), 'state': st,
+                     'page_errors': list(getattr(p, 'errors', [])), 'error': str(e).splitlines()[0]}
+            log.append(entry)
+            if i + 1 < tries and left() > 0:
+                r0 = time.monotonic()
+                entry['recheck'] = p.evaluate("""ms=>Promise.race([__t.fetchPaid().then(()=>'done',e=>'error:'+(e&&e.message||e)),
+                  new Promise(ok=>setTimeout(()=>ok('still_running'),ms))])""", max(1, int(left() * 1000)))
+                entry['recheck_s'] = round(time.monotonic() - r0, 2)
+    pytest.fail('付費模擬試題 %d 次內沒有載入完成（整體上限 %d 秒，實際 %.1f 秒）：%s' % (tries, total_s, time.monotonic() - t0, log))
+
+
+def test_ready_total_limit_includes_recheck_time(opn):
+    """1/3 補強：付費一直沒確認、而且每次重新確認都很慢時，ready() 仍在整體上限內判定失敗，紀錄含重新確認的結果與耗時。"""
+    import time
+    p = opn({'user': A, 'paidUsers': [], 'products': LB_PLANS, 'delays': [0, 4000, 4000, 4000]})
+    t0 = time.monotonic()
+    with pytest.raises(pytest.fail.Exception) as ei:
+        ready(p, tries=3, wait_ms=1500, total_s=5)
+    took = time.monotonic() - t0
+    assert took < 5 + 2.5, '整體上限 5 秒（含重新確認），實際 %.1f 秒' % took
+    msg = str(ei.value)
+    assert "'try': 1" in msg and "'recheck'" in msg and "'recheck_s'" in msg
+    assert "still_running" in msg, '重新確認沒等完就停，不會超過上限'
+
+
+def test_ready_passes_through_other_errors(opn):
+    """ready() 只接住「等待逾時」；頁面已關閉之類的其他錯誤直接拋出，不當成重試。"""
+    from playwright.sync_api import TimeoutError as PwTimeout
+    p = opn(paid_sbk())
+    p.close()
+    with pytest.raises(Exception) as ei:
+        ready(p, tries=3, wait_ms=1500, total_s=5)
+    assert not isinstance(ei.value, (pytest.fail.Exception, PwTimeout))
 
 
 def toast(p):

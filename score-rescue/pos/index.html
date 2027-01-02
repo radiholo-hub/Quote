@@ -372,11 +372,12 @@ function viewIntro(){
     '<div class="sheet stack"><h3>作答方式</h3><ul><li>每題選出最適合空格的答案。</li><li>再選「有把握」或「不確定」。沒把握也可以選答案，照實際感覺選就好。</li><li>作答時不顯示對錯，做完再一起看。</li></ul>'+
     '<p class="fine">這份前測用來安排練習方向，不換算多益分數。</p></div>'+
     '<button class="btn pri" id="go">開始前測</button></div>');
-  h('go').addEventListener('click',function(){st.owner0=posOwner()||'guest';logEvent(EVENTS.pretest_start);viewPre()});   // 記下開始作答時是誰（帳號 id 或訪客）
+  h('go').addEventListener('click',function(){st.owner0=posOwner()||'guest';st.idDirty=false;logEvent(EVENTS.pretest_start);viewPre()});   // 記下開始作答時是誰（帳號 id 或訪客）
 }
 
 /* ---------- 2. 前測作答 ---------- */
 function viewPre(){
+  posIdCheck();
   var i=st.pre.i,q=PRE[i],a=st.pre.ans[q.id]||{};
   if(i>0&&i%3===0)logEvent('pos_pretest_at'+i);   // 做完第 3、6、9、12 題時各記一次，找出中途離開的位置
   prog(i/PRE.length);
@@ -453,7 +454,11 @@ function planCardHTML(R){
 }
 /* 付費會員不顯示方案卡：沿用主站最近一次伺服器確認的付費紀錄（sr_paid_ok，7 天內、同一個登入帳號、未過期）；
    讀不到或不確定就照常顯示，只影響要不要顯示方案說明，不影響任何權限 */
-function posOwner(){try{var tok=JSON.parse(localStorage.getItem('sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token')||'null');return (tok&&tok.user&&tok.user.id)||null}catch(e){return null}}
+function posTokenKey(){return 'sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token'}
+/* 1/3：作答期間只要登入身分變過一次（例如 A→B→A），這次成績就不存：另一分頁改登入資料時會收到 storage 事件，每題換頁時也再比對一次 */
+function posIdCheck(){if(st.owner0&&(posOwner()||'guest')!==st.owner0)st.idDirty=true}
+window.addEventListener('storage',function(e){if(e.key===null||e.key===posTokenKey())posIdCheck()});
+function posOwner(){try{var tok=JSON.parse(localStorage.getItem(posTokenKey())||'null');return (tok&&tok.user&&tok.user.id)||null}catch(e){return null}}
 function posPaidHint(){try{
   var rec=JSON.parse(localStorage.getItem('sr_paid_ok')||'null'),tok=JSON.parse(localStorage.getItem('sb-'+new URL(SB_URL).hostname.split('.')[0]+'-auth-token')||'null');
   var uid=tok&&tok.user&&tok.user.id,now=Date.now();
@@ -518,7 +523,7 @@ function viewResult(){
   // 依這台裝置目前登入的帳號分開存（和主站學習紀錄同一個歸屬）；沒登入存成訪客的，不會算到任何帳號
   // 12/28：開始作答到看結果之間，這台裝置登入的帳號若改變（另一分頁登入、登出、登入連結換帳號），這次成績不存到任何一份紀錄，
   // 避免把 A 的成績記到 B 或訪客。開始時沒記到身分（例如舊分頁）也不存。
-  var own=posOwner(),idChanged=!st.owner0||(own||'guest')!==st.owner0;
+  posIdCheck();var own=posOwner(),idChanged=!st.owner0||!!st.idDirty||(own||'guest')!==st.owner0;
   if(!idChanged){try{localStorage.setItem(own?'sr_pos_pre.u.'+own:'sr_pos_pre.g',JSON.stringify({owner:own||'guest',at:Date.now(),total:total,n:PRE.length,weak:R.weak.length?CAT[R.weak[0].c]:''}))}catch(e){}}
   var pct=Math.round(total/PRE.length*100);
   var btnText=(R.weak.length?'開始免費補強第 ':'開始免費試學第 ')+rec+' 課';

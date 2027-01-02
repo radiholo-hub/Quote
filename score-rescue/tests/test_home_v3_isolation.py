@@ -248,3 +248,22 @@ def test_pretest_during_login_link_account_switch(browser):
         assert m.evaluate("()=>localStorage.getItem('sr_pos_pre.u.2')") is None
     finally:
         ctx.close()
+
+
+def test_pretest_a_b_a_not_saved(browser):
+    """1/3 補強：作答中另一分頁登入 B、又換回 A，原分頁完成前測：身分曾經改變，不存成績（不算到 A）。"""
+    ctx, http_url = _pos_ctx(browser)
+    try:
+        _set_token(ctx, http_url, A)
+        p = _start_pos(ctx, http_url)
+        answer(p, p.evaluate('__pos.PRE[0].a'))
+        _set_token(ctx, http_url, B)
+        _wait_token(p, '2')
+        p.wait_for_function('__pos.st.idDirty===true', timeout=5000)
+        _set_token(ctx, http_url, A)
+        _wait_token(p, '1')
+        _finish_pos(p)
+        assert _records(p) == [], 'A→B→A：成績不存到 A、B 或訪客'
+        assert p.is_visible('#idChangedNote')
+    finally:
+        ctx.close()
